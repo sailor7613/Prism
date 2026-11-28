@@ -1,6 +1,6 @@
 # Newsroom digest — 2026-11-28
 
-Register: 217 objects · this scan: 2 new, 0 seen again, 0 returned.
+Register: 217 objects · this scan: 0 new, 2 seen again, 0 returned.
 
 ## Queued for drafting (0)
 - (nothing cleared the bar)
@@ -13,8 +13,7 @@ Register: 217 objects · this scan: 2 new, 0 seen again, 0 returned.
 - none today
 
 ## New objects (all)
-- **Argentina loses bid to halt oil drilling off nearby united kingdom - held Falkland Islands** — ruling · ruled · holder: ? · formed 2026-11-28 · 6 outlets (peak 6) · `obj_x_argentina-bid-drilling-falkland`
-- **In Strip Club Heiress , Laurel Woods explores her dad murder conviction – The Oakland Press** — indictment · charged · holder: ? · formed 2026-11-28 · 16 outlets (peak 16) · `obj_x_club-conviction-dad-explores`
+- none
 
 ## Watching (55)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
