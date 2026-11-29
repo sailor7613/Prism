@@ -1,13 +1,17 @@
-# Newsroom digest — 2026-11-28
+# Newsroom digest — 2026-11-29
 
-Register: 217 objects · this scan: 0 new, 2 seen again, 0 returned.
+Register: 217 objects · this scan: 0 new, 0 seen again, 0 returned.
 
 ## Queued for drafting (0)
 - (nothing cleared the bar)
 
 ## Permanence breaks (went silent while unresolved)
-- **Pregnant workers ruling puts $1 . 7 trillion COVID - era House vote under scrutiny** — ruling · ruled · holder: the House · formed 2026-11-23 · 7 outlets (peak 7) · `obj_thehouse_covid-era-house-pregnant` · silent 5d after 2 scans
-- **Pregnant workers could lose workplace protections after appeals court strikes down law** — ruling · ruled · holder: a federal court · formed 2026-11-23 · 3 outlets (peak 3) · `obj_afederal_appeals-could-court-down` · silent 5d after 2 scans
+- **Trump Halts Iowa Detonation Pending Court Approval** — ruling · ruled · holder: the President · formed 2026-11-23 · 3 outlets (peak 4) · `obj_thepresi_approval-court-detonation-halts` · silent 5d after 2 scans
+- **Federal appeals court gives President Donald Trump a path to erasing hush money conviction** — indictment · charged · holder: the President · formed 2026-11-23 · 3 outlets (peak 3) · `obj_thepresi_appeals-conviction-court-donald` · silent 5d after 2 scans
+- **California Democrat Rep . Gomez resigns following ethics report on sexual misconduct allegations** — appointment · personnel · holder: the House · formed 2026-11-24 · 5 outlets (peak 24) · `obj_x_allegations-california-democrat-ethics` · silent 5d after 2 scans
+- **L . A . Rep . Gomez To Resign After Ethics Panel Finds Misconduct** — appointment · personnel · holder: ? · formed 2026-11-24 · 3 outlets (peak 25) · `obj_x_ethics-finds-gomez-misconduct` · silent 5d after 2 scans
+- **Experts say failed climate talks could worsen climate inequality , though all progress is not stalled** — vote · voted · holder: ? · formed 2026-11-24 · 3 outlets (peak 8) · `obj_x_all-climate-could-experts` · silent 5d after 2 scans
+- **Utah asks to drop charges against Kalshi after it halts trading there** — ruling · ruled · holder: ? · formed 2026-11-24 · 5 outlets (peak 10) · `obj_x_against-asks-charges-drop` · silent 5d after 2 scans
 
 ## Returned after a break
 - none today
