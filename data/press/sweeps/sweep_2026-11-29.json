@@ -1,0 +1,1830 @@
+{
+ "schema": "press/sweep/v1",
+ "date": "2026-11-29",
+ "index": "roster",
+ "objects": [
+  "blockade",
+  "bypass",
+  "chips",
+  "diesel",
+  "diesel-cargo",
+  "dollar",
+  "dyed-diesel",
+  "eu-stocks",
+  "exit-poll",
+  "farm-relief",
+  "fed",
+  "forever-war",
+  "gecf",
+  "ghost-fleet",
+  "gulf-pact",
+  "heating-oil",
+  "hormuz",
+  "housing",
+  "iran",
+  "iran-strikes",
+  "iran-terms",
+  "iran-war",
+  "iron-gate",
+  "june-mou",
+  "me-sen",
+  "midterms",
+  "refining-margin",
+  "russia-sanctions",
+  "shutdown",
+  "tariffs",
+  "tx-sen",
+  "venezuela",
+  "war-cost",
+  "war-funding",
+  "war-powers",
+  "wh-memo"
+ ],
+ "registerObjects": 56,
+ "route": "press-sweep.py on the GitHub Action (keyless; captions via yt-dlp, non-fatal)",
+ "publications": {
+  "daily-show": {
+   "station": "LI",
+   "items": 2,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCwWhs_6x42TyRM4Wstoq8HA"
+   ],
+   "note": null
+  },
+  "al-jazeera": {
+   "station": "LI",
+   "items": 25,
+   "hits": 10,
+   "feeds": [
+    "www.aljazeera.com/xml/rss/all.xml"
+   ],
+   "note": null
+  },
+  "ms-now": {
+   "station": "LI",
+   "items": 15,
+   "hits": 8,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCaXkIU1QidjPwiAYu6GcHjg"
+   ],
+   "note": null
+  },
+  "npr-pbs": {
+   "station": "LI",
+   "items": 24,
+   "hits": 13,
+   "feeds": [
+    "feeds.npr.org/1001/rss.xml",
+    "feeds.npr.org/1014/rss.xml",
+    "www.pbs.org/newshour/feeds/rss/headlines"
+   ],
+   "note": null
+  },
+  "atlantic": {
+   "station": "LI",
+   "items": 9,
+   "hits": 1,
+   "feeds": [
+    "www.theatlantic.com/feed/all/"
+   ],
+   "note": null
+  },
+  "the-close": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "odd-lots": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "surveillance": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "bloomberg-streams": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "breaking-points": {
+   "station": "LP+RP",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCDRIjKy6eZOvKtOELtTdeUA"
+   ],
+   "note": null
+  },
+  "secular-talk": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCldfgbzNILYZA4dmDt4Cd6A"
+   ],
+   "note": null
+  },
+  "hasan": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCnI_h3e6b5jGLfly2SY57SA"
+   ],
+   "note": null
+  },
+  "chapo": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "note": "no feed on file — add `feeds` to the roster entry"
+  },
+  "tcn": {
+   "station": "RP",
+   "items": 4,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCjjBjVc0b1cIpNGEeZtS2lg"
+   ],
+   "note": null
+  },
+  "freepress": {
+   "station": "RP",
+   "items": 2,
+   "hits": 0,
+   "feeds": [
+    "www.thefp.com/feed"
+   ],
+   "note": null
+  },
+  "tim-dillon": {
+   "station": "RP",
+   "items": 0,
+   "hits": 0,
+   "note": "no feed on file — add `feeds` to the roster entry"
+  },
+  "nyt": {
+   "station": "LI",
+   "items": 39,
+   "hits": 7,
+   "feeds": [
+    "rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/World.xml",
+    "feeds.simplecast.com/54nAGcIl"
+   ],
+   "note": null
+  },
+  "fox": {
+   "station": "RI?",
+   "items": 45,
+   "hits": 33,
+   "feeds": [
+    "moxie.foxnews.com/google-publisher/latest.xml",
+    "moxie.foxnews.com/google-publisher/politics.xml",
+    "moxie.foxnews.com/google-publisher/world.xml",
+    "moxie.foxbusiness.com/google-publisher/latest.xml"
+   ],
+   "note": null
+  },
+  "grayzone": {
+   "station": "LP",
+   "items": 1,
+   "hits": 0,
+   "feeds": [
+    "thegrayzone.com/feed/"
+   ],
+   "note": null
+  },
+  "shapiro": {
+   "station": "RP",
+   "items": 2,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCxUQLGMbb2cI8CqiwZ0WhAQ"
+   ],
+   "note": null
+  },
+  "kirk": {
+   "station": "RP",
+   "items": 4,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCVrK_pMRp_q8IelpfUCTGLQ"
+   ],
+   "note": null
+  },
+  "bad-faith": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "badfaith.libsyn.com/rss"
+   ],
+   "note": null
+  }
+ },
+ "queue": [
+  {
+   "title": "Iran’s currency hits grim new milestone of 3 million rials to the dollar",
+   "dek": "The Iranian government has printed money to plug budget holes, amid economic crisis.",
+   "opening": "",
+   "published": "2026-11-29T13:45:06+00:00",
+   "link": "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "dollar": [
+     "dollar"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "‘War can end tomorrow’: Saudi-led coalition urges Houthis to join UN plan",
+   "dek": "Saudi-led coalition spokesman Turki al-Maliki says the &#039;best solution is the political solution&#039;.",
+   "opening": "",
+   "published": "2026-11-29T13:40:35+00:00",
+   "link": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "houthi"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "‘Flirting with a freedom of speech VIOLATION’: Journalist on Trump’s ‘super intelligence’ mandate",
+   "dek": "As lawmakers prepare to grill AI company Nvidia over China security concerns this week, President Trump took to Truth Social to announce he will be mandating the use of the word “super intelligence” instead of “artificial intelligence.” Elana Schor, senior Washington editor at Semafor, and Scott MacFarlane, chief Washington correspondent at ‘Meidas Touch’ and Host of 'Scott MacFarlane Reports’, join The Weekend to discuss. #Nvidia #AI #Trump MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Subscribe to MS NOW’s We the People Newsletter",
+   "opening": "",
+   "published": "2026-11-29T13:16:38+00:00",
+   "link": "https://www.youtube.com/watch?v=vZjcSlf4m7I",
+   "videoId": "vZjcSlf4m7I",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_x_about-california-ceo-china": [
+     "nvidia",
+     "concerns",
+     "china"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "‘Appetite for change’: Journalist on Sen. Van Hollen’s ‘TALL hurdle’ to oust Sen. Schumer this week",
+   "dek": "Democrats in the Senate will vote to elect the next majority leader, as Senator Chris Van Hollen makes a push to oust institutional incumbent Sen. Chuck Schumer. Elana Schor, senior Washington editor at Semafor, and Scott MacFarlane, chief Washington correspondent at ‘Meidas Touch’ and Host of ‘Scott MacFarlane Reports’, join The Weekend to discuss. #Schumer #VanHollen #Senate MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Subscribe to MS NOW’s We the People Newsletter for exclusive content from your favorite MS NOW anchors. Sign up ",
+   "opening": "",
+   "published": "2026-11-29T13:13:47+00:00",
+   "link": "https://www.youtube.com/watch?v=7n5AT9vyu6c",
+   "videoId": "7n5AT9vyu6c",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thesenat_end-filibuster-final-makes": [
+     "makes",
+     "push"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "As Houthis advance on Aden, another aid lifeline for Yemen is at risk",
+   "dek": "Aden, the government&#039;s interim capital and Yemen&#039;s aid hub, could be the next front line.",
+   "opening": "",
+   "published": "2026-11-29T13:12:25+00:00",
+   "link": "https://www.aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "houthi"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Flames rise from burning ship near Strait of Hormuz",
+   "dek": "Videos posted online show flames rising from a burning ship off the coast of Oman, near the Strait of Hormuz.",
+   "opening": "",
+   "published": "2026-11-29T12:55:00+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/flames-rise-from-burning-ship-near-strait-of-hormuz?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "diesel": [
+     "hormuz",
+     "strait of"
+    ],
+    "hormuz": [
+     "hormuz"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Bosnia and Herzegovina expels four Iran nationals over suspected espionage",
+   "dek": "Three of the four Iranians hold diplomatic status at the Iranian embassy in Sarajevo.",
+   "opening": "",
+   "published": "2026-11-29T12:50:44+00:00",
+   "link": "https://www.aljazeera.com/news/2026/11/29/bosnia-and-herzegovina-expels-four-iran-nationals-over-suspected-espionage?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Spanish Prime Minister Pedro Sanchez votes in snap election",
+   "dek": "Spanish Prime Minister Pedro Sanches has cast his vote at a polling station in Madrid.",
+   "opening": "",
+   "published": "2026-11-29T12:15:03+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-prime-minister-pedro-sanchez-votes-in-snap-election?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "midterms": [
+     "polling"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Did Iran use Musk’s Starlink in attacks against US forces?",
+   "dek": "The Washington Post reports Iran used the Starlink satellite internet service in the early days of the war.",
+   "opening": "",
+   "published": "2026-11-29T12:05:31+00:00",
+   "link": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
+   "dek": "The kingdom has sought support from several allies in its intensifying renewed fight with the Yemeni militia, which Iran backs.",
+   "opening": "",
+   "published": "2026-11-29T12:02:03+00:00",
+   "link": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran",
+     "houthi"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Iranian tennis player Yazdani withdraws from match against Israeli opponent",
+   "dek": "Ali Yazdani and his doubles partner withdrew from their ITF quarterfinal in Antalya against an Israeli-Austrian pair.",
+   "opening": "",
+   "published": "2026-11-29T11:37:11+00:00",
+   "link": "https://www.aljazeera.com/sports/2026/11/29/iranian-tennis-player-yazdani-withdraws-from-match-against-israeli-opponent?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+   "dek": "Announcement comes as Houthi media report Saudi attack on Yemen&#039;s Ras Isa port.",
+   "opening": "",
+   "published": "2026-11-29T10:19:27+00:00",
+   "link": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "houthi"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics",
+   "dek": "The Dallas-based billionaire’s latest venture is aimed at lowering the cost of medicine, and he is willing to work with Republicans, Democrats and artificial intelligence to get it done.",
+   "opening": "",
+   "published": "2026-11-29T10:01:55+00:00",
+   "link": "https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_thesenat_block-democratic-effort-end": [
+     "republicans",
+     "latest"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "G.O.P. Faces ‘Civil War’ Over MAGA Movement’s Future After Midterm Wipeout",
+   "dek": "A fight is escalating over the direction of the political movement that President Trump started.",
+   "opening": "",
+   "published": "2026-11-29T10:01:50+00:00",
+   "link": "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Cars Keep Getting Bigger. The ‘Carspreading’ Campaign Wants to Change That.",
+   "dek": "The term, coined by a group of British activists, was a finalist for Collins Dictionary’s Word of the Year.",
+   "opening": "",
+   "published": "2026-11-29T10:01:47+00:00",
+   "link": "https://www.nytimes.com/2026/11/29/business/carspreading-suvs-trucks.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "me-sen": [
+     "collins"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "History vs. Housing: Juneau Shows How Hard Tackling Affordability Can Be",
+   "dek": "The picturesque Telephone Hill in Alaska’s capital captured what people “thought Alaska would be.” But a city facing an affordable housing shortage wants the real estate for apartments.",
+   "opening": "",
+   "published": "2026-11-29T10:01:04+00:00",
+   "link": "https://www.nytimes.com/2026/11/29/us/politics/affordable-housing-historical-preservation-juneau-alaska.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_x_bribery-capital-city-former": [
+     "capital",
+     "city"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The Rock hints his in-ring career is over with intriguing appearance at WWE Survivor Series: WarGames",
+   "dek": "Dwayne &quot;The Rock&quot; Johnson returned at Survivor Series: WarGames to thank fans, name &quot;Stone Cold&quot; Steve Austin to his Mount Rushmore, and toast to fans.",
+   "opening": "The WWE fans at Survivor Series: WarGames were on the edge of their seats. The moment had finally come. There was a long pause. And then … FINALLY … Dwayne \"The Rock\" Johnson had returned to a WWE ring for the first time in over a year as the company celebrated his 30th anniversary. Chants of \"Rocky\" rang out through Daikin Park in Houston as everyone waited with bated breath to hear what he was going to say. It could have been anything. To the fans in attendance, it didn’t matter. They were there to get a glimpse of The Rock while they still had the chance. CLICK HERE FOR MORE OUTKICK PRO WRESTLING COVERAGE The Rock recalled his story going from a dark match in which a fan told him \"you f---ing suck\" to the most electrifying man in sports entertainment. He called \"Stone Cold\" Steve Austin his No. 1 on his Mount Rushmore of pro wrestlers . He celebrated his mother, albeit awkwardly. He took a shot of his own tequila and made a toast to the fans that helped create the persona. But he made clear, there was no big announcement. He didn’t come to take Cody Rhodes’ soul, even though he said he already has it (Rock eyebrow raise). Instead, he came to thank the fans. \"Houston, Texas, WWE Universe, you are my home. I have come to say, thank you, and I love you,\" he said. The Rock then took the microphone and placed in the center of the ring with his sunglasses. He walked back up the stairs he came down on and descended down the elevator that took him to the top of his platform. The l",
+   "published": "2026-11-29T09:15:12-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/rock-hints-in-ring-career-over-intriguing-appearance-wwe-survivor-series-wargames",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_all-climate-could-experts": [
+     "could",
+     "though"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "CM Punk, Seth Rollins consumes Team USA as Penta's heroics delivers Mexico win at Survivor Series: WarGames",
+   "dek": "Penta stunned the WWE Universe at Survivor Series WarGames, rolling up CM Punk and hitting a Mexican Destroyer on Seth Rollins as Team USA imploded.",
+   "opening": "Team USA disintegrated before the WWE Universe’ s eyes on Saturday night. Cody Rhodes, CM Punk and Seth Rollins were the last members of Team USA going up against Penta, who was the only man remaining as the groups did battle in a classic five-on-five elimination match at Survivor Series: WarGames. CLICK HERE FOR MORE OUTKICK PRO WRESTLING COVERAGE Penta had the deck stacked against him after seeing Team Mexico’s advantage get turned upside down. It wasn’t going to be easy for the man who won the Money in the Bank ladder match earlier in the year. But there was one thing working in his favor, the relationship between Punk and Rollins. It was all too apparent that the two stars weren’t going to work together. Neither one wanted to tag the other in when the team was at full strength. They barely wanted to look at each other. When the match became five-on-three, only then did Rollins and Punk start to work together. And they were working beautifully. USA eliminated Dragon Lee , Rey Fenix, El Grande Americano and Rey Mysterio as the American team finally was able to mesh. It was three-on-one for a few minutes. Rollins and Punk collided on the apron, sending each of them into an angry frenzy. Penta eliminated Rhodes when Baron Corbin interfered and hit \"The American Nightmare.\" THE CRAIG CARTON SHOW–UNFILTERED, UNAPOLOGETIC AND UNMISSABLE. DOWNLOAD HIS DAILY PODCAST NOW! Punk and Rollins tried to gather themselves, but their long hatred of each other, which dates back beyond Punk’",
+   "published": "2026-11-29T09:07:00-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/cm-punk-seth-rollins-consumes-team-usa-pentas-heroics-delivers-mexico-win-survivor-series-wargames",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_children-mexico-proof-relationship": [
+     "mexico",
+     "relationship"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Saudi-led coalition strikes Houthi targets in Yemen",
+   "dek": "Saudi-led coalition released video showing strikes in Yemen targeting ‘vital resources’ of Houthi missile production.",
+   "opening": "",
+   "published": "2026-11-29T09:05:49+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "houthi"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Alabama makes College Football Playoff pitch after third loss and hope running thin",
+   "dek": "Kalen DeBoer says Alabama Crimson Tide still belong in the College Football Playoff despite the Iron Bowl loss to Auburn, but the committee may disagree.",
+   "opening": "The Alabama Crimson Tide may have received their final blow to their College Football Playoff hopes on Saturday after being stunned by the Auburn Tigers in their Iron Bowl rivalry game. The Crimson Tide came into the game with two losses and a third might just be enough to keep them from the postseason altogether. The Tigers scored nine points in the fourth quarter to deliver the 30-23 victory over their SEC rivals. THE CRAIG CARTON SHOW–UNFILTERED, UNAPOLOGETIC AND UNMISSABLE. DOWNLOAD HIS DAILY PODCAST NOW! Still, Alabama head coach Kalen DeBoer believed the team should still be in the CFP. \"I know what type of team we have,\" he said, via ESPN . \"We have to put four quarters together. You go through the grind of the season -- obviously this team (Auburn) beat the No. 1 team in the country, too (Georgia). And so their record, it's a pretty solid record for what the league has overall. \"So, every single week you got to bring your best in this league, and that's a big part of it.\" Alabama quarterback Keelon Russell agreed as well. CLICK HERE FOR MORE OUTKICK SPORTS COVERAGE \"We should still be playing. I mean, of course I believe in this team,\" he said. \"I believe that we have every right to go out there and just show our dominance. Today can't be the determination of who we are really. A lot of people have already seen how we can really be dominant. Today was just like that. So, we got stuff to fix. Just know that. We got stuff to fix.\" The Crimson Tide’s losses include one t",
+   "published": "2026-11-29T08:07:02-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/alabama-makes-college-football-playoff-pitch-after-third-loss-hope-running-thin",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thesenat_end-filibuster-final-makes": [
+     "makes",
+     "final"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Politics chat: Is a new era of bipartisanship dawning in Congress?",
+   "dek": "Nvidia's CEO Jensen Huang faces tough questions from lawmakers this week. And will some Republicans back Democrats who want to blunt President Trump's tariffs?",
+   "opening": "Nvidia's CEO Jensen Huang faces tough questions from lawmakers this week. And will some Republicans back Democrats who want to blunt President Trump's tariffs?",
+   "published": "2026-11-29T08:06:18-05:00",
+   "link": "https://www.npr.org/2026/11/29/nx-s1-6053857/politics-chat-is-a-new-era-of-bipartisanship-dawning-in-congress",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "tariffs": [
+     "tariff"
+    ],
+    "chips": [
+     "nvidia"
+    ],
+    "obj_congress_before-ceo-congress-face": [
+     "nvidia",
+     "jensen",
+     "huang",
+     "congress"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Brittany Aldean says Christmas Eve task leaves husband Jason questioning her holiday shopping",
+   "dek": "Brittany Aldean reveals Jason Aldean&apos;s Christmas Eve assembly duty and the surprise trip tradition that has replaced gift-giving for the couple.",
+   "opening": "Jason Aldean has one Christmas Eve responsibility that sometimes leaves him questioning his wife's holiday purchases. His wife, VADA founder Brittany Aldean , opened up to Fox News Digital about the couple's holiday traditions, revealing that the country singer often finds himself assembling elaborate presents for their children, Memphis and Navy, just hours before Christmas morning. \"He is not putting up Christmas lights,\" Brittany joked when asked whether her husband handles the family's holiday decorations. BRITTANY ALDEAN SAYS HUSBAND JASON IS ‘ALWAYS THERE’ WITH ADVICE AS SHE BUILDS VENTURE OF HER OWN \"Yeah, we have people do it, so it works and looks good,\" she teased her husband. \"But he's definitely, we're definitely the ones like building things in preparation for Christmas morning.\" The mother of two explained that Jason sometimes questions her shopping decisions when he realizes how much work awaits him. \"And usually it's a big doll house or something where he's like, ‘Babe, why did you buy this?’ You know, a lot of pieces, a lotta parts, Christmas Eve.\" WATCH : Jason Aldean questions wife Brittany’s holiday purchases when Christmas Eve rolls around Despite the last-minute assembly projects, Brittany said the holidays are a special time for their family, particularly as their younger children grow older. She explained that Christmas morning begins before the children wake up, giving her time to prepare the house for their arrival downstairs. \"So I get up, we get th",
+   "published": "2026-11-29T08:00:42-05:00",
+   "link": "https://www.foxnews.com/entertainment/brittany-aldean-says-christmas-eve-task-leaves-husband-jason-questioning-her-holiday-shopping",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_advanced-based-buying-cbs": [
+     "news",
+     "finds"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "EPA releases latest test results after Iowa detonation, says no rise in lead levels in water",
+   "dek": "The EPA says tests found no lead in Iowa drinking water after the Army detonated 5 tons of lead azide, though most of the 1,616 samples remain untested.",
+   "opening": "Initial lab tests found no rise in lead contamination in southeastern Iowa’s drinking water and lakes following the Army's controlled detonation of 5 tons of unstable lead azide , federal environmental officials announced Saturday. The Environmental Protection Agency said results from 38 public drinking water samples and 26 recreational water samples collected after Wednesday's blast at the Iowa Army Ammunition Plant in Middletown showed no lead tied to the detonation. Still, the agency has yet to release results for the vast majority of the 1,616 post-detonation samples collected across air, tap water, soil and dust, fueling skepticism from environmentalists who warn the testing is far from complete. CONTROLLED IOWA MUNITIONS DETONATION BETTER THAN ‘WORST-CASE SCENARIO,’ ACTING ARMY SECRETARY SAYS The drinking water tests included both untreated intake water and finished treated water, while the recreational samples came from lakes, ponds and other non-drinking sources, according to the EPA. The agency also reported zero airborne lead readings for 30 consecutive hours following the blast. \"Our priority remains the health and safety of our residents,\" Muscatine Mayor Brad Bark told The Associated Press in an email statement, calling the initial test results a \"reassurance for communities\" in his city about 50 miles north of Middletown. \"We will continue to follow the recommendations and stay in close coordination with the EPA, the Army, state and county partners.\" Agriculture",
+   "published": "2026-11-29T07:56:40-05:00",
+   "link": "https://www.foxnews.com/us/epa-releases-latest-test-results-after-iowa-detonation-says-no-rise-lead-levels-water",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_afederal_detonation-halt-iowa-judge": [
+     "iowa",
+     "lead",
+     "detonation"
+    ],
+    "obj_x_bribery-capital-city-former": [
+     "mayor",
+     "city"
+    ],
+    "obj_thepresi_approval-court-detonation-halts": [
+     "iowa",
+     "detonation"
+    ],
+    "obj_afederal_army-azide-detonate-iowa": [
+     "army",
+     "lead",
+     "azide",
+     "iowa",
+     "wednesday"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "I played against a man. Women's sports won at the ballot box, but we can't stop there",
+   "dek": "A female athlete who played against a male competitor says 2026 midterm wins on women&apos;s sports cannot replace governance, warning Title IX needs enforcers.",
+   "opening": "Two things are clear coming off the 2026 midterm elections : Republicans lost, and women’s sports won. Perhaps Republicans put too much hope in the four women’s sports measures pulling up the rest of the ticket, but there is much more to learn from these split-ticket results. And, as a female athlete who has worked on this issue for nearly seven years, I know one thing for certain: Ballot measures cannot be our only path forward. In all four states where allowing men in women’s sports was on the ballot, voters chose common sense, safety, and opportunities for women. They rejected the nonsense of the woke agenda , even in deep-blue states like Colorado and Washington. With an undefeated record, advocates like me might be tempted to put these measures on every ballot in the next election cycle. But the ballot box is not a substitute for responsible governance, and the consequences extend far beyond women’s sports. There is no question that these victories are monumental. Just a few years ago, I was a female athlete who played against a male athlete, and Republican legislators were barely taking my concerns seriously. Today, we have clear evidence of majority consensus and legal protections in places where they once seemed impossible. That is real progress. But we cannot mistake a successful ballot measure for a sustainable strategy to protect women. Women must be protected everywhere. BLUE WAVE MEETS BALLOT BOX SURPRISES AS VOTERS SPLIT ON ABORTION, VOTER ID AND BILLIONAIRE TAX",
+   "published": "2026-11-29T07:50:05-05:00",
+   "link": "https://www.foxnews.com/opinion/played-against-man-womens-sports-won-ballot-box-cant-stop",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Built from Scratch: How Casey Webber took Heavenly Hunks from plastic-wrapped cookies to 16,000 stores",
+   "dek": "Minnesota-based Casey Webber had no food science background, no polished packaging and no roadmap for building a snack company. Here&apos;s how he built Heavenly Hunks.",
+   "opening": "Before Heavenly Hunks ever reached grocery shelves across the country, Casey Webber was carrying cookies into stores himself. Before they were \"hunks,\" they were just cookies in plastic wrap and sealed with a sticker. \"I remember thinking buying a 50-pound bag of oatmeal in Shakopee was the biggest deal in the world,\" Webber shared about the early days of the business. \"Today, we buy more than 10 million pounds a year.\" Webber founded the Minnesota-based company in 2013. The product was a soft-baked, square oatmeal cookie , but turning it into something that could be packaged, shipped and sold at scale was a different kind of challenge. CEO SUNDAY: FROM COLLEGE GAMBLE TO NATIONAL CHAIN, SWEETGREEN BOSS SAYS THE 'AMERICAN DREAM IS ALIVE AND WELL' \"I had no food science background. I didn’t even know how to properly package a product,\" he said. After dropping off cookies at a distributor, he remembers calling to ask when he would get paid because he needed the money to buy more ingredients. In the early days of the business, Webber learned as he went. Keeping the cookies fresh on their journey from production to store shelves required refining both the recipe and packaging. As production grew, Webber spent five years showing up at the co-packer at 4 a.m. to ensure everything met his standards. \"As an entrepreneur, you feel every part of the process as your business grows,\" he said. For four years, Webber’s personal cellphone number was printed on every bag. Then one customer be",
+   "published": "2026-11-29T07:39:34-05:00",
+   "link": "https://www.foxnews.com/lifestyle/built-from-scratch-heavenly-hunks",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_astate_accuracy-bill-gov-hochul": [
+     "would",
+     "required"
+    ],
+    "obj_x_advanced-based-buying-cbs": [
+     "based",
+     "buying"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Dem gov urges families to open Trump accounts: 'A very good idea'",
+   "dek": "Colorado Gov. Jared Polis says he set up Trump accounts for his kids, urging parents to claim a free $250 regardless of how they feel about Trump.",
+   "opening": "Colorado Gov. Jared Polis says he and his wife set up Trump accounts for their children and urged all American parents to do the same. Polis said Americans should sign their children up for the program regardless of how they feel about Trump as a figure in U.S. politics. \"This weekend we set up Trump accounts for our kids, and you should do the same. It doesn’t matter if you like President Trump or Elon Musk (who donated two shares to each kid), it just makes 100% sense if you care about your kids’ future, it’s a free $250 at least for them,\" Polis wrote in a lengthy Saturday X post. 'HE'S SO THIRSTY': NEWSOM'S 'ENTHUSIASTIC' PRAISE FOR TRUMP POLICY TURNS HEADS \"We all know that the President likes to name things after himself, and in this case, he put his name on what is a very good idea: A savings account for all kids in America. It can later be rolled into a retirement account or just taken out with a 10% penalty when they reach 18 years of age,\" he continued. \"By the time your kids claim it, it’ll probably be renamed something else anyway so don’t let the name stand in the way of setting up an account. It’s surprisingly easy: you just need your kids social security number and info from their birth certificate. It took us ten minutes and you can find the 'Trump Accounts: Official App' on your Iphone or GooglePlay,\" he added. \"I also really love the idea of the account, and just because the President slapped his name on it don’t let that scare you,\" Polis said, concluding h",
+   "published": "2026-11-29T07:28:17-05:00",
+   "link": "https://www.foxnews.com/politics/dem-gov-urges-families-open-trump-accounts-very-good-idea",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_before-ceo-congress-face": [
+     "what",
+     "when"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "As a student athlete, I need the Protect College Sports Act to become law",
+   "dek": "A Louisiana Tech track athlete backs the Protect College Sports Act, citing NIL rights, scholarship safeguards, injury coverage for Division I athletes.",
+   "opening": "As a Division I track and field athlete at Louisiana Tech University , I understand how much college sports can shape a person's future. Competing in the 400-meter hurdles and the 4x400-meter relay has taught me discipline, accountability and the importance of working toward something bigger than myself. But my experience as a student athlete has also shown me how much is at stake as college athletics face an increasingly uncertain future. My experience as a student athlete and co-president of our Student Athlete Advisory Committee (SAAC) has also shown me the importance of athletes having a voice in decisions that affect their futures. As an economics student, I also recognize that athletic departments must make difficult decisions with limited resources. Those decisions affect real people. When lawmakers discuss the future of college athletics, they should consider the students who depend on an athletic opportunity to pursue a degree and develop skills for life after competition. I support the Protect College Sports Act because I believe college athletics needs a stable foundation that protects athletes while preserving opportunities for the next generation. SENATE MOVES TO REIN IN COLLEGE SPORTS 'WILD WEST' WITH SWEEPING NEW RULES FOR PLAYERS, SCHOOLS One reason I support this legislation is its recognition that athletes should be able to benefit from their name, image, and likeness . The bill would establish a federal right to NIL compensation and a national framework for",
+   "published": "2026-11-29T07:00:27-05:00",
+   "link": "https://www.foxnews.com/opinion/student-athlete-need-protect-college-sports-act-become-law",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_college-during-eye-federal": [
+     "college",
+     "student"
+    ],
+    "obj_congress_before-ceo-congress-face": [
+     "face",
+     "when"
+    ],
+    "obj_afederal_abc-fcc-free-judge": [
+     "rules",
+     "rights"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "CEO SUNDAY: From college gamble to national chain, Sweetgreen boss says the 'American dream is alive and well'",
+   "dek": "Sweetgreen CEO Jonathan Neman opened up about entrepreneurship, the importance of company culture and building a national brand from scratch.",
+   "opening": "Sweetgreen CEO Jonathan Neman was just months out of college in 2007 when he and the company's co-founders bet that Americans wanted an option somewhere between slow, pricey sit-down dining and cheap, unhealthy fast food . Nearly two decades later, that bet has scaled into a 290-location fast-casual powerhouse employing 6,486 workers. The Los Angeles-based chief executive – whose Persian Jewish family fled Iran during the 1979 Islamic Revolution to rebuild their lives in the U.S. – credits his immigrant upbringing, youthful \"naivete\" and focus on simplicity for Sweetgreen's rise. \"I think so many people don't believe in the American dream today, and I think that's misguided,\" Neman told FOX Business. \"I think the American dream is alive and well.\" That belief is driving Sweetgreen’s latest push to attract both workers and budget-conscious diners. BUILT FROM SCRATCH: HOW CASEY WEBBER TOOK HEAVENLY HUNKS FROM PLASTIC-WRAPPED COOKIES TO 16,000 STORES The company , best known for its salads and bowls, recently rolled out a compensation plan that pushes top restaurant manager pay past $200,000 a year, alongside a menu expansion into wraps. For Neman, creating a six-figure career track in hospitality ties directly back to his family’s roots. \"Restaurants are one of the true engines of opportunity and growth in this country,\" Neman said. POPULAR SALAD CHAIN ROLLS OUT PLAN THAT COULD PUSH TOP MANAGERS’ PAY PAST $200K \"I wanted to create that opportunity where we could incentivize and",
+   "published": "2026-11-29T07:00:13-05:00",
+   "link": "https://www.foxbusiness.com/business-leaders/ceo-sunday-from-college-gamble-national-chain-sweetgreen-boss-says-american-dream-alive-well",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_thesenat_block-democratic-effort-end": [
+     "latest",
+     "iran"
+    ],
+    "obj_afederal_appeals-could-court-down": [
+     "workers",
+     "could"
+    ],
+    "obj_x_college-during-eye-federal": [
+     "college",
+     "during"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+   "dek": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels.",
+   "opening": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels. (Image credit: Khalil Hamra)",
+   "published": "2026-11-29T06:29:44-05:00",
+   "link": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran",
+     "houthi"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Spain's right eyes election victory to end Socialist PM Sánchez's eight-year rule",
+   "dek": "Spain&apos;s election could end Pedro Sánchez&apos;s eight years of Socialist rule as polls show the People&apos;s Party and Vox nearing the 176-seat majority mark.",
+   "opening": "Spanish voters head to the polls Sunday in a high-stakes national election that could end eight years of Socialist rule under Prime Minister Pedro Sánchez and deliver power to a center-right coalition led by the conservative People's Party (PP). Polls suggest the PP, led by former Galician regional president Alberto Núñez Feijóo, will emerge as the largest party, but the central question is whether it and another right-wing party, Vox led by Santiago Abascal, can secure the 176 seats needed for a majority in Spain's 350-seat Congress of Deputies, the lower house of the Cortes Generales. If the right falls short, Sánchez could once again find a path to power through coalition negotiations despite trailing in most surveys. \"This is the most important election in Spain in the last 30 years,\" said Javier Negre, a Spanish journalist and founder of EDATV. Negre pointed to corruption allegations, immigration, economic concerns and Spain's political direction under Sánchez as key factors motivating right-leaning voters. \"Spain right now is divided,\" Negre told Fox News Digital. \"There is a lot of social tension between left and right. There is no middle point, there is no center (as) in other elections like eight years ago.\" WOMAN, 87, DIES AFTER BEING CARRIED FROM HOME OF 70 YEARS ON STRETCHER DURING EVICTION IN SPAIN While immigration has become a major campaign issue, Simone Rodan-Benzaquen, the senior envoy for Europe at the Foundation for Defense of Democracies, argued the snap ",
+   "published": "2026-11-29T06:11:54-05:00",
+   "link": "https://www.foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_about-california-ceo-china": [
+     "concerns",
+     "former"
+    ],
+    "obj_thepresi_efforts-enforcement-help-immigration": [
+     "voters",
+     "immigration"
+    ],
+    "obj_x_bribery-capital-city-former": [
+     "former",
+     "years"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Pritzker and an unlikely group of allies fueled one of the biggest political flips of 2026: disclosures",
+   "dek": "Campaign finance disclosures show JB Pritzker, Miriam Adelson and labor unions fueled Texas Democrats&apos; historic win, raising questions about influence.",
+   "opening": "Out-of-state liberal billionaires, organized labor and a political group bankrolled by a conservative megadonor poured money into the Democratic campaigns behind Texas’ historic blue wave, raising questions about what kind of influence their money will buy once their beneficiaries take power. Democratic Gov. JB Pritzker , conservative megadonor Miriam Adelson, the International Brotherhood of Electrical Workers and finance executives rarely find themselves on the same side of any given issue. Yet, campaign finance disclosures reviewed by Fox News Digital show that the quartet, alongside a host of other strange bedfellows, united in opening their checkbooks to help Democrats score historic victories across Texas, including taking the governor’s mansion and control of the state House. Drawing its wealth from the Hyatt Hotels Corporation, the Illinois-based Pritzker family was among the largest spenders in Texas’ recent gubernatorial election. Gov. Pritzker, the most prolific of them, donated $1.2 million to Democratic Gov.-elect Gina Hinojosa’s campaign. A handful of his relatives donated a few thousand more here and there. DEMOCRAT GINA HINOJOSA STUNS ABBOTT, MAKES HISTORY AS FIRST LATINA TEXAS GOVERNOR Many have speculated that Pritzker, worth an estimated $4.2 billion, may throw his hat into the ring for the 2028 Democratic presidential nomination — rumors he had done little to quash. If the Illinois governor does decide to make a run for the White House, Hinojosa could be a",
+   "published": "2026-11-29T06:00:52-05:00",
+   "link": "https://www.foxnews.com/politics/pritzker-unlikely-group-allies-fueled-biggest-political-flips-2026-disclosures",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "tx-sen": [
+     "abbott",
+     "hinojosa"
+    ],
+    "obj_afederal_appeals-could-court-down": [
+     "workers",
+     "could"
+    ],
+    "obj_x_advanced-based-buying-cbs": [
+     "news",
+     "based"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Family outraged after bride-to-be killed in suspected DUI crash by repeat offender: ‘It’s just so wrong’",
+   "dek": "Police say Diego Arreola caused the Courtney Campbell Causeway crash that killed Leanna Blaize Albertson-Czerwinski, 27, of Tarpon Springs, Florida.",
+   "opening": "The family of a woman who was killed in a suspected DUI crash just days ago is coming to terms with their new normal this holiday season. Leanna Blaize Albertson-Czerwinski, 27, of Tarpon Springs, Florida was killed when police say an alleged drunken driver, Diego Arreola, 30, of St. Petersburg, caused a chain-reaction crash on the Courtney Campbell Causeway in Tampa. The crash happened Friday evening, Nov. 20, and court records indicate Arreola is a repeat offender – recently convicted of DUI. Fox News Digital spoke with Albertson-Czerwinski's fiancé, Tanner McElwee, and her sister Kelsie Ellingsworth. ALLEGED DRUNKEN DRIVER WAS OVER 3 TIMES THE LIMIT WHEN HE KILLED NEWLY ENGAGED WOMAN DAYS AFTER JAIL RELEASE McElwee and Albertson-Czerwinski were engaged for just four months before she was killed. He said, \"It's just not fair— [she was] taken way too soon. Everyone that came across her loves her. There's nothing [anyone] can say that was bad about that girl, and it's just so wrong.\" Instead of planning an upcoming wedding, the family is now planning her funeral. McElwee and his future wife had big plans and were just getting started on their new life in Florida, which was \"her lifelong dream\" after relocating from Wilmington, Delaware. \"She got everything she wanted down here: the fiancé she wanted, the family she wanted, both dogs that she loved—and she overcame everything in her life with a smile on her face,\" Ellingsworth said. Albertson-Czerwinski was an adventure junkie",
+   "published": "2026-11-29T06:00:46-05:00",
+   "link": "https://www.foxnews.com/us/family-outraged-bride-to-be-killed-suspected-dui-crash-repeat-offender-just-so-wrong",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_before-ceo-congress-face": [
+     "face",
+     "when"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Buried church even bigger than White House unearthed in ancient Christian city",
+   "dek": "Earlier in November, archaeologists uncovered a hidden floor inside the Great Church of Jesus in Old Dongola, the largest church in medieval Nubia.",
+   "opening": "Archaeologists have unearthed a hidden floor in the medieval Great Church of Jesus in northern Sudan — shedding light on the largest church in medieval Nubia. The discovery was made by a Polish-Sudanese archaeological mission earlier in November, The Associated Press (AP) reported. The Great Church of Jesus, located in Old Dongola on the eastern bank of the Nile, was likely built during the 9th century . 'SIGNIFICANT' EARLY CHRISTIAN CHURCH EMERGES BENEATH FORMER FISH MARKET IN ANCIENT CITY The church itself was found by archaeologists in 2021, but much of it remains buried. During the recent excavation, archaeologists found a staircase with 36-foot-high walls leading them to the original floor level. The entire structure measures roughly 154 feet wide and 187 feet long — making it larger than the White House. 1,000-YEAR-OLD CHURCH MYSTERY CRACKED BY STUDENTS FROM KING CHARLES' ALMA MATER \"This was a building larger than the famous White House … and we are planning to excavate it,\" Artur Obłuski, head of the Sudanese-Polish archaeological mission, told the AP. Nubia, a region that now encompasses parts of southern Egypt and northern Sudan, was ruled by several different African civilizations in ancient times. The church was built under the Makuria kingdom, which was based in Old Dongola. CLICK HERE TO SIGN UP FOR OUR LIFESTYLE NEWSLETTER Obłuski compared the church's spatial planning, construction techniques and architectural influence to the Hagia Sophia in Istanbul , a 6th-",
+   "published": "2026-11-29T06:00:36-05:00",
+   "link": "https://www.foxnews.com/travel/buried-church-even-bigger-than-white-house-unearthed-ancient-christian-city",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_bribery-capital-city-former": [
+     "former",
+     "city"
+    ],
+    "obj_afederal_abc-blocks-chilling-early": [
+     "early",
+     "which"
+    ],
+    "obj_afederal_abc-amendment-blocks-citing": [
+     "early",
+     "likely"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "5 ways states could expand voting access after Democrats' election gains",
+   "dek": "Democratic wins in states like Arizona, Pennsylvania and Wisconsin could usher in efforts to expand voting rights and ballot access across the country.",
+   "opening": "Democratic wins in states like Arizona, Pennsylvania and Wisconsin could usher in efforts to expand voting rights and ballot access across the country. (Image credit: Matthew Hatcher)",
+   "published": "2026-11-29T05:00:00-05:00",
+   "link": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_x_aid-could-cut-families": [
+     "states",
+     "could"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Netanyahu offers to temporarily relinquish power in proposed unity government deal",
+   "dek": "Benjamin Netanyahu offers to let rival Gadi Eisenkot lead first in a rotating unity government as the Likud leader fights for power amid coalition talks.",
+   "opening": "Israeli Prime Minister Benjamin Netanyahu said Saturday that he was willing to temporarily relinquish power to Gadi Eisenkot, allowing his political rival to serve first as prime minister under a new rotating unity government. In a statement posted on X, Netanyahu outlined a proposed power-sharing agreement between his Likud party and Eisenkot's Yashar party that would see Netanyahu initially yield the premiership to his rival and serve as alternate prime minister before returning to the top post later in the term. Netanyahu wrote in the social media post that he believes he should lead the Israeli government as head of the largest party, but said that \"given the magnitude of the existential threat and the possibility that a government could be formed that isn’t able to deal with this danger,\" his responsibility as a leader required that he \"put everything aside.\" ISRAEL’S LEADING CONTENDER FOR PRIME MINISTER CLASHES WITH NETANYAHU OVER IRAN STRIKES The concession comes as Eisenkot — a former military chief — reportedly edges closer to forming an opposition-backed coalition that would oust Netanyahu from power. Israel's Oct. 27 legislative election left no bloc with a governing majority, leaving neither Netanyahu nor Eisenkot with a clear path to the premiership. Eisenkot has since worked to turn an electoral opening into a governing coalition after Israeli President Isaac Herzog tasked him earlier this month with forming a government . ISRAELI PRESIDENT TAPS NETANYAHU RIVAL ",
+   "published": "2026-11-29T02:19:21-05:00",
+   "link": "https://www.foxnews.com/world/netanyahu-offers-power-sharing-unity-government-eisenkot",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_afederal_appeals-could-court-down": [
+     "could",
+     "strikes"
+    ],
+    "obj_astate_accuracy-bill-gov-hochul": [
+     "would",
+     "required"
+    ],
+    "obj_x_all-climate-could-experts": [
+     "talks",
+     "could"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump IGNORES inflation & voter worries with new tariffs as Black Friday shoppers pay higher prices",
+   "dek": "Trump is expanding the global trade war with new tariffs on imports from China and other Asian countries, as small businesses struggle with existing tariffs, and Americans left paying higher prices for food, gas and holiday gifts. MS NOW’s Antonia Hylton talks to New York Times Correspondent Katie Benner, SiriusXM's Dean Obeidallah, MS NOW Editor Hayes Brown and Publisher of “The Message of the Markets” on Substack Ron Insana. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow Become an MS NOW Member! Join us here http://ms.now/membership ",
+   "opening": "",
+   "published": "2026-11-29T00:25:46+00:00",
+   "link": "https://www.youtube.com/watch?v=EjUGYa4MhJQ",
+   "videoId": "EjUGYa4MhJQ",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "tariffs": [
+     "tariff"
+    ],
+    "obj_x_brexit-deal-food-post": [
+     "food",
+     "trade"
+    ],
+    "obj_x_china-others-production-ready": [
+     "tariffs",
+     "china"
+    ],
+    "obj_x_brazil-china-factories-hike": [
+     "tariffs",
+     "china"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "‘He’s NEVER going to change!’: Trump DOUBLES DOWN on the political agenda Americans rebuked",
+   "dek": "Donald Trump’s involvement in reinstating Nvidia CEO Jensen Huang is the latest example of the president ignoring voters' concerns that the economy is rigged in favor of the elite. New York Times Correspondent Katie Benner, SiriusXM's Dean Obeidallah, Writer and Editor for MS NOW Daily Hayes Brown, and Publisher of “The Message of the Markets” on Substack Ron Insana join Antonia Hylton at the Assignment desk to discuss all the ways the president is out of step with Americans. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow Become an MS ",
+   "opening": "",
+   "published": "2026-11-29T00:17:41+00:00",
+   "link": "https://www.youtube.com/watch?v=wu7mBFNSxfE",
+   "videoId": "wu7mBFNSxfE",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_x_about-california-ceo-china": [
+     "nvidia",
+     "concerns"
+    ],
+    "obj_congress_before-ceo-congress-face": [
+     "nvidia",
+     "jensen",
+     "huang"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Washington stuns Oregon in double-overtime instant classic, knocks rival out of Big Ten title game and CFP",
+   "dek": "Demond Williams Jr. threw for 270 yards and three touchdowns as Washington stunned Oregon in double overtime, knocking the Ducks from playoff contention.",
+   "opening": "Washington may be receiving an early Christmas present from UCLA this season. No. 9 UCLA was in control of its own destiny for the Big Ten championship, but it got its doors blown off by No. 15 USC. If No. 12 Oregon took care of business at home against No. 24 Washington and No. 14 Indiana beat Purdue, the Bruins would be spectators in the Big Ten championship game. Instead? Washington (8-4) stunned its bitter rivals in an instant classic, beating Oregon 33-27 on the road in double overtime Saturday night at Autzen Stadium. CLICK HERE FOR MORE OUTKICK SPORTS COVERAGE The loss was Oregon's fourth of the season, with eight wins, and will not only knock it out of the Big Ten championship but from the College Football Playoff as well. Washington struck first and never trailed in the roller coaster of a game. The teams traded field goals before Washington quarterback Demond Williams Jr. connected with wide receiver Dezmen Roebuck for a 24-yard touchdown to go up 10-3. That was the lone touchdown of the first half, but both tacked on field goals in the second quarter, giving the Huskies a 13-6 halftime lead. Oregon got the ball first in the third quarter and came out flying, as Dylan Raiola connected with tight end Jamari Johnson for a 9-yard touchdown to cap off a five-play, 41-yard drive. Yet the Huskies didn't blink. They methodically marched down the field, going 75 yards in 12 plays, taking up nearly seven minutes of clock, and Williams ran it in from 5 yards out to give Washi",
+   "published": "2026-11-28T23:54:11-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/washington-stuns-oregon-double-overtime-instant-classic-knocks-rival-out-big-ten-title-game-cfp",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_afederal_abc-amendment-blocks-citing": [
+     "early",
+     "first"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "No one buys Trump's Nvidia SPIN | The Briefing with Jen Psaki Weekly Highlights",
+   "dek": "Watch some of the best segments this week from 'The Briefing with Jen Psaki' and watch Tuesdays-Fridays at 9pm EST on MS NOW. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/ #Trump #DOJ #JensenHuang",
+   "opening": "",
+   "published": "2026-11-28T23:00:06+00:00",
+   "link": "https://www.youtube.com/watch?v=QWncqg0ofQY",
+   "videoId": "QWncqg0ofQY",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
+   "dek": "Sales rose 5.8 percent this year, with gains both online and in stores. “Consumers are indeed out there shopping,” Mastercard’s chief economist said.",
+   "opening": "",
+   "published": "2026-11-28T22:44:00+00:00",
+   "link": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_x_australia-deal-despite-law": [
+     "online",
+     "despite"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Americans pour $13.1B into Black Friday online shopping, beating expectations",
+   "dek": "Black Friday online spending hit $13.1 billion, up 11% from last year, as holiday deals drew bargain hunters despite inflation, per Adobe Analytics data.",
+   "opening": "Americans spent $13.1 billion online on Black Friday , surpassing expectations as shoppers flocked to holiday deals despite persistent inflation and mounting pressure on household budgets, according to data released by Adobe Analytics. Online spending climbed 11% from last year's total, exceeding Adobe's initial forecast of approximately $12.9 billion. Electronics and gaming were among the strongest-selling categories, with shoppers also taking advantage of discounts and promotions on apparel and appliances, according to the report. Everyday essentials, including cleaning supplies, pet care products and personal hygiene items, were also in high demand, the Adobe report said. BLACK FRIDAY SHOPPERS BRAVE EARLY LINES, PACKED AISLES TO SCORE IN-STORE DEALS The boost in online sales coincided with a dip in foot traffic at brick-and-mortar retailers , which recorded nearly 930 million visits on Black Friday — a 2.2% drop from a year earlier, according to geospatial analytics company PassBy. The online holiday shopping frenzy is expected to continue on Cyber Monday. Americans are expected to spend $15.1 billion online on Cyber Monday, a 6.2% increase from a year earlier, Adobe predicted. Over the course of the five-day Thanksgiving shopping period, consumers are expected to rack up about $47.5 billion in online spending , the report said. SMALL BUSINESS SATURDAY PUTS LOCAL AMERICAN BUSINESSES FRONT AND CENTER Adobe Analytics also noted that buy now, pay later services are expected t",
+   "published": "2026-11-28T22:32:22-05:00",
+   "link": "https://www.foxbusiness.com/retail/black-friday-online-shopping-sales-beat-expectations",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_blocks-case-company-drop": [
+     "drop",
+     "company"
+    ],
+    "obj_x_australia-deal-despite-law": [
+     "online",
+     "despite"
+    ],
+    "obj_afederal_abc-blocks-chilling-early": [
+     "early",
+     "which"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Michigan's day went from bad to worse when their post-game Chick-fil-A caught on fire",
+   "dek": "After the Michigan Wolverines fell 45-0 to the Ohio State Buckeyes, their postgame Chick-fil-A order reportedly caught fire, per a photo circulating on X.",
+   "opening": "There are always going to be a lot of teams that have bad days on college football's rivalry weekend, but you'd be hard-pressed to find one worse than the Michigan Wolverines had. They were boatraced 45-0 by their archrival Ohio State Buckeyes , which is just a terrible way to spend a Saturday. But at least things couldn't get worse than that. It's not like their post-game meal was going to spontaneously combust or something. That would be crazy... but it also appears to be what happened. RYAN DAY DROPS HAMMER ON MICHIGAN WITH EPIC NSFW POSTGAME INTERVIEW AFTER OHIO STATE'S HISTORIC ROUT According to a photo making the rounds on X, the Wolverines had plans to drown their sorrows with a couple of cases of Columbus' finest Chick-fil-A . That's how I handle personal setbacks as well; however, the universe had other plans. That's tough. I mean, when the game was getting out of hand, there had to be some players — I hate to stereotype, but likely offensive linemen; just a hunch — who were thinking, \"Man, this sucks, but at least I have a nice, hot Chick-fil-A sandwich and waffle fries waiting for me.\" Well, I guess you could say that they were hot, at least. ZERO BS. JUST DAKICH. TAKE THE DON'T @ ME PODCAST ON THE ROAD. DOWNLOAD NOW! But, weirdly, these fiery loss sandwiches, nuggets, and tenders could actually help the Wolverines when it comes to getting over the loss. If you get shut out in a big game, it's easy to blame yourself, and rightfully so. It's pretty much on you. But ",
+   "published": "2026-11-28T22:25:40-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/michigans-day-went-bad-worse-post-game-chick-fil-a-caught-fire",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thepresi_efforts-enforcement-help-immigration": [
+     "some",
+     "help"
+    ],
+    "obj_congress_before-ceo-congress-face": [
+     "what",
+     "when"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "‘Trust issues’ linger for Iowan farmers on long-term impacts of Army’s detonation: Farmers Union VP",
+   "dek": "The EPA says initial tests show there’s no elevated lead levels in the drinking water following the Army detonation in Iowa the day before Thanksgiving. The Vice President of Iowa's Farmers Union, Ryan Marquardt, joins Antonia Hylton to discuss the community’s lingering concerns about long-term effects, and the army’s lack of transparency leading up to the detonation. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and internation",
+   "opening": "",
+   "published": "2026-11-28T21:52:22+00:00",
+   "link": "https://www.youtube.com/watch?v=xgnp4QqlVQc",
+   "videoId": "xgnp4QqlVQc",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_afederal_detonation-halt-iowa-judge": [
+     "iowa",
+     "lead",
+     "detonation"
+    ],
+    "obj_thepresi_approval-court-detonation-halts": [
+     "iowa",
+     "detonation"
+    ],
+    "obj_afederal_army-azide-detonate-iowa": [
+     "army",
+     "lead",
+     "iowa"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "HUANG IN THE HOT SEAT: What to expect when lawmakers grill Nvidia’s CEO",
+   "dek": "Nvidia CEO Jensen Huang testifies before Congress next week, where lawmakers will demand answers about his affair with an alleged Chinese spy and Beijing’s access to Nvidia’s advanced A.I. chips. President Trump pressured Nvidia to reinstall Huang as the company’s leader, citing the CEO’s importance in propping up Wall Street’s A.I. boom. Former White House press secretary Karine Jean-Pierre, former executive director of the New York State Democratic Party Basil Smikle, chief economist at Navy Federal Credit Union Heather Long join Antonia Hylton to discuss the implications of Huang’s reinstat",
+   "opening": "",
+   "published": "2026-11-28T21:40:49+00:00",
+   "link": "https://www.youtube.com/watch?v=vDXMUkc5i-0",
+   "videoId": "vDXMUkc5i-0",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_x_about-california-ceo-china": [
+     "nvidia",
+     "former"
+    ],
+    "obj_thejusti_affair-attorney-california-ceo": [
+     "nvidia",
+     "chips",
+     "former",
+     "affair"
+    ],
+    "obj_congress_ban-car-chinese-lawmakers": [
+     "lawmakers",
+     "chinese"
+    ],
+    "obj_congress_before-ceo-congress-face": [
+     "what",
+     "nvidia",
+     "jensen",
+     "huang",
+     "when",
+     "testifies",
+     "congress"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "‘PURE CORRUPTION’: Dem Rep. slams startup with Trump Jr. ties reportedly getting $15B Pentagon loan",
+   "dek": "ProPublica reports a California-based startup may get a historic loan from the Pentagon. Hadrian Automation receives financial backing from firm 1789 Capital, where Donald Trump Jr. is a partner. Member of the House Oversight and Ethics Committees, Rep. Suhas Subramanyam, joins Antonia Hylton to discuss how Democrats will tackle investigations into the Trump family dealings next year. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domesti",
+   "opening": "",
+   "published": "2026-11-28T21:39:27+00:00",
+   "link": "https://www.youtube.com/watch?v=ucMYvTNN2wY",
+   "videoId": "ucMYvTNN2wY",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_x_about-california-ceo-china": [
+     "california",
+     "ties"
+    ],
+    "obj_x_allegations-california-democrat-ethics": [
+     "california",
+     "ethics"
+    ],
+    "obj_x_advanced-based-buying-cbs": [
+     "news",
+     "based"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "US forces reportedly repel suspected Iranian drone incursion at British air base",
+   "dek": "Six drones were spotted over RAF Lakenheath and repelled by U.S. counter-drone technology, with Iran suspected of involvement, per Financial Times report.",
+   "opening": "The U.S. Air Force (USAF) confirmed to Fox News Digital on Saturday that American security forces responded to suspected unauthorized drone activity over a British military base earlier this month, following reports that Iran may have been behind the incursion. Approximately six drones were spotted around Royal Air Force (RAF) Lakenheath in Suffolk, England, on Nov. 13, before being repelled by U.S. counter-drone technology, the Financial Times reported Saturday, citing people familiar with the matter. A USAF spokesperson confirmed to Fox News Digital that security forces responded to the incident and that no personnel, aircraft or infrastructure were affected. \"For operational security reasons, we will not discuss specific force protection measures or c-UAS systems in place at any given location; however, we want to make clear that our Security Forces, in cooperation with our host nation partners, take a proactive integrated and layered approach to base defense and are ready to address potential threats ,\" the spokesperson said. US EVACUATES 13 MILITARY AIRCRAFT FROM SECOND UK BASE AS NEW IRAN THREAT RAISES ALARM \"We continue to work very closely with our U.K. partners to ensure the safety and security of our U.S. service members, U.S. and host nation civilians, contractors, families and greater communities. We encourage everyone in our communities to remain vigilant and report any suspicious activity immediately to local authorities.\" The USAF did not confirm suspected Iran",
+   "published": "2026-11-28T20:35:09-05:00",
+   "link": "https://www.foxnews.com/world/us-forces-repel-suspected-iranian-drone-incursion-british-air-base",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_x_allegations-california-democrat-ethics": [
+     "following",
+     "report"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Fort Hood terrorist fights Texas transfer, and feds call last-minute execution challenge 'meritless'",
+   "dek": "ACLU attorneys filed fresh arguments Saturday, and the government says victims&apos; families have an &quot;overwhelming interest&quot; in carrying out the death sentence.",
+   "opening": "Convicted Fort Hood mass shooter Nidal Hasan is fighting his transfer to Texas and renewing his bid to halt his execution, even as federal attorneys argue his anticipated legal claims are meritless, and further delays would harm his victims and their families. In an 11-page filing Saturday in the U.S. District Court for the District of Kansas, American Civil Liberties Union (ACLU) attorneys argued Hasan should remain at Fort Leavenworth, Kansas, while he pursues a constitutional challenge to his death sentence. Hasan, 56, is scheduled to be executed Thursday for the 2009 massacre that killed 13 people at Fort Hood, Texas. He has yet to file a habeas corpus petition. FORT HOOD SHOOTER NIDAL HASAN ASKS FEDERAL JUDGE TO HALT EXECUTION The former Army officer 's latest filing comes a day after U.S. Attorney for the District of Kansas Ryan Kriegshauser and Assistant U.S. Attorney Jared Maag urged the court to reject Hasan's request for a stay of execution. \"Hasan offers no justification for his delay in filing a habeas petition, nor can he establish any likelihood of success on the merits of his yet-unfiled petition,\" government attorneys wrote Friday. The government noted that military appeals courts upheld Hasan's conviction and sentence and that the U.S. Supreme Court declined to review his case March 31, 2025. Federal attorneys also emphasized the toll further delays would take on victims and their families, many of whom are preparing to travel to Texas to witness the executio",
+   "published": "2026-11-28T17:39:51-05:00",
+   "link": "https://www.foxnews.com/politics/fort-hood-terrorist-fights-texas-transfer-feds-call-last-minute-execution-challenge-meritless",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thejusti_affair-attorney-california-ceo": [
+     "attorney",
+     "former"
+    ],
+    "obj_afederal_detonation-halt-iowa-judge": [
+     "judge",
+     "halt"
+    ],
+    "obj_thepresi_appeals-conviction-court-donald": [
+     "appeals",
+     "conviction"
+    ],
+    "obj_x_asks-can-court-delay": [
+     "fort",
+     "hood",
+     "shooter",
+     "nidal",
+     "hasan",
+     "asks",
+     "delay"
+    ],
+    "obj_afederal_abc-blocks-chilling-early": [
+     "judge",
+     "review"
+    ],
+    "obj_afederal_abc-amendment-blocks-citing": [
+     "judge",
+     "review"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Virginia sheriff's ICE partnership halted by court ruling after 330 inmate transfers this year",
+   "dek": "The Loudoun County Sheriff&apos;s Office will suspend its 287(g) deal with ICE, ending 48-hour holds, as Democratic Gov. Abigail Spanberger&apos;s law takes effect.",
+   "opening": "A Virginia sheriff's office is suspending its agreement with ICE after a federal appeals court cleared the way for a law signed by Democratic Gov. Abigail Spanberger imposing sweeping restrictions on local law enforcement cooperation with federal immigration authorities. The Loudoun County Sheriff's Office announced it would suspend what is called a 287(g) agreement with ICE, which allows federal immigration authorities to deputize state and local law enforcement officers, after the 4th U.S. Circuit Court of Appeals on Monday lifted a preliminary injunction blocking key provisions of the law Spanberger signed in April. \"The practical difference going forward will be the release of persons with warrants or detainers concurrent with their scheduled release date from the jail. We will not be holding them up to 48 hours for ICE to arrive as required under 287G,\" a spokesperson for the Loudoun County Sheriff's Office told FOX 5 DC. SANCTUARY COUNTY REFUSED 615 ICE TRANSFER REQUESTS, TURNED OVER JUST 11 ILLEGAL IMMIGRANTS, RECORDS SHOW Under the partnership, which dates back to August 2024, Loudoun County deputies exercised immigration enforcement authority only inside the jail. The arrangement gave ICE an additional two days to collect inmates who otherwise would have been released. Since the beginning of the year, 330 illegal immigrants have been turned over to federal immigration authorities by the sheriff's office, according to FOX 5 DC. The development comes amid an escalating",
+   "published": "2026-11-28T17:39:08-05:00",
+   "link": "https://www.foxnews.com/politics/virginia-sheriffs-ice-partnership-halted-court-ruling-330-inmate-transfers-year",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thepresi_efforts-enforcement-help-immigration": [
+     "immigration",
+     "enforcement"
+    ],
+    "obj_astate_accuracy-bill-gov-hochul": [
+     "would",
+     "required"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Voters delivered a rebuke. But Trump is sticking to his agenda",
+   "dek": "This week alone, Trump appeared to reject the kind of postelection pivot that presidents before him have made. Instead, he recommitted himself to tariffs, tech billionaires, and autocrats, and he did nothing to correct course and respond to the affordability pressures that caused voters to spurn Republicans.",
+   "opening": "",
+   "published": "2026-11-28T17:29:03-05:00",
+   "link": "https://www.pbs.org/newshour/politics/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "tariffs": [
+     "tariff"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump administration sued over bid to unmask ICE critics, including one who wrote, 'I want to kill ICE'",
+   "dek": "The American Civil Liberties Union sued the Trump administration, alleging grand jury subpoenas in &quot;Investigation 18&quot; unmask anonymous ICE critics.",
+   "opening": "A new lawsuit accuses the Trump administration of weaponizing federal grand jury subpoenas to unmask anonymous social media users, including one who expressed a desire to kill Immigration and Customs Enforcement (ICE) officers and another who likened an agent to a \"rabid dog\" who should be \"put down.\" The American Civil Liberties Union (ACLU) filed a lawsuit on behalf of four anonymous social media users seeking to shut down a federal investigation dubbed \"Investigation 18,\" alleging the government is violating Americans' First Amendment and Fourth Amendment rights by investigating protected political speech. U.S. District Judge James Boasberg ordered the lawsuit unsealed Wednesday, and the ACLU filed public versions of its court documents Friday. The lawsuit names Attorney General Todd Blanche, Homeland Security Secretary Markwayne Mullin and U.S. Attorney for the District of Columbia Jeanine Pirro as defendants. NEW YORKER SUING ICE AFTER OFFICERS WENT TO HIS HOME TO WARN HIM OVER CRITICISM OF AGENCY At least 35 grand jury subpoenas have been issued under \"Investigation 18,\" according to ACLU's lawsuit. The subpoenas seek information from social media companies, including users' names, addresses, phone numbers, IP addresses and financial information, according to the complaint. Among the plaintiffs is a retired Arizona prosecutor who took to Bluesky on Oct. 6 to express outrage over a video showing law enforcement officers dragging an elderly woman across the ground in Bate",
+   "published": "2026-11-28T16:28:33-05:00",
+   "link": "https://www.foxnews.com/politics/trump-admin-sued-bid-unmask-ice-critics-including-one-who-wrote-i-want-kill-ice",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thejusti_affair-attorney-california-ceo": [
+     "attorney",
+     "general",
+     "subpoenas"
+    ],
+    "obj_thepresi_efforts-enforcement-help-immigration": [
+     "immigration",
+     "enforcement"
+    ],
+    "obj_afederal_abc-amendment-blocks-citing": [
+     "judge",
+     "first"
+    ],
+    "obj_afederal_abc-fcc-free-judge": [
+     "judge",
+     "speech",
+     "rights"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "What are AI chips, and what's so special about Nvidia's?",
+   "dek": "The answer comes down to graphics processing units, or GPUs, and how far they've come from their humble beginnings as sidekicks to computers' main chips: central processing units, or CPUs.",
+   "opening": "",
+   "published": "2026-11-28T16:27:08-05:00",
+   "link": "https://www.pbs.org/newshour/science/what-are-ai-chips-and-whats-so-special-about-nvidias",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_thejusti_affair-attorney-california-ceo": [
+     "nvidia",
+     "chips"
+    ],
+    "obj_congress_before-ceo-congress-face": [
+     "what",
+     "nvidia"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Argentina Ramps Up Its Claim to the Falklands. Here’s What to Know.",
+   "dek": "President Javier Milei of Argentina has taken aim at an oil project planned near the British territory. President Trump has said he is reviewing U.S. neutrality on the dispute.",
+   "opening": "",
+   "published": "2026-11-28T15:45:00+00:00",
+   "link": "https://www.nytimes.com/article/falkland-islands-trump-uk-argentina-malvinas.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_afederal_activity-argentina-business-caribbean": [
+     "argentina",
+     "near",
+     "falklands"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Melania Trump urges Democratic governors to put 'children above politics' on foster care initiative",
+   "dek": "Melania Trump says all Republican governors have backed Fostering the Future Accounts and urged Democratic holdouts to put children above politics.",
+   "opening": "First lady Melania Trump urged 22 Democratic governors Saturday to back her plan to open savings accounts for children in foster care, saying every Republican governor and just two Democrats had pledged support. \"Millions of Americans live in states that have not committed to opening Fostering the Future Accounts ,\" she wrote in a post on X. \"All Republican Governors have pledged their support. Only Democratic Governors Josh Green of Hawaii and Jared Polis of Colorado have joined in the ‘Blue’ States. \"A foster child’s financial future should never depend on geography or politics,\" she continued. \"America’s foster children deserve the support of all 50 Governors.\" 'HE'S SO THIRSTY': NEWSOM'S 'ENTHUSIASTIC' PRAISE FOR TRUMP POLICY TURNS HEADS MELANIA TRUMP CHALLENGES CONGRESS TO MAKE HER FOSTER CARE EXECUTIVE ORDER PERMANENT LAW: 'THEIR BIRTHRIGHT' Melania initially launched her Fostering the Future initiative as a scholarship program under the umbrella of her Be Best campaign in 2021. She expanded the effort into a federal and global initiative in 2025, announcing in September of that year a global coalition focused on integrating childhood education with emerging technologies like AI and robotics. In November 2025, President Donald Trump signed the Fostering the Future for American Children and Families executive order to modernize the childhood welfare system and establish cross-agency partnerships to further cooperation in favor of the first lady's initiative. In June, Mel",
+   "published": "2026-11-28T14:16:35-05:00",
+   "link": "https://www.foxnews.com/politics/melania-trump-urges-democratic-governors-put-children-above-politics-foster-care-initiative",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thesenat_block-democratic-effort-end": [
+     "democratic",
+     "effort"
+    ],
+    "obj_x_aid-could-cut-families": [
+     "states",
+     "families"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Ukrainian strongwoman who ‘lost everything’ in war now fighting to stay in America",
+   "dek": "Olga Liashchuk, an 11-time champion strongwoman who fled Russia&apos;s invasion of Ukraine, fights removal proceedings despite an approved EB-1A petition.",
+   "opening": "Professional strongwoman athlete Olga Liashchuk says she spent more than 15 years building a life in Ukraine when Russia’s invasion suddenly left her wondering what, if anything, would remain. The champion strongwoman had an apartment, a business and an athletic career in Kyiv. Then came the early-morning sounds of war, sleepless nights and the realization that the life she knew could disappear. \"I feel like I lose everything that day,\" Liashchuk told Fox News Digital. WOMEN'S COLLEGE BASKETBALL PLAYER RELEASED FROM ICE CUSTODY, DETAILS CONDITIONS: 'JUST ME AND MYSELF' Four years later, the 11-time world champion has built another life in the United States finding a new training community, marrying her husband and continuing the sport she says has defined much of her life. Now, Liashchuk is facing an uncertain future yet again as she fights to remain in the country she has come to call home. \"I’m happy here,\" she said. \"I just want to … save my family and compete and be happy here [in the United States].\" Liashchuk, originally from Donetsk, was living in Kyiv when Russia launched its full-scale invasion in February 2022. She recalled waking around 4:30 a.m. to the sounds of fighting and struggled to sleep as attacks threatened civilian areas. She had little money available when she decided to leave, she said, but members of the international strongwoman community stepped in, raising money and helping buy her plane ticket to flee war. Liashchuk eventually found her footing in ",
+   "published": "2026-11-28T14:00:52-05:00",
+   "link": "https://www.foxnews.com/politics/ukrainian-strongwoman-lost-everything-war-fighting-stay-america",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_afederal_appeals-could-court-down": [
+     "could",
+     "lose"
+    ],
+    "obj_x_aid-could-cut-families": [
+     "states",
+     "could"
+    ],
+    "obj_congress_before-ceo-congress-face": [
+     "what",
+     "when"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Taiwan's opposition keeps control of Taipei in local elections closely watched by China",
+   "dek": "The capital has traditionally been a stronghold of the opposition Nationalist Party, also known as the Kuomintang or KMT, which favors closer ties with China, whose government claims Taiwan as its territory and has not ruled out force to annex it.",
+   "opening": "",
+   "published": "2026-11-28T13:47:18-05:00",
+   "link": "https://www.pbs.org/newshour/world/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_x_about-california-ceo-china": [
+     "china",
+     "ties"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Feds shut down $6B bank in largest financial shuttering in 3 years",
+   "dek": "United Fidelity Bank&apos;s collapse is the priciest failure since First Republic Bank in 2023 with an estimated $1.83 billion cost to the FDIC.",
+   "opening": "The Office of the Comptroller of the Currency (OCC) shut down Indiana-based United Fidelity Bank, it announced Friday, marking the largest financial institution shutdown in three years. \"The OCC acted after finding that the bank was in an unsafe or unsound condition to transact business and was likely to be unable to pay its obligations or meet its depositors' demands in the normal course of business,\" the OCC said in a statement . United Fidelity valued its assets at nearly $6 billion and held $5.4 billion in deposits owed to customers, according to the Federal Deposit Insurance Corporation (FDIC). The FDIC granted North Carolina-based First Citizens Bank &amp; Trust Company a bid to acquire United's assets and debts, the agency wrote in a release. SIGNATURE BANK COLLAPSE BLAMED ON ‘POOR MANAGEMENT,’ FDIC REPORT SAYS United Fidelity depositors will become First Citizens depositors. \"Customers do not need to change their banking relationship and will retain all of their funds and deposit insurance coverage,\" the FDIC wrote. United Fidelity had 22 branches across four U.S. states and the U.S. Virgin Islands, all of which will now reopen as First Citizens branches, according to the FDIC. The FDIC estimated that its costs related to the failure of United Fidelity will be $1.83 billion. First Citizens bought United Fidelity's assets at a discount with no deposit premium, spending $2.6 billion on the purchase, according to a company news release. The acquisition includes $3.1 bill",
+   "published": "2026-11-28T12:57:48-05:00",
+   "link": "https://www.foxbusiness.com/economy/feds-shut-down-6b-bank-largest-financial-shuttering-3-years",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "shutdown": [
+     "shutdown"
+    ],
+    "obj_x_advanced-based-buying-cbs": [
+     "news",
+     "based"
+    ],
+    "obj_afederal_abc-amendment-blocks-citing": [
+     "likely",
+     "first"
+    ],
+    "obj_x_argentina-bid-drilling-falkland": [
+     "united",
+     "held"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
+   "dek": "U.S. Army officials called the controlled detonation of roughly five tons of explosive lead azide on Wednesday a success. But some have criticized the Army for a lack of transparency.",
+   "opening": "U.S. Army officials called the controlled detonation of roughly five tons of explosive lead azide on Wednesday a success. But some have criticized the Army for a lack of transparency. (Image credit: U.S. Environmental Protection Ag)",
+   "published": "2026-11-28T12:32:26-05:00",
+   "link": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_afederal_detonation-halt-iowa-judge": [
+     "iowa",
+     "lead",
+     "detonation"
+    ],
+    "obj_thepresi_approval-court-detonation-halts": [
+     "iowa",
+     "detonation"
+    ],
+    "obj_afederal_army-azide-detonate-iowa": [
+     "army",
+     "lead",
+     "azide",
+     "iowa",
+     "wednesday"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa",
+   "dek": "The EPA said about 300 people spent Thursday in the field sampling schools, playgrounds, churches and homes across the region. More than 1,500 samples were taken of air, water, soil and dust before the detonation and hundreds of samples, including from homes, parks and drinking water, afterward.",
+   "opening": "",
+   "published": "2026-11-28T11:07:23-05:00",
+   "link": "https://www.pbs.org/newshour/nation/epa-says-no-rise-in-contamination-after-army-detonates-lead-azide-stockpile-in-iowa",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_afederal_detonation-halt-iowa-judge": [
+     "iowa",
+     "lead",
+     "detonation"
+    ],
+    "obj_thepresi_approval-court-detonation-halts": [
+     "iowa",
+     "detonation"
+    ],
+    "obj_afederal_army-azide-detonate-iowa": [
+     "army",
+     "lead",
+     "azide",
+     "iowa"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "GOP lawmaker who defied blue wave reveals roadmap to win back Gen Z",
+   "dek": "Clay Fuller says the GOP lost its ability to reach young voters after Charlie Kirk&apos;s assassination, urging economic policies to restore the American dream.",
+   "opening": "Rep. Clay Fuller, R-Ga., said he knows how to get young voters back into the GOP fold. \"Since Charlie Kirk's assassination, I think our side has kind of completely lost the ability to talk to younger Americans,\" Fuller, who took over for Rep. Marjorie Taylor Greene, R-Ga., told Fox News Digital. \"I think when we talk to younger Americans, I want to talk directly to that young man or young woman who only has the ability to live in their parents' home because they can't afford a house. Do you know what the average age of a first-time homebuyer in the United States is? It's 39. And that shouldn't be where we are as a country.\" At 45 years old, Fuller skews on the younger end of Congress. He's also one of the relatively few bright spots Republicans have seen since November. Fuller won his first full term Nov. 3 by nearly 20 points, while the House GOP overall suffered significant losses. BILLIONS SPENT BY KEY FEDERAL AGENCY HASN'T MADE AMERICAN DREAM OF HOMEOWNERSHIP ANY EASIER: REPORT Fuller first joined Congress in mid-2026 via a special election when Greene abruptly resigned amid a public falling out with President Donald Trump . FLORIDA CONGRESSMAN DIAGNOSES GOP'S BLUE TSUNAMI LOSSES: 'WE FAILED TO MAKE THEM THINK WE CARED ABOUT THEM' And unlike his predecessor toward the end, Fuller has not created divisions between himself and his fellow Republicans. But he's calling on them to do more for America's youth. He lamented the \"brain drain\" plaguing both his northwest Georgia di",
+   "published": "2026-11-28T11:00:41-05:00",
+   "link": "https://www.foxnews.com/politics/gop-lawmaker-who-defied-blue-wave-reveals-roadmap-win-back-gen-z",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_before-ceo-congress-face": [
+     "what",
+     "when",
+     "congress"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Middle East news",
+   "dek": "An airstrike in the Yemeni capital Sanaa early Saturday wounded at least 15 people, according to the Iran-backed Houthis, and another strike in a Red Sea port city ignited a fire at a power plant.",
+   "opening": "",
+   "published": "2026-11-28T10:53:36-05:00",
+   "link": "https://www.pbs.org/newshour/world/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-middle-east-news",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran",
+     "houthi"
+    ],
+    "obj_x_bribery-capital-city-former": [
+     "capital",
+     "city"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump to break ground on massive Arizona chip plant expansion expected to support 21,000 jobs",
+   "dek": "President Donald Trump will head to Phoenix Friday as TSMC&apos;s fifth expansion phase adds a south campus now employing 12,000 to 15,000 construction worker.",
+   "opening": "President Donald Trump will travel to Phoenix Friday to break ground on the latest expansion of Taiwan Semiconductor Manufacturing Co.’s existing semiconductor hub, part of the company's $265 billion push to boost U.S. chipmaking amid an AI-driven shortage straining American tech and auto supply chains. The expansion marks the fifth phase of TSMC's Phoenix site, where the firm builds logic chips for Nvidia, Apple, AMD, Broadcom, Qualcomm and others. Trump’s visit will come a day after Nvidia CEO Jensen Huang is scheduled to testify before the Senate Banking Committee about his alleged relationship with a suspected Chinese spy and U.S. export controls on AI chips. Trump had pushed for Huang’s reinstatement. Nvidia has not said whether Huang, who has maintained a close relationship with Trump throughout his second term, will accompany him on the TSMC trip. TRUMP OFFICIALS REPORTEDLY AT ODDS OVER TECH TITAN'S COMEBACK AS NATIONAL SECURITY CONCERNS LINGER Trump will deliver remarks celebrating the addition of a south campus, a project that employs 12,000 to 15,000 construction workers, according to a White House spokesperson. The federal government anticipates the build-out will employ another 40,000 unique advanced technology construction and trade workers over the next four years. Once the expansion is complete, the Trump administration projects it will generate more than 10,000 direct jobs and another 11,000 indirect positions in the surrounding community. In May 2020, TSMC sa",
+   "published": "2026-11-28T10:51:23-05:00",
+   "link": "https://www.foxbusiness.com/politics/trump-break-ground-massive-arizona-chip-plant-expansion-expected-support-21000-jobs",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "chips": [
+     "tsmc",
+     "semiconductor",
+     "export control",
+     "nvidia"
+    ],
+    "obj_x_about-california-ceo-china": [
+     "nvidia",
+     "concerns"
+    ],
+    "obj_thejusti_affair-attorney-california-ceo": [
+     "nvidia",
+     "chips"
+    ],
+    "obj_x_brexit-deal-food-post": [
+     "trade",
+     "travel"
+    ],
+    "obj_congress_before-ceo-congress-face": [
+     "nvidia",
+     "jensen",
+     "huang"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "ACLU seeks court order blocking Trump administration's efforts to unmask ICE critics on social media",
+   "dek": "A federal class action, backed by the American Civil Liberties Union, seeks a court order enjoining the Justice Department and Department of Homeland Security from conducting a \"bad-faith investigation\" that violates the anonymous individuals' First Amendment free speech rights.",
+   "opening": "",
+   "published": "2026-11-28T10:38:03-05:00",
+   "link": "https://www.pbs.org/newshour/nation/aclu-seeks-court-order-blocking-trump-administrations-efforts-to-unmask-ice-critics-on-social-media",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_afederal_abc-fcc-free-judge": [
+     "free",
+     "speech",
+     "rights"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "UN warns hunger will deepen in the Middle East as war, fuel costs and aid cuts collide",
+   "dek": "The Food and Agriculture Organization and the World Food Program's Hunger Hotspots report covers December through May 2026. It places Sudan, Yemen, South Sudan, Somalia and northern Nigeria at the highest level of concern.",
+   "opening": "",
+   "published": "2026-11-28T10:26:26-05:00",
+   "link": "https://www.pbs.org/newshour/world/un-warns-hunger-will-deepen-in-the-middle-east-as-war-fuel-costs-and-aid-cuts-collide",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_x_apple-biggest-costs-fertilizer": [
+     "fuel",
+     "costs"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Explosion near Afghan school kills at least 10, injures 110; children rushed to hospital",
+   "dek": "The Taliban Interior Ministry says a school explosion in Kunar province killed 10 and injured 110, and showed children being rushed to hospitals.",
+   "opening": "An explosion at a school in northeast Afghanistan has killed at least 10 people and injured 110 more, according to a spokesperson for the Taliban's Interior Ministry and the BBC . Early reports indicate the explosion happened at a building storing explosives for mining near the school, Taliban spokesman Abdul Mateen Qani said in a statement. Qani claimed the explosion was caused by \"negligence and carelessness at an explosives depot belonging to mining companies near the school.\" The explosion happened in Afghanistan's Kunar province, a subdivision that borders Pakistan and is home to a significant mining operation in the Asadabad district, which sits on the Kunar River that separates western Pakistan from eastern Afghanistan. TALIBAN REPORTEDLY STRIPS WOMEN OF THEIR NAMES IN AFGHAN PROVINCE, NOW BEING CALLED 'GOAT' OR 'GRANDMOTHER' Qani also said authorities are investigating the explosion and will release more details after a government inquiry. Chaotic video from the aftermath shows Afghans pulling bloodied children from cars and rushing them into Asadabad Provincial Hospital. Sami-ul-Haq Haq Bayan, director of information for the Kunar province, also confirmed the blast. The incident marks the second such explosion in Afghanistan that has harmed young students in recent months. TALIBAN WIPES OUT DECADES OF PROGRESS AS 2.4M AFGHAN GIRLS REMAIN LOCKED OUT OF SCHOOL, UN AGENCY SAYS In August, the Afghan capital Kabul was rocked by an explosion at a youth learning center that",
+   "published": "2026-11-28T10:25:06-05:00",
+   "link": "https://www.foxnews.com/world/explosion-near-afghan-school-kills-least-10-injures-110-children-rushed-hospital",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_afederal_abc-blocks-chilling-early": [
+     "early",
+     "which"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "ICE agent faces six years in prison in case that could open 'floodgates' for prosecutions, lawyers warn",
+   "dek": "Immigration and Customs Enforcement agent Gregory Morgan faces two assault charges over a Minnesota highway encounter as his attorneys seek to move the case to federal court.",
+   "opening": "An Immigration and Customs Enforcement (ICE) agent faces up to six years in prison on an assault charge after a Minnesota highway encounter in which no one was injured. Gregory Morgan's attorneys warn the case could have far-reaching consequences, potentially emboldening state and local prosecutors nationwide to bring criminal charges against federal officers carrying out President Donald Trump's immigration crackdown. At stake in Morgan's legal fight is the extent to which federal protections shield officers from state and local criminal prosecution for actions taken in their official capacity. \"We are the tip of the spear,\" Rachel Paulose, a former U.S. attorney and managing attorney at the Upper Midwest Law Center, which is helping Morgan fight to keep his case in federal court, told Fox News Digital. 15 ANTIFA RADICALS INDICTED, 12 ARRESTED IN SWEEPING FEDERAL PROBE INTO MINNEAPOLIS ANTI-ICE OPERATIONS \"And, so, what happens here is going to impact what woke, politically motivated district attorneys around the country are doing to persecute law enforcement agents who are simply doing their job and carrying out the orders of an administration with which they disagree.\" Morgan was charged April 16 with two counts of second-degree assault with a dangerous weapon stemming from a Feb. 5 highway encounter during Operation Metro Surge . Morgan's attorneys contend he was returning to base under direct orders after withdrawing from a hostile neighborhood where a protester had thre",
+   "published": "2026-11-28T09:47:28-05:00",
+   "link": "https://www.foxnews.com/politics/ice-agent-faces-six-years-prison-case-could-open-floodgates-prosecutions-lawyers-warn",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thejusti_affair-attorney-california-ceo": [
+     "attorney",
+     "former"
+    ],
+    "obj_thepresi_efforts-enforcement-help-immigration": [
+     "immigration",
+     "enforcement"
+    ],
+    "obj_x_bribery-capital-city-former": [
+     "former",
+     "years"
+    ],
+    "obj_afederal_appeals-could-court-down": [
+     "could",
+     "protections"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+   "dek": "U.N. climate talks collapsed over whether to mention fossil fuels that cause global warning. Several countries and the E.U. would not accept a final proposal without this.",
+   "opening": "U.N. climate talks collapsed over whether to mention fossil fuels that cause global warning. Several countries and the E.U. would not accept a final proposal without this. (Image credit: Khalil Hamra)",
+   "published": "2026-11-28T09:28:45-05:00",
+   "link": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_x_all-climate-could-experts": [
+     "climate",
+     "talks"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Mamdani eyes 2028 kingmaker role; expert warns socialist movement could gain power even in defeat",
+   "dek": "Zohran Mamdani is reportedly meeting with labor leaders to build a socialist coalition capable of winning the White House in the 2028 election.",
+   "opening": "New York City Mayor Zohran Mamdani's efforts to shape the 2028 Democratic presidential field could help socialists build lasting political influence, even if their preferred candidate ultimately loses the nomination, according to political analysts. \"The 2026 midterm ‘bluenami’ showed us that the Democrat party is shifting far left, and Mamdani is hoping to capitalize on that momentum,\" Nicole Huyer, senior research associate for the Heritage Foundation's Institute for Economic Policy Studies, told Fox News Digital. \"What’s really interesting is that Mamdani seems to be thinking beyond individual candidates for 2028 and more toward building an organized political infrastructure for socialists.\" MAMDANI MAKES BEHIND-THE-SCENES MOVES TO SHAPE 2028 DEMOCRATIC PRESIDENTIAL RACE Mamdani, a self-described democratic socialist, stunned the political establishment in 2025 when he defeated former Gov. Andrew Cuomo in New York City's Democratic mayoral primary before winning the general election, marking a major victory for the socialist movement. The New York City leader recently held private meetings with top union leaders as part of a broader effort to encourage labor-aligned and leftist candidates to launch White House bids in 2028, Axios reported Nov. 8 , citing four anonymous sources. Mamdani has argued that progressive Democrats cannot afford to let their midterm gains slip away, according to the report. \"He’s making sure that whoever the candidate is in 2028 will have a strong ",
+   "published": "2026-11-28T08:00:06-05:00",
+   "link": "https://www.foxnews.com/politics/mamdani-eyes-2028-kingmaker-role-expert-warns-socialist-movement-could-gain-power-even-defeat",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ],
+    "obj_thesenat_block-democratic-effort-end": [
+     "democratic",
+     "effort"
+    ],
+    "obj_thejusti_affair-attorney-california-ceo": [
+     "general",
+     "former"
+    ],
+    "obj_x_bribery-capital-city-former": [
+     "former",
+     "mayor",
+     "city"
+    ],
+    "obj_x_allegations-california-democrat-ethics": [
+     "democrat",
+     "report"
+    ],
+    "obj_congress_before-ceo-congress-face": [
+     "what",
+     "when"
+    ],
+    "obj_x_argentina-bid-drilling-falkland": [
+     "loses",
+     "held"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Week in Politics: Trump's Thanksgiving messaging; Congress' pre-holiday to-do list",
+   "dek": "We look at President Trump's messaging over Thanksgiving, as well as what Congress can get done before the holidays.",
+   "opening": "We look at President Trump's messaging over Thanksgiving, as well as what Congress can get done before the holidays.",
+   "published": "2026-11-28T07:39:24-05:00",
+   "link": "https://www.npr.org/2026/11/28/nx-s1-6052169/week-in-politics-trumps-thanksgiving-messaging-congress-pre-holiday-to-do-list",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_congress_before-ceo-congress-face": [
+     "what",
+     "congress"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The Houthis Are the Future of Warfare",
+   "dek": "",
+   "opening": "",
+   "published": "2026-11-28T07:00:00-05:00",
+   "link": "https://www.theatlantic.com/ideas/2026/11/houthis-future-warfare-technology/689559/?utm_source=feed",
+   "videoId": null,
+   "publication": "atlantic",
+   "source": "atlantic",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "houthi"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Socialist newcomers’ old words take new turn as they prepare to enter Congress",
+   "dek": "Zohran Mamdani-backed DSA candidates and Rep. Randy Fine face scrutiny over past comments on policing, ICE, Islamophobia and the 9/11 attacks.",
+   "opening": "As January approaches and newly elected lawmakers prepare to take their oaths of office, past statements could prove troublesome as they jockey for committee assignments with power brokers seeking to protect the image of their respective parties. The midterm elections sent a new crop of lawmakers affiliated with the Democratic Socialists of America to Congress — unexpectedly, in a few cases. While some sought to moderate their image after the primary season, controversial remarks made on the campaign trail or years before their candidacies could follow them to Capitol Hill as they seek committee assignments and influence within the Democratic caucus. MAMDANI-BACKED SOCIALIST WITH HISTORY OF ANTI-AMERICAN RHETORIC WINS VICIOUS DEM PRIMARY RACE Fox News Digital reviewed some of the most controversial remarks made by the incoming lawmakers, comments that could complicate their efforts to build influence in the new Congress. In an early test of his political sway, New York City Mayor Zohran Mamdani endorsed a duo of DSA-aligned Democrats in primaries for congressional districts encompassing portions of four of the city’s five boroughs. Darializa Avila Chevalier , a left-wing graduate student at the City University of New York, was one such candidate. She defeated longtime Rep. Adriano Espaillat, chairman of the Congressional Hispanic Caucus, by a relatively small margin during a June primary contest. Before and after Chevalier’s primary victory, scores of controversial deleted so",
+   "published": "2026-11-28T06:00:36-05:00",
+   "link": "https://www.foxnews.com/politics/socialist-newcomers-old-words-take-new-turn-prepare-enter-congress",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ],
+    "obj_x_bribery-capital-city-former": [
+     "mayor",
+     "city",
+     "years"
+    ],
+    "obj_x_advances-area-committee-democratic": [
+     "democratic",
+     "committee"
+    ],
+    "obj_x_college-during-eye-federal": [
+     "student",
+     "during"
+    ],
+    "obj_congress_before-ceo-congress-face": [
+     "face",
+     "congress"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Texas attorney general-elect refuses to defend Ten Commandments classroom law",
+   "dek": "Texas Attorney General-elect Nathan Johnson says he won&apos;t defend the Ten Commandments law requiring displays in every public school classroom.",
+   "opening": "Texas Attorney General -elect Nathan Johnson said this week he won't defend a law requiring public schools across the state to display the Ten Commandments as the U.S. Supreme Court weighs whether to review the case. In an interview with The Dallas Morning News , Johnson, the first Democrat to be elected Texas attorney general in nearly three decades, called the law \"unconstitutional,\" marking a distinct split with outgoing Republican Attorney General Ken Paxton, who championed the bill. \"My jurisprudential opinion is that the law is unconstitutional,\" Johnson said. \"The court will have the ultimate say as to what's constitutional and what is not, but I'm the one who says what the state's position is, and it will not be the position the state has previously taken.\" TEXAS DEM JAMES TALARICO RIPS 'UN-CHRISTIAN' COURT DECISION ON WHAT'S ALLOWED IN CLASSROOMS Under state law, Senate Bill 10 requires that a \"conspicuous\" copy of the Ten Commandments be displayed in every classroom in every public school and open-enrollment charter school across Texas. In April, the 5th U.S. Circuit Court of Appeals ruled the law did not violate the Constitution, a major victory for proponents of the legislation, including religious freedom advocates, who have long argued the biblical text is a crucial component of America's legal, moral and historical heritage. However, the law may still face legal scrutiny if the Supreme Court opts to review the case. AMERICA SAW THE BLUE WAVE COMING — BUT DRASTI",
+   "published": "2026-11-28T05:32:06-05:00",
+   "link": "https://www.foxnews.com/politics/texas-attorney-general-elect-refuses-defend-ten-commandments-classroom-law",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "tx-sen": [
+     "talarico",
+     "paxton"
+    ],
+    "obj_x_accused-child-competent-face": [
+     "ruled",
+     "face"
+    ],
+    "obj_thejusti_affair-attorney-california-ceo": [
+     "attorney",
+     "general"
+    ],
+    "obj_congress_before-ceo-congress-face": [
+     "what",
+     "face"
+    ],
+    "obj_afederal_abc-amendment-blocks-citing": [
+     "review",
+     "first"
+    ],
+    "obj_afederal_barring-canada-court-law": [
+     "religious",
+     "public"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Why Mamdani’s move to close infamous NYC jail could be 'massive hit' that reverberates for years: expert",
+   "dek": "Zohran Mamdani&apos;s Rikers Island closure plan leaves 4,160 jail beds for a city of nearly 9 million, and one expert warns of overcrowding and violence.",
+   "opening": "Democratic New York City Mayor Zohran Mamdani announced that Rikers Island would be closed \"once and for all\" by 2032, a promise one crime expert said doesn't add up and could release violent criminals back onto streets. Mamdani pledged to replace the city's largest jail with four smaller prisons across different boroughs, and corrections officers and criminal justice scholars have raised concerns that lowering the population of more than 6,000 inmates could carry lasting consequences. Rafael Mangual, head of research for policing and public safety at the Manhattan Institute, told Fox News Digital there won't be enough beds to accommodate a city of nearly 9 million people. \"If New York City gets this wrong, make no mistake, there will be a massive hit to public safety ,\" Mangual said. MAMDANI IN HOT SEAT OVER POST MOURNING DEATH OF INMATE CHARGED WITH CALLOUS CRIME: 'ABSOLUTELY SHAMEFUL' The replacement jails in Manhattan, Brooklyn, Queens and the Bronx will have a capacity of 4,160 beds, with an additional 340 therapeutic beds for inmates with mental illnesses and other medical needs. They will be placed closer to public transit and courthouses. Mamdani said the decision to push the closure of Rikers back by five years was because of \"prior administration delays.\" The city will also invest $146 million in support services. The mayor’s office directed Fox News Digital to its Rikers Island closure plan and Mamdani’s remarks at a news conference last week, where he defended his",
+   "published": "2026-11-28T05:00:03-05:00",
+   "link": "https://www.foxnews.com/politics/why-mamdanis-move-close-infamous-nyc-jail-could-be-massive-hit-reverberates-years-expert",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_bribery-capital-city-former": [
+     "mayor",
+     "city",
+     "years"
+    ]
+   },
+   "baseline": false
+  }
+ ],
+ "log": []
+}
