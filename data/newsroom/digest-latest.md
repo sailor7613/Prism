@@ -1,9 +1,9 @@
 # Newsroom digest — 2026-11-29
 
-Register: 217 objects · this scan: 0 new, 0 seen again, 0 returned.
+Register: 218 objects · this scan: 1 new, 0 seen again, 0 returned.
 
-## Queued for drafting (0)
-- (nothing cleared the bar)
+## Queued for drafting (1)
+- **Congress returns from Thanksgiving recess with little time to prevent government shutdown** — appropriation · funding · holder: Congress · formed 2026-11-29 · 4 outlets (peak 4) · `obj_congress_congress-government-little-prevent`
 
 ## Permanence breaks (went silent while unresolved)
 - **Trump Halts Iowa Detonation Pending Court Approval** — ruling · ruled · holder: the President · formed 2026-11-23 · 3 outlets (peak 4) · `obj_thepresi_approval-court-detonation-halts` · silent 5d after 2 scans
@@ -17,7 +17,7 @@ Register: 217 objects · this scan: 0 new, 0 seen again, 0 returned.
 - none today
 
 ## New objects (all)
-- none
+- **Congress returns from Thanksgiving recess with little time to prevent government shutdown** — appropriation · funding · holder: Congress · formed 2026-11-29 · 4 outlets (peak 4) · `obj_congress_congress-government-little-prevent`
 
 ## Watching (55)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
