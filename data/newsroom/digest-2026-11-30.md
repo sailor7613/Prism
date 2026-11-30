@@ -1,9 +1,9 @@
 # Newsroom digest — 2026-11-30
 
-Register: 220 objects · this scan: 2 new, 0 seen again, 0 returned.
+Register: 220 objects · this scan: 0 new, 2 seen again, 0 returned.
 
-## Queued for drafting (1)
-- **Man to appear in court charged with murdering girl , 16 , in east London home** — indictment · charged · holder: a federal court · formed 2026-11-30 · 3 outlets (peak 3) · `obj_afederal_appear-charged-court-east`
+## Queued for drafting (0)
+- (nothing cleared the bar)
 
 ## Permanence breaks (went silent while unresolved)
 - **How tariffs , fuel and fertilizer costs are squeezing the U . S . biggest apple region** — tariff/sanction · imposed · holder: ? · formed 2026-11-24 · 4 outlets (peak 8) · `obj_x_apple-biggest-costs-fertilizer` · silent 5d after 4 scans
@@ -13,8 +13,7 @@ Register: 220 objects · this scan: 2 new, 0 seen again, 0 returned.
 - none today
 
 ## New objects (all)
-- **When can you get the most out of your Social Security benefits ? A new law is designed to clear that up** — vote · voted · holder: ? · formed 2026-11-30 · 3 outlets (peak 3) · `obj_x_benefits-can-clear-designed`
-- **Man to appear in court charged with murdering girl , 16 , in east London home** — indictment · charged · holder: a federal court · formed 2026-11-30 · 3 outlets (peak 3) · `obj_afederal_appear-charged-court-east`
+- none
 
 ## Watching (55)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
