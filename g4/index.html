@@ -87,12 +87,14 @@
   #strip.gone { opacity: 0; pointer-events: none; }
   /* (12-01) the navtool is the way around: hold it three seconds to come back to the desk (a ring fills as you hold),
      tap or rest on it for the menu, drag it for back and forward */
-  #navring { position: fixed; z-index: 44; pointer-events: none; opacity: 0; transform: rotate(-90deg); }
-  #navring circle { fill: none; stroke: #f6f1e6; stroke-width: 2.2; stroke-linecap: round; stroke-dasharray: 182.3; stroke-dashoffset: 182.3; }
-  #navring .track { stroke: rgba(246,241,230,.18); stroke-dashoffset: 0; }
-  #navring.on { animation: g4-ringin .2s linear .25s forwards; }
-  #navring.on .fill { animation: g4-ring 2.75s linear .25s forwards; }
-  @keyframes g4-ringin { to { opacity: .95; } }
+  #navring { position: fixed; z-index: 44; pointer-events: none; opacity: 0; transform: rotate(-90deg); overflow: visible; filter: drop-shadow(0 0 7px rgba(214,232,255,.55)) drop-shadow(0 0 16px rgba(236,219,255,.3)); }
+  #navring circle { fill: none; stroke-linecap: round; stroke-dasharray: 182.3; stroke-dashoffset: 182.3; }
+  #navring .track { stroke: rgba(246,241,230,.12); stroke-width: 1.2; stroke-dashoffset: 0; }
+  #navring .fill { stroke: url(#navringFilm); stroke-width: 3.2; }          /* the thin film's colours, turning slowly as the ring fills */
+  #navring .core { stroke: rgba(255,255,255,.75); stroke-width: .8; }         /* a fine white line inside the colour, like the prism's edges */
+  #navring.on { animation: g4-ringin .15s linear .2s forwards; }
+  #navring.on .fill, #navring.on .core { animation: g4-ring 1.8s cubic-bezier(.3,0,.7,1) .2s forwards; }
+  @keyframes g4-ringin { to { opacity: 1; } }
   @keyframes g4-ring { to { stroke-dashoffset: 0; } }
   #navmenu { position: fixed; z-index: 60; width: 232px; padding: 10px 8px 8px; background: rgba(9,15,32,.94); border: 1px solid rgba(233,236,242,.16); border-radius: 8px; box-shadow: 0 14px 40px rgba(0,0,0,.5);
     -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); font-family: Georgia, 'Times New Roman', serif; color: #e9ecf2; opacity: 0; transform: translateY(-6px); pointer-events: none; transition: opacity .18s, transform .18s; }
@@ -104,7 +106,7 @@
   #navmenu a small { font: 9.5px ui-monospace, Menlo, monospace; letter-spacing: .14em; text-transform: uppercase; color: rgba(233,236,242,.4); }
   #navmenu hr { border: 0; border-top: 1px solid rgba(233,236,242,.1); margin: 6px 4px; }
   #navmenu .hint { padding: 7px 10px 2px; font-size: 11.5px; line-height: 1.35; color: rgba(233,236,242,.42); }
-  #navtool.holding { animation: g4-hold 3s linear forwards; }   /* the prism brightens over the three seconds of a hold */
+  #navtool.holding { animation: g4-hold 2s linear forwards; }   /* the prism brightens over the three seconds of a hold */
   @keyframes g4-hold { from { filter: brightness(1); } to { filter: brightness(1.9) drop-shadow(0 0 18px rgba(246,241,230,.6)); } }
   @media (max-width: 480px) { #navtool { top: calc(var(--bar-h-phone) - 10px); } }
 
@@ -193,7 +195,7 @@
         <a class="g4-tile" href="#chat"><div class="ic lit"><svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true"><defs><linearGradient id="icTalk" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="var(--film-1)"/><stop offset=".5" stop-color="var(--film-2)"/><stop offset="1" stop-color="var(--film-4)"/></linearGradient></defs><path d="M12 14 H52 V40 H30 L19 51 V40 H12 Z" fill="none" stroke="url(#icTalk)" stroke-width="3" stroke-linejoin="round" opacity=".9"/><path d="M21 24 H43 M21 31 H36" stroke="url(#icTalk)" stroke-width="3" stroke-linecap="round" opacity=".55"/></svg></div><div class="n">Chat</div><div class="s">with a model on this Mac</div></a>
         <a class="g4-tile" href="#wang"><div class="ic lit"><span class="film loop" lang="zh" style="font-family:'Songti SC','STSong','Noto Serif CJK SC',serif;font-size:46px;line-height:1;text-shadow:0 0 14px rgba(246,241,230,.3)">望</span></div><div class="n" lang="zh" style="font-family:'Songti SC','STSong','Noto Serif CJK SC',serif">望</div><div class="s">wàng · trending in China, translated</div></a>
       </div>
-      <div class="g4-key">M3P · the prism is the way in · hold it three seconds from anywhere to come back here · tap the display, top left, to see the room</div>
+      <div class="g4-key">M3P · the prism is the way in · hold it two seconds from anywhere to come back here · tap the display, top left, to see the room</div>
       <div class="g4-key" style="opacity:.5"><a href="#classic" style="text-decoration:none;color:inherit">prism · classic ↗</a></div>
     </div>
     <div id="glare"></div>
@@ -206,7 +208,10 @@
 </div>
 <canvas id="navtool"></canvas>
 <div id="strip"><span class="hint l">◀ back</span><span class="hint r">forward ▶</span></div>
-<svg id="navring" viewBox="0 0 64 64" aria-hidden="true"><circle class="track" cx="32" cy="32" r="29"/><circle class="fill" cx="32" cy="32" r="29"/></svg>
+<svg id="navring" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="navringFilm" gradientUnits="userSpaceOnUse" x1="3" y1="3" x2="61" y2="61">
+  <stop offset="0" stop-color="#bee8ff"/><stop offset=".25" stop-color="#d6ffe2"/><stop offset=".5" stop-color="#ffe8ce"/><stop offset=".75" stop-color="#ffd4ec"/><stop offset="1" stop-color="#ecdbff"/>
+  <animateTransform attributeName="gradientTransform" type="rotate" from="0 32 32" to="360 32 32" dur="2.4s" repeatCount="indefinite"/></linearGradient></defs>
+  <circle class="track" cx="32" cy="32" r="29"/><circle class="fill" cx="32" cy="32" r="29"/><circle class="core" cx="32" cy="32" r="29"/></svg>
 <nav id="navmenu" aria-label="the M3P's programs"></nav>
 <div id="note"></div>
 
@@ -398,7 +403,7 @@
     if (!el.classList.contains('on')) {
       el.innerHTML = '<a data-go="desk">Back to the desk<small>M3P</small></a><hr>' +
         MENU.filter(m => PROGRAMS[m[0]]).map(m => `<a data-go="${m[0]}"${program === m[0] || (m[0] === 'ted' && program === 'codex') || (m[0] === 'wang' && program === 'chinavision') || (m[0] === 'parallelogram' && program === 'bloomburger') ? ' class="here"' : ''}${m[0] === 'wang' ? ' lang="zh"' : ''}>${m[1]}<small>${m[2]}</small></a>`).join('') +
-        '<hr><a data-go="room">The room<small>the villa</small></a><div class="hint">Hold the prism three seconds to come back to the desk. Drag it for back and forward.</div>';
+        '<hr><a data-go="room">The room<small>the villa</small></a><div class="hint">Hold the prism two seconds to come back to the desk. Drag it for back and forward.</div>';
       const sp = $('#strip').getBoundingClientRect(), w = 232;
       el.style.left = Math.max(8, Math.min(innerWidth - w - 8, nav.x() - w / 2)) + 'px'; el.style.top = Math.round(sp.bottom - 4) + 'px';
     }
@@ -428,7 +433,7 @@
     // While dragging, the program hears {dx, dy}; on release it hears one direction — back/forward (x) or
     // rise/sink (y), whichever the finger moved more. The prism follows the finger a little both ways.
     const st = $('#strip'), nt = $('#navtool'); let x0 = null, y0 = null, dx = 0, dy = 0, holdT = null, held = false, dragging = false;
-    const SNAP = 56, HOLD = 3000, clampD = v => Math.max(-200, Math.min(200, v));   // (10-18, Sailor) hold the prism three seconds and it snaps back to the centre
+    const SNAP = 56, HOLD = 2000, clampD = v => Math.max(-200, Math.min(200, v));   // (10-18, Sailor) hold the prism three seconds and it snaps back to the centre
     function toProg(dir) { try { prog.contentWindow && prog.contentWindow.postMessage({ type: 'g4:nav', dir }, '*'); } catch (e) {} }
     function up() { if (program) toProg('up'); }
     st.addEventListener('pointerdown', e => { if (mode !== 'glass') return; x0 = e.clientX; y0 = e.clientY; dx = dy = 0; held = dragging = false; st.setPointerCapture(e.pointerId); nt.classList.add('holding'); if (program) ringOn(true); else nt.classList.remove('holding'); holdT = setTimeout(() => { held = true; nt.classList.remove('holding'); ringOn(false); if (navigator.vibrate) navigator.vibrate(12); if (program) { navMenu(false); location.hash = '#desk'; } }, HOLD); });
