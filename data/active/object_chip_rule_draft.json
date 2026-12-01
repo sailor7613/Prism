@@ -119,9 +119,113 @@
    "label": "America's standing against China in AI",
    "kind": "reading",
    "pace": "months",
-   "source": "NOT YET MEASURED. Candidates, both contested: Nvidia's share of the China market; the reported gap in chips. Until one is ruled, lines on this set carry a side (z) and no Lumens",
-   "rule": "sign ruled 11-17: ahead reads realized, behind or ceding reads frustrated; no scale",
-   "readings": []
+   "source": "Ruled by Sailor 11-24: two gaps, averaged. The model gap: months China's best model sits behind America's best, from public reports (they disagree, so its band is wide). The chip gap: years China's best AI chip maker sits behind Nvidia (Epoch AI, 'How far behind Nvidia is Huawei', 2026: about four years behind in chip performance and compute production; roughly 25 times less compute than Nvidia in 2026).",
+   "rule": "sign ruled 11-17: ahead reads realized, behind or ceding reads frustrated. Scale ruled 11-24: a year ahead = +1, level = 0, capped at ±1. z = the average of the model gap and the chip gap, each on that scale. The chip gap is four years, so it reads +1 on every date. sigma 0.15: the model reports disagree (0.3), the chip gap is not in dispute, and the average halves the band",
+   "readings": [
+    [
+     "2026-01-02",
+     0.79,
+     0.15,
+     {
+      "monthsAhead": 7,
+      "source": "Epoch AI, 'US vs China ECI' (epoch.ai/data-insights/us-vs-china-eci), 2026-01-02: Chinese models have trailed by 7 months on average since 2023 (least 4, most 14)",
+      "modelZ": 0.58,
+      "chipZ": 1.0,
+      "chipYearsAhead": 4
+     }
+    ],
+    [
+     "2026-04-14",
+     0.69,
+     0.15,
+     {
+      "monthsAhead": 4.5,
+      "source": "Treasury Secretary Bessent, week of 2026-04-13, as reported by China Daily 04-17: the lead may be as narrow as three to six months. Same week, Stanford's 2026 AI Index: the top US model led by 2.7% on public leaderboards in March 2026",
+      "modelZ": 0.38,
+      "chipZ": 1.0,
+      "chipYearsAhead": 4
+     }
+    ],
+    [
+     "2026-05-01",
+     0.83,
+     0.15,
+     {
+      "monthsAhead": 8,
+      "source": "CAISI (NIST), evaluation of DeepSeek V4 Pro, 2026-05-01: about 8 months behind the US frontier, and the gap widening. Its method was disputed in public",
+      "modelZ": 0.67,
+      "chipZ": 1.0,
+      "chipYearsAhead": 4
+     }
+    ]
+   ],
+   "note": "No dated report of the model gap was found after 2026-05-01, so the September and November lines are read against the May reading. China Daily 10-09 reports the leaderboard gap near 3%, 'the lowest on record', which points the other way from CAISI.",
+   "covers": "Who is ahead in AI overall, and by how much: whose models are better, whose chips are better, how many years ahead, the researchers, the technology. 'Our chips are better' and 'they still have the best chips' belong here. Use this when the line compares the two countries or speaks of America's lead in general."
+  },
+  {
+   "id": "enforcement",
+   "label": "restricted chips reaching China against the rule",
+   "kind": "reading",
+   "pace": "months",
+   "covers": "Smuggling, diversion, front companies, chips ending up in China that the rule forbids, whether the rule is being enforced.",
+   "source": "Ruled by Sailor 11-25. Estimates of restricted Nvidia chips that reached China. Nvidia's statement on record (to the New York Times, 2025): no evidence its chips were smuggled.",
+   "rule": "sign ruled 11-25: the rule being broken reads frustrated (both sides accept the wording). Scale ruled 11-25: z = −2 × the share of China's AI compute estimated to have been smuggled, capped at −1. Band 0.3: the estimates are wide.",
+   "readings": [
+    [
+     "2025-12-31",
+     -0.67,
+     0.3,
+     {
+      "smuggledShare": 0.33,
+      "source": "Epoch AI, 'Diversion and resale: estimating compute smuggling to China' (epoch.ai/publications/chip-smuggling), published 2026-04-29: 290,000 to 1.6 million H100-equivalents smuggled through 2025; the median, 660,000, is roughly a third of China's total compute. Dated to the end of the period it measures."
+     }
+    ],
+    [
+     "2026-11-12",
+     -1.0,
+     0.3,
+     {
+      "source": "SemiAnalysis, 'Nvidia and the World Without Jensen', 2026-11-12: more than 1.5 GW of restricted Nvidia chips ended up in China (about three times Epoch's median by one outside reading, fourweekmba.com). 2026-11-16: the Justice Department says it is leading a criminal investigation into Megaspeed (SCMP)."
+     }
+    ]
+   ]
+  },
+  {
+   "id": "chipmakers",
+   "label": "China's own chip makers",
+   "kind": "reading",
+   "pace": "months",
+   "covers": "The market inside China only: what Chinese labs buy, Huawei's and other Chinese makers' sales and growth, Nvidia's share of China's market, the market Nvidia left or would give up. NOT a comparison of whose chips are better (that is standing).",
+   "source": "Ruled by Sailor 11-25. Set one level up from 'Nvidia's share of China' by the deadlock rule: whether Nvidia holding that market is good for America is the dispute; that China's own makers growing strong is against America's standing is accepted by both sides.",
+   "rule": "sign ruled 11-25: Chinese makers gaining reads frustrated. Scale ruled 11-25: z = −(Chinese makers' share of China's advanced AI chip market). Nvidia at 95% reads −0.05; Nvidia at zero reads −1.",
+   "readings": [
+    [
+     "2022-10-06",
+     -0.05,
+     0.1,
+     {
+      "nvidiaShare": 0.95,
+      "source": "Nvidia held about 95% of China's advanced AI accelerator market before the October 2022 rule (Tom's Hardware 2025-10, reporting Huang at Citadel Securities)"
+     }
+    ],
+    [
+     "2025-10-06",
+     -1.0,
+     0.15,
+     {
+      "nvidiaShare": 0.0,
+      "source": "Huang at Citadel Securities, 2025-10-06: 'We went from 95% market share to 0%.' The figure is Huang's own; he is a party."
+     }
+    ],
+    [
+     "2026-11-17",
+     -0.95,
+     0.15,
+     {
+      "source": "Near zero, not a clean zero: Nvidia's Q3 FY27 report says about $2.4 billion of older Hopper chips went to China in the quarter, and on 11-17 that it is not shipping them now. Huawei expects about $12 billion of AI chip revenue in 2026, up from $7.5 billion (Tom's Hardware); Huawei says Ascend outsells Nvidia in China (2026-10)."
+     }
+    ]
+   ]
   }
  ],
  "around": [
@@ -275,5 +379,10 @@
  "stateName": "the rule on selling AI chips to China, as it stood that day; the means, not the Object",
  "forecastPass": false,
  "signs": "America ahead of China in AI, holding its lead, winning the market or the race reads realized; America behind, ceding ground or losing reads frustrated. The rule on selling chips to China is the means being argued over: a line gets its side from what it says about America's standing, never from which rule it wants (ruled 11-17, the deadlock rule).",
- "measureNote": "standing = America's standing against China in AI (who is ahead, who is gaining, what a course does to that)"
+ "measureNote": "standing = who is ahead in AI overall · enforcement = restricted chips reaching China against the rule · chipmakers = China's own chip makers and who supplies China's market",
+ "neitherUnmeasured": true,
+ "neitherInContext": true,
+ "goal": "America staying ahead of China in AI (winning the AI race with China)",
+ "courseAgainstDirection": true,
+ "measurePass": true
 }

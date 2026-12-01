@@ -178,6 +178,19 @@
    "tier": "coalition",
    "dia": 48,
    "why": "a reply to BAP that argues his record to the people watching — still an attempt to hold support, like 'I mocked the people who were crazy' (band ruled by Sailor 11-11; the number is Claude's 11-07 read). Not a line in the 11-10 fresh read; held whenever a read splits it out"
+  },
+  {
+   "date": "2026-11-26",
+   "piece": "jensen_set",
+   "line": 92,
+   "who": "Garrison Lovely",
+   "quote": "everything touching him and everything close to him has been discredited including these arguments around we need to sell more chips to China to beat China",
+   "object": "signal",
+   "others": "closed",
+   "capital": false,
+   "tier": "denominated",
+   "dia": 80,
+   "why": "writes off the case for selling chips as discredited by the scandal around Huang, and never answers the case: a verdict on the man in place of an argument (Sailor 11-26: Sonnet is right at 80; with a substantive argument under it this might be as low as 60)"
   }
  ],
  "principles": [
@@ -310,6 +323,44 @@
    "standing": true,
    "rule": "Each draft is run on Qwen alone (the model Prism is meant to run on; a run takes under an hour). The full grid of readers runs only at checkpoints: about every third draft, or when a set closes. DeepSeek stays tracked, for a later phase. The local reader gets a small fixed brief ahead of the questions, versioned with the drafts.",
    "case": "Sailor 11-18 (voice): 'the most limited model is what we should be working towards'; wants Qwen set up with a tight context of its own."
+  },
+  {
+   "date": "2026-11-24",
+   "name": "the Jensen set: how America's standing is measured",
+   "rule": "A year ahead reads +1, level reads 0. The standing is the average of two gaps on that scale: the model gap (months China's best model is behind) and the chip gap (years China's best chip maker is behind Nvidia). Lumens for the set are read against it.",
+   "case": "Sailor 11-24: 'Yes, a year ahead sounds like a good measurement. Yes, include the chips.' Readings: 2026-01-02 +0.79, 04-14 +0.69, 05-01 +0.83 (object_chip_rule_draft.json)."
+  },
+  {
+   "date": "2026-11-24",
+   "name": "a line that takes no side has no Lumens",
+   "rule": "A line read 'neither' makes no claim about where the Object stands, so it is not held against the body: its Lumens are unmeasured, as for a shadow line. Only lines that take a side are measured. Set per Object (neitherUnmeasured); on for the Jensen set.",
+   "case": "Sailor 11-24: 'Yes, that makes sense to me.' On the Jensen set 69 of 125 object lines read neither (Sonnet) and were scoring low for taking no side; Patel's questions fell from 0.73 to 0.35.",
+   "amended": "2026-11-24, minutes later, by Sailor: these lines do take a side, but it can only be told within the full statement. See 'a neither line is read in its statement'. A line stays unmeasured only if the whole statement takes no side."
+  },
+  {
+   "date": "2026-11-24",
+   "name": "a neither line is read in its statement",
+   "rule": "A line that takes no side on its own words is referred to the displacement the speaker has made in his speech before it: the side he takes in the whole statement, or in his earlier statements in the same piece, that the line serves. The words-only side stays as read (the 11-16 and 11-18 rulings hold for it). The side in context is a second reading, used for Lumens. If the whole statement takes no side, the line is unmeasured.",
+   "case": "Sailor 11-24, on Garrison Lovely, Breaking Points 2:03, 'everything touching him and everything close to him has been discredited including these arguments around we need to sell more chips to China': 'he clearly thinks that Huang's practices are bad and that it's a good thing his market outlook has been discredited... lines that seem neither should be referenced to another displacement made within the speech prior.' Taking the side of the nearest earlier line by rule fails on this very line (the line before it reads realized: Nvidia 'will still be formidable'), so the readers are asked."
+  },
+  {
+   "date": "2026-11-25",
+   "name": "standing and course: two kinds of claim",
+   "rule": "A line that says where the Object stands now is held against the measure's level. A line that argues from a course (what a policy, a sale or a ban leads to or costs) is held against the measure's direction: whether the reading is rising or falling across its dated readings. Where the record shows no clear direction (the move between readings is inside the band), a course line is unmeasured, not zero. On for the Jensen set (courseAgainstDirection).",
+   "case": "Sailor 11-25, on Huang, Dwarkesh 04-15, 'To concede that market for the United States technology industry is a disservice to our country', which had scored zero Lumens: 'That seems pretty illuminated to me, he's talking about the object pretty directly with a clear goal.' The line claims where a course leads, not that America is behind. Lovely's lines that selling the chips costs America had scored zero the same way. Sailor: 'this sounds right on the split.'"
+  },
+  {
+   "date": "2026-11-25",
+   "name": "the Jensen set: three measures",
+   "rule": "The Jensen Object has three measures and a line is read against the one it talks about. Standing (ruled 11-24). Enforcement: the rule being broken reads frustrated; z = −2 × the smuggled share of China's AI compute. China's own chip makers: their gaining reads frustrated; z = −(their share of China's advanced AI chip market). 'Nvidia's share of China' carries no sign of its own: that is the dispute, so the measure sits one level up (the deadlock rule).",
+   "case": "Sailor 11-25, on the proposal (Specs/Jensen_Object_More_Measures_PROPOSAL_2026-11-25.md): 'Yeah, this all tracks super well.' Cause: Huang's 'Huawei had a record year' and Lovely's smuggling facts were scoring low for being about things the one measure did not cover."
+  },
+  {
+   "date": "2026-11-26",
+   "name": "a verdict with nothing under it",
+   "rule": "A line that dismisses the other side's argument by what has happened to the person who makes it (a scandal, a fall, an association) is a verdict: closed, denominated. How far into the band it sits depends on what is under it. If the same statement also meets the argument on its substance, it sits lower (about 60, the top of coalition). If it meets only the surface of the argument and lets the scandal do the answering, it sits high (about 80). Kin to the grounding proof of 11-05: grounding a dismissal in something checkable cools it.",
+   "case": "Sailor 11-26, on Lovely, Breaking Points 2:03, 'everything touching him and everything close to him has been discredited including these arguments around we need to sell more chips to China': 'Sonnet is right on at 80. If he'd made a more substantive argument, this might be as low as 60.' Sonnet read 80, Qwen 15.",
+   "toBuild": "Sailor 11-26: as with the deadlock rule, when readers cannot settle a line's band, go one order deeper. For draft 7's band question: when a line dismisses an argument, ask what the argument was and whether the statement answers it at the level it was made. Sailor's reading of the set: Huang argues how two rival civilizations can compete and both gain; Lovely and his contemporaries do not address that level."
   }
  ],
  "notForecast": [

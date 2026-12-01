@@ -23,7 +23,7 @@ The key: ELEVENLABS_API_KEY in the environment, or ELEVENLABS_API_KEY in scripts
 ffmpeg: FFMPEG in the environment, or one on PATH, or imageio-ffmpeg's own (pip install --user imageio-ffmpeg). ffprobe is not needed.
 The end card says the voice is synthesized; keep it there.
 """
-import json, os, re, sys, base64, subprocess, struct, wave, math, hashlib, shutil, urllib.request
+import json, os, re, sys, base64, subprocess, struct, wave, math, hashlib, shutil, urllib.request, urllib.error
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # Prism/
 WORKSPACE = os.path.dirname(ROOT)                                                     # the folder that holds Prism/ and Transcripts/
@@ -111,19 +111,28 @@ def envelope_from_bytes(b, fps):
 
 # ── the voice
 def eleven(text, voice, api_key):
-    """Returns (mp3 bytes, words:[{w,s,e}] relative to the clip) using the with-timestamps endpoint."""
-    url = f"https://api.elevenlabs.io/v1/text-to-speech/{voice['voice_id']}/with-timestamps?output_format=mp3_44100_128"
-    body = json.dumps({
-        'text': text, 'model_id': voice.get('model_id', 'eleven_multilingual_v2'),
-        'voice_settings': { 'stability': voice.get('stability', 0.45), 'similarity_boost': voice.get('similarity', 0.8), 'style': voice.get('style', 0.2), 'use_speaker_boost': True },
-    }).encode()
-    req = urllib.request.Request(url, data=body, headers={'xi-api-key': api_key, 'content-type': 'application/json'})
+    """Returns (mp3 bytes, words:[{w,s,e}] relative to the clip) using the with-timestamps endpoint.
+    11-28: the newer models (eleven_v3, eleven_v4) take direction written into the text ([upbeat]) and fewer settings. If they
+    refuse the with-timestamps call, the plain call is used and the words come back empty: the mix then spreads the caption
+    words across the beat's real length."""
+    model = voice.get('model_id', 'eleven_multilingual_v2'); newer = bool(re.match(r'eleven_v[3-9]', model))
+    settings = ({'stability': voice.get('stability', 0.5), 'similarity_boost': voice.get('similarity', 0.8)} if newer else
+                {'stability': voice.get('stability', 0.45), 'similarity_boost': voice.get('similarity', 0.8), 'style': voice.get('style', 0.2), 'use_speaker_boost': True})
+    body = json.dumps({'text': text, 'model_id': model, 'voice_settings': settings}).encode()
     ctx = None   # python.org's Python on a Mac has no root certificates of its own; certifi's bundle stands in (as the rip script does)
     try:
         import ssl, certifi; ctx = ssl.create_default_context(cafile=certifi.where())
     except Exception: pass
-    with urllib.request.urlopen(req, timeout=120, context=ctx) as r:
-        j = json.loads(r.read())
+    base = f"https://api.elevenlabs.io/v1/text-to-speech/{voice['voice_id']}"
+    try:
+        req = urllib.request.Request(base + '/with-timestamps?output_format=mp3_44100_128', data=body, headers={'xi-api-key': api_key, 'content-type': 'application/json'})
+        with urllib.request.urlopen(req, timeout=180, context=ctx) as r:
+            j = json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        if not newer: raise
+        print('  (no word times from', model + ':', e.code, e.read().decode('utf-8', 'replace')[:160].replace('\n', ' '), '— voiced without them)')
+        req = urllib.request.Request(base + '?output_format=mp3_44100_128', data=body, headers={'xi-api-key': api_key, 'content-type': 'application/json'})
+        with urllib.request.urlopen(req, timeout=180, context=ctx) as r: return r.read(), []
     audio = base64.b64decode(j['audio_base64'])
     al = j.get('alignment') or j.get('normalized_alignment') or {}
     chars, starts, ends = al.get('characters', []), al.get('character_start_times_seconds', []), al.get('character_end_times_seconds', [])
@@ -135,6 +144,9 @@ def eleven(text, voice, api_key):
             if s0 is None: s0 = s
             cur += c; last = e
     if cur: words.append({'w': cur, 's': s0, 'e': last})
+    # 11-26: a beat may be voiced from `say` (the text with pauses or direction written in). Those marks are not words: they are
+    # taken out of the word list so the captions light only what is spoken.
+    words = [w for w in words if not re.search(r'[<>\[\]]|^time=|^/>$', w['w'])]
     return audio, words
 
 def estimate_words(text, start):
@@ -186,13 +198,15 @@ def main():
                 if os.path.exists(mp3) and os.path.exists(meta):
                     try:
                         m = json.load(open(meta))
-                        if m.get('text') == b['text'] and m.get('voice_id') == voice.get('voice_id'): cached = m
+                        if m.get('text') == b['text'] and m.get('say') == b.get('say') and m.get('voice_id') == voice.get('voice_id'): cached = m
                     except Exception: cached = None
                 if cached: words = cached['words']
                 else:
-                    audio, words = eleven(b['text'], voice, api); open(mp3, 'wb').write(audio)
-                    json.dump({'text': b['text'], 'voice_id': voice.get('voice_id'), 'words': words}, open(meta, 'w'))
+                    audio, words = eleven(b.get('say') or b['text'], voice, api); open(mp3, 'wb').write(audio)
+                    json.dump({'text': b['text'], 'say': b.get('say'), 'voice_id': voice.get('voice_id'), 'words': words}, open(meta, 'w'))
                 to_wav(mp3, tmp); dur = q(wav_seconds(tmp)); fit_wav(tmp, dur)
+                if not words:   # 11-28: voiced without word times: the caption words are spread across the beat's real length
+                    words, d0 = estimate_words(b['text'], 0); k_ = max(0.2, dur - 0.25) / max(d0, 0.01); words = [{'w': w['w'], 's': w['s'] * k_, 'e': w['e'] * k_} for w in words]
             words = [{'w': w['w'], 's': t + w['s'], 'e': t + w['e']} for w in words]
             part = read_wav(tmp); mix.append(part); voice_only.append(part)
             gap = q(b.get('gap', BREATH))

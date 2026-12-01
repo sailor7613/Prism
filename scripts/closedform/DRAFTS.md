@@ -236,3 +236,92 @@ The Jensen set is no longer unseen: rulings 1 and 3 quote its lines. From here, 
 - **The band question is settled enough.** All four agree on 73% of lines, from 51%. Gemma, which put 63 lines in coalition, now matches Sonnet exactly (24 coalition, 10 denominated). The coalition gap is now Qwen (10) and DeepSeek (4) reading too few, not Gemma reading too many.
 - **The side moved less.** All four agree on 48%. DeepSeek is the outlier: it reads 58 lines realized where the others read 26 to 34, and agrees with Sonnet on only 62%. Qwen is second (realized 34, frustrated 43).
 - **Where this leaves the drafts:** the band is near done; the work left is the side, and in it the lines Qwen and DeepSeek read realized where Sonnet and Gemma read neither. DeepSeek stays tracked for a later phase, as ruled 11-18.
+
+## The context pass (written 2026-11-24, before the run)
+
+**Ruling (Sailor 11-24):** a line that takes no side on its own words is referred to the side the speaker takes in the whole statement. **What was built:** one more question, asked only for 'neither' lines about the object, with the whole statement and the speaker's earlier statements shown. The answer (zContext) is used for Lumens only; the words-only side is untouched, so draft 6b's agreement figures do not move. The reader must copy the words where the speaker takes the side; if those words are not in the text, the line stays neither.
+
+**Prediction.**
+- The test line: Lovely 2:03, "everything touching him... has been discredited". It works if both readers give it a side from his own statement. Sailor's reading is that he holds Huang's practices to be bad; on America's standing that should come out frustrated (selling the chips costs America), not realized.
+- Patel's questions should mostly stay neither (rule 3). If more than half of them take a side, the pass is reading charges into questions.
+- Scandal statements (who knew what) should stay neither (rule 4).
+- If more than 80% of neither lines take a side, the pass is over-reading; under 20%, it does little.
+
+### What happened (the context pass, run 2026-11-24 19:10 to 19:15)
+
+| | Sonnet | Qwen | mark |
+|---|---|---|---|
+| neither lines asked | 66 | 50 | |
+| took a side in context | 23 (35%) | 24 (48%) | between 20% and 80% |
+| Patel's neither lines that took a side | 6 of 11 | 7 of 10 | under half |
+| measured lines, mean Lumens | 79 · 0.30 | 101 · 0.35 | |
+
+- **The test line did not come out as predicted.** Sonnet, in context, still reads Lovely's "discredited" line neither: he attacks the pro-sales argument and doubts whether beating China matters ("is it?"), and never says where America stands. Qwen had already read it frustrated on its own words (Lumens 0.00). The readers split.
+- **What it shows:** Lovely does take a position, but against the Object's own wording, not on it. Other neither lines of his: "we should not be racing to build these labor replacing machines". The deadlock rule's note covers this: a line that rejects the shared goal is still read and marked as doing so. That mark is not built. "Whether the models should be built at all" is kept off this topic.
+- **Patel is over the mark.** More than half of his neither lines took a side (leaning frustrated), from his own analogies ("we still don't want to send enriched uranium to other countries"). Those are statements, not only questions; whether that is over-reading is Sailor's to say.
+- On the 43 lines both readers were asked about, they agree on the side in context for 29 (67%).
+- Sonnet left 'from' empty on 10 lines; all ten are its own neither answers, so nothing was lost.
+
+### The 'rejects the goal' mark (context pass cx2, run 2026-11-24 19:25 to 19:31)
+
+- **Marked, Sonnet:** Lovely, "we should not be racing to build these labor replacing machines"; Lovely, "I see this as a really positive development for people who want an end to this"; Krystal Ball, "I am against the further development of these models period." **Qwen:** Lovely's "racing" line and his "bilateral deal with the US and China to stop building these AI models".
+- **No Huang, Patel or Trump line is marked** by either reader. That half of the mark held.
+- **The "discredited" line is not marked.** Sonnet reads "beating China is really important to us and it's like is it?" as doubt, not as saying the goal should not be pursued. So the line stays neither and unmeasured. The statement that rejects the goal outright comes later in the interview.
+- Lumens moved little: Sonnet 77 measured, mean 0.31; Qwen 100, mean 0.34. Huang 0.43 / 0.51, Lovely 0.15 / 0.20.
+
+## Standing and course (written 2026-11-25, before the run)
+
+**Ruling (Sailor 11-25):** a line that says where things stand is held against the measure's level; a line that argues from a course is held against the measure's direction. **Built:** one question for each side-taking line (standing or course; `<piece>.claim.json`), and a direction read off the dated readings (the last reading minus the one before; clear only if the move is larger than the band). Where the direction is not clear, a course line is unmeasured.
+
+**Prediction.**
+- Huang's "to concede that market… is a disservice to our country" and "your policy… leads to the United States giving up a vast part of the world's market" are read course by both readers, and come out unmeasured (the readings move −0.10 then +0.14, both inside the 0.15 band).
+- "The United States is ahead", "our chips are better", "we are several years ahead" stay standing and keep their Lumens.
+- Lovely's lines that selling the chips costs America are read course, unmeasured.
+- Expected share: between a quarter and half of side-taking lines read course. Over two thirds would mean the question is too loose.
+- The gap between Huang's and Lovely's averages should narrow, since both lose their zeros.
+
+### What happened (standing and course, run 2026-11-25 08:54 to 08:56)
+
+- **The named lines came out as predicted on both readers.** "To concede that market…" and "your policy… leads to…" read course, unmeasured. "The United States is ahead", "our chips are better", "several years ahead" read standing and keep 0.84 (Sonnet). Lovely's "letting them have access to these chips" reads course.
+- **Share read course:** Sonnet 37 of 77 (48%), Qwen 52 of 100 (52%). At the top of the range set, Qwen just over it. The two agree on the kind for 68 of 75 lines (91%).
+- **The cure-for-cancer line reads course** on both ("if China were to discover…"): unmeasured.
+- **Missed: the gap between Huang and Lovely widened** (Sonnet 0.54 against 0.18; before, 0.43 against 0.15). Cause: what is left of Lovely's measured lines are facts about the smuggling route and enforcement, read leaning frustrated and held against a level that says America is ahead. Huang's "Huawei had a record year" and "we no longer have a large share" score low the same way. They are true and about things the one measure does not cover.
+- **So the next fault is the body, not the formula:** the Jensen Object has one measure. The war Object has six, and a line is read against the one it talks about.
+
+## Three measures (written 2026-11-25, before the run)
+
+**Ruling (Sailor 11-25):** the Jensen Object gets two more measures, enforcement and China's own chip makers, with the signs and scales of the proposal. **Built:** the two measures in `object_chip_rule_draft.json`; one question for each side-taking line, which measure is it about (`<piece>.measure.json`). Each line is then read against its own measure, level or direction by the standing/course rule.
+
+**Directions, as the readings stand.** Standing: not clear on any date. Enforcement: not clear before 2026-11-12; from then, falling (−0.67 to −1.0, a move of 0.33 against a band of 0.3: just clear). Chip makers: falling and clear from 2025-10-06 until 2026-11-17 (−0.05 to −1.0); after that not clear.
+
+**Prediction.**
+- Huang's "Huawei had a record year" and "we used to have a very large share… we no longer have a large share" go to chip makers and rise from about 0.15 to above 0.4.
+- Lovely's smuggling facts go to enforcement and rise from under 0.02 to above 0.4.
+- "The United States is ahead" and "our chips are better" stay on standing at 0.84.
+- Huang's course lines about giving up the market ("to concede that market… is a disservice") go to chip makers. On 2026-04-15 that measure's direction is clear and falling, so they are now measured, and high: the record did move the way he said. This follows from the rules and should be looked at by Sailor before it is used on air.
+- If more than two thirds of lines leave 'standing', the question is pulling too hard toward the narrow measures.
+
+### What happened (three measures, run 2026-11-25 13:34 to 13:36)
+
+| | Sonnet | Qwen |
+|---|---|---|
+| lines by measure: standing · chip makers · enforcement | 48 · 20 · 9 | 58 · 17 · 25 |
+| measured lines · mean Lumens | 52 · 0.44 | 61 · 0.48 |
+| Huang · Lovely | 0.51 · 0.42 | 0.57 · 0.42 |
+
+- **Held:** Lovely's smuggling facts moved to enforcement and score 0.50 on both readers (from under 0.02). Huang's "Huawei had a record year" 0.42 / 0.38 and "we no longer have a large share" 0.38 / 0.63. "The United States is ahead" stays on standing. Under two thirds left standing.
+- **The gap between the two men closed**, from 0.54 against 0.18 to 0.51 against 0.42 (Sonnet).
+- **A fault in the wording of the question:** Sonnet filed "our chips are better" under chip makers, where a realized line scores 0.00. It is a comparison of quality and belongs on standing. The readers agree on the measure for only 46 of 75 lines (61%).
+- **"To concede that market…":** Sonnet files it under chip makers, course, 0.84 (the direction there is clear). Qwen leaves it on standing, unmeasured. Split.
+- **Fix (key ms2):** the measure descriptions now say that a comparison of quality or lead is standing, and that chip makers is the market inside China only. Asked again.
+
+### What happened (three measures, second wording ms2, run 2026-11-25 13:43 to 13:45)
+
+- "Our chips are better" is back on standing at 0.84 (Sonnet). The readers pick the same measure for 54 of 75 lines (72%; the mark was 70%).
+- Sonnet: standing 48 · chip makers 19 · enforcement 10; 52 measured, mean 0.45; Huang 0.53, Lovely 0.46. Qwen: 65 · 12 · 23; 59 measured, mean 0.45; Huang 0.58, Lovely 0.35.
+- "Your policy… leads to the United States giving up a vast part of the world's market": chip makers, course, 0.84 on both readers. "To concede that market…": 0.84 on Sonnet; Qwen leaves it on standing, unmeasured.
+- The cure-for-cancer line and Lovely's "letting them have access to these chips": standing, course, unmeasured on both.
+- Still at zero: Huang's "our share is growing, not decreasing" (04-15, against a record of near zero share); Patel's "bottlenecked on compute" and "there's a reason they're buying it from you", filed under chip makers, which measures share and not whether China has enough chips.
+
+### A wrong cut found on the tape (2026-11-25)
+The line "the United States is ahead" (Huang, Dwarkesh 04-15), read standing/realized at 0.84 by Sonnet and 0.74 by Qwen, is cut short. The tape: "we also need to make sure that United States is ahead." That is the goal said out loud and should read neither (ruled 11-18). The base cut (Sonnet, 11-17) dropped "we also need to make sure that". Fix at the next base cut (draft 7); until then the line is not to be quoted as a claim. Worth a pass over the other top-scoring lines against the tape for the same fault.

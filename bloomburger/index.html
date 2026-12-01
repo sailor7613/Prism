@@ -1195,7 +1195,9 @@
     const shadow = new THREE.Mesh(new THREE.PlaneGeometry(AR * H * 1.15, H * 1.2), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(sc), transparent: true, depthWrite: false })); shadow.position.set(0.12, -0.26, -0.7); scene.add(shadow);
     let tiltX = 0, tiltY = 0; const t0 = performance.now();
     addEventListener('pointermove', e => { tiltX = (e.clientX / innerWidth - 0.5) * 0.5; tiltY = (e.clientY / innerHeight - 0.5) * 0.3; }, { passive: true });
-    addEventListener('deviceorientation', e => { if (e.gamma == null) return; tiltX = Math.max(-.4, Math.min(.4, e.gamma / 50)); tiltY = Math.max(-.25, Math.min(.25, (e.beta - 40) / 70)); }, { passive: true });
+    const lean = (g, b) => { if (g == null) return; tiltX = Math.max(-.4, Math.min(.4, g / 50)); tiltY = Math.max(-.25, Math.min(.25, (b - 40) / 70)); };
+    addEventListener('deviceorientation', e => lean(e.gamma, e.beta), { passive: true });
+    addEventListener('message', e => { const m = e.data || {}; if (m.type === 'g4:tilt') lean(m.gamma, m.beta); });   // (12-01) the shell's reading of the phone's tilt
     function size() { const r = cv.getBoundingClientRect(); if (!r.width) return; renderer.setSize(r.width, r.height, false); cam.aspect = r.width / r.height; cam.updateProjectionMatrix(); const want = Math.max(AR * H / 0.94 / cam.aspect, H / 0.8); cam.position.z = want / 2 / Math.tan(14 * Math.PI / 180); }
     addEventListener('resize', size); size();
     (function fr() { requestAnimationFrame(fr); if (document.hidden || !cv.isConnected) return; if (!cv.width || cv.width === 300) size(); mat.uniforms.uT.value = (performance.now() - t0) / 1000 * 0.03; plane.rotation.y += (tiltX - plane.rotation.y) * 0.08; plane.rotation.x += (tiltY - plane.rotation.x) * 0.08; shadow.rotation.copy(plane.rotation); renderer.render(scene, cam); })();

@@ -2036,7 +2036,16 @@
       window.__ctl = { toggle, play, pause, go: x => go(x), now: () => now(), playing: () => LIVE.playing, skip: d => { const wasP = LIVE.playing; const x = now() + d; pause(); go(x); if (wasP) play(); } };   // the M3P's buttons (11-06)
       const jumpBeat = d => { const wasP = LIVE.playing; const t = now(); let i = beatAt2(t); if (d < 0 && t - BT[i].start > 1.0) d = 0; i = Math.max(0, Math.min(BT.length - 1, i + d)); pause(); go(BT[i].start + 0.001); if (wasP) play(); };
       const jumpBlock = d => { const wasP = LIVE.playing; const t = now(); let i = blockAt(t); if (d < 0 && t - BL[i].start > 1.5) d = 0; i = Math.max(0, Math.min(BL.length - 1, i + d)); pause(); go(BL[i].start + 0.001); if (wasP) play(); };
-      $('dn-play').onclick = toggle; $('dn-prev').onclick = () => jumpBeat(-1); $('dn-next').onclick = () => jumpBeat(1); $('dn-prevb').onclick = () => jumpBlock(-1); $('dn-nextb').onclick = () => jumpBlock(1);
+      // 11-25 (Sailor: "the play/pause button on the media player doesn't work, I have to use the spacebar"). The keyboard's play/pause
+      // key, the Mac's Now Playing control and Chrome's media control act on the sound alone: the sound stopped and the show ran on.
+      // Now the show follows the sound, and those controls are given the show's own play and pause. The on-screen button also lets go
+      // of focus after a click, so a later spacebar is not read twice.
+      if (audio) {
+        audio.addEventListener('pause', () => { if (LIVE.playing && audio && !audio.ended) pause(); });
+        audio.addEventListener('play', () => { if (!LIVE.playing) play(); });
+      }
+      try { if (navigator.mediaSession) { navigator.mediaSession.setActionHandler('play', () => play()); navigator.mediaSession.setActionHandler('pause', () => pause()); } } catch (e) {}
+      $('dn-play').onclick = e => { toggle(); try { e.currentTarget.blur(); } catch (_) {} }; $('dn-prev').onclick = () => jumpBeat(-1); $('dn-next').onclick = () => jumpBeat(1); $('dn-prevb').onclick = () => jumpBlock(-1); $('dn-nextb').onclick = () => jumpBlock(1);
       bar.addEventListener('click', e => { const r = bar.getBoundingClientRect(); const wasP = LIVE.playing; pause(); go((e.clientX - r.left) / r.width * DURATION); if (wasP) play(); });
       let idle = null; const wake = () => { const c = $('dn-ctl'); if (c.dataset.hide === '1') return; c.classList.remove('hidden'); clearTimeout(idle); idle = setTimeout(() => { if (LIVE.playing) c.classList.add('hidden'); }, 3000); };
       document.addEventListener('mousemove', wake);

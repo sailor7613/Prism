@@ -1,0 +1,512 @@
+{
+ "schema": "show/episode/v2",
+ "show": "The Parallelogram Report",
+ "aspect": "16:9",
+ "fps": 30,
+ "endHold": 1.0,
+ "voice": {
+  "provider": "elevenlabs",
+  "voice_id": "2w1RxrmT0SAHYrUVv0HU",
+  "model_id": "eleven_v3",
+  "stability": 1.0,
+  "similarity": 0.8
+ },
+ "id": "jr02",
+ "title": "The Jensen Report · the Lumens block (second cut)",
+ "notes": "11-26. Rewritten after Sailor's watch of jr01: too dense; Ted should set up each clip by summarizing and rephrasing it, not read the quote; open on the wheel passage (Sailor's words); the 2:03 line as denomination, and its pretext (the spy story) not holding. Script: data/show/jensen_lumens_block_v3.md. Same clips as jr01. jr01 is left as it was. Voice: version B of the 11-26 test (stability 0.3, style 0.45, Multilingual v2), with one pause written into `say` before a beat's last sentence. 11-28: voice changed to version C4 of the tests, Sailor's pick (eleven_v3, stability 1.0, one word of direction at the head of each beat in `say`; no pauses or ellipses, which made v3 drag).",
+ "pieces": [],
+ "kicker": "The Jensen Report",
+ "headline": "Who Was Saying Anything?",
+ "dek": "Lumens on the Jensen set: three things you can measure, and the part with no number.",
+ "blocks": [
+  {
+   "id": "wheel",
+   "title": "The wheel",
+   "clip": true,
+   "beats": [
+    {
+     "id": "w1",
+     "type": "text",
+     "text": "This is obviously a very big story. And it can be difficult to understand what is going on. How it all relates to the world. To our economies. To our civilizations. How it relates to our individual lives.",
+     "caption": "A Very Big Story",
+     "ted": "camera",
+     "say": "[upbeat] This is obviously a very big story. And it can be difficult to understand what is going on. How it all relates to the world. To our economies. To our civilizations. How it relates to our individual lives."
+    },
+    {
+     "id": "w2",
+     "type": "text",
+     "text": "The daily historical process is like a wheel. A wheel that turns as if it were put in motion by the ever constant turning of night to day. By the sun, and the moon, and the stars. I lived and slept between the tides.",
+     "caption": "The Wheel",
+     "ted": "camera",
+     "say": "[warmly] The daily historical process is like a wheel. A wheel that turns as if it were put in motion by the ever constant turning of night to day. By the sun, and the moon, and the stars. I lived and slept between the tides."
+    },
+    {
+     "id": "w3",
+     "type": "text",
+     "text": "So what do you do with a wheel that never stops? You find the thing it turns around.",
+     "caption": "What It Turns Around",
+     "ted": "camera",
+     "say": "[curious] So what do you do with a wheel that never stops? You find the thing it turns around."
+    },
+    {
+     "id": "w4",
+     "type": "text",
+     "text": "That is the most important aspect of Prism. Through its three dimensional facet structure, we can turn political discourse into a three dimensional data set. A data set we can project in space.",
+     "caption": "Prism",
+     "ted": "camera",
+     "say": "[upbeat] That is the most important aspect of Prism. Through its three dimensional facet structure, we can turn political discourse into a three dimensional data set. A data set we can project in space."
+    },
+    {
+     "id": "w5",
+     "type": "text",
+     "text": "What we're looking at is how all the different statements, all the pieces of the argument, fall into place around the object. And the object, in this case, is American preeminence. Preeminence in semiconductor design and AI models.",
+     "caption": "The Object",
+     "ted": "camera",
+     "say": "[upbeat] What we're looking at is how all the different statements, all the pieces of the argument, fall into place around the object. And the object, in this case, is American preeminence. Preeminence in semiconductor design and AI models."
+    },
+    {
+     "id": "w6",
+     "type": "text",
+     "text": "Everyone in this story says they want it. Jensen Huang wants it. His critics want it. Washington wants it. So that is what we hold every line up to.",
+     "caption": "Everyone Wants It",
+     "ted": "camera",
+     "say": "[upbeat] Everyone in this story says they want it. Jensen Huang wants it. His critics want it. Washington wants it. So that is what we hold every line up to."
+    }
+   ]
+  },
+  {
+   "id": "record",
+   "title": "The record",
+   "clip": true,
+   "beats": [
+    {
+     "id": "r1",
+     "type": "text",
+     "text": "Now. To hold a line up to something, you need a record. What do we actually know? Three things.",
+     "caption": "What Can You Check?",
+     "ted": "camera",
+     "say": "[curious] Now. To hold a line up to something, you need a record. What do we actually know? Three things."
+    },
+    {
+     "id": "r2",
+     "type": "text",
+     "text": "One. How far ahead is America? On models, about half a year. And the reports argue about it. On chips, about four years. So. Well ahead.",
+     "caption": "One · The Lead",
+     "ted": "camera",
+     "say": "[upbeat] One. [curious] How far ahead is America? On models, about half a year. And the reports argue about it. On chips, about four years. So. Well ahead."
+    },
+    {
+     "id": "r3",
+     "type": "text",
+     "text": "Two. Are banned chips getting into China anyway? One estimate says a third of China's AI computing power was smuggled in. A third.",
+     "caption": "Two · The Leak",
+     "ted": "camera",
+     "say": "[upbeat] Two. [curious] Are banned chips getting into China anyway? One estimate says a third of China's AI computing power was smuggled in. A third."
+    },
+    {
+     "id": "r4",
+     "type": "text",
+     "text": "Three. Who sells chips inside China now? Nvidia used to have ninety-five percent of that market. Huang's own number for it today is zero. Chinese chip makers have it.",
+     "caption": "Three · The Market",
+     "ted": "camera",
+     "say": "[upbeat] Three. [curious] Who sells chips inside China now? Nvidia used to have ninety-five percent of that market. Huang's own number for it today is zero. Chinese chip makers have it."
+    },
+    {
+     "id": "r5",
+     "type": "text",
+     "text": "So the record says three things at once. America is ahead. The rule is leaking. And China's own chip makers took the market. All three are true. Hold on to that. All three are true.",
+     "caption": "Ahead. Leaking. Losing The Market.",
+     "ted": "camera",
+     "say": "[upbeat] So the record says three things at once. America is ahead. The rule is leaking. And China's own chip makers took the market. All three are true. Hold on to that. All three are true."
+    }
+   ]
+  },
+  {
+   "id": "huang",
+   "title": "Huang",
+   "clip": true,
+   "beats": [
+    {
+     "id": "h1",
+     "type": "text",
+     "text": "Start in April. Months before any of this. Jensen Huang is being pressed on why Chinese companies still want what he sells. And he doesn't dress it up. He just says why.",
+     "caption": "April",
+     "ted": "camera",
+     "say": "[upbeat] Start in April. Months before any of this. Jensen Huang is being pressed on why Chinese companies still want what he sells. And he doesn't dress it up. He just says why."
+    },
+    {
+     "id": "h1c",
+     "type": "clip",
+     "src": "dw_03_better",
+     "in": 5.3,
+     "out": 9.9,
+     "layout": "full",
+     "lower": [
+      "Jensen Huang",
+      "Dwarkesh Podcast · Apr 15, 2026"
+     ],
+     "note": "because our chips are better. On balance, our chips are better. There's just no question about it."
+    },
+    {
+     "id": "h2",
+     "type": "text",
+     "text": "Eighty-four lumens. Lumens is our number for how much light a line lets through. A line gets light when it says where things stand, and the record agrees. He's calm. The record agrees. America is ahead.",
+     "caption": "Eighty-Four Lumens",
+     "ted": "camera",
+     "say": "[brightly] Eighty-four lumens. Lumens is our number for how much light a line lets through. A line gets light when it says where things stand, and the record agrees. He's calm. The record agrees. America is ahead."
+    },
+    {
+     "id": "h3",
+     "type": "text",
+     "text": "Then he turns the question around. He tells the interviewer: follow your own thinking to the end. Where does it leave America? Handing over a market.",
+     "caption": "He Turns It Around",
+     "ted": "camera",
+     "say": "[upbeat] Then he turns the question around. He tells the interviewer: follow your own thinking to the end. [curious] Where does it leave America? Handing over a market."
+    },
+    {
+     "id": "h3c",
+     "type": "clip",
+     "src": "dw_01_market",
+     "in": 20.5,
+     "out": 30.8,
+     "layout": "full",
+     "lower": [
+      "Jensen Huang",
+      "Dwarkesh Podcast · Apr 15, 2026"
+     ],
+     "note": "Why is it that your policy, your philosophy leads to United States giving up a vast part of the world's market?"
+    },
+    {
+     "id": "h4",
+     "type": "text",
+     "text": "Eighty-four again. Because that is what happened. The market went to Chinese chip makers. He said where the road led, and the road went there.",
+     "caption": "Eighty-Four Again",
+     "ted": "camera",
+     "say": "[brightly] Eighty-four again. Because that is what happened. The market went to Chinese chip makers. He said where the road led, and the road went there."
+    }
+   ]
+  },
+  {
+   "id": "lovely",
+   "title": "The guest",
+   "clip": true,
+   "beats": [
+    {
+     "id": "l1",
+     "type": "text",
+     "text": "Now go to November. The day Huang resigns. Breaking Points brings on Garrison Lovely. He wrote a book against the AI race. He is no friend of Nvidia. And listen to what even he grants.",
+     "caption": "November",
+     "ted": "camera",
+     "say": "[upbeat] Now go to November. The day Huang resigns. Breaking Points brings on Garrison Lovely. He wrote a book against the AI race. He is no friend of Nvidia. And listen to what even he grants."
+    },
+    {
+     "id": "l1c",
+     "type": "clip",
+     "src": "bp_05_bestchips",
+     "in": 7.3,
+     "out": 13.3,
+     "layout": "full",
+     "lower": [
+      "Garrison Lovely",
+      "Breaking Points · Nov 12, 2026"
+     ],
+     "note": "they still have the best chips and the best engineers and researchers making and designing these"
+    },
+    {
+     "id": "l2",
+     "type": "text",
+     "text": "Seventy-seven lumens. The same light Huang got, for the same true thing. America has the best chips.",
+     "caption": "Seventy-Seven",
+     "ted": "camera",
+     "say": "[brightly] Seventy-seven lumens. The same light Huang got, for the same true thing. America has the best chips."
+    },
+    {
+     "id": "l3",
+     "type": "text",
+     "text": "Then he walks through how the chips got out. A company in Singapore that came out of nowhere. And suddenly it is the biggest customer in the region.",
+     "caption": "How The Chips Got Out",
+     "ted": "camera",
+     "say": "[upbeat] Then he walks through how the chips got out. A company in Singapore that came out of nowhere. And suddenly it is the biggest customer in the region."
+    },
+    {
+     "id": "l3c",
+     "type": "clip",
+     "src": "bp_02_singapore",
+     "in": 18.6,
+     "out": 25.0,
+     "layout": "full",
+     "lower": [
+      "Garrison Lovely",
+      "Breaking Points · Nov 12, 2026"
+     ],
+     "note": "And it was buying 4 and 1/2 billion dollars of Nvidia chips and was the top customer in all of Southeast Asia."
+    },
+    {
+     "id": "l4",
+     "type": "text",
+     "text": "Fifty lumens. The record backs him. The rule is leaking.",
+     "caption": "Fifty",
+     "ted": "camera",
+     "say": "[brightly] Fifty lumens. The record backs him. The rule is leaking."
+    },
+    {
+     "id": "l5",
+     "type": "text",
+     "text": "So look at that. Huang gets his light for two true things. America is ahead, and the market is gone. Lovely gets his light for two true things. America is ahead, and the rule is leaking. Neither one is wrong. They are pointing at different parts of the same record.",
+     "caption": "Both Right",
+     "ted": "camera",
+     "say": "[upbeat] So look at that. Huang gets his light for two true things. America is ahead, and the market is gone. Lovely gets his light for two true things. America is ahead, and the rule is leaking. Neither one is wrong. They are pointing at different parts of the same record."
+    }
+   ]
+  },
+  {
+   "id": "open",
+   "title": "The open question",
+   "clip": true,
+   "beats": [
+    {
+     "id": "o1",
+     "type": "text",
+     "text": "So where do they actually disagree? Here. Lovely says if you want to stay ahead, you cannot hand them the chips.",
+     "caption": "Where They Disagree",
+     "ted": "camera",
+     "say": "[curious] So where do they actually disagree? Here. Lovely says if you want to stay ahead, you cannot hand them the chips."
+    },
+    {
+     "id": "o1c",
+     "type": "clip",
+     "src": "bp_03_racing",
+     "in": 28.0,
+     "out": 40.7,
+     "layout": "full",
+     "lower": [
+      "Garrison Lovely",
+      "Breaking Points · Nov 12, 2026"
+     ],
+     "note": "if your position is that the United States needs to stay ahead of China, then letting them have access to these chips… is just a completely incoherent mess."
+    },
+    {
+     "id": "o2",
+     "type": "text",
+     "text": "And Huang, on CBS, says the thing almost nobody in Washington will say out loud. A win for China can be a win for us.",
+     "caption": "What Huang Says",
+     "ted": "camera",
+     "say": "[upbeat] And Huang, on CBS, says the thing almost nobody in Washington will say out loud. A win for China can be a win for us."
+    },
+    {
+     "id": "o2c",
+     "type": "clip",
+     "src": "cbs_01_cancer",
+     "in": 13.0,
+     "out": 17.5,
+     "layout": "full",
+     "lower": [
+      "Jensen Huang",
+      "CBS Sunday Morning · Sep 18, 2026"
+     ],
+     "note": "if China were to discover a cure for cancer, it's great for us."
+    },
+    {
+     "id": "o3",
+     "type": "text",
+     "text": "Those are not claims about where things stand. They are claims about where a road leads. To check a road, you need to know which way the lead is moving. And the record doesn't say. One report has the gap closing. One has it widening.",
+     "caption": "Two Roads",
+     "ted": "camera",
+     "say": "[upbeat] Those are not claims about where things stand. They are claims about where a road leads. To check a road, you need to know which way the lead is moving. And the record doesn't say. One report has the gap closing. One has it widening."
+    },
+    {
+     "id": "o4",
+     "type": "text",
+     "text": "So those lines get no number. Not zero. No number. That is the actual argument. And it is still open.",
+     "caption": "No Number",
+     "ted": "camera",
+     "say": "[upbeat] So those lines get no number. Not zero. No number. That is the actual argument. And it is still open."
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "title": "The verdict",
+   "clip": true,
+   "beats": [
+    {
+     "id": "v1",
+     "type": "text",
+     "text": "Now watch what happens two minutes into that interview. Lovely has just said Nvidia will be fine. Best chips. Best engineers. And then he makes a jump.",
+     "caption": "Two Minutes In",
+     "ted": "camera",
+     "say": "[curious] Now watch what happens two minutes into that interview. Lovely has just said Nvidia will be fine. Best chips. Best engineers. And then he makes a jump."
+    },
+    {
+     "id": "v1c",
+     "type": "clip",
+     "src": "bp_01_discredited",
+     "in": 19.2,
+     "out": 31.8,
+     "layout": "full",
+     "lower": [
+      "Garrison Lovely",
+      "Breaking Points · Nov 12, 2026"
+     ],
+     "note": "and now everything touching him and everything close to him has been discredited… beating China is really important to us and it's like is it?"
+    },
+    {
+     "id": "v2",
+     "type": "text",
+     "text": "Did you catch the jump? Huang had an affair. So everything close to him is discredited. Including the case for selling chips to China.",
+     "caption": "The Jump",
+     "ted": "camera",
+     "say": "[curious] Did you catch the jump? Huang had an affair. So everything close to him is discredited. Including the case for selling chips to China."
+    },
+    {
+     "id": "v3",
+     "type": "text",
+     "text": "That is not an answer to the case. It is a verdict on the man. And the case is supposed to go down with him.",
+     "caption": "A Verdict, Not An Answer",
+     "ted": "camera",
+     "say": "[firmly] That is not an answer to the case. It is a verdict on the man. And the case is supposed to go down with him."
+    },
+    {
+     "id": "v4",
+     "type": "text",
+     "text": "In Prism we have a word for that. Denomination. It is when a line stops talking to the other side, and starts passing sentence on it. We score it. Diatribe score, eighty out of a hundred. That is about as closed as a line gets.",
+     "caption": "Denomination",
+     "ted": "camera",
+     "say": "[firmly] In Prism we have a word for that. Denomination. It is when a line stops talking to the other side, and starts passing sentence on it. We score it. Diatribe score, eighty out of a hundred. That is about as closed as a line gets."
+    },
+    {
+     "id": "v5",
+     "type": "text",
+     "text": "And look at what he staked it on. The story that week was that the woman was a Chinese spy. Later in the same interview he calls it a Chinese spy affair. He says it puts the lie to the whole thing.",
+     "caption": "What He Staked It On",
+     "ted": "camera",
+     "say": "[firmly] And look at what he staked it on. The story that week was that the woman was a Chinese spy. Later in the same interview he calls it a Chinese spy affair. He says it puts the lie to the whole thing."
+    },
+    {
+     "id": "v6",
+     "type": "text",
+     "text": "Twelve days later, intelligence officials briefed Congress. They said they found no evidence she was directed by Chinese intelligence to spy on him. The affair was real. The spy story did not hold.",
+     "caption": "Twelve Days Later",
+     "ted": "camera",
+     "say": "[firmly] Twelve days later, intelligence officials briefed Congress. They said they found no evidence she was directed by Chinese intelligence to spy on him. The affair was real. The spy story did not hold."
+    },
+    {
+     "id": "v7",
+     "type": "text",
+     "text": "So he put the whole argument on the scandal. He never answered the case for selling chips. He let the scandal answer it. And when the scandal shrank, there was nothing left underneath.",
+     "caption": "Everything On One Thing",
+     "ted": "camera",
+     "say": "[firmly] So he put the whole argument on the scandal. He never answered the case for selling chips. He let the scandal answer it. And when the scandal shrank, there was nothing left underneath."
+    },
+    {
+     "id": "v8",
+     "type": "text",
+     "text": "Now be fair to him. The smuggling he described is still under investigation. That part holds. Fifty lumens, remember. It is the jump that fails. From a man's private life, to a verdict on an argument.",
+     "caption": "What Still Stands",
+     "ted": "camera",
+     "say": "[warmly] Now be fair to him. The smuggling he described is still under investigation. That part holds. Fifty lumens, remember. It is the jump that fails. From a man's private life, to a verdict on an argument."
+    }
+   ]
+  },
+  {
+   "id": "goal",
+   "title": "Against the goal",
+   "clip": true,
+   "beats": [
+    {
+     "id": "g1",
+     "type": "text",
+     "text": "And did you hear how that line ended? Beating China is really important to us. And it's like. Is it? In one breath the interview goes from his argument is wrong, to maybe the goal is wrong. Nobody stops. Nobody says, wait. Those are two different things.",
+     "caption": "Is It?",
+     "ted": "camera",
+     "say": "[curious] And did you hear how that line ended? Beating China is really important to us. And it's like. Is it? In one breath the interview goes from his argument is wrong, to maybe the goal is wrong. Nobody stops. Nobody says, wait. Those are two different things."
+    },
+    {
+     "id": "g2",
+     "type": "text",
+     "text": "A few minutes later, they say it outright. First the guest. Then the host.",
+     "caption": "They Say It Outright",
+     "ted": "camera",
+     "say": "[upbeat] A few minutes later, they say it outright. First the guest. Then the host."
+    },
+    {
+     "id": "g2a",
+     "type": "clip",
+     "src": "bp_03_racing",
+     "in": 21.3,
+     "out": 27.9,
+     "layout": "full",
+     "lower": [
+      "Garrison Lovely",
+      "Breaking Points · Nov 12, 2026"
+     ],
+     "note": "my position is that we should not be racing to build these labor replacing machines because it's undemocratic and dangerous."
+    },
+    {
+     "id": "g2b",
+     "type": "clip",
+     "src": "bp_04_krystal",
+     "in": 14.9,
+     "out": 21.6,
+     "layout": "full",
+     "lower": [
+      "Krystal Ball",
+      "Breaking Points · Nov 12, 2026"
+     ],
+     "note": "However, I am against the further development of these models period. So, whether it's the American companies or the Chinese companies,"
+    },
+    {
+     "id": "g3",
+     "type": "text",
+     "text": "Okay. That is a real position. You can hold it. But it is not a position on whether America is winning. It is a position against the race itself.",
+     "caption": "A Real Position",
+     "ted": "camera",
+     "say": "[warmly] Okay. That is a real position. You can hold it. But it is not a position on whether America is winning. It is a position against the race itself."
+    },
+    {
+     "id": "g4",
+     "type": "text",
+     "text": "So here is what you had, the day the most powerful man in AI resigned. Two men who were each right about a different part of the record. One open question between them. And an interview that had already left for a different question.",
+     "caption": "Two Different Arguments",
+     "ted": "camera",
+     "say": "[upbeat] So here is what you had, the day the most powerful man in AI resigned. Two men who were each right about a different part of the record. One open question between them. And an interview that had already left for a different question."
+    },
+    {
+     "id": "g5",
+     "type": "text",
+     "text": "That is why it felt like nobody had a clear idea of what was going on. So let's take the open one. If you want America ahead, does selling China the chips help, or hurt?",
+     "caption": "The Question Left On The Table",
+     "ted": "camera",
+     "say": "[curious] That is why it felt like nobody had a clear idea of what was going on. So let's take the open one. If you want America ahead, does selling China the chips help, or hurt?"
+    }
+   ]
+  }
+ ],
+ "clipsDir": "Transcripts/show/jr01/clips",
+ "clips": {
+  "dw_01_market": {
+   "in": 4610
+  },
+  "dw_03_better": {
+   "in": 5008
+  },
+  "cbs_01_cancer": {
+   "in": 958
+  },
+  "bp_01_discredited": {
+   "in": 160
+  },
+  "bp_02_singapore": {
+   "in": 368
+  },
+  "bp_03_racing": {
+   "in": 630
+  },
+  "bp_04_krystal": {
+   "in": 720
+  },
+  "bp_05_bestchips": {
+   "in": 1183
+  }
+ }
+}

@@ -6,7 +6,7 @@
  "context": "Claude: built 2026-11-17 from Prism/data/filings/. Turns under six words, asides and show promos are left out of this file and stay in the filings. Breaking Points hosts are named only where the tape says so; otherwise 'Breaking Points host'. No station is given for any voice.",
  "contextRule": "added by the writer, labeled, never scored",
  "source": "data/parallelograms/in/jensen_set.txt",
- "at": "2026-11-21T09:23:04",
+ "at": "2026-11-25T13:45:30",
  "model": "local:qwen",
  "runs": 3,
  "grammar": "data/parallelograms/reads/draft6b_qwen/jensen_set.grammar.json",
@@ -16,9 +16,9 @@
   "lines": 172,
   "dia": 21,
   "readZ": -0.02,
-  "lumensTracked": null,
-  "measured": 0,
-  "unmeasured": 172,
+  "lumensTracked": 45,
+  "measured": 59,
+  "unmeasured": 113,
   "gnostic": [
    107
   ],
@@ -658,7 +658,22 @@
     "why": "It is a question about the mechanism of the Object's standing, which is open and fluid."
    },
    "patterns": [],
+   "zContext": -0.3,
+   "zContextWord": "leaning frustrated",
+   "zContextFrom": "keeping the US ahead if they’re bottlenecked on compute",
+   "zContextWhy": "The speaker questions the efficacy of the current strategy by highlighting a bottleneck, implying that the US is not effectively maintaining its lead as claimed.",
+   "measureWas": "standing",
+   "measureWhy": "asks about US lead and China's compute bottleneck in the context of keeping ahead",
+   "claim": "course",
+   "claimWhy": "questions the strategic outcome of the current policy",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-01-02",
+    "to": "2026-04-14",
+    "change": -0.1,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -704,7 +719,18 @@
     "why": "It states a specific capability available to the US, which is a fact about the Object's substance (AI standing) but carries no reading yet."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "mentions US-specific advanced hardware implying technological superiority",
+   "claim": "standing",
+   "claimWhy": "states the current availability of superior technology for the US",
+   "bodyReading": {
+    "date": "2026-04-14",
+    "z": 0.69,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 1.0,
+   "lumens": 0.84,
    "room": null
   },
   {
@@ -795,7 +821,22 @@
     "why": "It is a question about the classification of the company, not the Object's substance."
    },
    "patterns": [],
+   "zContext": -0.3,
+   "zContextWord": "leaning frustrated",
+   "zContextFrom": "why is it that we don't come up with a regulation that's more balanced so that Nvidia can win around the world instead of giving up the world?",
+   "zContextWhy": "The speaker highlights the risk of the US 'giving up the world' market due to current regulations, implying a current state of disadvantage or loss of competitive standing that needs correction.",
+   "measureWas": "standing",
+   "measureWhy": "questions national identity of a key tech player relevant to US leadership",
+   "claim": "course",
+   "claimWhy": "challenges the premise of the regulatory approach",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-01-02",
+    "to": "2026-04-14",
+    "change": -0.1,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -810,7 +851,7 @@
    "subject": "Jensen Huang",
    "about": "object",
    "touch": "M",
-   "measure": "standing",
+   "measure": "chipmakers",
    "due": null,
    "z": -0.6,
    "zWord": "frustrated",
@@ -845,7 +886,19 @@
    "patterns": [
     6
    ],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "discusses Nvidia's global market access and sales potential",
+   "claim": "course",
+   "claimWhy": "argues that current regulations cause market loss",
+   "direction": {
+    "from": "2022-10-06",
+    "to": "2025-10-06",
+    "change": -0.95,
+    "clear": true
+   },
+   "proximity": 1.0,
+   "lumens": 0.84,
+   "lumensFrom": "course",
    "room": null
   },
   {
@@ -891,7 +944,18 @@
     "why": "It states the industry's role in American leadership, which is a claim about the Object's substance but carries no reading yet."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "explicitly links industry to American technology leadership",
+   "claim": "standing",
+   "claimWhy": "describes the current state of the industry's integration",
+   "bodyReading": {
+    "date": "2026-04-14",
+    "z": 0.69,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 1.0,
+   "lumens": 0.84,
    "room": null
   },
   {
@@ -906,7 +970,7 @@
    "subject": "Jensen Huang",
    "about": "object",
    "touch": "M",
-   "measure": "standing",
+   "measure": "chipmakers",
    "due": null,
    "z": -0.6,
    "zWord": "frustrated",
@@ -940,7 +1004,19 @@
    "patterns": [
     6
    ],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "focuses on US market share and global sales impact",
+   "claim": "course",
+   "claimWhy": "claims the policy leads to losing global market share",
+   "direction": {
+    "from": "2022-10-06",
+    "to": "2025-10-06",
+    "change": -0.95,
+    "clear": true
+   },
+   "proximity": 1.0,
+   "lumens": 0.84,
+   "lumensFrom": "course",
    "room": null
   },
   {
@@ -955,7 +1031,7 @@
    "subject": "Dwarkesh Patel",
    "about": "object",
    "touch": "M",
-   "measure": "standing",
+   "measure": "enforcement",
    "due": null,
    "z": -0.6,
    "zWord": "frustrated",
@@ -985,7 +1061,13 @@
     "why": "It asserts that selling chips gives capability to the rival, which is a substantive claim about the Object's frustration, but lacks a 'because' or argument structure."
    },
    "patterns": [],
+   "measureWas": "standing",
+   "measureWhy": "refers to the act of providing capability to China under current rules",
+   "claim": "course",
+   "claimWhy": "asserts the consequence of allowing chip sales",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": null,
    "room": null
   },
   {
@@ -1046,7 +1128,7 @@
    "subject": "Dwarkesh Patel",
    "about": "object",
    "touch": "M",
-   "measure": "standing",
+   "measure": "enforcement",
    "due": null,
    "z": -0.3,
    "zWord": "leaning frustrated",
@@ -1076,7 +1158,18 @@
     "why": "It states a principle of restriction, which is realized in the Object's context."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "discusses policy restrictions on sending sensitive items abroad",
+   "claim": "standing",
+   "claimWhy": "states a current non-proliferation policy fact",
+   "bodyReading": {
+    "date": "2025-12-31",
+    "z": -0.67,
+    "sigma": 0.3,
+    "nearest": false
+   },
+   "proximity": 0.93,
+   "lumens": 0.781,
    "room": null
   },
   {
@@ -1091,7 +1184,7 @@
    "subject": "Dwarkesh Patel",
    "about": "object",
    "touch": "M",
-   "measure": "standing",
+   "measure": "enforcement",
    "due": null,
    "z": 0.0,
    "zWord": "neither",
@@ -1121,7 +1214,23 @@
     "why": "It posits an analogy about the nature of compute as a strategic resource, engaging the object's substance without arguing a specific outcome or verdict on people."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "zContext": -0.3,
+   "zContextWord": "leaning frustrated",
+   "zContextFrom": "enriched uranium is like compute",
+   "zContextWhy": "The speaker uses an analogy equating AI compute to enriched uranium, which, based on his earlier statements in the same piece, implies that selling it to China is dangerous and counterproductive, thereby suggesting the US policy is failing to keep the US ahead.",
+   "measureWas": "standing",
+   "measureWhy": "analogizes compute to restricted materials to discuss control",
+   "claim": "standing",
+   "claimWhy": "defines the current equivalence between uranium and compute",
+   "bodyReading": {
+    "date": "2025-12-31",
+    "z": -0.67,
+    "sigma": 0.3,
+    "nearest": false
+   },
+   "proximity": 0.93,
+   "lumens": 0.781,
+   "lumensFrom": "context",
    "room": null
   },
   {
@@ -1182,7 +1291,7 @@
    "subject": "Dwarkesh Patel",
    "about": "object",
    "touch": "M",
-   "measure": "standing",
+   "measure": "enforcement",
    "due": null,
    "z": 0.0,
    "zWord": "neither",
@@ -1217,7 +1326,17 @@
    "patterns": [
     5
    ],
+   "zContext": -0.3,
+   "zContextWord": "leaning frustrated",
+   "zContextFrom": "if that compute can run a model that can do zero-day exploits against all American software, how is that not a weapon?",
+   "zContextWhy": "The speaker questions the efficacy of the current strategy by suggesting it creates a security vulnerability, implying the policy is failing to protect US interests rather than securing its lead.",
+   "measureWas": "standing",
+   "measureWhy": "questions the security implications of allowing specific capabilities to China",
+   "claim": "course",
+   "claimWhy": "argues that specific capabilities constitute a weapon threat",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": null,
    "room": null
   },
   {
@@ -1232,7 +1351,7 @@
    "subject": "Jensen Huang",
    "about": "object",
    "touch": "M",
-   "measure": "standing",
+   "measure": "enforcement",
    "due": null,
    "z": 0.0,
    "zWord": "neither",
@@ -1263,7 +1382,17 @@
     "why": "It proposes a method of engagement (dialogues) but does not argue why it works or offer a verdict, leaving the substance open."
    },
    "patterns": [],
+   "zContext": 0.3,
+   "zContextWord": "leaning realized",
+   "zContextFrom": "the way to solve that problem is to have dialogues with the researchers and dialogues with China",
+   "zContextWhy": "The speaker proposes dialogue with China as a method to ensure the US stays ahead, implying that engagement is necessary to maintain the competitive advantage rather than abandoning the market.",
+   "measureWas": "standing",
+   "measureWhy": "proposes dialogue as a method to manage or mitigate risks of Chinese access",
+   "claim": "course",
+   "claimWhy": "proposes a specific diplomatic action to solve the problem",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": null,
    "room": null
   },
   {
@@ -1308,7 +1437,18 @@
     "why": "It states America is ahead, which reads realized against the Object of America's standing, but as a simple assertion without a 'because' or verdict on people, it stays fluid."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "directly states US position of being ahead",
+   "claim": "standing",
+   "claimWhy": "states the current position of US technological lead",
+   "bodyReading": {
+    "date": "2026-04-14",
+    "z": 0.69,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 1.0,
+   "lumens": 0.74,
    "room": null
   },
   {
@@ -1354,7 +1494,18 @@
     "why": "Huang argues that conceding the market prevents winning the tech race, providing a causal reason for his position on chip sales relative to American standing."
    },
    "patterns": [],
+   "measureWas": "standing",
+   "measureWhy": "discusses winning the technology race between the US and China",
+   "claim": "course",
+   "claimWhy": "argues that conceding the market leads to losing the tech race",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-01-02",
+    "to": "2026-04-14",
+    "change": -0.1,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -1399,7 +1550,22 @@
     "why": "It asks a question about the long-term benefit of selling chips, which pronounces nothing on the object's realization or the people, remaining open."
    },
    "patterns": [],
+   "zContext": -0.3,
+   "zContextWord": "leaning frustrated",
+   "zContextFrom": "how does selling them chips now help us win in the long term?",
+   "zContextWhy": "The speaker questions the efficacy of the current strategy, implying that selling chips does not help the US win and may instead allow China to dominate, thereby leaning towards the view that the US is not winning or is being harmed by the policy.",
+   "measureWas": "standing",
+   "measureWhy": "questions if selling chips helps the US win the long-term competition",
+   "claim": "course",
+   "claimWhy": "questions if selling chips helps win the long-term race",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-01-02",
+    "to": "2026-04-14",
+    "change": -0.1,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -1445,7 +1611,18 @@
     "why": "It cites China's dominance in EVs and smartphones as context, engaging the substance of the competitive landscape without a verdict or argument."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "compares China's dominance in EVs and smartphones to assess overall strength",
+   "claim": "standing",
+   "claimWhy": "states China currently dominates EVs and smartphones",
+   "bodyReading": {
+    "date": "2026-04-14",
+    "z": 0.69,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 0.16,
+   "lumens": 0.134,
    "room": null
   },
   {
@@ -1491,7 +1668,18 @@
     "why": "It references the opponent's use of the word 'moat', engaging the substance of the argument about Nvidia's position without a verdict on the person."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "refers to Nvidia's competitive moat and position relative to rivals",
+   "claim": "standing",
+   "claimWhy": "asserts Nvidia has a strong competitive position or moat",
+   "bodyReading": {
+    "date": "2026-04-14",
+    "z": 0.69,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 1.0,
+   "lumens": 0.84,
    "room": null
   },
   {
@@ -1537,7 +1725,18 @@
     "why": "It states that the US should not give up 50% of AI developers, engaging the substance of the strategic asset without a verdict on people or a specific because."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "argues against giving up market share to maintain US technological lead",
+   "claim": "standing",
+   "claimWhy": "claims a large share of AI developers are in China",
+   "bodyReading": {
+    "date": "2026-04-14",
+    "z": 0.69,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 0.16,
+   "lumens": 0.118,
    "room": null
   },
   {
@@ -1582,7 +1781,22 @@
     "why": "It states a factual condition of the market structure without arguing a causal mechanism or conceding to the rival's gain."
    },
    "patterns": [],
+   "zContext": 0.3,
+   "zContextWord": "leaning realized",
+   "zContextFrom": "doesn't prevent American labs from also being able to use other accelerators",
+   "zContextWhy": "The speaker argues that selling chips does not hinder US capabilities, implying the US remains competitive and thus supported by the policy.",
+   "measureWas": "standing",
+   "measureWhy": "discusses American labs' ability to compete using alternative accelerators",
+   "claim": "course",
+   "claimWhy": "argues selling chips does not prevent US labs from using other tech",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-01-02",
+    "to": "2026-04-14",
+    "change": -0.1,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -1597,7 +1811,7 @@
    "subject": "Jensen Huang",
    "about": "object",
    "touch": "T",
-   "measure": "standing",
+   "measure": "chipmakers",
    "due": null,
    "z": 0.6,
    "zWord": "realized",
@@ -1627,7 +1841,18 @@
     "why": "It asserts a market trend regarding Nvidia's share, which is a component of the Object's measure, but offers no reasoning or concession."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "states Nvidia's market share is growing, focusing on sales performance",
+   "claim": "standing",
+   "claimWhy": "states Nvidia's market share is currently growing",
+   "bodyReading": {
+    "date": "2025-10-06",
+    "z": -1.0,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 0.0,
+   "lumens": 0.0,
    "room": null
   },
   {
@@ -1642,7 +1867,7 @@
    "subject": "Jensen Huang",
    "about": "object",
    "touch": "X",
-   "measure": "standing",
+   "measure": "chipmakers",
    "due": null,
    "z": 0.6,
    "zWord": "realized",
@@ -1672,7 +1897,19 @@
     "why": "It challenges a premise about market loss, engaging the substance of the competition, but does not provide a reason or concede to the other side."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "discusses the likelihood of losing the China market to competitors",
+   "claim": "course",
+   "claimWhy": "challenges the prediction that competing leads to losing the market",
+   "direction": {
+    "from": "2022-10-06",
+    "to": "2025-10-06",
+    "change": -0.95,
+    "clear": true
+   },
+   "proximity": 0.0,
+   "lumens": 0.0,
+   "lumensFrom": "course",
    "room": null
   },
   {
@@ -1687,7 +1924,7 @@
    "subject": "Jensen Huang",
    "about": "object",
    "touch": "M",
-   "measure": "standing",
+   "measure": "chipmakers",
    "due": null,
    "z": 0.6,
    "zWord": "realized",
@@ -1717,7 +1954,18 @@
     "why": "It states a fact about ecosystem stickiness, which is relevant to the Object's substance, but lacks a causal argument or concession."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "refers to the difficulty of replacing Nvidia's ecosystem, a competitive advantage",
+   "claim": "standing",
+   "claimWhy": "asserts the ecosystem is difficult to replace",
+   "bodyReading": {
+    "date": "2025-10-06",
+    "z": -1.0,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 0.0,
+   "lumens": 0.0,
    "room": null
   },
   {
@@ -1762,7 +2010,18 @@
     "why": "It declares a status of the US in the competition, engaging the Object's substance directly, but provides no reasoning or concession."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "asserts the US is not losing the broader competition",
+   "claim": "standing",
+   "claimWhy": "states the US is not losing",
+   "bodyReading": {
+    "date": "2026-04-14",
+    "z": 0.69,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 1.0,
+   "lumens": 0.84,
    "room": null
   },
   {
@@ -1945,7 +2204,18 @@
     "why": "It characterizes the opposing argument's premise, engaging the substance of the debate, but does not provide a reason or concede to the rival's gain."
    },
    "patterns": [],
+   "measureWas": "standing",
+   "measureWhy": "argues against the view that the US will lose the overall race",
+   "claim": "course",
+   "claimWhy": "argues that giving compute leads to losing everything",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-01-02",
+    "to": "2026-04-14",
+    "change": -0.1,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -2035,7 +2305,18 @@
     "why": "It states a general economic principle relevant to the chip trade but offers no argument or specific claim about America's standing."
    },
    "patterns": [],
+   "measureWas": "standing",
+   "measureWhy": "claims marginal compute helps the US win the long-term competition",
+   "claim": "course",
+   "claimWhy": "argues that marginal compute helps the other side",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-01-02",
+    "to": "2026-04-14",
+    "change": -0.1,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -2080,7 +2361,18 @@
     "why": "It asserts a benefit of sales without arguing the mechanism or conceding a point about the rival's gain, remaining a neutral statement of position."
    },
    "patterns": [],
+   "measureWas": "standing",
+   "measureWhy": "discusses US industry benefit in the context of the AI race",
+   "claim": "course",
+   "claimWhy": "Argues that selling chips is a beneficial policy choice for the industry",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-01-02",
+    "to": "2026-04-14",
+    "change": -0.1,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -2125,7 +2417,18 @@
     "why": "It identifies a capability of the technology without arguing its impact on the standing or conceding a strategic point."
    },
    "patterns": [],
+   "measureWas": "standing",
+   "measureWhy": "refers to the strategic advantage or weaponization of AI capability",
+   "claim": "course",
+   "claimWhy": "Claims that the policy of enabling sales leads to the creation of weapons",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-01-02",
+    "to": "2026-04-14",
+    "change": -0.1,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -2170,7 +2473,18 @@
     "why": "It draws a technical comparison to broaden the scope of the control argument but does not argue the outcome or concede a point."
    },
    "patterns": [],
+   "measureWas": "standing",
+   "measureWhy": "contextualizes the scope of the technology race",
+   "claim": "course",
+   "claimWhy": "Argues that the logic for restriction applies equally to other components, implying current distinctions are flawed",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-01-02",
+    "to": "2026-04-14",
+    "change": -0.1,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -2185,7 +2499,7 @@
    "subject": "Dwarkesh Patel",
    "about": "object",
    "touch": "T",
-   "measure": "standing",
+   "measure": "enforcement",
    "due": null,
    "z": -0.3,
    "zWord": "leaning frustrated",
@@ -2215,7 +2529,18 @@
     "why": "It states a fact about existing controls without arguing their efficacy or conceding a point about the current sales."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "explicitly mentions export controls on technology",
+   "claim": "standing",
+   "claimWhy": "States the existing fact that export controls already exist for DRAM technology",
+   "bodyReading": {
+    "date": "2025-12-31",
+    "z": -0.67,
+    "sigma": 0.3,
+    "nearest": false
+   },
+   "proximity": 0.93,
+   "lumens": 0.781,
    "room": null
   },
   {
@@ -2230,7 +2555,7 @@
    "subject": "Jensen Huang",
    "about": "object",
    "touch": "T",
-   "measure": "standing",
+   "measure": "chipmakers",
    "due": null,
    "z": -0.3,
    "zWord": "leaning frustrated",
@@ -2260,7 +2585,19 @@
     "why": "It states a position on the morality of sales without arguing the consequence for America's standing or conceding a rival's gain."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "discusses sales volume of specific components into China",
+   "claim": "course",
+   "claimWhy": "Defends the current sales policy as morally or strategically correct",
+   "direction": {
+    "from": "2022-10-06",
+    "to": "2025-10-06",
+    "change": -0.95,
+    "clear": true
+   },
+   "proximity": 1.0,
+   "lumens": 0.84,
+   "lumensFrom": "course",
    "room": null
   },
   {
@@ -2305,7 +2642,22 @@
     "why": "It asks a question about strategic goals, which is open and does not pronounce a verdict or argument on its own."
    },
    "patterns": [],
+   "zContext": -0.3,
+   "zContextWord": "leaning frustrated",
+   "zContextFrom": "is that something where we want to minimize China's ability to get there first, to deploy it widely?",
+   "zContextWhy": "The speaker questions the efficacy of current policies by highlighting the risk of China deploying advanced AI capabilities first, implying the current strategy is failing to secure America's lead.",
+   "measureWas": "standing",
+   "measureWhy": "asks about minimizing China's ability to lead or deploy first",
+   "claim": "course",
+   "claimWhy": "Questions whether the policy goal should be minimizing China's capability",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-01-02",
+    "to": "2026-04-14",
+    "change": -0.1,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -2350,7 +2702,23 @@
     "why": "It states the shared goal of the Object (America ahead) without claiming the Object is realized or frustrated, reading neither."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "zContext": 0.6,
+   "zContextWord": "realized",
+   "zContextFrom": "We want the United States to be ahead.",
+   "zContextWhy": "The speaker explicitly states the desire for the United States to remain ahead, aligning with the 'realized' side of America holding its standing in the AI race.",
+   "measureWas": "standing",
+   "measureWhy": "states the goal of maintaining US leadership",
+   "claim": "standing",
+   "claimWhy": "States the current strategic position that the US wants to maintain the lead",
+   "bodyReading": {
+    "date": "2026-04-14",
+    "z": 0.69,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 1.0,
+   "lumens": 0.84,
+   "lumensFrom": "context",
    "room": null
   },
   {
@@ -2365,7 +2733,7 @@
    "subject": "Jensen Huang",
    "about": "object",
    "touch": "M",
-   "measure": "standing",
+   "measure": "enforcement",
    "due": null,
    "z": 0.3,
    "zWord": "leaning realized",
@@ -2395,7 +2763,13 @@
     "why": "It asserts control is possible without arguing the mechanism or conceding a point, remaining a statement of position."
    },
    "patterns": [],
+   "measureWas": "standing",
+   "measureWhy": "claims ability to control the flow or usage of technology",
+   "claim": "course",
+   "claimWhy": "Asserts that the US has the agency and means to control the outcome",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": null,
    "room": null
   },
   {
@@ -2410,7 +2784,7 @@
    "subject": "Dwarkesh Patel",
    "about": "object",
    "touch": "X",
-   "measure": "standing",
+   "measure": "enforcement",
    "due": null,
    "z": 0.0,
    "zWord": "neither",
@@ -2440,7 +2814,17 @@
     "why": "It asks a question challenging the feasibility of control, which is open and does not pronounce a verdict or argument on its own."
    },
    "patterns": [],
+   "zContext": -0.3,
+   "zContextWord": "leaning frustrated",
+   "zContextFrom": "How do we control that if the chips are already there and they're using them to train that model?",
+   "zContextWhy": "The speaker questions the efficacy of control measures given the presence of chips, implying that the current strategy is failing to prevent China from advancing its AI capabilities, which undermines the goal of keeping the US ahead.",
+   "measureWas": "standing",
+   "measureWhy": "questions the effectiveness of controls once chips are in China",
+   "claim": "course",
+   "claimWhy": "Challenges the effectiveness of the control policy given the physical presence of chips",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": null,
    "room": null
   },
   {
@@ -2486,7 +2870,18 @@
     "why": "It states the material basis of Nvidia's position without arguing a consequence or conceding to the rival."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "lists US advantages in compute and researchers",
+   "claim": "standing",
+   "claimWhy": "States the factual advantage of US resources in compute and researchers",
+   "bodyReading": {
+    "date": "2026-04-14",
+    "z": 0.69,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 0.76,
+   "lumens": 0.638,
    "room": null
   },
   {
@@ -2531,7 +2926,18 @@
     "why": "It declares the speaker's action regarding the object's substance without providing a causal argument or verdict on others."
    },
    "patterns": [],
+   "measureWas": "standing",
+   "measureWhy": "describes the intensity of the competitive race",
+   "claim": "course",
+   "claimWhy": "Describes the active effort and speed of the US response strategy",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-01-02",
+    "to": "2026-04-14",
+    "change": -0.1,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -2546,7 +2952,7 @@
    "subject": "Dwarkesh Patel",
    "about": "object",
    "touch": "O",
-   "measure": "standing",
+   "measure": "enforcement",
    "due": null,
    "z": 0.3,
    "zWord": "leaning realized",
@@ -2577,7 +2983,13 @@
     "why": "It states a factual parallel regarding export controls without arguing a specific consequence for the AI object or conceding to the other side."
    },
    "patterns": [],
+   "measureWas": "standing",
+   "measureWhy": "uses an analogy for restricting access to sensitive materials",
+   "claim": "course",
+   "claimWhy": "Uses an analogy to argue against exporting sensitive technology despite military superiority",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": null,
    "room": null
   },
   {
@@ -2592,7 +3004,7 @@
    "subject": "Jensen Huang",
    "about": "object",
    "touch": "M",
-   "measure": "standing",
+   "measure": "chipmakers",
    "due": null,
    "z": -0.3,
    "zWord": "leaning frustrated",
@@ -2622,7 +3034,18 @@
     "why": "It acknowledges the rival's capability as a fact of the object's substance without conceding that this capability is a net gain for the US or a loss for America."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "refers to China's domestic capability to produce chips themselves",
+   "claim": "standing",
+   "claimWhy": "states a fact about Chinese manufacturing capability",
+   "bodyReading": {
+    "date": "2025-10-06",
+    "z": -1.0,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 0.45,
+   "lumens": 0.378,
    "room": null
   },
   {
@@ -2637,7 +3060,7 @@
    "subject": "Dwarkesh Patel",
    "about": "object",
    "touch": "M",
-   "measure": "standing",
+   "measure": "chipmakers",
    "due": null,
    "z": -0.3,
    "zWord": "leaning frustrated",
@@ -2667,7 +3090,18 @@
     "why": "It observes the economic reality of the market without arguing a causal link to the object's realization or issuing a verdict on the buyers."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "discusses the purchasing behavior of Chinese buyers in the local market",
+   "claim": "standing",
+   "claimWhy": "observes current market reality and buyer behavior",
+   "bodyReading": {
+    "date": "2025-10-06",
+    "z": -1.0,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 0.45,
+   "lumens": 0.378,
    "room": null
   },
   {
@@ -2712,7 +3146,18 @@
     "why": "It states a condition of the rival's progress without arguing that this condition frustrates or realizes the object's standing."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "describes China's competitive disadvantage or lag in AI compute capability",
+   "claim": "standing",
+   "claimWhy": "identifies the current state of China's compute constraints",
+   "bodyReading": {
+    "date": "2026-04-14",
+    "z": 0.69,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 0.16,
+   "lumens": 0.134,
    "room": null
   },
   {
@@ -2758,7 +3203,18 @@
     "why": "It asserts the superiority of the speaker's product as a fact of substance without arguing a consequence for the object's standing or conceding to the rival."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "explicitly compares the quality of US chips against competitors",
+   "claim": "standing",
+   "claimWhy": "asserts a factual comparison of product quality",
+   "bodyReading": {
+    "date": "2026-04-14",
+    "z": 0.69,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 0.94,
+   "lumens": 0.79,
    "room": null
   },
   {
@@ -2773,7 +3229,7 @@
    "subject": "Huawei",
    "about": "object",
    "touch": "O",
-   "measure": "standing",
+   "measure": "chipmakers",
    "due": null,
    "z": -0.3,
    "zWord": "leaning frustrated",
@@ -2803,7 +3259,18 @@
     "why": "It states a fact about the rival's success without explicitly conceding that this success is not a loss for the US, which is required for a realized reading."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "reports on the sales performance of a specific Chinese chip maker",
+   "claim": "standing",
+   "claimWhy": "reports a factual business result for a competitor",
+   "bodyReading": {
+    "date": "2025-10-06",
+    "z": -1.0,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 0.45,
+   "lumens": 0.378,
    "room": null
   },
   {
@@ -2818,7 +3285,7 @@
    "subject": "Jensen Huang",
    "about": "object",
    "touch": "T",
-   "measure": "standing",
+   "measure": "chipmakers",
    "due": null,
    "z": -0.6,
    "zWord": "frustrated",
@@ -2849,7 +3316,18 @@
     "why": "It states a factual change in market dynamics without arguing that this change realizes or frustrates the object's standing."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "describes the change in market share within the Chinese market",
+   "claim": "standing",
+   "claimWhy": "describes the current state of market share loss",
+   "bodyReading": {
+    "date": "2025-10-06",
+    "z": -1.0,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 0.75,
+   "lumens": 0.63,
    "room": null
   },
   {
@@ -2899,7 +3377,18 @@
    "patterns": [
     1
    ],
+   "measureWas": "standing",
+   "measureWhy": "argues about the strategic importance of maintaining US technological leadership",
+   "claim": "course",
+   "claimWhy": "argues that conceding market share causes harm to the country",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-01-02",
+    "to": "2026-04-14",
+    "change": -0.1,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -2945,7 +3434,18 @@
     "why": "It attacks the motive of the policy rather than engaging the substance of the AI race or the chip rule itself."
    },
    "patterns": [],
+   "measureWas": "standing",
+   "measureWhy": "critiques policy in the context of national strategic interest and competition",
+   "claim": "course",
+   "claimWhy": "critiques a policy choice as illogical and self-serving",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-01-02",
+    "to": "2026-04-14",
+    "change": -0.1,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -3039,7 +3539,18 @@
    "patterns": [
     14
    ],
+   "measureWas": "standing",
+   "measureWhy": "frames the issue as a race against China to maintain or gain advantage",
+   "claim": "course",
+   "claimWhy": "warns that slowing progress leads to losing the race",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-04-14",
+    "to": "2026-05-01",
+    "change": 0.14,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -3129,7 +3640,22 @@
     "why": "It states the shared goal of the object (American prosperity) without claiming a specific realization or frustration."
    },
    "patterns": [],
+   "zContext": 0.3,
+   "zContextWord": "leaning realized",
+   "zContextFrom": "we want America to be as prosperous as we can",
+   "zContextWhy": "The speaker expresses a desire for American prosperity, which aligns with the goal of America staying ahead, though it is a general aspiration rather than a specific claim about the current state of the AI race.",
+   "measureWas": "standing",
+   "measureWhy": "links technological success to national prosperity and global position",
+   "claim": "course",
+   "claimWhy": "advocates for a policy goal of maximizing prosperity",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-04-14",
+    "to": "2026-05-01",
+    "change": 0.14,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -3175,7 +3701,22 @@
     "why": "It describes the unity of effort toward the object's goal, which is the object spoken out loud and takes no side."
    },
    "patterns": [],
+   "zContext": 0.3,
+   "zContextWord": "leaning realized",
+   "zContextFrom": "everybody in America pulls in the same direction as hard as we can",
+   "zContextWhy": "The call for unified effort supports the objective of maintaining American strength and competitiveness, implying a stance that favors the goal's achievement through collective action.",
+   "measureWas": "standing",
+   "measureWhy": "calls for national unity to compete effectively in the global arena",
+   "claim": "course",
+   "claimWhy": "calls for a unified national effort and action",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-04-14",
+    "to": "2026-05-01",
+    "change": 0.14,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -3269,7 +3810,22 @@
    "patterns": [
     14
    ],
+   "zContext": 0.6,
+   "zContextWord": "realized",
+   "zContextFrom": "we should go as fast as we can irrespective of anybody else",
+   "zContextWhy": "The speaker advocates for maximum speed and independence in pursuing technological advancement, asserting America's capability and status as a national treasure, which supports the object of America staying ahead in AI.",
+   "measureWas": "standing",
+   "measureWhy": "advocates for speed in development to maintain competitive lead over others",
+   "claim": "course",
+   "claimWhy": "argues for accelerating development regardless of external factors",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-04-14",
+    "to": "2026-05-01",
+    "change": 0.14,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -3315,7 +3871,18 @@
     "why": "It concedes that a rival's success is beneficial, which reads as realized against the object of standing."
    },
    "patterns": [],
+   "measureWas": "standing",
+   "measureWhy": "General statement about US-China dynamics and capability, implying US strength through contrast",
+   "claim": "course",
+   "claimWhy": "argues against banning Chinese products by highlighting mutual benefit",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-04-14",
+    "to": "2026-05-01",
+    "change": 0.14,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -3362,7 +3929,18 @@
     "why": "It affirms the capability associated with the object's goal, which is the object spoken out loud and takes no side."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "Asserts American national capability and innovators, implying a lead or strong position",
+   "claim": "standing",
+   "claimWhy": "asserts the current superior capability and innovators of the nation",
+   "bodyReading": {
+    "date": "2026-05-01",
+    "z": 0.83,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 0.92,
+   "lumens": 0.856,
    "room": null
   },
   {
@@ -3407,7 +3985,18 @@
     "why": "It praises the industry as a national treasure without engaging the specific political economy of AI standing or chip restrictions."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "Describes the technology industry as a national treasure, supporting America's overall standing",
+   "claim": "standing",
+   "claimWhy": "states the current status of the tech industry as a national treasure",
+   "bodyReading": {
+    "date": "2026-05-01",
+    "z": 0.83,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 0.92,
+   "lumens": 0.69,
    "room": null
   },
   {
@@ -3498,7 +4087,22 @@
     "why": "It describes the expectation placed on the company rather than the object's substance or the rival's gain."
    },
    "patterns": [],
+   "zContext": 0.6,
+   "zContextWord": "realized",
+   "zContextFrom": "everybody's expecting us to succeed and help America be as prosperous as possible",
+   "zContextWhy": "The line explicitly links success to helping America be prosperous, aligning with the goal of America staying ahead and winning in the AI race.",
+   "measureWas": "standing",
+   "measureWhy": "Focuses on helping America prosper, relating to the nation's overall success and position",
+   "claim": "course",
+   "claimWhy": "implies the expected outcome of success is American prosperity",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-04-14",
+    "to": "2026-05-01",
+    "change": 0.14,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -3544,7 +4148,18 @@
     "why": "It argues that slowing development causes damage, providing a causal reason for maintaining pace."
    },
    "patterns": [],
+   "measureWas": "standing",
+   "measureWhy": "Explicitly mentions putting the United States at a disadvantage, a direct comparison of relative standing",
+   "claim": "course",
+   "claimWhy": "argues that slowing development leads to economic and military disadvantage",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-04-14",
+    "to": "2026-05-01",
+    "change": 0.14,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -3679,7 +4294,22 @@
     "why": "It reports a desire for speed without addressing the substance of the AI standing or the chip rule."
    },
    "patterns": [],
+   "zContext": 0.3,
+   "zContextWord": "leaning realized",
+   "zContextFrom": "he wants America to go as fast as we can, but not faster than we should",
+   "zContextWhy": "The speaker aligns with a strategy of rapid advancement ('go as fast as we can') while adding a safety constraint, which supports the goal of maintaining leadership without rejecting the race itself.",
+   "measureWas": "standing",
+   "measureWhy": "Discusses the pace of development relative to China, implying a competitive standing",
+   "claim": "course",
+   "claimWhy": "advocates for a specific pace of action: fast but not reckless",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-04-14",
+    "to": "2026-05-01",
+    "change": 0.14,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -3728,7 +4358,22 @@
    "patterns": [
     7
    ],
+   "zContext": 0.3,
+   "zContextWord": "leaning realized",
+   "zContextFrom": "the companies that are developing these technologies are perfectly incentivized to do the right thing",
+   "zContextWhy": "The speaker expresses confidence that market incentives will ensure responsible development, implying that the industry will continue to succeed and advance AI safely, supporting the status of being ahead.",
+   "measureWas": "standing",
+   "measureWhy": "General comment on incentives for technology development, supporting the broader context of US leadership",
+   "claim": "course",
+   "claimWhy": "argues that market incentives are sufficient to ensure correct behavior",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-04-14",
+    "to": "2026-05-01",
+    "change": 0.14,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -3818,7 +4463,22 @@
     "why": "It states the goal of America first without describing the object's face or conceding to the rival's gain."
    },
    "patterns": [],
+   "zContext": 0.6,
+   "zContextWord": "realized",
+   "zContextFrom": "technology that's created by America advantage America first",
+   "zContextWhy": "The speaker explicitly advocates for prioritizing American technology to ensure America's advantage, aligning with the goal of staying ahead.",
+   "measureWas": "standing",
+   "measureWhy": "Advocates for technology to advantage America, relating to national standing and benefit",
+   "claim": "course",
+   "claimWhy": "states a policy goal to ensure technology advantages America first",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-04-14",
+    "to": "2026-05-01",
+    "change": 0.14,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -3863,7 +4523,18 @@
     "why": "The line asserts America is ahead in AI technology, which directly realizes the Object of America's standing against China in AI."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "Explicitly states being several years ahead of China, a direct comparison of lead",
+   "claim": "standing",
+   "claimWhy": "claims the US is currently several years ahead of China in technology",
+   "bodyReading": {
+    "date": "2026-05-01",
+    "z": 0.83,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 0.92,
+   "lumens": 0.681,
    "room": null
   },
   {
@@ -3908,7 +4579,22 @@
     "why": "The line states the shared goal of American success without addressing the specific substance of the China competition or the chip rules, so it reads neither."
    },
    "patterns": [],
+   "zContext": 0.6,
+   "zContextWord": "realized",
+   "zContextFrom": "we need every single one of these layers, everybody in America to win",
+   "zContextWhy": "The speaker expresses a desire for all American sectors to succeed and win, reinforcing the stance that America is positioned to lead and benefit in the AI race.",
+   "measureWas": "standing",
+   "measureWhy": "Calls for everyone in America to win, supporting the overall national standing",
+   "claim": "course",
+   "claimWhy": "argues for a comprehensive approach where all layers succeed together",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-04-14",
+    "to": "2026-05-01",
+    "change": 0.14,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -4000,7 +4686,18 @@
     "why": "The line argues against banning trade, which frustrates the Object's aim to restrict chip sales to China."
    },
    "patterns": [],
+   "measureWas": "standing",
+   "measureWhy": "Discusses the broad policy of banning products, relating to the general competitive landscape and standing",
+   "claim": "course",
+   "claimWhy": "explicitly opposes a specific policy action: banning Chinese products",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-04-14",
+    "to": "2026-05-01",
+    "change": 0.14,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -4047,7 +4744,22 @@
     "why": "The line argues that capturing market share is competition, which frustrates the Object's aim to restrict sales."
    },
    "patterns": [],
+   "zContext": 0.3,
+   "zContextWord": "leaning realized",
+   "zContextFrom": "Serving the world, having market have capturing market share, capturing economic prosperity, that's all about competing.",
+   "zContextWhy": "The speaker argues that capturing global market share through competition is the correct approach, which supports the object's standing by emphasizing economic success and competitive presence rather than isolation.",
+   "measureWas": "standing",
+   "measureWhy": "Frames market share and prosperity as competition, relating to the overall competitive standing",
+   "claim": "course",
+   "claimWhy": "argues that capturing market share is the correct competitive strategy",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-04-14",
+    "to": "2026-05-01",
+    "change": 0.14,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -4093,7 +4805,18 @@
     "why": "It explicitly claims the market is not China's to seed, asserting America's dominance and realizing the Object of America's standing against China."
    },
    "patterns": [],
+   "measureWas": "standing",
+   "measureWhy": "asserts American market dominance and rejects Chinese market seeding",
+   "claim": "course",
+   "claimWhy": "argues against seeding Chinese markets as a strategic choice",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-04-14",
+    "to": "2026-05-01",
+    "change": 0.14,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -4277,7 +5000,22 @@
     "why": "The line argues for working together, which frustrates the Object's aim to restrict sales."
    },
    "patterns": [],
+   "zContext": 0.3,
+   "zContextWord": "leaning realized",
+   "zContextFrom": "we ought to make sure that we work with each other as much as we can",
+   "zContextWhy": "The speaker advocates for continued cooperation and mutual prosperity, aligning with his earlier statement that American companies should serve the world and compete globally rather than being isolated, which supports the realization of America's standing through market engagement.",
+   "measureWas": "standing",
+   "measureWhy": "discusses general cooperation and relationship between US and China",
+   "claim": "course",
+   "claimWhy": "advocates for continued cooperation as a policy preference",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-04-14",
+    "to": "2026-05-01",
+    "change": 0.14,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -4695,7 +5433,18 @@
     "why": "It states a premise about the chips' importance to American progress, which is a claim about the object's substance, though it lacks a causal 'because'."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "emphasizes the essential role of chips in American AI progress and lead",
+   "claim": "standing",
+   "claimWhy": "states the current essential role of chips in US AI progress",
+   "bodyReading": {
+    "date": "2026-05-01",
+    "z": 0.83,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 0.92,
+   "lumens": 0.773,
    "room": null
   },
   {
@@ -4787,7 +5536,18 @@
     "why": "It states a factual claim about Nvidia's historical technological standing, which is a component of the Object's substance, but carries no side as the Object's measure is unmeasured."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "claims Nvidia chips are the best way to train and run models",
+   "claim": "standing",
+   "claimWhy": "asserts Nvidia's historical and current technical superiority",
+   "bodyReading": {
+    "date": "2026-05-01",
+    "z": 0.83,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 0.92,
+   "lumens": 0.773,
    "room": null
   },
   {
@@ -4833,7 +5593,18 @@
     "why": "It asserts a future capability of Nvidia, engaging the Object's substance directly, but remains neutral on the Object's side because the standing is not yet measured."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "states Nvidia will remain formidable in developing the most advanced chips",
+   "claim": "standing",
+   "claimWhy": "claims Nvidia will maintain its position as the leader in chip development",
+   "bodyReading": {
+    "date": "2026-05-01",
+    "z": 0.83,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 0.92,
+   "lumens": 0.773,
    "room": null
   },
   {
@@ -4883,7 +5654,18 @@
    "patterns": [
     1
    ],
+   "measureWas": "standing",
+   "measureWhy": "refutes the argument that selling more chips to China helps beat them",
+   "claim": "course",
+   "claimWhy": "rejects the policy argument that selling chips helps beat China",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-04-14",
+    "to": "2026-05-01",
+    "change": 0.14,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -5112,7 +5894,18 @@
     "why": "It asserts a fact about Nvidia's technological lead, which is a component of the Object's substance, but carries no side as the Object's measure is unmeasured."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "praises the superior complexity and uncopyable nature of the chip",
+   "claim": "standing",
+   "claimWhy": "describes the current state of Nvidia's technological lead",
+   "bodyReading": {
+    "date": "2026-05-01",
+    "z": 0.83,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 1.0,
+   "lumens": 0.84,
    "room": null
   },
   {
@@ -5158,7 +5951,18 @@
     "why": "It describes the economic substance of data centers, which is part of the Object's domain, but remains neutral on the Object's side."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "describes the economic and strategic value of data centers and chips",
+   "claim": "standing",
+   "claimWhy": "states the current economic value and status of data centers",
+   "bodyReading": {
+    "date": "2026-05-01",
+    "z": 0.83,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 0.92,
+   "lumens": 0.773,
    "room": null
   },
   {
@@ -5173,7 +5977,7 @@
    "subject": "Donald Trump",
    "about": "object",
    "touch": "M",
-   "measure": "standing",
+   "measure": "enforcement",
    "due": null,
    "z": -0.3,
    "zWord": "leaning frustrated",
@@ -5206,7 +6010,19 @@
    "patterns": [
     5
    ],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "warns against actions that help China and asserts prevention of that outcome",
+   "claim": "course",
+   "claimWhy": "warns that current actions benefit adversaries and argues against them",
+   "direction": {
+    "from": "2025-12-31",
+    "to": "2026-11-12",
+    "change": -0.33,
+    "clear": true
+   },
+   "proximity": 1.0,
+   "lumens": 0.27,
+   "lumensFrom": "course",
    "room": null
   },
   {
@@ -5221,7 +6037,7 @@
    "subject": "Jensen Huang",
    "about": "object",
    "touch": "M",
-   "measure": "standing",
+   "measure": "enforcement",
    "due": null,
    "z": 0.3,
    "zWord": "leaning realized",
@@ -5251,7 +6067,19 @@
     "why": "It is a reactive signal denying a claim without engaging the substance of the chip trade or standing."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "agrees to prevent the negative outcome mentioned in the previous line",
+   "claim": "course",
+   "claimWhy": "agrees to prevent the negative outcome described in the previous line",
+   "direction": {
+    "from": "2025-12-31",
+    "to": "2026-11-12",
+    "change": -0.33,
+    "clear": true
+   },
+   "proximity": 0.0,
+   "lumens": 0.0,
+   "lumensFrom": "course",
    "room": null
   },
   {
@@ -5406,7 +6234,7 @@
    "subject": "Garrison Lovely",
    "about": "object",
    "touch": "T",
-   "measure": "standing",
+   "measure": "chipmakers",
    "due": null,
    "z": -0.3,
    "zWord": "leaning frustrated",
@@ -5437,7 +6265,18 @@
     "why": "It provides a financial figure and market position, engaging the substance of the trade flows without arguing a reason."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "details specific sales figures and customer status in Southeast Asia",
+   "claim": "standing",
+   "claimWhy": "states the factual market position of Singapore as a top customer",
+   "bodyReading": {
+    "date": "2025-10-06",
+    "z": -1.0,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 0.45,
+   "lumens": 0.378,
    "room": null
   },
   {
@@ -5452,7 +6291,7 @@
    "subject": "Garrison Lovely",
    "about": "object",
    "touch": "T",
-   "measure": "standing",
+   "measure": "chipmakers",
    "due": null,
    "z": -0.3,
    "zWord": "leaning frustrated",
@@ -5483,7 +6322,18 @@
     "why": "It describes the operational reality of chip sourcing, engaging the substance of the trade flows without arguing a reason."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "describes how Chinese companies use Southeast Asia for compute and presence",
+   "claim": "standing",
+   "claimWhy": "describes the current operational reality of Chinese companies using Southeast Asia",
+   "bodyReading": {
+    "date": "2025-10-06",
+    "z": -1.0,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 0.45,
+   "lumens": 0.378,
    "room": null
   },
   {
@@ -5545,7 +6395,7 @@
    "subject": "Garrison Lovely",
    "about": "object",
    "touch": "X",
-   "measure": "standing",
+   "measure": "enforcement",
    "due": null,
    "z": -0.3,
    "zWord": "leaning frustrated",
@@ -5578,7 +6428,18 @@
    "patterns": [],
    "turnsOn": 11,
    "gnosticWhy": "Jensen Huang previously dismissed the analogy between AI chips and enriched uranium as illogical, but Garrison Lovely later reports that Jensen had consistently denied smuggling and chip diversions, implying Jensen accepted the reality of the diversion concerns that he had earlier mocked as lunacy.",
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "discusses smuggling and chip diversions",
+   "claim": "standing",
+   "claimWhy": "asserts a factual claim about the absence of evidence for smuggling",
+   "bodyReading": {
+    "date": "2026-11-12",
+    "z": -1.0,
+    "sigma": 0.3,
+    "nearest": false
+   },
+   "proximity": 0.6,
+   "lumens": 0.51,
    "room": null
   },
   {
@@ -5952,7 +6813,18 @@
     "why": "It asserts a fact about the difficulty of keeping secrets from China, which relates to the substance of the standing, but is a statement of perception without a 'because' or call to action."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "discusses keeping secrets from China, implying relative capability and lead",
+   "claim": "standing",
+   "claimWhy": "asserts a factual claim about the inability to keep secrets from China",
+   "bodyReading": {
+    "date": "2026-05-01",
+    "z": 0.83,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 0.0,
+   "lumens": 0.0,
    "room": null
   },
   {
@@ -5967,7 +6839,7 @@
    "subject": "Garrison Lovely",
    "about": "object",
    "touch": "T",
-   "measure": "standing",
+   "measure": "enforcement",
    "due": null,
    "z": -0.3,
    "zWord": "leaning frustrated",
@@ -5998,7 +6870,18 @@
     "why": "It states a fact about Nvidia's lobbying efforts, which is part of the object's substance (the chip rule context), but it is a factual assertion without argumentative structure."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "discusses pushing to allow access, which relates to the enforcement of restrictions",
+   "claim": "standing",
+   "claimWhy": "describes the historical position and actions of Nvidia regarding chip access",
+   "bodyReading": {
+    "date": "2026-11-12",
+    "z": -1.0,
+    "sigma": 0.3,
+    "nearest": false
+   },
+   "proximity": 0.6,
+   "lumens": 0.504,
    "room": null
   },
   {
@@ -6044,7 +6927,23 @@
     "why": "It defines the causal role of chips in determining model superiority, which is the substance of the AI standing, but it is a definition, not an argument."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "zContext": -0.3,
+   "zContextWord": "leaning frustrated",
+   "zContextFrom": "the chips are, you know, the thing that really can determine who has the best models",
+   "zContextWhy": "The speaker acknowledges the strategic importance of chips in determining AI superiority but argues that US policy is incoherent and compromised by corruption, implying the goal of staying ahead is being undermined by current actions.",
+   "measureWas": "standing",
+   "measureWhy": "discusses determining who has the best models, a comparison of quality",
+   "claim": "standing",
+   "claimWhy": "states the current reality of what determines technological superiority",
+   "bodyReading": {
+    "date": "2026-05-01",
+    "z": 0.83,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 0.02,
+   "lumens": 0.017,
+   "lumensFrom": "context",
    "room": null
   },
   {
@@ -6090,7 +6989,18 @@
     "why": "It argues that allowing chip access while having loose security is incoherent for the goal of staying ahead, providing a 'because' (the incoherence of the strategy) that engages the object's substance."
    },
    "patterns": [],
+   "measureWas": "standing",
+   "measureWhy": "discusses the US needing to stay ahead of China",
+   "claim": "course",
+   "claimWhy": "argues that a specific policy choice leads to an incoherent and negative outcome",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-04-14",
+    "to": "2026-05-01",
+    "change": 0.14,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -6136,6 +7046,9 @@
     "why": "It expresses a value judgment against building labor-replacing machines, which is a signal of political stance rather than a judgment on the specific object of AI standing vs China."
    },
    "patterns": [],
+   "rejectsGoal": true,
+   "goalWords": "we should not be racing to build these labor replacing machines",
+   "zContextWhy": "The speaker explicitly rejects the premise of the race itself as dangerous and undemocratic, thereby rejecting the goal of America staying ahead in the AI race.",
    "lumens": "unmeasured",
    "room": null
   },
@@ -6293,7 +7206,7 @@
    "subject": "Krystal Ball",
    "about": "object",
    "touch": "M",
-   "measure": "standing",
+   "measure": "enforcement",
    "due": null,
    "z": 0.3,
    "zWord": "leaning realized",
@@ -6324,7 +7237,19 @@
     "why": "It states a position on the chip restriction policy, which is the substance of the object, but offers no reasoning or argument."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "discusses restrictions and control over chips",
+   "claim": "course",
+   "claimWhy": "advocates for a specific policy action (restrictions) as being important",
+   "direction": {
+    "from": "2025-12-31",
+    "to": "2026-11-12",
+    "change": -0.33,
+    "clear": true
+   },
+   "proximity": 0.0,
+   "lumens": 0.0,
+   "lumensFrom": "course",
    "room": null
   },
   {
@@ -6386,7 +7311,7 @@
    "subject": "Garrison Lovely",
    "about": "object",
    "touch": "T",
-   "measure": "standing",
+   "measure": "enforcement",
    "due": null,
    "z": -0.3,
    "zWord": "leaning frustrated",
@@ -6416,7 +7341,18 @@
     "why": "It describes the actions of specific actors regarding the object (lobbying to loosen restrictions), which is a factual claim about the substance, though it lacks reasoning."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "discusses pushing to loosen restrictions",
+   "claim": "standing",
+   "claimWhy": "states the factual position of specific individuals pushing for policy changes",
+   "bodyReading": {
+    "date": "2026-11-12",
+    "z": -1.0,
+    "sigma": 0.3,
+    "nearest": false
+   },
+   "proximity": 0.6,
+   "lumens": 0.504,
    "room": null
   },
   {
@@ -6507,7 +7443,18 @@
     "why": "It asserts the weakened position of Nvidia and Jensen as a fact of the political landscape, which is a signal about the players."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "discusses Nvidia's position relative to the competition",
+   "claim": "standing",
+   "claimWhy": "describes the current status of Nvidia and its leadership",
+   "bodyReading": {
+    "date": "2026-05-01",
+    "z": 0.83,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 0.02,
+   "lumens": 0.017,
    "room": null
   },
   {
@@ -6553,6 +7500,9 @@
     "why": "It proposes a specific policy outcome (bilateral deal to stop building models) relevant to the object's substance."
    },
    "patterns": [],
+   "rejectsGoal": true,
+   "goalWords": "stop building these AI models that are designed to replace us",
+   "zContextWhy": "The speaker explicitly advocates for a bilateral deal to halt the development of AI models, which directly rejects the goal of America staying ahead of China in the AI race by pursuing the development of those models.",
    "lumens": "unmeasured",
    "room": null
   },
@@ -6599,7 +7549,18 @@
     "why": "It expresses a positive sentiment about the development for a specific group, which is a reaction to the signal, not the object."
    },
    "patterns": [],
+   "measureWas": "standing",
+   "measureWhy": "discusses ending the race between the two countries",
+   "claim": "course",
+   "claimWhy": "evaluates the outcome of the leadership change as positive for ending a race",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-04-14",
+    "to": "2026-05-01",
+    "change": 0.14,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -6614,7 +7575,7 @@
    "subject": "Breaking Points host",
    "about": "object",
    "touch": "T",
-   "measure": "standing",
+   "measure": "enforcement",
    "due": null,
    "z": -0.3,
    "zWord": "leaning frustrated",
@@ -6645,7 +7606,18 @@
     "why": "It reports a factual administrative conflict regarding enforcement, engaging the object's substance without arguing a cause or verdict."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "discusses placing a company on a blacklist for national security concerns",
+   "claim": "standing",
+   "claimWhy": "reports the factual occurrence of a confrontation between officials",
+   "bodyReading": {
+    "date": "2026-11-12",
+    "z": -1.0,
+    "sigma": 0.3,
+    "nearest": false
+   },
+   "proximity": 0.6,
+   "lumens": 0.504,
    "room": null
   },
   {
@@ -6660,7 +7632,7 @@
    "subject": "Breaking Points host",
    "about": "object",
    "touch": "T",
-   "measure": "standing",
+   "measure": "enforcement",
    "due": null,
    "z": -0.3,
    "zWord": "leaning frustrated",
@@ -6691,7 +7663,18 @@
     "why": "It states a factual claim about administrative actions, engaging the object's substance without providing a causal argument or verdict."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "discusses undoing efforts to hold a company, relating to rule enforcement",
+   "claim": "standing",
+   "claimWhy": "describes the factual actions taken by Lutnick over the past year",
+   "bodyReading": {
+    "date": "2026-11-12",
+    "z": -1.0,
+    "sigma": 0.3,
+    "nearest": false
+   },
+   "proximity": 0.6,
+   "lumens": 0.504,
    "room": null
   },
   {
@@ -6844,7 +7827,7 @@
    "subject": "Garrison Lovely",
    "about": "object",
    "touch": "T",
-   "measure": "standing",
+   "measure": "enforcement",
    "due": null,
    "z": -0.3,
    "zWord": "leaning frustrated",
@@ -6875,7 +7858,18 @@
     "why": "It states a factual claim about the blacklist status and the company's ties, engaging the object's substance without providing a causal argument."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "discusses smuggling and blacklist status",
+   "claim": "standing",
+   "claimWhy": "asserts the current status of MegaSpeed's listing and its alleged activities",
+   "bodyReading": {
+    "date": "2026-11-12",
+    "z": -1.0,
+    "sigma": 0.3,
+    "nearest": false
+   },
+   "proximity": 0.6,
+   "lumens": 0.504,
    "room": null
   },
   {
@@ -7025,7 +8019,7 @@
    "subject": "enforcement mechanisms",
    "about": "object",
    "touch": "M",
-   "measure": "standing",
+   "measure": "enforcement",
    "due": null,
    "z": -0.6,
    "zWord": "frustrated",
@@ -7055,7 +8049,18 @@
     "why": "It argues that unenforced rules are ineffective, providing a causal consequence for the substance of the chip rule object."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "discusses whether people are enforcing the rule",
+   "claim": "standing",
+   "claimWhy": "describes the current effectiveness of enforcement as a factual state",
+   "bodyReading": {
+    "date": "2026-11-12",
+    "z": -1.0,
+    "sigma": 0.3,
+    "nearest": false
+   },
+   "proximity": 0.9,
+   "lumens": 0.45,
    "room": null
   },
   {
@@ -7070,7 +8075,7 @@
    "subject": "Congress",
    "about": "object",
    "touch": "M",
-   "measure": "standing",
+   "measure": "enforcement",
    "due": null,
    "z": 0.3,
    "zWord": "leaning realized",
@@ -7100,7 +8105,19 @@
     "why": "It states a mechanism for legislative action to address an enforcement gap, arguing that new restrictions are a response to current failures."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "discusses legislation and restrictions entering the bill",
+   "claim": "course",
+   "claimWhy": "discusses the legislative action of adding restrictions to a bill",
+   "direction": {
+    "from": "2025-12-31",
+    "to": "2026-11-12",
+    "change": -0.33,
+    "clear": true
+   },
+   "proximity": 0.0,
+   "lumens": 0.0,
+   "lumensFrom": "course",
    "room": null
   },
   {
@@ -7115,7 +8132,7 @@
    "subject": "legislators/congress",
    "about": "object",
    "touch": "M",
-   "measure": "standing",
+   "measure": "enforcement",
    "due": null,
    "z": 0.3,
    "zWord": "leaning realized",
@@ -7145,7 +8162,19 @@
     "why": "It argues that enforcement efforts will succeed because a specific political obstacle (Jensen's disgrace) has been removed, linking cause to effect."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "discusses the success of new restrictions",
+   "claim": "course",
+   "claimWhy": "predicts the outcome of legislative success based on current political dynamics",
+   "direction": {
+    "from": "2025-12-31",
+    "to": "2026-11-12",
+    "change": -0.33,
+    "clear": true
+   },
+   "proximity": 0.0,
+   "lumens": 0.0,
+   "lumensFrom": "course",
    "room": null
   },
   {
@@ -7160,7 +8189,7 @@
    "subject": "incoming chair of the Senate Banking Committee",
    "about": "object",
    "touch": "M",
-   "measure": "standing",
+   "measure": "enforcement",
    "due": null,
    "z": 0.3,
    "zWord": "leaning realized",
@@ -7190,7 +8219,19 @@
     "why": "It reports an intent to investigate, stating a fact about political action without providing a causal argument or instruction within the line itself."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "discusses investigating what is happening regarding the rules",
+   "claim": "course",
+   "claimWhy": "describes an intended future action of investigation",
+   "direction": {
+    "from": "2025-12-31",
+    "to": "2026-11-12",
+    "change": -0.33,
+    "clear": true
+   },
+   "proximity": 0.0,
+   "lumens": 0.0,
+   "lumensFrom": "course",
    "room": null
   },
   {
@@ -7570,7 +8611,7 @@
    "subject": "Krystal Ball",
    "about": "object",
    "touch": "M",
-   "measure": "standing",
+   "measure": "enforcement",
    "due": null,
    "z": -0.3,
    "zWord": "leaning frustrated",
@@ -7601,7 +8642,19 @@
     "why": "It is a reactive interjection validating a previous point, lacking independent argumentative structure or object engagement."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "sarcastic comment on the effectiveness or validity of the situation",
+   "claim": "course",
+   "claimWhy": "offers a normative judgment on whether a situation is acceptable",
+   "direction": {
+    "from": "2025-12-31",
+    "to": "2026-11-12",
+    "change": -0.33,
+    "clear": true
+   },
+   "proximity": 1.0,
+   "lumens": 0.85,
+   "lumensFrom": "course",
    "room": null
   },
   {
@@ -7736,7 +8789,23 @@
     "why": "It characterizes Nvidia's role as a single point of failure, describing a structural aspect of the object's substance without arguing a cause or consequence."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "zContext": -0.3,
+   "zContextWord": "leaning frustrated",
+   "zContextFrom": "Nvidia is like this single point of failure",
+   "zContextWhy": "Labeling the primary US asset as a 'single point of failure' suggests a vulnerability or risk to America's standing, leaning toward a negative assessment of the current stability.",
+   "measureWas": "standing",
+   "measureWhy": "describes Nvidia's dominance and market position relative to others",
+   "claim": "standing",
+   "claimWhy": "states the current structural position of Nvidia as a single point of failure",
+   "bodyReading": {
+    "date": "2026-05-01",
+    "z": 0.83,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 0.02,
+   "lumens": 0.017,
+   "lumensFrom": "context",
    "room": null
   },
   {
@@ -7918,7 +8987,18 @@
     "why": "It asserts that the US retains superior chips and engineering talent, describing the current state of America's standing in AI as a substance fact."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "explicitly states they have the best chips and engineers",
+   "claim": "standing",
+   "claimWhy": "asserts the current factual superiority of competitors' technology and talent",
+   "bodyReading": {
+    "date": "2026-05-01",
+    "z": 0.83,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 0.92,
+   "lumens": 0.773,
    "room": null
   },
   {
@@ -7964,7 +9044,18 @@
     "why": "It describes the corporate structure and leadership dependency of Nvidia, which is a factual component of the object's substance."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "discusses the company's leadership and structural stability",
+   "claim": "standing",
+   "claimWhy": "describes the current organizational reality regarding leadership and succession",
+   "bodyReading": {
+    "date": "2026-05-01",
+    "z": 0.83,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 0.0,
+   "lumens": 0.0,
    "room": null
   },
   {
@@ -8010,7 +9101,18 @@
     "why": "It states a potential market outcome without arguing a cause or conceding a rival's gain, keeping the object's substance open."
    },
    "patterns": [],
+   "measureWas": "standing",
+   "measureWhy": "discusses the impact on American AI companies' access and competitiveness",
+   "claim": "course",
+   "claimWhy": "predicts the beneficial result of a specific market or policy shift",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-04-14",
+    "to": "2026-05-01",
+    "change": 0.14,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -8056,7 +9158,18 @@
     "why": "It states a factual claim about policy mechanics and market allocation, engaging the substance but offering no internal argument or reason."
    },
    "patterns": [],
+   "measureWas": "standing",
+   "measureWhy": "compares the policy's effect on China versus American companies",
+   "claim": "course",
+   "claimWhy": "argues that the policy choice leads to a specific negative outcome for US companies",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-04-14",
+    "to": "2026-05-01",
+    "change": 0.14,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -8147,7 +9260,18 @@
     "why": "It labels a moment as 'darkest' for the rival's standing, which is a claim about the object's state but lacks the reasoning or concession required for higher placement."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "describes the overall negative impact on Chinese AI capability",
+   "claim": "standing",
+   "claimWhy": "characterizes the current state of the Chinese AI sector as a low point",
+   "bodyReading": {
+    "date": "2026-05-01",
+    "z": 0.83,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 0.0,
+   "lumens": 0.0,
    "room": null
   },
   {
@@ -8192,7 +9316,18 @@
     "why": "It states a condition of the object (compute availability) without arguing a cause or judging the people involved."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "describes the difficulty of obtaining compute power generally",
+   "claim": "standing",
+   "claimWhy": "states the current factual difficulty of obtaining compute resources",
+   "bodyReading": {
+    "date": "2026-05-01",
+    "z": 0.83,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 0.0,
+   "lumens": 0.0,
    "room": null
   },
   {
@@ -8237,7 +9372,18 @@
     "why": "It predicts a cost factor for the object's progression, engaging the substance but lacking an internal argument or reason."
    },
    "patterns": [],
+   "measureWas": "standing",
+   "measureWhy": "discusses the difficulty and cost for China to catch up to America in AI capability",
+   "claim": "course",
+   "claimWhy": "predicts future cost of policy outcome",
    "lumens": "unmeasured",
+   "lumensFrom": "course",
+   "direction": {
+    "from": "2026-04-14",
+    "to": "2026-05-01",
+    "change": 0.14,
+    "clear": false
+   },
    "room": null
   },
   {
@@ -8282,7 +9428,23 @@
     "why": "It observes a pattern in the reporting of the object's state, engaging the substance of the narrative surrounding the AI competition."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "zContext": -0.3,
+   "zContextWord": "leaning frustrated",
+   "zContextFrom": "every six months it is a \"darkest moment\" for Chinese AI",
+   "zContextWhy": "The speaker acknowledges the 'darkest moment' narrative as a recurring theme for Chinese AI, which aligns with the frustrated state of the object (China) facing significant headwinds, even if the speaker personally doubts the severity.",
+   "measureWas": "standing",
+   "measureWhy": "describes the perception of China's relative position and lead in AI development",
+   "claim": "standing",
+   "claimWhy": "describes current perception of status",
+   "bodyReading": {
+    "date": "2026-05-01",
+    "z": 0.83,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 0.02,
+   "lumens": 0.017,
+   "lumensFrom": "context",
    "room": null
   },
   {
@@ -8327,7 +9489,18 @@
     "why": "It affirms the validity of the concerns about the object, engaging the substance but offering no argument or reason beyond affirmation."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "refers to the substantive concerns regarding the gap in AI technology between the nations",
+   "claim": "standing",
+   "claimWhy": "affirms validity of current situation",
+   "bodyReading": {
+    "date": "2026-05-01",
+    "z": 0.83,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 0.0,
+   "lumens": 0.0,
    "room": null
   },
   {
@@ -8419,7 +9592,18 @@
     "why": "It states a condition for the company's existence in America, which is a claim about the object's substance but does not argue a consequence or concede a rival's gain."
    },
    "patterns": [],
-   "lumens": "unmeasured",
+   "measureWas": "standing",
+   "measureWhy": "attributes the source of competitive advantage and technological leadership to America",
+   "claim": "standing",
+   "claimWhy": "states fact of US advantage",
+   "bodyReading": {
+    "date": "2026-05-01",
+    "z": 0.83,
+    "sigma": 0.15,
+    "nearest": false
+   },
+   "proximity": 0.92,
+   "lumens": 0.773,
    "room": null
   },
   {
@@ -8570,7 +9754,7 @@
    "z": 0.6,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.84,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -8591,7 +9775,7 @@
    "z": 0.6,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.84,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -8673,9 +9857,9 @@
    "tier": "fluid",
    "dia": 16,
    "z": -0.6,
-   "measure": "standing",
+   "measure": "chipmakers",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.84,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -8694,9 +9878,9 @@
    "tier": "fluid",
    "dia": 16,
    "z": -0.6,
-   "measure": "standing",
+   "measure": "chipmakers",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.84,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -8717,7 +9901,7 @@
    "z": 0.6,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.84,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -8738,7 +9922,7 @@
    "z": 0.6,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.84,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -8757,9 +9941,9 @@
    "tier": "fluid",
    "dia": 16,
    "z": -0.6,
-   "measure": "standing",
+   "measure": "chipmakers",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.84,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -8778,7 +9962,7 @@
    "tier": "fluid",
    "dia": 16,
    "z": -0.6,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
    "lumens": "unmeasured",
    "date": "2026-04-15",
@@ -8841,9 +10025,9 @@
    "tier": "fluid",
    "dia": 16,
    "z": -0.3,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.781,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -8862,9 +10046,9 @@
    "tier": "fluid",
    "dia": 16,
    "z": 0.0,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.781,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -8925,7 +10109,7 @@
    "tier": "fluid",
    "dia": 16,
    "z": 0.0,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
    "lumens": "unmeasured",
    "date": "2026-04-15",
@@ -8946,7 +10130,7 @@
    "tier": "fluid",
    "dia": 16,
    "z": 0.0,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
    "lumens": "unmeasured",
    "date": "2026-04-15",
@@ -8967,7 +10151,7 @@
    "tier": "fluid",
    "dia": 16,
    "z": 0.0,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
    "lumens": "unmeasured",
    "date": "2026-04-15",
@@ -8988,7 +10172,7 @@
    "tier": "fluid",
    "dia": 16,
    "z": 0.0,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
    "lumens": "unmeasured",
    "date": "2026-04-15",
@@ -9011,7 +10195,7 @@
    "z": 0.6,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.74,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -9095,7 +10279,7 @@
    "z": -0.3,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.134,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -9116,7 +10300,7 @@
    "z": -0.3,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.134,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -9137,7 +10321,7 @@
    "z": 0.6,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.84,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -9158,7 +10342,7 @@
    "z": 0.6,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.84,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -9179,7 +10363,7 @@
    "z": -0.3,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.118,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -9200,7 +10384,7 @@
    "z": -0.3,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.118,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -9240,9 +10424,9 @@
    "tier": "fluid",
    "dia": 16,
    "z": 0.6,
-   "measure": "standing",
+   "measure": "chipmakers",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.0,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -9261,9 +10445,9 @@
    "tier": "fluid",
    "dia": 16,
    "z": 0.6,
-   "measure": "standing",
+   "measure": "chipmakers",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.0,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -9282,9 +10466,9 @@
    "tier": "fluid",
    "dia": 16,
    "z": 0.6,
-   "measure": "standing",
+   "measure": "chipmakers",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.0,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -9305,7 +10489,7 @@
    "z": 0.6,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.84,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -9576,9 +10760,9 @@
    "tier": "fluid",
    "dia": 16,
    "z": -0.3,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.781,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -9597,9 +10781,9 @@
    "tier": "fluid",
    "dia": 16,
    "z": -0.3,
-   "measure": "standing",
+   "measure": "chipmakers",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.84,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -9641,7 +10825,7 @@
    "z": 0.0,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.84,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -9660,7 +10844,7 @@
    "tier": "fluid",
    "dia": 16,
    "z": 0.3,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
    "lumens": "unmeasured",
    "date": "2026-04-15",
@@ -9681,7 +10865,7 @@
    "tier": "fluid",
    "dia": 16,
    "z": 0.0,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
    "lumens": "unmeasured",
    "date": "2026-04-15",
@@ -9704,7 +10888,7 @@
    "z": 0.3,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.638,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -9725,7 +10909,7 @@
    "z": 0.3,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.638,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -9765,7 +10949,7 @@
    "tier": "fluid",
    "dia": 16,
    "z": 0.3,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
    "lumens": "unmeasured",
    "date": "2026-04-15",
@@ -9786,7 +10970,7 @@
    "tier": "fluid",
    "dia": 16,
    "z": 0.3,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
    "lumens": "unmeasured",
    "date": "2026-04-15",
@@ -9807,9 +10991,9 @@
    "tier": "fluid",
    "dia": 16,
    "z": -0.3,
-   "measure": "standing",
+   "measure": "chipmakers",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.378,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -9828,9 +11012,9 @@
    "tier": "fluid",
    "dia": 16,
    "z": -0.3,
-   "measure": "standing",
+   "measure": "chipmakers",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.378,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -9851,7 +11035,7 @@
    "z": -0.3,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.134,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -9872,7 +11056,7 @@
    "z": 0.9,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.79,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -9893,7 +11077,7 @@
    "z": 0.9,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.79,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -9912,9 +11096,9 @@
    "tier": "fluid",
    "dia": 16,
    "z": -0.3,
-   "measure": "standing",
+   "measure": "chipmakers",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.378,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -9933,9 +11117,9 @@
    "tier": "fluid",
    "dia": 16,
    "z": -0.6,
-   "measure": "standing",
+   "measure": "chipmakers",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.63,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -9954,9 +11138,9 @@
    "tier": "fluid",
    "dia": 16,
    "z": -0.6,
-   "measure": "standing",
+   "measure": "chipmakers",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.63,
    "date": "2026-04-15",
    "due": null,
    "gap": null,
@@ -10355,7 +11539,7 @@
    "z": 0.6,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.856,
    "date": "2026-09-18",
    "due": null,
    "gap": null,
@@ -10376,7 +11560,7 @@
    "z": 0.6,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.856,
    "date": "2026-09-18",
    "due": null,
    "gap": null,
@@ -10397,7 +11581,7 @@
    "z": 0.6,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.856,
    "date": "2026-09-18",
    "due": null,
    "gap": null,
@@ -10418,7 +11602,7 @@
    "z": 0.6,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.69,
    "date": "2026-09-18",
    "due": null,
    "gap": null,
@@ -10670,7 +11854,7 @@
    "z": 0.6,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.681,
    "date": "2026-09-18",
    "due": null,
    "gap": null,
@@ -11321,7 +12505,7 @@
    "z": 0.6,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.773,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -11342,7 +12526,7 @@
    "z": 0.6,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.773,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -11405,7 +12589,7 @@
    "z": 0.6,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.773,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -11426,7 +12610,7 @@
    "z": 0.6,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.773,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -11447,7 +12631,7 @@
    "z": 0.6,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.773,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -11468,7 +12652,7 @@
    "z": 0.6,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.773,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -11678,7 +12862,7 @@
    "z": 0.9,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.84,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -11699,7 +12883,7 @@
    "z": 0.9,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.84,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -11720,7 +12904,7 @@
    "z": 0.6,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.773,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -11741,7 +12925,7 @@
    "z": 0.6,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.773,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -11760,9 +12944,9 @@
    "tier": "denominated",
    "dia": 73,
    "z": -0.3,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.27,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -11781,9 +12965,9 @@
    "tier": "denominated",
    "dia": 73,
    "z": -0.3,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.27,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -11802,9 +12986,9 @@
    "tier": "fluid",
    "dia": 15,
    "z": 0.3,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.0,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -11907,9 +13091,9 @@
    "tier": "fluid",
    "dia": 16,
    "z": -0.3,
-   "measure": "standing",
+   "measure": "chipmakers",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.378,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -11928,9 +13112,9 @@
    "tier": "fluid",
    "dia": 16,
    "z": -0.3,
-   "measure": "standing",
+   "measure": "chipmakers",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.378,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -11949,9 +13133,9 @@
    "tier": "fluid",
    "dia": 16,
    "z": -0.3,
-   "measure": "standing",
+   "measure": "chipmakers",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.378,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -11970,9 +13154,9 @@
    "tier": "fluid",
    "dia": 16,
    "z": -0.3,
-   "measure": "standing",
+   "measure": "chipmakers",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.378,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -12012,9 +13196,9 @@
    "tier": "fluid",
    "dia": 15,
    "z": -0.3,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.51,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -12033,9 +13217,9 @@
    "tier": "fluid",
    "dia": 15,
    "z": -0.3,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.51,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -12350,7 +13534,7 @@
    "z": -0.6,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.0,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -12371,7 +13555,7 @@
    "z": -0.6,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.0,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -12390,9 +13574,9 @@
    "tier": "fluid",
    "dia": 16,
    "z": -0.3,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.504,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -12411,9 +13595,9 @@
    "tier": "fluid",
    "dia": 16,
    "z": -0.3,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.504,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -12434,7 +13618,7 @@
    "z": 0.0,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.017,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -12455,7 +13639,7 @@
    "z": 0.0,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.017,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -12684,9 +13868,9 @@
    "tier": "fluid",
    "dia": 16,
    "z": 0.3,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.0,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -12705,9 +13889,9 @@
    "tier": "fluid",
    "dia": 16,
    "z": 0.3,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.0,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -12747,9 +13931,9 @@
    "tier": "fluid",
    "dia": 16,
    "z": -0.3,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.504,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -12791,7 +13975,7 @@
    "z": -0.3,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.017,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -12812,7 +13996,7 @@
    "z": -0.3,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.017,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -12915,9 +14099,9 @@
    "tier": "fluid",
    "dia": 16,
    "z": -0.3,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.504,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -12936,9 +14120,9 @@
    "tier": "fluid",
    "dia": 16,
    "z": -0.3,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.504,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -12957,9 +14141,9 @@
    "tier": "fluid",
    "dia": 16,
    "z": -0.3,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.504,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -12978,9 +14162,9 @@
    "tier": "fluid",
    "dia": 16,
    "z": -0.3,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.504,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -13125,9 +14309,9 @@
    "tier": "fluid",
    "dia": 16,
    "z": -0.3,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.504,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -13146,9 +14330,9 @@
    "tier": "fluid",
    "dia": 16,
    "z": -0.3,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.504,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -13230,9 +14414,9 @@
    "tier": "coalition",
    "dia": 50,
    "z": -0.6,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.45,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -13251,9 +14435,9 @@
    "tier": "coalition",
    "dia": 50,
    "z": 0.3,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.0,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -13272,9 +14456,9 @@
    "tier": "coalition",
    "dia": 50,
    "z": 0.3,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.0,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -13293,9 +14477,9 @@
    "tier": "fluid",
    "dia": 16,
    "z": 0.3,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.0,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -13587,9 +14771,9 @@
    "tier": "fluid",
    "dia": 15,
    "z": -0.3,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.85,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -13608,9 +14792,9 @@
    "tier": "fluid",
    "dia": 15,
    "z": -0.3,
-   "measure": "standing",
+   "measure": "enforcement",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.85,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -13673,7 +14857,7 @@
    "z": 0.0,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.017,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -13778,7 +14962,7 @@
    "z": 0.6,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.773,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -13799,7 +14983,7 @@
    "z": 0.6,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.773,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -13820,7 +15004,7 @@
    "z": -0.6,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.0,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -13841,7 +15025,7 @@
    "z": -0.6,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.0,
    "date": "2026-11-12",
    "due": null,
    "gap": null,
@@ -13988,7 +15172,7 @@
    "z": -0.9,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.0,
    "date": "2026-11-16",
    "due": null,
    "gap": null,
@@ -14009,7 +15193,7 @@
    "z": -0.6,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.0,
    "date": "2026-11-16",
    "due": null,
    "gap": null,
@@ -14051,7 +15235,7 @@
    "z": 0.0,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.017,
    "date": "2026-11-16",
    "due": null,
    "gap": null,
@@ -14072,7 +15256,7 @@
    "z": -0.6,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.0,
    "date": "2026-11-16",
    "due": null,
    "gap": null,
@@ -14135,7 +15319,7 @@
    "z": 0.6,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.773,
    "date": "2026-11-17",
    "due": null,
    "gap": null,
@@ -14156,7 +15340,7 @@
    "z": 0.6,
    "measure": "standing",
    "about": "object",
-   "lumens": "unmeasured",
+   "lumens": 0.773,
    "date": "2026-11-17",
    "due": null,
    "gap": null,

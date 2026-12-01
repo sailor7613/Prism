@@ -10,12 +10,12 @@ for blk in ep['blocks']:
     for b in blk['beats']:
         if b.get('type', 'text') != 'text': continue
         meta = os.path.join(bdir, b['id'] + '.json')
-        try: m = json.load(open(meta)); ok = m.get('text') == b['text'] and m.get('voice_id') == voice['voice_id']
+        try: m = json.load(open(meta)); ok = m.get('text') == b['text'] and m.get('say') == b.get('say') and m.get('voice_id') == voice['voice_id']
         except Exception: ok = False
         if ok: continue
         if n >= cap or time.time() - t0 > 140: print('more to voice — run again'); sys.exit(0)
-        audio, words = tts.eleven(b['text'], voice, api)
+        audio, words = tts.eleven(b.get('say') or b['text'], voice, api)   # 11-26: `say` carries the pauses; `text` is what the captions show
         open(os.path.join(bdir, b['id'] + '.mp3'), 'wb').write(audio)
-        json.dump({'text': b['text'], 'voice_id': voice['voice_id'], 'words': words}, open(meta, 'w'))
+        json.dump({'text': b['text'], 'say': b.get('say'), 'voice_id': voice['voice_id'], 'words': words}, open(meta, 'w'))
         n += 1; print('voiced', b['id'], len(words), 'words')
 print('all voiced', n)

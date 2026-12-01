@@ -428,10 +428,128 @@ def main():
         m = gn.get(str(l['i']))
         l['credulity'] = m['credulity'] if m else 'none'
         if m: l['turnsOn'] = m['turnsOn']; l['gnosticWhy'] = m['why']
+    # 11-24 (Sailor): a line that takes no side on its own words may still take one inside the speaker's whole statement. The
+    # words-only side (z) is left as it is. For each 'neither' line about the object, one more question is asked with the speaker's
+    # whole statement shown, and his earlier statements in the same piece: which side is he taking there that this line serves?
+    # The answer (zContext) is used for Lumens only. Kept in <piece>.context.json; --recontext asks again. Per Object: neitherInContext.
+    if G.get('neitherInContext'):
+        cpath = os.path.join(OUTD, f'{pid}.context.json'); hc = h + '-cx2'   # cx2 11-24: the 'rejects the goal' mark
+        cx = json.load(open(cpath)) if os.path.exists(cpath) else None
+        if not (cx and cx.get('hash') == hc and not fresh and '--recontext' not in a):
+            cx = {'hash': hc, 'at': datetime.datetime.now().isoformat(timespec='seconds'), 'lines': {}}
+            byp = {}
+            for l in lines:
+                if l.get('about') == 'object' and l.get('zWord') == 'neither' and l.get('kind') != 'teaser': byp.setdefault(l['post'], []).append(l)
+            sysc = ("You read political talk for Prism. Each line below was read on its own words and takes no side on where the object stands. "
+                    "Now read it inside the speaker's whole statement. You judge the words of the statement, never the speaker's reputation, and you use nothing from outside what is shown. Reply with JSON only.")
+            for pn, ls in byp.items():
+                it = items[pn]; before = [x['text'] for n_, x in enumerate(items) if n_ < pn and x['who'] == it['who'] and x.get('url') == it.get('url')]
+                userc = (f"THE OBJECT: {topic_label(meta, G)}\nrealized = the statement says the object is holding, ahead, winning or being served. frustrated = losing, behind, being given up or harmed.\n\n"
+                         f"SPEAKER: {it['who']} · {it['date']}\n" + ("HIS EARLIER STATEMENTS IN THE SAME PIECE (oldest first):\n" + '\n---\n'.join(before)[-3000:] + "\n\n" if before else '') +
+                         "THE WHOLE STATEMENT:\n" + it['text'][:6000] + "\n\nTHE LINES (each is part of that statement):\n" + json.dumps([{'i': l['i'], 'quote': l['quote']} for l in ls], ensure_ascii=False, indent=1) +
+                         '\n\nFor every line return {"i": n, "side": "realized"|"leaning realized"|"neither"|"leaning frustrated"|"frustrated", "from": "the words in the statement, or in an earlier one, where the speaker takes that side (copy them)", "rejectsGoal": true|false, "goalWords": "the words where he rejects the goal (copy them), else empty", "why": "one plain sentence"}.\n'
+                         "Rules. 1. The side is the one the speaker takes in the statement and this line serves or builds toward. 2. If the statement as a whole takes no side on where the object stands, the line stays neither. 3. A question an interviewer puts to a guest stays neither unless the same statement answers it. "
+                         "4. A statement only about a person's conduct, a scandal, or who is to blame takes no side on the object: neither. 5. 'from' must be words that are really in the text shown; if you cannot copy such words, answer neither. "
+                         f"6. rejectsGoal (the deadlock rule's note, ruled 11-17; built 11-24). The goal every side here says it serves: {G.get('goal', 'the object realized')}. rejectsGoal is true ONLY when the speaker, in this statement and in words you can copy, says that goal itself should not be pursued or does not matter, and this line is part of saying so. Arguing about HOW to reach the goal is not rejecting it. Doubting a person is not rejecting it. Such a line keeps side neither: it stands against the goal, not on either side of it.\n"
+                         'Answer: {"lines": [ ... ]} valid JSON only. Inside a string never use a double quote.')
+                ans, _u = D.call(sysc, userc, k, READ_MODEL); want = {l['i'] for l in ls}
+                for x in (ans.get('lines', []) if isinstance(ans, dict) else []):
+                    try: i2 = int(x.get('i'))
+                    except Exception: continue
+                    src = str(x.get('from') or '').strip().strip("'")
+                    held = bool(src) and (src[:40].lower() in (' '.join(before) + ' ' + it['text']).lower())   # the words it points to must be in the text
+                    gw = str(x.get('goalWords') or '').strip().strip("'"); rej = x.get('rejectsGoal') is True and bool(gw) and gw[:40].lower() in (' '.join(before) + ' ' + it['text']).lower()
+                    if i2 in want and x.get('side') in ZWORDS: cx['lines'][str(i2)] = dict({'side': 'neither' if (rej or not held) else x['side'], 'from': src, 'why': x.get('why'), 'held': held}, **({'rejectsGoal': True, 'goalWords': gw} if rej else {}))
+                print(f"  in context: statement {pn} → {sum(1 for l in ls if cx['lines'].get(str(l['i']), {}).get('side', 'neither') != 'neither')} of {len(ls)} lines take a side")
+            json.dump(cx, open(cpath, 'w'), indent=1, ensure_ascii=False)
+        else: print('in context: reused', cpath)
+        for l in lines:
+            c = cx['lines'].get(str(l['i']))
+            if c and c.get('rejectsGoal'): l['rejectsGoal'] = True; l['goalWords'] = c.get('goalWords'); l['zContextWhy'] = c.get('why')
+            if c and c['side'] != 'neither': l['zContext'] = ZWORDS[c['side']]; l['zContextWord'] = c['side']; l['zContextFrom'] = c.get('from'); l['zContextWhy'] = c.get('why')
+    # 11-25 (Sailor): an Object with more than one measure. Each side-taking line is read against the measure it talks about, as on
+    # the war Object. The lines of this set were all filed under one measure, so one question is asked: which measure is this line
+    # about? Kept in <piece>.measure.json; --remeasure asks again. Per Object: measurePass.
+    if G.get('measurePass'):
+        mpath = os.path.join(OUTD, f'{pid}.measure.json'); hm = h + '-ms2-' + '.'.join(t['id'] for t in G['body'])
+        mz = json.load(open(mpath)) if os.path.exists(mpath) else None
+        if not (mz and mz.get('hash') == hm and not fresh and '--remeasure' not in a):
+            mz = {'hash': hm, 'at': datetime.datetime.now().isoformat(timespec='seconds'), 'lines': {}}
+            sided = [l for l in lines if l.get('about') == 'object' and ((l.get('zWord') not in (None, 'neither')) or l.get('zContextWord'))]
+            sysm = "You read political talk for Prism. For each line you say which measured thing the line is talking about. Judge the words. Reply with JSON only."
+            ml = '\n'.join(f"- {t['id']}: {t['label']}. {t.get('covers', '')}" for t in G['body'])
+            for c0 in range(0, len(sided), 12):
+                part = sided[c0:c0 + 12]
+                userm = (f"THE OBJECT: {topic_label(meta, G)}\n\nTHE MEASURES:\n{ml}\n\nLINES:\n" + json.dumps([{'i': n_, 'who': l['who'], 'date': l['date'], 'quote': l['quote']} for n_, l in enumerate(part)], ensure_ascii=False, indent=1) +
+                         '\n\nFor every line return {"i": n, "measure": ' + '|'.join('"' + t['id'] + '"' for t in G['body']) + ', "why": "a few plain words"}.\n'
+                         "A comparison of quality or lead (whose chips are better, who is ahead, how many years ahead) is about the object in general, not a narrower measure. "
+                         f"Choose the measure the line's own words are about. If the line is about the object in general and none of the narrower measures, choose {G['body'][0]['id']}.\n"
+                         'Answer: {"lines": [ ... ]} valid JSON only. Inside a string never use a double quote.')
+                ans, _u = D.call(sysm, userm, k, READ_MODEL); ids_ = {t['id'] for t in G['body']}
+                for x in (ans.get('lines', []) if isinstance(ans, dict) else []):
+                    try: j = int(x.get('i'))
+                    except Exception: continue
+                    if 0 <= j < len(part) and x.get('measure') in ids_: mz['lines'][str(part[j]['i'])] = {'measure': x['measure'], 'why': x.get('why')}
+                print(f"  which measure: lines {c0}–{min(c0 + 12, len(sided)) - 1} of {len(sided)}")
+            json.dump(mz, open(mpath, 'w'), indent=1, ensure_ascii=False)
+        else: print('which measure: reused', mpath)
+        for l in lines:
+            c = mz['lines'].get(str(l['i']))
+            if c: l['measureWas'] = l.get('measure'); l['measure'] = c['measure']; l['measureWhy'] = c.get('why')
+    # 11-25 (Sailor): two kinds of claim. A line that says where the object stands now is held against the measure's level. A line
+    # that argues from a course ("if we give up that market, we lose ground") says where a course leads: it is held against the
+    # measure's DIRECTION (is the reading rising or falling), never against its level. Huang's "to concede that market is a disservice
+    # to our country" had scored zero for disagreeing with a level it makes no claim about. One question per side-taking line, kept in
+    # <piece>.claim.json; --reclaim asks again. Per Object: courseAgainstDirection.
+    if G.get('courseAgainstDirection'):
+        kpath = os.path.join(OUTD, f'{pid}.claim.json'); hk = h + '-cl1'
+        ck = json.load(open(kpath)) if os.path.exists(kpath) else None
+        if not (ck and ck.get('hash') == hk and not fresh and '--reclaim' not in a):
+            ck = {'hash': hk, 'at': datetime.datetime.now().isoformat(timespec='seconds'), 'lines': {}}
+            sided = [l for l in lines if l.get('about') == 'object' and ((l.get('zWord') not in (None, 'neither')) or l.get('zContextWord'))]
+            sysk = "You read political talk for Prism. Each line below takes a side on where the object stands. You say which kind of claim it is. Judge the words. Reply with JSON only."
+            for c0 in range(0, len(sided), 12):
+                part = sided[c0:c0 + 12]
+                userk = (f"THE OBJECT: {topic_label(meta, G)}\n\nLINES:\n" + json.dumps([{'i': n_, 'who': l['who'], 'date': l['date'], 'quote': l['quote']} for n_, l in enumerate(part)], ensure_ascii=False, indent=1) +
+                         '\n\nFor every line return {"i": n, "claim": "standing"|"course", "why": "a few plain words"}.\n'
+                         "standing: the line says where things stand now, or stood: who is ahead, what is better, what has already been lost or gained, as a fact. 'The United States is ahead.' 'We are several years ahead of China with this technology.' 'They still have the best chips and the best engineers.'\n"
+                         "course: the line says where a course of action leads, would lead, or what it costs or gains: a policy, a sale, a ban, a choice. It argues from the course to its result. 'Your policy leads to the United States giving up a vast part of the world\'s market.' 'To concede that market is a disservice to our country.' 'Fundamentally, you\'re giving them this capability.' 'If the United States needs to stay ahead of China, then letting them have access to these chips…'\n"
+                         "If a line does both, choose course when its point is what should or should not be done.\n"
+                         'Answer: {"lines": [ ... ]} valid JSON only. Inside a string never use a double quote.')
+                ans, _u = D.call(sysk, userk, k, READ_MODEL)
+                for x in (ans.get('lines', []) if isinstance(ans, dict) else []):
+                    try: j = int(x.get('i'))
+                    except Exception: continue
+                    if 0 <= j < len(part) and x.get('claim') in ('standing', 'course'): ck['lines'][str(part[j]['i'])] = {'claim': x['claim'], 'why': x.get('why')}
+                print(f"  kind of claim: lines {c0}–{min(c0 + 12, len(sided)) - 1} of {len(sided)}")
+            json.dump(ck, open(kpath, 'w'), indent=1, ensure_ascii=False)
+        else: print('kind of claim: reused', kpath)
+        for l in lines:
+            c = ck['lines'].get(str(l['i']))
+            if c: l['claim'] = c['claim']; l['claimWhy'] = c.get('why')
+    def direction_at(mid, day):
+        """The measure's direction on a day: the last reading on or before it minus the one before that. Clear only when the move
+        is larger than the band (sigma) of the later reading; otherwise None: the record does not show which way it is going."""
+        m_ = measure(G, mid); rs = [r for r in (m_ or {}).get('readings', []) if r[0] <= (day or '')]
+        if len(rs) < 2: return None
+        dz = rs[-1][1] - rs[-2][1]
+        return {'from': rs[-2][0], 'to': rs[-1][0], 'change': round(dz, 2), 'clear': abs(dz) > (rs[-1][2] or 0)}
     # 2 · context — the measures as of each line's date; light = calm × proximity, shadow unmeasured
     for l in lines:
         rd = None if l['measure'] in (None, 'shadow') else reading_at(G, l['measure'], l['date'] or G['built'])
         if rd and rd['nearest'] and (measure(G, l['measure']) or {}).get('kind') == 'state': rd = None   # 11-10: a step line has no reading before its first step (the law before its first vote): unmeasured, not borrowed
+        # 11-24 (Sailor): on an Object that sets neitherUnmeasured, a line that takes no side (z 'neither') makes no claim about the
+        # Object, so it has nothing to hold against the body: unmeasured, like a shadow line. Before, it was read as a claim of 'level'.
+        if G.get('courseAgainstDirection') and l.get('claim') == 'course' and l['measure'] not in (None, 'shadow'):
+            zl = l.get('zContext') if l.get('zWord') == 'neither' else l.get('z'); dr = direction_at(l['measure'], l['date'] or G['built'])
+            if not zl or l.get('dia') is None or not dr or not dr['clear']:
+                l['lumens'] = 'unmeasured'; l['lumensFrom'] = 'course'; l['direction'] = dr; continue   # the record shows no clear direction: nothing to hold the course against
+            prox = 1.0 if (zl > 0) == (dr['change'] > 0) else 0.0
+            l.update(direction=dr, proximity=prox, lumens=round((1 - l['dia'] / 100) * prox, 3), lumensFrom='course'); continue
+        if G.get('neitherUnmeasured') and l.get('zWord') == 'neither':
+            if l.get('zContext') is None or rd is None or l.get('dia') is None: l['lumens'] = 'unmeasured'; continue
+            d = abs(l['zContext'] - rd['z']); prox = 1.0 if d <= rd['sigma'] else max(0.0, 1 - (d - rd['sigma']))   # 11-24: read against the side the line takes in the whole statement
+            l.update(bodyReading=rd, proximity=round(prox, 3), lumens=round((1 - l['dia'] / 100) * prox, 3), lumensFrom='context'); continue
         if rd is None or l.get('dia') is None or l.get('z') is None: l['lumens'] = 'unmeasured'; continue   # 11-10: a line with no claim (z) has nothing to hold against the body
         d = abs(l['z'] - rd['z']); prox = 1.0 if d <= rd['sigma'] else max(0.0, 1 - (d - rd['sigma']))
         l.update(bodyReading=rd, proximity=round(prox, 3), lumens=round((1 - l['dia'] / 100) * prox, 3))

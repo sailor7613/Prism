@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0a1226">
+<title>Ted</title>
+<!--
+  TED (2026-12-01) — the M3P program that stands where the Codex stood.
+  Ted is a sonnetbot: an AI that answers questions about the whole project. He answers through the ted-gate
+  (Prism/ted-gate), from the brief (data/ted-brief.json) and the glossary (data/codex.json). The gate holds
+  the key and the daily limits; this page never sees the key.
+  The page: Ted's head, what he just said, a few questions to start from, the conversation so far, a box to
+  ask in, and the glossary one tap away ("look up a word").
+  In the shell it tells the bar its name ({type:'g4:crumb'}); on its own it is the same page.
+-->
+<link rel="stylesheet" href="../src/css/prism-grammar.css?v=2">
+<link rel="stylesheet" href="../src/css/g4-os.css?v=2">
+<style>
+  html, body { margin: 0; height: 100%; background: rgb(8, 13, 30); color: #e9ecf2; font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif; -webkit-font-smoothing: antialiased; }
+  * { box-sizing: border-box; }
+  #page { height: 100%; display: grid; grid-template-rows: auto 1fr auto; max-width: 760px; margin: 0 auto; padding-top: var(--top, 84px); }
+  body.alone #page { --top: 18px; }
+  /* Ted and what he is saying */
+  #ted { display: grid; grid-template-columns: 150px 1fr; gap: 6px 18px; align-items: center; padding: 6px 18px 12px; border-bottom: 1px solid rgba(233,236,242,.1); }
+  #ted canvas, #ted .nohead { width: 150px; height: 150px; display: block; }
+  #ted .nohead { display: grid; place-items: center; font-size: 54px; color: #c9a46a; }
+  #say { font-size: 19px; line-height: 1.42; min-height: 3.2em; max-height: 46vh; overflow-y: auto; }
+  #say.think { color: rgba(233,236,242,.55); font-style: italic; }
+  #who { grid-column: 1 / -1; font: 9.5px ui-monospace, Menlo, monospace; letter-spacing: .16em; text-transform: uppercase; color: rgba(233,236,242,.42); }
+  /* the middle: starters, the conversation, the glossary */
+  #mid { overflow-y: auto; padding: 14px 18px 18px; }
+  .k { font: 9.5px ui-monospace, Menlo, monospace; letter-spacing: .2em; text-transform: uppercase; color: rgba(233,236,242,.45); margin: 16px 0 9px; }
+  .k:first-child { margin-top: 0; }
+  #starters { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip { font: 15px Georgia, serif; padding: 9px 14px; border: 1px solid rgba(233,236,242,.22); border-radius: 999px; background: rgba(233,236,242,.03); color: #e9ecf2; cursor: pointer; text-align: left; }
+  .chip:hover { background: rgba(233,236,242,.09); }
+  #thread .q { margin: 14px 0 4px; font-size: 14px; color: rgba(233,236,242,.55); }
+  #thread .q::before { content: 'You asked · '; font: 9.5px ui-monospace, Menlo, monospace; letter-spacing: .14em; text-transform: uppercase; color: rgba(233,236,242,.35); }
+  #thread .a { font-size: 15.5px; line-height: 1.5; color: rgba(233,236,242,.85); padding-bottom: 12px; border-bottom: 1px solid rgba(233,236,242,.07); white-space: pre-wrap; }
+  #gloss summary { cursor: pointer; list-style: none; font: 9.5px ui-monospace, Menlo, monospace; letter-spacing: .2em; text-transform: uppercase; color: rgba(233,236,242,.6); margin-top: 20px; }
+  #gloss summary::-webkit-details-marker { display: none; } #gloss summary::before { content: '▸  '; } #gloss[open] summary::before { content: '▾  '; }
+  #find { width: 100%; margin: 12px 0 4px; background: rgba(233,236,242,.05); border: 1px solid rgba(233,236,242,.18); color: #e9ecf2; font: 15px Georgia, serif; padding: 10px 12px; border-radius: 5px; }
+  #words a { display: block; padding: 10px 0; border-bottom: 1px solid rgba(233,236,242,.07); cursor: pointer; }
+  #words a b { font-weight: normal; font-size: 16.5px; background: linear-gradient(90deg, #a8dcff, #d9b8ff, #ffe0a8); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  #words a span { display: block; margin-top: 3px; font-size: 14px; line-height: 1.45; color: rgba(233,236,242,.7); }
+  /* the box */
+  #ask { display: flex; gap: 8px; padding: 10px 14px calc(12px + env(safe-area-inset-bottom, 0px)); border-top: 1px solid rgba(233,236,242,.12); background: rgba(6,11,26,.9); }
+  #ask input { flex: 1; min-width: 0; background: rgba(233,236,242,.06); border: 1px solid rgba(233,236,242,.2); color: #e9ecf2; font: 16px Georgia, serif; padding: 12px 13px; border-radius: 7px; }
+  #ask button { font: 11px ui-monospace, Menlo, monospace; letter-spacing: .12em; text-transform: uppercase; padding: 0 16px; border-radius: 7px; border: 1px solid #e9ecf2; background: #e9ecf2; color: #0c0b09; cursor: pointer; }
+  #ask button:disabled { opacity: .5; }
+  @media (max-width: 560px) { #ted { grid-template-columns: 104px 1fr; gap: 4px 12px; padding: 4px 14px 10px; } #ted canvas, #ted .nohead { width: 104px; height: 104px; } #say { font-size: 16.5px; } #mid { padding: 12px 14px 16px; } }
+</style>
+</head>
+<body>
+<div id="page">
+  <div id="ted">
+    <canvas id="head"></canvas>
+    <div id="say"></div>
+    <div id="who">Ted is a sonnetbot · an AI, not a person · he answers from notes written for this site, and can be wrong</div>
+  </div>
+  <div id="mid">
+    <div class="k">start here</div>
+    <div id="starters"></div>
+    <div id="thread"></div>
+    <details id="gloss"><summary>look up a word</summary>
+      <input id="find" type="search" placeholder="type a word" autocomplete="off">
+      <div id="words"></div>
+    </details>
+  </div>
+  <form id="ask"><input id="q" placeholder="Ask Ted anything about this" autocomplete="off" maxlength="600"><button id="go" type="submit">ask</button></form>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="../src/js/prism-graphmap.js?v=11"></script>
+<script>
+(function () {
+  'use strict';
+  const GATE = 'https://ted-gate.shanecorwin.workers.dev';
+  const $ = id => document.getElementById(id);
+  const esc = t => String(t == null ? '' : t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const IN_SHELL = parent !== window; if (!IN_SHELL) document.body.classList.add('alone');
+  if (IN_SHELL) try { parent.postMessage({ type: 'g4:crumb', name: 'Ted', fn: '', crumb: 'ASK' }, '*'); parent.postMessage({ type: 'g4:navpos', t: 0.5 }, '*'); } catch (e) {}
+
+  const HELLO = 'I’m Ted. Ask me what any of this is — Prism, Parallelogram, 望, the Report, the villa — or tap a question below.';
+  const STARTERS = ['What is this?', 'What am I looking at in Prism?', 'What do Dia, z and Lumens mean?', 'What is Parallelogram?', 'What is 望?', 'Who makes this, and does it take sides?', 'How do I get around?'];
+  const history = []; let busy = false;
+
+  // ── his head (the same coyote as the villa's) ──
+  const T = { r: null, cam: null, scene: null, ted: null, talkUntil: 0, think: false, mx: 0, my: 0 };
+  (function head() {
+    const cv = $('head');
+    if (!window.THREE || typeof PrismGraphmap === 'undefined' || !PrismGraphmap.buildCoyote) { cv.outerHTML = '<div class="nohead">T</div>'; return; }
+    try { T.r = new THREE.WebGLRenderer({ canvas: cv, alpha: true, antialias: true }); } catch (e) { cv.outerHTML = '<div class="nohead">T</div>'; return; }
+    T.r.setPixelRatio(Math.min(devicePixelRatio, 2));
+    T.scene = new THREE.Scene(); T.scene.add(new THREE.AmbientLight(0x9aa6c8, 0.55));
+    const key = new THREE.DirectionalLight(0xfff0dc, 1.0); key.position.set(1.5, 2.5, 3); T.scene.add(key);
+    const rim = new THREE.DirectionalLight(0xa8c8ff, 0.6); rim.position.set(-2, 1.5, -1.5); T.scene.add(rim);
+    T.ted = PrismGraphmap.buildCoyote(); T.scene.add(T.ted);
+    T.cam = new THREE.PerspectiveCamera(26, 1, 0.05, 20); T.cam.position.set(0.18, 1.3, 2.15); T.cam.lookAt(0, 1.22, 0.45);
+    addEventListener('pointermove', e => { T.mx = e.clientX / innerWidth - 0.5; T.my = e.clientY / innerHeight - 0.5; }, { passive: true });
+    const size = () => { const r = cv.getBoundingClientRect(); if (r.width) { T.r.setSize(r.width, r.height, false); T.cam.aspect = r.width / r.height; T.cam.updateProjectionMatrix(); } };
+    size(); addEventListener('resize', size);
+    (function tick(ms) { requestAnimationFrame(tick); if (document.hidden) return;
+      const t = (ms || 0) / 1000, U = T.ted.userData, h = U.head, ears = U.ears || [];
+      if (h) { const ty = T.mx * 0.7 + 0.25, tx = T.my * 0.35 - 0.05, tz = T.think ? Math.sin(t * 1.6) * 0.18 + 0.12 : 0; h.rotation.y += (ty - h.rotation.y) * 0.08; h.rotation.x += (tx - h.rotation.x) * 0.08; h.rotation.z += (tz - h.rotation.z) * 0.08; }
+      if (U.jaw) U.jaw.position.y = (1.11 - 1.20) - (performance.now() < T.talkUntil ? (0.5 + 0.5 * Math.sin(t * 17)) * 0.035 : 0);
+      if (ears[0]) ears[0].rotation.x = T.think ? Math.sin(t * 3) * 0.2 : Math.max(0, Math.sin(t * 0.7) - 0.97) * 8;
+      T.r.render(T.scene, T.cam); })();
+  })();
+
+  // ── what he says ──
+  let sayT = 0;
+  function say(text, quick) {
+    const el = $('say'), full = String(text || ''); clearInterval(sayT); el.classList.remove('think'); T.think = false;
+    if (quick) { el.textContent = full; T.talkUntil = performance.now() + Math.min(2500, full.length * 18); return; }
+    let i = 0; el.textContent = ''; T.talkUntil = performance.now() + full.length * 24 + 300;
+    sayT = setInterval(() => { i += 2; el.textContent = full.slice(0, i); el.scrollTop = el.scrollHeight; if (i >= full.length) clearInterval(sayT); }, 24);
+  }
+  function thinking() { const el = $('say'); clearInterval(sayT); el.classList.add('think'); el.textContent = 'Hmm…'; T.think = true; }
+
+  // ── asking ──
+  async function ask(q) {
+    q = String(q || '').trim(); if (!q || busy) return;
+    busy = true; $('go').disabled = true; $('q').value = ''; thinking();
+    let answer = '', ok = false;
+    try {
+      const r = await fetch(GATE + '/ask', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ question: q, page: 'Ted · the M3P', context: '', history: history.slice(-6) }) });
+      const j = await r.json().catch(() => ({}));
+      if (j.answer) { answer = j.answer; ok = true; } else answer = j.error || 'I can’t be reached right now. Try again in a bit.';
+    } catch (e) { answer = 'I can’t be reached right now. Try again in a bit. The words are all under “look up a word”.'; }
+    if (ok) {
+      // the last exchange moves down into the conversation; the new answer is what he is saying
+      if (history.length) { const a = history[history.length - 1], u = history[history.length - 2]; $('thread').insertAdjacentHTML('afterbegin', `<div class="q">${esc(u.content)}</div><div class="a">${esc(a.content)}</div>`); }
+      history.push({ role: 'user', content: q }, { role: 'assistant', content: answer });
+    }
+    say(answer); busy = false; $('go').disabled = false;
+  }
+  $('ask').addEventListener('submit', e => { e.preventDefault(); ask($('q').value); });
+  $('starters').innerHTML = STARTERS.map(s => `<button type="button" class="chip">${esc(s)}</button>`).join('');
+  $('starters').addEventListener('click', e => { const c = e.target.closest('.chip'); if (c) ask(c.textContent); });
+
+  // ── the glossary, one tap away ──
+  let entries = {}, order = [];
+  function words() { const f = ($('find').value || '').toLowerCase().trim();
+    $('words').innerHTML = order.filter(k => entries[k] && (!f || (entries[k].word + ' ' + entries[k].text + ' ' + (entries[k].aka || []).join(' ')).toLowerCase().includes(f)))
+      .map(k => `<a data-k="${esc(k)}"><b>${esc(entries[k].word)}</b><span>${esc(entries[k].text)}</span></a>`).join('') || '<a><span>Nothing by that word. Ask Ted.</span></a>'; }
+  $('find').addEventListener('input', words);
+  $('words').addEventListener('click', e => { const a = e.target.closest('a[data-k]'); if (a && entries[a.dataset.k]) { say(entries[a.dataset.k].text, true); $('mid').scrollTo({ top: 0, behavior: 'smooth' }); } });
+  fetch('../data/codex.json', { cache: 'no-store' }).then(r => r.json()).then(j => { entries = j.entries || {}; order = (j.order || []).concat(Object.keys(entries).filter(k => !(j.order || []).includes(k))); words(); }).catch(() => { $('gloss').hidden = true; });
+
+  // the shell opens the old Codex button here too
+  addEventListener('message', e => { if ((e.data || {}).type === 'g4:codex') { $('gloss').open = !$('gloss').open; if ($('gloss').open) $('gloss').scrollIntoView({ behavior: 'smooth' }); } });
+  say(HELLO);
+})();
+</script>
+</body>
+</html>
