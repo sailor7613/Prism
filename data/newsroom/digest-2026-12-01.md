@@ -1,10 +1,9 @@
 # Newsroom digest — 2026-12-01
 
-Register: 222 objects · this scan: 2 new, 0 seen again, 0 returned.
+Register: 222 objects · this scan: 0 new, 0 seen again, 0 returned.
 
-## Queued for drafting (2)
-- **Supreme Court weighs whether employees can sue under Title IX** — suit · sued · holder: a federal court · formed 2026-11-30 · 4 outlets (peak 4) · `obj_afederal_can-court-employees-sue`
-- **Quebec court ruling allows lawmakers to skip swearing allegiance to King Charles III** — ruling · ruled · holder: a federal court · formed 2026-11-30 · 3 outlets (peak 3) · `obj_afederal_allegiance-allows-charles-court`
+## Queued for drafting (0)
+- (nothing cleared the bar)
 
 ## Permanence breaks (went silent while unresolved)
 - **China sentences an official to death for spying and leaking national secrets** — indictment · charged · holder: ? · formed 2026-11-24 · 3 outlets (peak 11) · `obj_x_china-death-leaking-national` · silent 5d after 2 scans
@@ -21,8 +20,7 @@ Register: 222 objects · this scan: 2 new, 0 seen again, 0 returned.
 - none today
 
 ## New objects (all)
-- **Supreme Court weighs whether employees can sue under Title IX** — suit · sued · holder: a federal court · formed 2026-11-30 · 4 outlets (peak 4) · `obj_afederal_can-court-employees-sue`
-- **Quebec court ruling allows lawmakers to skip swearing allegiance to King Charles III** — ruling · ruled · holder: a federal court · formed 2026-11-30 · 3 outlets (peak 3) · `obj_afederal_allegiance-allows-charles-court`
+- none
 
 ## Watching (55)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
