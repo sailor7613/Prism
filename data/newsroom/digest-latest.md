@@ -1,19 +1,28 @@
-# Newsroom digest — 2026-11-30
+# Newsroom digest — 2026-12-01
 
-Register: 220 objects · this scan: 0 new, 2 seen again, 0 returned.
+Register: 222 objects · this scan: 2 new, 0 seen again, 0 returned.
 
-## Queued for drafting (0)
-- (nothing cleared the bar)
+## Queued for drafting (2)
+- **Supreme Court weighs whether employees can sue under Title IX** — suit · sued · holder: a federal court · formed 2026-11-30 · 4 outlets (peak 4) · `obj_afederal_can-court-employees-sue`
+- **Quebec court ruling allows lawmakers to skip swearing allegiance to King Charles III** — ruling · ruled · holder: a federal court · formed 2026-11-30 · 3 outlets (peak 3) · `obj_afederal_allegiance-allows-charles-court`
 
 ## Permanence breaks (went silent while unresolved)
-- **How tariffs , fuel and fertilizer costs are squeezing the U . S . biggest apple region** — tariff/sanction · imposed · holder: ? · formed 2026-11-24 · 4 outlets (peak 8) · `obj_x_apple-biggest-costs-fertilizer` · silent 5d after 4 scans
-- **US ready to slap tariffs on China , EU and others over subsidized production , AP sources say** — tariff/sanction · imposed · holder: ? · formed 2026-11-25 · 10 outlets (peak 11) · `obj_x_china-others-production-ready` · silent 5d after 4 scans
+- **China sentences an official to death for spying and leaking national secrets** — indictment · charged · holder: ? · formed 2026-11-24 · 3 outlets (peak 11) · `obj_x_china-death-leaking-national` · silent 5d after 2 scans
+- **Australia strikes deal on online safety law despite US objections** — agreement · agreed · holder: ? · formed 2026-11-26 · 10 outlets (peak 10) · `obj_x_australia-deal-despite-law` · silent 5d after 3 scans
+- **CBS News investigation finds US - based firms with Chinese owners buying advanced Nvidia most advanced chips** — vote · voted · holder: ? · formed 2026-11-26 · 3 outlets (peak 4) · `obj_x_advanced-based-buying-cbs` · silent 5d after 3 scans
+- **Judge blocks FCC from early license review for ABC , which network says has had a chilling effect** — ruling · ruled · holder: a federal court · formed 2026-11-26 · 5 outlets (peak 8) · `obj_afederal_abc-blocks-chilling-early` · silent 5d after 3 scans
+- **Judge blocks FCC early review of ABC licenses , citing likely First Amendment violation** — ruling · ruled · holder: a federal court · formed 2026-11-26 · 4 outlets (peak 13) · `obj_afederal_abc-amendment-blocks-citing` · silent 5d after 3 scans
+- **U . S . Judge rules FCC violated ABC free speech rights to please Trump** — ruling · ruled · holder: a federal court · formed 2026-11-26 · 4 outlets (peak 5) · `obj_afederal_abc-fcc-free-judge` · silent 5d after 4 scans
+- **US judge blocks FCC from targeting Disney - owned ABC stations** — ruling · ruled · holder: a federal court · formed 2026-11-26 · 3 outlets (peak 4) · `obj_afederal_abc-blocks-disney-fcc` · silent 5d after 3 scans
+- **US to hike tariffs on China , EU , Brazil and others over subsidized factories** — tariff/sanction · imposed · holder: ? · formed 2026-11-26 · 3 outlets (peak 3) · `obj_x_brazil-china-factories-hike` · silent 5d after 2 scans
+- **Judge Blocks FCC From Revoking ABC Broadcast Licenses** — ruling · ruled · holder: a federal court · formed 2026-11-26 · 10 outlets (peak 13) · `obj_afederal_abc-blocks-broadcast-fcc` · silent 5d after 2 scans
 
 ## Returned after a break
 - none today
 
 ## New objects (all)
-- none
+- **Supreme Court weighs whether employees can sue under Title IX** — suit · sued · holder: a federal court · formed 2026-11-30 · 4 outlets (peak 4) · `obj_afederal_can-court-employees-sue`
+- **Quebec court ruling allows lawmakers to skip swearing allegiance to King Charles III** — ruling · ruled · holder: a federal court · formed 2026-11-30 · 3 outlets (peak 3) · `obj_afederal_allegiance-allows-charles-court`
 
 ## Watching (55)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
