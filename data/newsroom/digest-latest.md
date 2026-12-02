@@ -1,11 +1,9 @@
 # Newsroom digest — 2026-12-02
 
-Register: 229 objects · this scan: 7 new, 0 seen again, 0 returned.
+Register: 235 objects · this scan: 6 new, 3 seen again, 0 returned.
 
-## Queued for drafting (3)
-- **House passes bill to speed up permitting reviews for energy and infrastructure projects** — vote · voted · holder: the House · formed 2026-12-02 · 21 outlets (peak 21) · `obj_thehouse_bill-energy-house-infrastructure`
-- **Bill allowing Epstein survivors to sue the Justice Department passes in the House** — vote · voted · holder: the Supreme Court · formed 2026-12-02 · 13 outlets (peak 13) · `obj_thesupre_allowing-bill-department-epstein`
-- **Immigration judge says she was fired after photo with folk singer and activist Joan Baez** — appointment · personnel · holder: a federal court · formed 2026-12-02 · 4 outlets (peak 4) · `obj_afederal_activist-baez-fired-folk`
+## Queued for drafting (0)
+- (nothing cleared the bar)
 
 ## Permanence breaks (went silent while unresolved)
 - **Second Judge Blocks Trump Birthright Citizenship Order** — ruling · ruled · holder: a federal court · formed 2026-11-26 · 7 outlets (peak 7) · `obj_afederal_birthright-blocks-citizenship-judge` · silent 5d after 4 scans
@@ -16,15 +14,14 @@ Register: 229 objects · this scan: 7 new, 0 seen again, 0 returned.
 - none today
 
 ## New objects (all)
-- **House passes bill to compel the release of more Epstein records** — vote · voted · holder: the House · formed 2026-12-02 · 4 outlets (peak 4) · `obj_thehouse_bill-compel-epstein-house`
-- **House passes bill to speed up permitting reviews for energy and infrastructure projects** — vote · voted · holder: the House · formed 2026-12-02 · 21 outlets (peak 21) · `obj_thehouse_bill-energy-house-infrastructure`
-- **Bill allowing Epstein survivors to sue the Justice Department passes in the House** — vote · voted · holder: the Supreme Court · formed 2026-12-02 · 13 outlets (peak 13) · `obj_thesupre_allowing-bill-department-epstein`
-- **Second Epstein files transparency bill passes House , awaits vote in Senate** — vote · voted · holder: the House · formed 2026-12-02 · 3 outlets (peak 3) · `obj_thehouse_awaits-bill-epstein-files`
-- **Bill to expand India Parliament passes lower house** — vote · voted · holder: the House · formed 2026-12-02 · 3 outlets (peak 3) · `obj_thehouse_bill-expand-house-india`
-- **GOP Senate chair floats subpoena after Lutnick backs out of appearance on Nvidia , China chip exports** — hearing · compelled · holder: the Senate · formed 2026-12-02 · 7 outlets (peak 7) · `obj_thesenat_appearance-backs-chair-china`
-- **Immigration judge says she was fired after photo with folk singer and activist Joan Baez** — appointment · personnel · holder: a federal court · formed 2026-12-02 · 4 outlets (peak 4) · `obj_afederal_activist-baez-fired-folk`
+- **House Approves Bill Allowing Epstein Victims To Sue DOJ** — vote · voted · holder: the House · formed 2026-12-02 · 19 outlets (peak 19) · `obj_thehouse_allowing-approves-bill-doj`
+- **Newsom plans executive order to fast - track AI safety laws before they pass** — order · issued · holder: a state · formed 2026-12-02 · 4 outlets (peak 4) · `obj_astate_before-executive-fast-laws`
+- **Bipartisan BAAJA energy bill passes ; heads to Trump desk** — vote · voted · holder: the President · formed 2026-12-02 · 3 outlets (peak 3) · `obj_thepresi_baaja-bill-bipartisan-desk`
+- **Pentagon says China recently tested a space weapon** — appointment · personnel · holder: the Pentagon · formed 2026-12-02 · 6 outlets (peak 6) · `obj_thepenta_china-pentagon-recently-space`
+- **Army confirms investigation into lead azide detonation lead - up** — appointment · personnel · holder: ? · formed 2026-12-02 · 5 outlets (peak 5) · `obj_x_army-azide-confirms-detonation`
+- **White House says Lutnick will testify before Congress on Nvidia** — hearing · compelled · holder: Commerce · formed 2026-12-02 · 5 outlets (peak 5) · `obj_commerce_before-congress-house-lutnick`
 
-## Watching (58)
+## Watching (62)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
 - **Former state senator sentenced to 16 months in child solicitation case** — indictment · charged · holder: the Senate · formed 2026-09-23 · 4 outlets (peak 4) · `obj_thesenat_case-child-former-months`
 - **CNN , MS NOW and Politico back at the White House after judge ordered Trump to lift ban** — ruling · ruled · holder: the House · formed 2026-09-24 · 18 outlets (peak 18) · `obj_thehouse_back-ban-cnn-house`
