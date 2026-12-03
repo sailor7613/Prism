@@ -1,10 +1,9 @@
 # Newsroom digest — 2026-12-03
 
-Register: 237 objects · this scan: 1 new, 4 seen again, 0 returned.
+Register: 239 objects · this scan: 2 new, 0 seen again, 0 returned.
 
-## Queued for drafting (2)
-- **A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by U.S. Immigration and Customs Enforcement of the Department of Homeland Security relating to "Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media". — Senate the motion to proceed (Motion to Proceed Rejected)** — bill · voted · holder: the Senate · formed 2026-12-02 · 0 outlets (peak 0) · `obj_bill_sjres-119-213`
-- **Trump administration proposes new school lunch rules and a definition of ultraprocessed food** — ruling · ruled · holder: the President · formed 2026-12-03 · 10 outlets (peak 10) · `obj_thepresi_administration-definition-food-lunch`
+## Queued for drafting (1)
+- **Appeals Court Rules On Fort Hood Terrorist Nidal Hasan Stay Of Execution** — ruling · ruled · holder: a federal court · formed 2026-12-03 · 7 outlets (peak 7) · `obj_afederal_appeals-court-execution-fort`
 
 ## Permanence breaks (went silent while unresolved)
 - **Argentina loses bid to halt oil drilling off nearby united kingdom - held Falkland Islands** — ruling · ruled · holder: ? · formed 2026-11-28 · 4 outlets (peak 6) · `obj_x_argentina-bid-drilling-falkland` · silent 5d after 2 scans
@@ -14,7 +13,8 @@ Register: 237 objects · this scan: 1 new, 4 seen again, 0 returned.
 - none today
 
 ## New objects (all)
-- **Trump administration proposes new school lunch rules and a definition of ultraprocessed food** — ruling · ruled · holder: the President · formed 2026-12-03 · 10 outlets (peak 10) · `obj_thepresi_administration-definition-food-lunch`
+- **Appeals Court Rules On Fort Hood Terrorist Nidal Hasan Stay Of Execution** — ruling · ruled · holder: a federal court · formed 2026-12-03 · 7 outlets (peak 7) · `obj_afederal_appeals-court-execution-fort`
+- **LFG !: Secy . Howard Lutnick agrees to testify in public before Senate committee** — hearing · compelled · holder: Commerce · formed 2026-12-03 · 6 outlets (peak 6) · `obj_commerce_agrees-before-committee-howard`
 
 ## Watching (62)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
