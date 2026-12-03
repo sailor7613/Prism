@@ -1,25 +1,20 @@
-# Newsroom digest — 2026-12-02
+# Newsroom digest — 2026-12-03
 
-Register: 235 objects · this scan: 6 new, 3 seen again, 0 returned.
+Register: 237 objects · this scan: 1 new, 4 seen again, 0 returned.
 
-## Queued for drafting (0)
-- (nothing cleared the bar)
+## Queued for drafting (2)
+- **A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by U.S. Immigration and Customs Enforcement of the Department of Homeland Security relating to "Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media". — Senate the motion to proceed (Motion to Proceed Rejected)** — bill · voted · holder: the Senate · formed 2026-12-02 · 0 outlets (peak 0) · `obj_bill_sjres-119-213`
+- **Trump administration proposes new school lunch rules and a definition of ultraprocessed food** — ruling · ruled · holder: the President · formed 2026-12-03 · 10 outlets (peak 10) · `obj_thepresi_administration-definition-food-lunch`
 
 ## Permanence breaks (went silent while unresolved)
-- **Second Judge Blocks Trump Birthright Citizenship Order** — ruling · ruled · holder: a federal court · formed 2026-11-26 · 7 outlets (peak 7) · `obj_afederal_birthright-blocks-citizenship-judge` · silent 5d after 4 scans
-- **New trade war could be brewing following tariff proposal** — tariff/sanction · imposed · holder: ? · formed 2026-11-26 · 28 outlets (peak 28) · `obj_x_brewing-could-following-proposal` · silent 5d after 3 scans
-- **Canada top court upholds Quebec law barring religious symbols for many public workers** — ruling · ruled · holder: a federal court · formed 2026-11-27 · 9 outlets (peak 9) · `obj_afederal_barring-canada-court-law` · silent 5d after 2 scans
+- **Argentina loses bid to halt oil drilling off nearby united kingdom - held Falkland Islands** — ruling · ruled · holder: ? · formed 2026-11-28 · 4 outlets (peak 6) · `obj_x_argentina-bid-drilling-falkland` · silent 5d after 2 scans
+- **In Strip Club Heiress , Laurel Woods explores her dad murder conviction – The Oakland Press** — indictment · charged · holder: ? · formed 2026-11-28 · 17 outlets (peak 17) · `obj_x_club-conviction-dad-explores` · silent 5d after 2 scans
 
 ## Returned after a break
 - none today
 
 ## New objects (all)
-- **House Approves Bill Allowing Epstein Victims To Sue DOJ** — vote · voted · holder: the House · formed 2026-12-02 · 19 outlets (peak 19) · `obj_thehouse_allowing-approves-bill-doj`
-- **Newsom plans executive order to fast - track AI safety laws before they pass** — order · issued · holder: a state · formed 2026-12-02 · 4 outlets (peak 4) · `obj_astate_before-executive-fast-laws`
-- **Bipartisan BAAJA energy bill passes ; heads to Trump desk** — vote · voted · holder: the President · formed 2026-12-02 · 3 outlets (peak 3) · `obj_thepresi_baaja-bill-bipartisan-desk`
-- **Pentagon says China recently tested a space weapon** — appointment · personnel · holder: the Pentagon · formed 2026-12-02 · 6 outlets (peak 6) · `obj_thepenta_china-pentagon-recently-space`
-- **Army confirms investigation into lead azide detonation lead - up** — appointment · personnel · holder: ? · formed 2026-12-02 · 5 outlets (peak 5) · `obj_x_army-azide-confirms-detonation`
-- **White House says Lutnick will testify before Congress on Nvidia** — hearing · compelled · holder: Commerce · formed 2026-12-02 · 5 outlets (peak 5) · `obj_commerce_before-congress-house-lutnick`
+- **Trump administration proposes new school lunch rules and a definition of ultraprocessed food** — ruling · ruled · holder: the President · formed 2026-12-03 · 10 outlets (peak 10) · `obj_thepresi_administration-definition-food-lunch`
 
 ## Watching (62)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
