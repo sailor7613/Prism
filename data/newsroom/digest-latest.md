@@ -1,6 +1,6 @@
 # Newsroom digest — 2026-12-04
 
-Register: 250 objects · this scan: 1 new, 3 seen again, 0 returned.
+Register: 250 objects · this scan: 0 new, 1 seen again, 0 returned.
 
 ## Queued for drafting (0)
 - (nothing cleared the bar)
@@ -12,7 +12,7 @@ Register: 250 objects · this scan: 1 new, 3 seen again, 0 returned.
 - none today
 
 ## New objects (all)
-- **Illinois lawmakers pass bill aimed at keeping Bears in state** — vote · voted · holder: Congress · formed 2026-12-04 · 5 outlets (peak 5) · `obj_congress_aimed-bears-bill-illinois`
+- none
 
 ## Watching (70)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
