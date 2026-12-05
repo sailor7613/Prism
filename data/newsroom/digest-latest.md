@@ -1,12 +1,13 @@
-# Newsroom digest — 2026-12-04
+# Newsroom digest — 2026-12-05
 
-Register: 250 objects · this scan: 0 new, 4 seen again, 0 returned.
+Register: 250 objects · this scan: 0 new, 0 seen again, 0 returned.
 
 ## Queued for drafting (0)
 - (nothing cleared the bar)
 
 ## Permanence breaks (went silent while unresolved)
-- none today
+- **When can you get the most out of your Social Security benefits ? A new law is designed to clear that up** — vote · voted · holder: ? · formed 2026-11-30 · 3 outlets (peak 3) · `obj_x_benefits-can-clear-designed` · silent 5d after 2 scans
+- **Man to appear in court charged with murdering girl , 16 , in east London home** — indictment · charged · holder: a federal court · formed 2026-11-30 · 3 outlets (peak 3) · `obj_afederal_appear-charged-court-east` · silent 5d after 2 scans
 
 ## Returned after a break
 - none today
