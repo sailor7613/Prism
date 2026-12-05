@@ -1,6 +1,6 @@
 # Newsroom digest — 2026-12-05
 
-Register: 251 objects · this scan: 0 new, 3 seen again, 0 returned.
+Register: 251 objects · this scan: 0 new, 5 seen again, 0 returned.
 
 ## Queued for drafting (0)
 - (nothing cleared the bar)
