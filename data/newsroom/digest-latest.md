@@ -1,9 +1,9 @@
 # Newsroom digest — 2026-12-05
 
-Register: 250 objects · this scan: 0 new, 0 seen again, 0 returned.
+Register: 251 objects · this scan: 1 new, 4 seen again, 0 returned.
 
-## Queued for drafting (0)
-- (nothing cleared the bar)
+## Queued for drafting (1)
+- **Ex - Trump adviser John Bolton to be sentenced for sending classified material to relatives** — indictment · charged · holder: the President · formed 2026-12-04 · 9 outlets (peak 9) · `obj_thepresi_adviser-bolton-classified-john`
 
 ## Permanence breaks (went silent while unresolved)
 - **When can you get the most out of your Social Security benefits ? A new law is designed to clear that up** — vote · voted · holder: ? · formed 2026-11-30 · 3 outlets (peak 3) · `obj_x_benefits-can-clear-designed` · silent 5d after 2 scans
@@ -13,7 +13,7 @@ Register: 250 objects · this scan: 0 new, 0 seen again, 0 returned.
 - none today
 
 ## New objects (all)
-- none
+- **Ex - Trump adviser John Bolton to be sentenced for sending classified material to relatives** — indictment · charged · holder: the President · formed 2026-12-04 · 9 outlets (peak 9) · `obj_thepresi_adviser-bolton-classified-john`
 
 ## Watching (70)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
