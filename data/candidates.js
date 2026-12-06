@@ -1,15 +1,15 @@
 // Auto-generated — legislative: scripts/fetch-activity.js · news: scripts/fetch-news.js
-// 2026-12-05T18:13:26.580Z · 15 legislative + 6 news (GDELT, 3d)
+// 2026-12-06T00:19:14.522Z · 15 legislative + 6 news (GDELT, 3d)
 // Consumed by the admin-surface 📡 newsroom → PrismDB.importCandidates
 window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hjres-119-210",
     "source": "legislative",
-    "ts": 1796494354368,
+    "ts": 1796516289520,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hjres-119-210",
-      "salience": 0.854,
+      "salience": 0.853,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/210",
       "votes": [
         {
@@ -260,11 +260,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-213",
     "source": "legislative",
-    "ts": 1796494354368,
+    "ts": 1796516289520,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-213",
-      "salience": 0.846,
+      "salience": 0.845,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/213",
       "votes": [
         {
@@ -516,11 +516,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hjres-119-213",
     "source": "legislative",
-    "ts": 1796494354368,
+    "ts": 1796516289520,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hjres-119-213",
-      "salience": 0.823,
+      "salience": 0.822,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/213",
       "votes": [
         {
@@ -763,11 +763,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-204",
     "source": "legislative",
-    "ts": 1796494354368,
+    "ts": 1796516289520,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-204",
-      "salience": 0.801,
+      "salience": 0.8,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/204",
       "votes": [
         {
@@ -1008,11 +1008,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-2347",
     "source": "legislative",
-    "ts": 1796494354368,
+    "ts": 1796516289520,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-2347",
-      "salience": 0.753,
+      "salience": 0.751,
       "congressGovUrl": null,
       "votes": [
         {
@@ -1535,11 +1535,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-197",
     "source": "legislative",
-    "ts": 1796494354368,
+    "ts": 1796516289520,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-197",
-      "salience": 0.576,
+      "salience": 0.574,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/197",
       "votes": [
         {
@@ -1792,11 +1792,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-7008",
     "source": "legislative",
-    "ts": 1796494354368,
+    "ts": 1796516289520,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-7008",
-      "salience": 0.566,
+      "salience": 0.565,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/7008",
       "votes": [
         {
@@ -2049,11 +2049,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-9340",
     "source": "legislative",
-    "ts": 1796494354368,
+    "ts": 1796516289520,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-9340",
-      "salience": 0.53,
+      "salience": 0.529,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9340",
       "votes": [
         {
@@ -2306,11 +2306,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-3633",
     "source": "legislative",
-    "ts": 1796494354367,
+    "ts": 1796516289519,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-3633",
-      "salience": 0.522,
+      "salience": 0.521,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3633",
       "votes": [
         {
@@ -2563,11 +2563,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_s-119-4668",
     "source": "legislative",
-    "ts": 1796494354367,
+    "ts": 1796516289519,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "s-119-4668",
-      "salience": 0.419,
+      "salience": 0.417,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
       "votes": [
         {
@@ -3091,11 +3091,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-5334",
     "source": "legislative",
-    "ts": 1796494354368,
+    "ts": 1796516289520,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-5334",
-      "salience": 0.418,
+      "salience": 0.417,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5334",
       "votes": [
         {
@@ -4007,11 +4007,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-3276",
     "source": "legislative",
-    "ts": 1796494354367,
+    "ts": 1796516289519,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-3276",
-      "salience": 0.203,
+      "salience": 0.202,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/3276",
       "votes": [
         {
@@ -4906,11 +4906,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-9500",
     "source": "legislative",
-    "ts": 1796494354367,
+    "ts": 1796516289519,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-9500",
-      "salience": 0.11,
+      "salience": 0.109,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9500",
       "votes": [
         {
@@ -5826,11 +5826,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_s-119-2403",
     "source": "legislative",
-    "ts": 1796494354368,
+    "ts": 1796516289520,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "s-119-2403",
-      "salience": 0.109,
+      "salience": 0.108,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/2403",
       "votes": [
         {
@@ -6736,11 +6736,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-4646",
     "source": "legislative",
-    "ts": 1796494354367,
+    "ts": 1796516289519,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-4646",
-      "salience": 0.074,
+      "salience": 0.073,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/4646",
       "votes": [
         {
@@ -7654,12 +7654,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_change-more-power",
     "source": "news",
-    "ts": 1796494406576,
+    "ts": 1796516354517,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.672,
+      "salience": 0.634,
       "articles": [
         {
           "title": "Voters want more than a change in power in Washington",
@@ -7739,12 +7739,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_meet-sayed-vance",
     "source": "news",
-    "ts": 1796494406577,
+    "ts": 1796516354518,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.602,
+      "salience": 0.564,
       "articles": [
         {
           "title": "El - Sayed And VP Vance Meet In Washington | NewsRadio 1000 KTOK",
@@ -7845,12 +7845,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_calls-congratulate-democratic",
     "source": "news",
-    "ts": 1796494406576,
+    "ts": 1796516354517,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.443,
+      "salience": 0.405,
       "articles": [
         {
           "title": "Trump calls Sen . Chuck Schumer to congratulate him on his reelection as Democratic leader",
@@ -7916,12 +7916,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_2027-ahead-court",
     "source": "news",
-    "ts": 1796494406577,
+    "ts": 1796516354518,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.367,
+      "salience": 0.329,
       "articles": [
         {
           "title": "Mississippi lawmakers approve new state Supreme Court voting districts ahead of 2027 elections",
@@ -7959,12 +7959,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_allowing-bill-epstein",
     "source": "news",
-    "ts": 1796494406576,
+    "ts": 1796516354517,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.335,
+      "salience": 0.297,
       "articles": [
         {
           "title": "Senate passes bill allowing states and victims to sue for Epstein files , sending to Trump",
@@ -8002,12 +8002,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_act-approves-epstein",
     "source": "news",
-    "ts": 1796494406576,
+    "ts": 1796516354518,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.327,
+      "salience": 0.234,
       "articles": [
         {
           "title": "Senate unanimously approves Epstein Files Transparency Act II",
@@ -8036,18 +8036,11 @@ window.PRISM_CANDIDATES = [
           "domain": "koco.com",
           "seendate": "2026-12-03T00:30:00Z",
           "image": "https://kubrick.htvapps.com/htv-prod-media.s3.amazonaws.com/images/jeffrey-epstein-jpg-1563465663.jpg?crop=1xw%3A0.99984375xh%3Bcenter%2Ctop"
-        },
-        {
-          "title": "Senate unanimously approves Epstein Files Transparency Act II",
-          "url": "https://www.kcci.com/article/senate-unanimously-approves-epstein-files-transparency-act-ii/74592767",
-          "domain": "kcci.com",
-          "seendate": "2026-12-02T23:30:00Z",
-          "image": "https://kubrick.htvapps.com/htv-prod-media.s3.amazonaws.com/images/jeffrey-epstein-jpg-1563465663.jpg?crop=1xw%3A0.99984375xh%3Bcenter%2Ctop"
         }
       ]
     },
     "title": "Senate unanimously approves Epstein Files Transparency Act II",
-    "summary": "2026-12-03 wtae.com: Senate unanimously approves Epstein Files Transparency Act II\n2026-12-03 wmtw.com: Senate unanimously approves Epstein Files Transparency Act II\n2026-12-03 kcra.com: Senate unanimously approves Epstein Files Transparency Act II\n2026-12-03 koco.com: Senate unanimously approves Epstein Files Transparency Act II\n2026-12-02 kcci.com: Senate unanimously approves Epstein Files Transparency Act II",
+    "summary": "2026-12-03 wtae.com: Senate unanimously approves Epstein Files Transparency Act II\n2026-12-03 wmtw.com: Senate unanimously approves Epstein Files Transparency Act II\n2026-12-03 kcra.com: Senate unanimously approves Epstein Files Transparency Act II\n2026-12-03 koco.com: Senate unanimously approves Epstein Files Transparency Act II",
     "framingDraft": null,
     "suggestedAxes": null,
     "prevalentAxisGuess": null,
