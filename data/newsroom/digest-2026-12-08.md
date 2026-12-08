@@ -1,21 +1,22 @@
 # Newsroom digest — 2026-12-08
 
-Register: 252 objects · this scan: 0 new, 1 seen again, 0 returned.
+Register: 254 objects · this scan: 2 new, 1 seen again, 0 returned.
 
-## Queued for drafting (0)
-- (nothing cleared the bar)
+## Queued for drafting (1)
+- **Hegseth prepares to halt aid to Ukraine amid potential government shutdown : report** — ruling · ruled · holder: the Pentagon · formed 2026-12-08 · 3 outlets (peak 3) · `obj_thepenta_aid-government-halt-hegseth`
 
 ## Permanence breaks (went silent while unresolved)
 - **LFG !: Secy . Howard Lutnick agrees to testify in public before Senate committee** — hearing · compelled · holder: Commerce · formed 2026-12-03 · 3 outlets (peak 12) · `obj_commerce_agrees-before-committee-howard` · silent 5d after 3 scans
-- **Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to "California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision". — Senate the joint resolution (Joint Resolution Passed)** — bill · voted · holder: the Senate · formed 2026-12-03 · 0 outlets (peak 0) · `obj_bill_hjres-119-210` · silent 0d after 20 scans
-- **Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule issued by the Environmental Protection Agency relating to the "California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision". — Senate the joint resolution (Joint Resolution Passed)** — bill · voted · holder: the Senate · formed 2026-12-03 · 0 outlets (peak 0) · `obj_bill_hjres-119-213` · silent 0d after 20 scans
-- **A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the United States Fish and Wildlife Service and the National Oceanic and Atmospheric Administration relating to "Rescinding the Definition of 'Harm' Under the Endangered Species Act". — Senate the motion to proceed (Motion to Proceed Rejected)** — bill · voted · holder: the Senate · formed 2026-12-03 · 0 outlets (peak 0) · `obj_bill_sjres-119-204` · silent 0d after 20 scans
+- **Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to "California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision". — Senate the joint resolution (Joint Resolution Passed)** — bill · voted · holder: the Senate · formed 2026-12-03 · 0 outlets (peak 0) · `obj_bill_hjres-119-210` · silent 0d after 21 scans
+- **Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule issued by the Environmental Protection Agency relating to the "California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision". — Senate the joint resolution (Joint Resolution Passed)** — bill · voted · holder: the Senate · formed 2026-12-03 · 0 outlets (peak 0) · `obj_bill_hjres-119-213` · silent 0d after 21 scans
+- **A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the United States Fish and Wildlife Service and the National Oceanic and Atmospheric Administration relating to "Rescinding the Definition of 'Harm' Under the Endangered Species Act". — Senate the motion to proceed (Motion to Proceed Rejected)** — bill · voted · holder: the Senate · formed 2026-12-03 · 0 outlets (peak 0) · `obj_bill_sjres-119-204` · silent 0d after 21 scans
 
 ## Returned after a break
 - none today
 
 ## New objects (all)
-- none
+- **The Latest : US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China** — indictment · charged · holder: ? · formed 2026-12-08 · 3 outlets (peak 3) · `obj_x_alleges-china-chips-facilitated`
+- **Hegseth prepares to halt aid to Ukraine amid potential government shutdown : report** — ruling · ruled · holder: the Pentagon · formed 2026-12-08 · 3 outlets (peak 3) · `obj_thepenta_aid-government-halt-hegseth`
 
 ## Watching (70)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
