@@ -1,16 +1,15 @@
-# Newsroom digest — 2026-12-07
+# Newsroom digest — 2026-12-08
 
-Register: 252 objects · this scan: 0 new, 0 seen again, 0 returned.
+Register: 252 objects · this scan: 0 new, 1 seen again, 0 returned.
 
 ## Queued for drafting (0)
 - (nothing cleared the bar)
 
 ## Permanence breaks (went silent while unresolved)
-- **House passes bill to compel the release of more Epstein records** — vote · voted · holder: the House · formed 2026-12-02 · 3 outlets (peak 7) · `obj_thehouse_bill-compel-epstein-house` · silent 5d after 4 scans
-- **Bill allowing Epstein survivors to sue the Justice Department passes in the House** — vote · voted · holder: the Supreme Court · formed 2026-12-02 · 9 outlets (peak 23) · `obj_thesupre_allowing-bill-department-epstein` · silent 5d after 3 scans
-- **House Approves Bill Allowing Epstein Victims To Sue DOJ** — vote · voted · holder: the House · formed 2026-12-02 · 19 outlets (peak 19) · `obj_thehouse_allowing-approves-bill-doj` · silent 5d after 2 scans
-- **Newsom plans executive order to fast - track AI safety laws before they pass** — order · issued · holder: a state · formed 2026-12-02 · 3 outlets (peak 4) · `obj_astate_before-executive-fast-laws` · silent 5d after 2 scans
-- **A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by U.S. Immigration and Customs Enforcement of the Department of Homeland Security relating to "Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media". — Senate the motion to proceed (Motion to Proceed Rejected)** — bill · voted · holder: the Senate · formed 2026-12-02 · 0 outlets (peak 0) · `obj_bill_sjres-119-213` · silent 0d after 20 scans
+- **LFG !: Secy . Howard Lutnick agrees to testify in public before Senate committee** — hearing · compelled · holder: Commerce · formed 2026-12-03 · 3 outlets (peak 12) · `obj_commerce_agrees-before-committee-howard` · silent 5d after 3 scans
+- **Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to "California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision". — Senate the joint resolution (Joint Resolution Passed)** — bill · voted · holder: the Senate · formed 2026-12-03 · 0 outlets (peak 0) · `obj_bill_hjres-119-210` · silent 0d after 18 scans
+- **Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule issued by the Environmental Protection Agency relating to the "California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision". — Senate the joint resolution (Joint Resolution Passed)** — bill · voted · holder: the Senate · formed 2026-12-03 · 0 outlets (peak 0) · `obj_bill_hjres-119-213` · silent 0d after 18 scans
+- **A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the United States Fish and Wildlife Service and the National Oceanic and Atmospheric Administration relating to "Rescinding the Definition of 'Harm' Under the Endangered Species Act". — Senate the motion to proceed (Motion to Proceed Rejected)** — bill · voted · holder: the Senate · formed 2026-12-03 · 0 outlets (peak 0) · `obj_bill_sjres-119-204` · silent 0d after 18 scans
 
 ## Returned after a break
 - none today
