@@ -11226,7 +11226,9 @@ const LEGISLATION_DATA = [
   {
     "name": "A joint resolution providing for congressional disapproval of the agreement for civilian nuclear cooperation between the United States and the Kingdom of Saudi Arabia pursuant to section 123 of the Atomic Energy Act of 1954.",
     "meta": "S.J.Res. 221 · Reported · Foreign Policy",
-    "id": "sjres-119-221"
+    "id": "sjres-119-221",
+    "rc": 1,
+    "mm": 0.01
   },
   {
     "name": "COLLUDE Act",

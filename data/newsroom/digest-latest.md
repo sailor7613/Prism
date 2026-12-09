@@ -1,15 +1,17 @@
-# Newsroom digest — 2026-12-08
+# Newsroom digest — 2026-12-09
 
-Register: 254 objects · this scan: 0 new, 3 seen again, 0 returned.
+Register: 255 objects · this scan: 0 new, 2 seen again, 0 returned.
 
-## Queued for drafting (0)
-- (nothing cleared the bar)
+## Queued for drafting (1)
+- **A joint resolution providing for congressional disapproval of the agreement for civilian nuclear cooperation between the United States and the Kingdom of Saudi Arabia pursuant to section 123 of the Atomic Energy Act of 1954. — Senate the motion to proceed (Motion to Proceed Rejected)** — bill · voted · holder: the Senate · formed 2026-12-08 · 0 outlets (peak 0) · `obj_bill_sjres-119-221`
 
 ## Permanence breaks (went silent while unresolved)
-- **LFG !: Secy . Howard Lutnick agrees to testify in public before Senate committee** — hearing · compelled · holder: Commerce · formed 2026-12-03 · 3 outlets (peak 12) · `obj_commerce_agrees-before-committee-howard` · silent 5d after 3 scans
-- **Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to "California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision". — Senate the joint resolution (Joint Resolution Passed)** — bill · voted · holder: the Senate · formed 2026-12-03 · 0 outlets (peak 0) · `obj_bill_hjres-119-210` · silent 0d after 22 scans
-- **Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule issued by the Environmental Protection Agency relating to the "California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision". — Senate the joint resolution (Joint Resolution Passed)** — bill · voted · holder: the Senate · formed 2026-12-03 · 0 outlets (peak 0) · `obj_bill_hjres-119-213` · silent 0d after 22 scans
-- **A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the United States Fish and Wildlife Service and the National Oceanic and Atmospheric Administration relating to "Rescinding the Definition of 'Harm' Under the Endangered Species Act". — Senate the motion to proceed (Motion to Proceed Rejected)** — bill · voted · holder: the Senate · formed 2026-12-03 · 0 outlets (peak 0) · `obj_bill_sjres-119-204` · silent 0d after 22 scans
+- **Trump signs bill to speed up permitting for energy projects , promising $1 . 5T in investment** — law · signed · holder: the President · formed 2026-12-03 · 3 outlets (peak 4) · `obj_thepresi_bill-energy-investment-permitting` · silent 5d after 6 scans
+- **Clock ticking , US senators see path to deal to avoid government shutdown** — appropriation · funding · holder: the Senate · formed 2026-12-04 · 4 outlets (peak 5) · `obj_thesenat_avoid-clock-deal-government` · silent 5d after 6 scans
+- **Federal judge approves $35 million Epstein estate settlement with alleged victims** — vote · voted · holder: a federal court · formed 2026-12-04 · 4 outlets (peak 8) · `obj_afederal_alleged-approves-epstein-estate` · silent 5d after 2 scans
+- **Trump grants clemency to 63 , including for drug charges & Clean Air Act violations** — law · signed · holder: the President · formed 2026-12-04 · 7 outlets (peak 9) · `obj_thepresi_act-air-charges-clean` · silent 5d after 5 scans
+- **Illinois lawmakers pass bill aimed at keeping Bears in state** — vote · voted · holder: Congress · formed 2026-12-04 · 3 outlets (peak 5) · `obj_congress_aimed-bears-bill-illinois` · silent 5d after 6 scans
+- **Ex - Trump adviser John Bolton to be sentenced for sending classified material to relatives** — indictment · charged · holder: the President · formed 2026-12-04 · 9 outlets (peak 9) · `obj_thepresi_adviser-bolton-classified-john` · silent 5d after 4 scans
 
 ## Returned after a break
 - none today
