@@ -1,10 +1,9 @@
 # Newsroom digest — 2026-12-09
 
-Register: 257 objects · this scan: 2 new, 2 seen again, 0 returned.
+Register: 257 objects · this scan: 0 new, 2 seen again, 0 returned.
 
-## Queued for drafting (2)
-- **Spanberger urges new Congress to repeal Medicaid , SNAP changes under Trump law** — rule · ruled (agency) · holder: Congress · formed 2026-12-09 · 3 outlets (peak 3) · `obj_congress_changes-congress-law-medicaid`
-- **Federal judge blocks more unredacted USAID file releases** — ruling · ruled · holder: a federal court · formed 2026-12-09 · 3 outlets (peak 3) · `obj_afederal_blocks-federal-file-judge`
+## Queued for drafting (0)
+- (nothing cleared the bar)
 
 ## Permanence breaks (went silent while unresolved)
 - **Trump signs bill to speed up permitting for energy projects , promising $1 . 5T in investment** — law · signed · holder: the President · formed 2026-12-03 · 3 outlets (peak 4) · `obj_thepresi_bill-energy-investment-permitting` · silent 5d after 6 scans
@@ -18,8 +17,7 @@ Register: 257 objects · this scan: 2 new, 2 seen again, 0 returned.
 - none today
 
 ## New objects (all)
-- **Spanberger urges new Congress to repeal Medicaid , SNAP changes under Trump law** — rule · ruled (agency) · holder: Congress · formed 2026-12-09 · 3 outlets (peak 3) · `obj_congress_changes-congress-law-medicaid`
-- **Federal judge blocks more unredacted USAID file releases** — ruling · ruled · holder: a federal court · formed 2026-12-09 · 3 outlets (peak 3) · `obj_afederal_blocks-federal-file-judge`
+- none
 
 ## Watching (70)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
