@@ -1,23 +1,19 @@
-# Newsroom digest — 2026-12-09
+# Newsroom digest — 2026-12-10
 
-Register: 257 objects · this scan: 0 new, 2 seen again, 0 returned.
+Register: 259 objects · this scan: 2 new, 4 seen again, 0 returned.
 
-## Queued for drafting (0)
-- (nothing cleared the bar)
+## Queued for drafting (1)
+- **Kenya court strikes down $2 . 45 Billion U . S . health deal over patient privacy concerns** — ruling · ruled · holder: a federal court · formed 2026-12-09 · 3 outlets (peak 3) · `obj_afederal_billion-concerns-court-deal`
 
 ## Permanence breaks (went silent while unresolved)
-- **Trump signs bill to speed up permitting for energy projects , promising $1 . 5T in investment** — law · signed · holder: the President · formed 2026-12-03 · 3 outlets (peak 4) · `obj_thepresi_bill-energy-investment-permitting` · silent 5d after 6 scans
-- **Clock ticking , US senators see path to deal to avoid government shutdown** — appropriation · funding · holder: the Senate · formed 2026-12-04 · 4 outlets (peak 5) · `obj_thesenat_avoid-clock-deal-government` · silent 5d after 6 scans
-- **Federal judge approves $35 million Epstein estate settlement with alleged victims** — vote · voted · holder: a federal court · formed 2026-12-04 · 4 outlets (peak 8) · `obj_afederal_alleged-approves-epstein-estate` · silent 5d after 2 scans
-- **Trump grants clemency to 63 , including for drug charges & Clean Air Act violations** — law · signed · holder: the President · formed 2026-12-04 · 7 outlets (peak 9) · `obj_thepresi_act-air-charges-clean` · silent 5d after 5 scans
-- **Illinois lawmakers pass bill aimed at keeping Bears in state** — vote · voted · holder: Congress · formed 2026-12-04 · 3 outlets (peak 5) · `obj_congress_aimed-bears-bill-illinois` · silent 5d after 6 scans
-- **Ex - Trump adviser John Bolton to be sentenced for sending classified material to relatives** — indictment · charged · holder: the President · formed 2026-12-04 · 9 outlets (peak 9) · `obj_thepresi_adviser-bolton-classified-john` · silent 5d after 4 scans
+- none today
 
 ## Returned after a break
 - none today
 
 ## New objects (all)
-- none
+- **Missouri lawsuit claims a fertilizer industry cartel is driving up farm and food costs** — suit · sued · holder: ? · formed 2026-12-09 · 5 outlets (peak 5) · `obj_x_cartel-claims-costs-driving`
+- **Kenya court strikes down $2 . 45 Billion U . S . health deal over patient privacy concerns** — ruling · ruled · holder: a federal court · formed 2026-12-09 · 3 outlets (peak 3) · `obj_afederal_billion-concerns-court-deal`
 
 ## Watching (70)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
