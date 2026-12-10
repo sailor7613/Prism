@@ -1,9 +1,9 @@
 # Newsroom digest — 2026-12-10
 
-Register: 260 objects · this scan: 0 new, 1 seen again, 0 returned.
+Register: 266 objects · this scan: 6 new, 0 seen again, 0 returned.
 
 ## Queued for drafting (1)
-- **Ukraine Support Act — Senate cloture on the motion to proceed (Cloture on the Motion to Proceed Rejected)** — bill · voted · holder: the Senate · formed 2026-12-09 · 0 outlets (peak 0) · `obj_bill_hr-119-2913`
+- **Obama Urges Democrats To End Senate Filibuster** — vote · voted · holder: the Senate · formed 2026-12-09 · 12 outlets (peak 12) · `obj_thesenat_democrats-end-filibuster-obama`
 
 ## Permanence breaks (went silent while unresolved)
 - none today
@@ -12,9 +12,14 @@ Register: 260 objects · this scan: 0 new, 1 seen again, 0 returned.
 - none today
 
 ## New objects (all)
-- none
+- **House Votes To Ban Chinese Cars In The U . S .** — vote · voted · holder: the House · formed 2026-12-10 · 6 outlets (peak 6) · `obj_thehouse_ban-cars-chinese-house`
+- **House readies backup to avoid government shutdown as Senate weighs broader plan** — appropriation · funding · holder: the House · formed 2026-12-10 · 5 outlets (peak 5) · `obj_thehouse_avoid-backup-broader-government`
+- **Obama Urges Democrats To End Senate Filibuster** — vote · voted · holder: the Senate · formed 2026-12-09 · 12 outlets (peak 12) · `obj_thesenat_democrats-end-filibuster-obama`
+- **House Passes Bill To Avert Shutdown , Punts Budget Fight To Next Democrat - Controlled Congress** — vote · voted · holder: the House · formed 2026-12-09 · 12 outlets (peak 12) · `obj_thehouse_avert-bill-budget-congress`
+- **Nvidia CEO Jensen Huang returning to House for classified hearing** — hearing · compelled · holder: the House · formed 2026-12-10 · 3 outlets (peak 3) · `obj_thehouse_ceo-classified-hearing-house`
+- **How Nvidia has tried to influence congressional regulation** — rule · ruled (agency) · holder: ? · formed 2026-12-10 · 3 outlets (peak 3) · `obj_x_congressional-how-influence-nvidia`
 
-## Watching (70)
+## Watching (73)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
 - **Former state senator sentenced to 16 months in child solicitation case** — indictment · charged · holder: the Senate · formed 2026-09-23 · 4 outlets (peak 4) · `obj_thesenat_case-child-former-months`
 - **CNN , MS NOW and Politico back at the White House after judge ordered Trump to lift ban** — ruling · ruled · holder: the House · formed 2026-09-24 · 18 outlets (peak 18) · `obj_thehouse_back-ban-cnn-house`
