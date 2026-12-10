@@ -1,9 +1,9 @@
 # Newsroom digest — 2026-12-10
 
-Register: 259 objects · this scan: 2 new, 4 seen again, 0 returned.
+Register: 260 objects · this scan: 0 new, 1 seen again, 0 returned.
 
 ## Queued for drafting (1)
-- **Kenya court strikes down $2 . 45 Billion U . S . health deal over patient privacy concerns** — ruling · ruled · holder: a federal court · formed 2026-12-09 · 3 outlets (peak 3) · `obj_afederal_billion-concerns-court-deal`
+- **Ukraine Support Act — Senate cloture on the motion to proceed (Cloture on the Motion to Proceed Rejected)** — bill · voted · holder: the Senate · formed 2026-12-09 · 0 outlets (peak 0) · `obj_bill_hr-119-2913`
 
 ## Permanence breaks (went silent while unresolved)
 - none today
@@ -12,8 +12,7 @@ Register: 259 objects · this scan: 2 new, 4 seen again, 0 returned.
 - none today
 
 ## New objects (all)
-- **Missouri lawsuit claims a fertilizer industry cartel is driving up farm and food costs** — suit · sued · holder: ? · formed 2026-12-09 · 5 outlets (peak 5) · `obj_x_cartel-claims-costs-driving`
-- **Kenya court strikes down $2 . 45 Billion U . S . health deal over patient privacy concerns** — ruling · ruled · holder: a federal court · formed 2026-12-09 · 3 outlets (peak 3) · `obj_afederal_billion-concerns-court-deal`
+- none
 
 ## Watching (70)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`

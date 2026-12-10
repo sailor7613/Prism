@@ -20931,7 +20931,7 @@
    "formedOn": "2026-12-02",
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-02",
-   "scans": 29,
+   "scans": 30,
    "outlets": 0,
    "peakOutlets": 0,
    "status": "queued",
@@ -21697,7 +21697,7 @@
    "formedOn": "2026-12-03",
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-03",
-   "scans": 26,
+   "scans": 27,
    "outlets": 0,
    "peakOutlets": 0,
    "status": "queued",
@@ -21796,7 +21796,7 @@
    "formedOn": "2026-12-03",
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-03",
-   "scans": 26,
+   "scans": 27,
    "outlets": 0,
    "peakOutlets": 0,
    "status": "watch",
@@ -21893,7 +21893,7 @@
    "formedOn": "2026-12-03",
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-03",
-   "scans": 26,
+   "scans": 27,
    "outlets": 0,
    "peakOutlets": 0,
    "status": "watch",
@@ -22319,7 +22319,7 @@
    "formedOn": "2026-12-08",
    "firstSeen": "2026-12-08T17:15:00Z",
    "lastSeen": "2026-12-08T17:15:00Z",
-   "scans": 6,
+   "scans": 7,
    "outlets": 3,
    "peakOutlets": 3,
    "status": "new",
@@ -22381,7 +22381,7 @@
    "peakOutlets": 3,
    "status": "queued",
    "permanence": {
-    "silentDays": 0,
+    "silentDays": 2,
     "breaks": [],
     "returns": []
    },
@@ -22447,7 +22447,7 @@
    "formedOn": "2026-12-08",
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-08",
-   "scans": 4,
+   "scans": 5,
    "outlets": 0,
    "peakOutlets": 0,
    "status": "queued",
@@ -22527,7 +22527,7 @@
    "peakOutlets": 3,
    "status": "queued",
    "permanence": {
-    "silentDays": 0,
+    "silentDays": 1,
     "breaks": [],
     "returns": []
    },
@@ -22584,7 +22584,7 @@
    "peakOutlets": 3,
    "status": "queued",
    "permanence": {
-    "silentDays": 0,
+    "silentDays": 1,
     "breaks": [],
     "returns": []
    },
@@ -22643,7 +22643,7 @@
    "peakOutlets": 5,
    "status": "new",
    "permanence": {
-    "silentDays": 0,
+    "silentDays": 1,
     "breaks": [],
     "returns": []
    },
@@ -22715,7 +22715,7 @@
    "peakOutlets": 3,
    "status": "queued",
    "permanence": {
-    "silentDays": 0,
+    "silentDays": 1,
     "breaks": [],
     "returns": []
    },
@@ -22747,18 +22747,78 @@
    ],
    "aliases": [],
    "queuedOn": "2026-12-10"
+  },
+  {
+   "oid": "obj_bill_hr-119-2913",
+   "headline": "Ukraine Support Act — Senate cloture on the motion to proceed (Cloture on the Motion to Proceed Rejected)",
+   "tokens": [
+    "ukraine",
+    "support",
+    "act"
+   ],
+   "kind": "bill",
+   "verb": "voted",
+   "holder": "the Senate",
+   "formedOn": "2026-12-09",
+   "firstSeen": "2026-12-09",
+   "lastSeen": "2026-12-09",
+   "scans": 1,
+   "outlets": 0,
+   "peakOutlets": 0,
+   "status": "queued",
+   "permanence": {
+    "silentDays": 0,
+    "breaks": [],
+    "returns": []
+   },
+   "inversions": [],
+   "drafts": {},
+   "live": null,
+   "articles": [],
+   "aliases": [],
+   "legislation": {
+    "billId": "hr-119-2913",
+    "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2913",
+    "salience": 0.86,
+    "lastVote": {
+     "on": "2026-12-09",
+     "chamber": "senate",
+     "question": "On Cloture on the Motion to Proceed",
+     "result": "Cloture on the Motion to Proceed Rejected",
+     "totals": {
+      "yea": 45,
+      "nay": 50,
+      "present": 0,
+      "notVoting": 5
+     },
+     "party": {
+      "D": {
+       "yea": 0,
+       "nay": 42
+      },
+      "R": {
+       "yea": 45,
+       "nay": 6
+      },
+      "I": {
+       "yea": 0,
+       "nay": 2
+      }
+     }
+    },
+    "roll": 1
+   },
+   "tethers": [
+    {
+     "billId": "hr-119-2913",
+     "relation": "object",
+     "statusAsOf": "2026-12-09 On Cloture on the Motion to Proceed — Cloture on the Motion to Proceed Rejected"
+    }
+   ],
+   "queuedOn": "2026-12-10"
   }
  ],
  "scans": [
-  {
-   "on": "2026-11-24",
-   "at": "2026-11-25T00:01:42.594Z",
-   "articles": 350,
-   "clusters": 217,
-   "new": 1,
-   "queued": [],
-   "fixture": false
-  },
   {
    "on": "2026-11-25",
    "at": "2026-11-25T08:57:10.677Z",
@@ -23330,8 +23390,19 @@
     "obj_afederal_billion-concerns-court-deal"
    ],
    "fixture": false
+  },
+  {
+   "on": "2026-12-10",
+   "at": "2026-12-10T14:41:37.338Z",
+   "articles": 80,
+   "clusters": 60,
+   "new": 0,
+   "queued": [
+    "obj_bill_hr-119-2913"
+   ],
+   "fixture": false
   }
  ],
- "updatedAt": "2026-12-10T03:28:22.824Z",
+ "updatedAt": "2026-12-10T14:41:37.338Z",
  "overlayAppliedAt": "2026-11-10T08:03:15.187Z"
 }
