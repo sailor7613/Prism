@@ -1,9 +1,9 @@
-# Newsroom digest — 2026-12-10
+# Newsroom digest — 2026-12-11
 
-Register: 266 objects · this scan: 6 new, 0 seen again, 0 returned.
+Register: 266 objects · this scan: 0 new, 5 seen again, 0 returned.
 
-## Queued for drafting (1)
-- **Obama Urges Democrats To End Senate Filibuster** — vote · voted · holder: the Senate · formed 2026-12-09 · 12 outlets (peak 12) · `obj_thesenat_democrats-end-filibuster-obama`
+## Queued for drafting (0)
+- (nothing cleared the bar)
 
 ## Permanence breaks (went silent while unresolved)
 - none today
@@ -12,12 +12,7 @@ Register: 266 objects · this scan: 6 new, 0 seen again, 0 returned.
 - none today
 
 ## New objects (all)
-- **House Votes To Ban Chinese Cars In The U . S .** — vote · voted · holder: the House · formed 2026-12-10 · 6 outlets (peak 6) · `obj_thehouse_ban-cars-chinese-house`
-- **House readies backup to avoid government shutdown as Senate weighs broader plan** — appropriation · funding · holder: the House · formed 2026-12-10 · 5 outlets (peak 5) · `obj_thehouse_avoid-backup-broader-government`
-- **Obama Urges Democrats To End Senate Filibuster** — vote · voted · holder: the Senate · formed 2026-12-09 · 12 outlets (peak 12) · `obj_thesenat_democrats-end-filibuster-obama`
-- **House Passes Bill To Avert Shutdown , Punts Budget Fight To Next Democrat - Controlled Congress** — vote · voted · holder: the House · formed 2026-12-09 · 12 outlets (peak 12) · `obj_thehouse_avert-bill-budget-congress`
-- **Nvidia CEO Jensen Huang returning to House for classified hearing** — hearing · compelled · holder: the House · formed 2026-12-10 · 3 outlets (peak 3) · `obj_thehouse_ceo-classified-hearing-house`
-- **How Nvidia has tried to influence congressional regulation** — rule · ruled (agency) · holder: ? · formed 2026-12-10 · 3 outlets (peak 3) · `obj_x_congressional-how-influence-nvidia`
+- none
 
 ## Watching (73)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
