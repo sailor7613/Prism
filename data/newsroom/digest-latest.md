@@ -1,18 +1,18 @@
-# Newsroom digest — 2026-12-11
+# Newsroom digest — 2026-12-12
 
-Register: 266 objects · this scan: 0 new, 5 seen again, 0 returned.
+Register: 267 objects · this scan: 1 new, 1 seen again, 0 returned.
 
-## Queued for drafting (0)
-- (nothing cleared the bar)
+## Queued for drafting (1)
+- **Mississippi approves new House and Senate maps to boost Republican seats** — vote · voted · holder: the House · formed 2026-12-12 · 3 outlets (peak 3) · `obj_thehouse_approves-boost-house-maps`
 
 ## Permanence breaks (went silent while unresolved)
-- none today
+- **He loved his public radio job . Then Alabama passed the Gulf of America law** — vote · voted · holder: ? · formed 2026-12-07 · 5 outlets (peak 5) · `obj_x_alabama-america-gulf-job` · silent 5d after 6 scans
 
 ## Returned after a break
 - none today
 
 ## New objects (all)
-- none
+- **Mississippi approves new House and Senate maps to boost Republican seats** — vote · voted · holder: the House · formed 2026-12-12 · 3 outlets (peak 3) · `obj_thehouse_approves-boost-house-maps`
 
 ## Watching (73)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
