@@ -8,7 +8,7 @@ Register: 267 objects · this scan: 0 new, 1 seen again, 0 returned.
 ## Permanence breaks (went silent while unresolved)
 - **The Latest : US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China** — indictment · charged · holder: ? · formed 2026-12-08 · 3 outlets (peak 3) · `obj_x_alleges-china-chips-facilitated` · silent 5d after 7 scans
 - **Hegseth prepares to halt aid to Ukraine amid potential government shutdown : report** — ruling · ruled · holder: the Pentagon · formed 2026-12-08 · 3 outlets (peak 3) · `obj_thepenta_aid-government-halt-hegseth` · silent 5d after 6 scans
-- **A joint resolution providing for congressional disapproval of the agreement for civilian nuclear cooperation between the United States and the Kingdom of Saudi Arabia pursuant to section 123 of the Atomic Energy Act of 1954. — Senate the motion to proceed (Motion to Proceed Rejected)** — bill · voted · holder: the Senate · formed 2026-12-08 · 0 outlets (peak 0) · `obj_bill_sjres-119-221` · silent 0d after 14 scans
+- **A joint resolution providing for congressional disapproval of the agreement for civilian nuclear cooperation between the United States and the Kingdom of Saudi Arabia pursuant to section 123 of the Atomic Energy Act of 1954. — Senate the motion to proceed (Motion to Proceed Rejected)** — bill · voted · holder: the Senate · formed 2026-12-08 · 0 outlets (peak 0) · `obj_bill_sjres-119-221` · silent 0d after 15 scans
 
 ## Returned after a break
 - none today
