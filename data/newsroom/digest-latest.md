@@ -1,4 +1,4 @@
-# Newsroom digest — 2026-12-12
+# Newsroom digest — 2026-12-13
 
 Register: 267 objects · this scan: 0 new, 1 seen again, 0 returned.
 
@@ -6,7 +6,9 @@ Register: 267 objects · this scan: 0 new, 1 seen again, 0 returned.
 - (nothing cleared the bar)
 
 ## Permanence breaks (went silent while unresolved)
-- **He loved his public radio job . Then Alabama passed the Gulf of America law** — vote · voted · holder: ? · formed 2026-12-07 · 5 outlets (peak 5) · `obj_x_alabama-america-gulf-job` · silent 5d after 6 scans
+- **The Latest : US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China** — indictment · charged · holder: ? · formed 2026-12-08 · 3 outlets (peak 3) · `obj_x_alleges-china-chips-facilitated` · silent 5d after 7 scans
+- **Hegseth prepares to halt aid to Ukraine amid potential government shutdown : report** — ruling · ruled · holder: the Pentagon · formed 2026-12-08 · 3 outlets (peak 3) · `obj_thepenta_aid-government-halt-hegseth` · silent 5d after 6 scans
+- **A joint resolution providing for congressional disapproval of the agreement for civilian nuclear cooperation between the United States and the Kingdom of Saudi Arabia pursuant to section 123 of the Atomic Energy Act of 1954. — Senate the motion to proceed (Motion to Proceed Rejected)** — bill · voted · holder: the Senate · formed 2026-12-08 · 0 outlets (peak 0) · `obj_bill_sjres-119-221` · silent 0d after 14 scans
 
 ## Returned after a break
 - none today
