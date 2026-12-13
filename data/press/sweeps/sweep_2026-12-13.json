@@ -1,0 +1,1576 @@
+{
+ "schema": "press/sweep/v1",
+ "date": "2026-12-13",
+ "index": "roster",
+ "objects": [
+  "blockade",
+  "bypass",
+  "chips",
+  "diesel",
+  "diesel-cargo",
+  "dollar",
+  "dyed-diesel",
+  "eu-stocks",
+  "exit-poll",
+  "farm-relief",
+  "fed",
+  "forever-war",
+  "gecf",
+  "ghost-fleet",
+  "gulf-pact",
+  "heating-oil",
+  "hormuz",
+  "housing",
+  "iran",
+  "iran-strikes",
+  "iran-terms",
+  "iran-war",
+  "iron-gate",
+  "june-mou",
+  "me-sen",
+  "midterms",
+  "refining-margin",
+  "russia-sanctions",
+  "shutdown",
+  "tariffs",
+  "tx-sen",
+  "venezuela",
+  "war-cost",
+  "war-funding",
+  "war-powers",
+  "wh-memo"
+ ],
+ "registerObjects": 50,
+ "route": "press-sweep.py on the GitHub Action (keyless; captions via yt-dlp, non-fatal)",
+ "publications": {
+  "daily-show": {
+   "station": "LI",
+   "items": 4,
+   "hits": 2,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCwWhs_6x42TyRM4Wstoq8HA"
+   ],
+   "note": null
+  },
+  "al-jazeera": {
+   "station": "LI",
+   "items": 25,
+   "hits": 6,
+   "feeds": [
+    "www.aljazeera.com/xml/rss/all.xml"
+   ],
+   "note": null
+  },
+  "ms-now": {
+   "station": "LI",
+   "items": 15,
+   "hits": 6,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCaXkIU1QidjPwiAYu6GcHjg"
+   ],
+   "note": null
+  },
+  "npr-pbs": {
+   "station": "LI",
+   "items": 34,
+   "hits": 11,
+   "feeds": [
+    "feeds.npr.org/1001/rss.xml",
+    "feeds.npr.org/1014/rss.xml",
+    "www.pbs.org/newshour/feeds/rss/headlines"
+   ],
+   "note": null
+  },
+  "atlantic": {
+   "station": "LI",
+   "items": 8,
+   "hits": 0,
+   "feeds": [
+    "www.theatlantic.com/feed/all/"
+   ],
+   "note": null
+  },
+  "the-close": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "odd-lots": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "surveillance": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "bloomberg-streams": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "breaking-points": {
+   "station": "LP+RP",
+   "items": 1,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCDRIjKy6eZOvKtOELtTdeUA"
+   ],
+   "note": null
+  },
+  "secular-talk": {
+   "station": "LP",
+   "items": 1,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCldfgbzNILYZA4dmDt4Cd6A"
+   ],
+   "note": null
+  },
+  "hasan": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCnI_h3e6b5jGLfly2SY57SA"
+   ],
+   "note": null
+  },
+  "chapo": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "note": "no feed on file — add `feeds` to the roster entry"
+  },
+  "tcn": {
+   "station": "RP",
+   "items": 5,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCjjBjVc0b1cIpNGEeZtS2lg"
+   ],
+   "note": null
+  },
+  "freepress": {
+   "station": "RP",
+   "items": 1,
+   "hits": 0,
+   "feeds": [
+    "www.thefp.com/feed"
+   ],
+   "note": null
+  },
+  "tim-dillon": {
+   "station": "RP",
+   "items": 0,
+   "hits": 0,
+   "note": "no feed on file — add `feeds` to the roster entry"
+  },
+  "nyt": {
+   "station": "LI",
+   "items": 52,
+   "hits": 11,
+   "feeds": [
+    "rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/World.xml",
+    "feeds.simplecast.com/54nAGcIl"
+   ],
+   "note": null
+  },
+  "fox": {
+   "station": "RI?",
+   "items": 49,
+   "hits": 31,
+   "feeds": [
+    "moxie.foxnews.com/google-publisher/latest.xml",
+    "moxie.foxnews.com/google-publisher/politics.xml",
+    "moxie.foxnews.com/google-publisher/world.xml",
+    "moxie.foxbusiness.com/google-publisher/latest.xml"
+   ],
+   "note": null
+  },
+  "grayzone": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "thegrayzone.com/feed/"
+   ],
+   "note": null
+  },
+  "shapiro": {
+   "station": "RP",
+   "items": 2,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCxUQLGMbb2cI8CqiwZ0WhAQ"
+   ],
+   "note": null
+  },
+  "kirk": {
+   "station": "RP",
+   "items": 4,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCVrK_pMRp_q8IelpfUCTGLQ"
+   ],
+   "note": null
+  },
+  "bad-faith": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "badfaith.libsyn.com/rss"
+   ],
+   "note": null
+  }
+ },
+ "queue": [
+  {
+   "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
+   "dek": "Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches.",
+   "opening": "",
+   "published": "2026-12-13T20:16:17+00:00",
+   "link": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "venezuela": [
+     "venezuela",
+     "maduro"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Lee Majors,Star of ‘Fall Guy’ and ‘The Six Million Dollar Man,’ Dies at 87",
+   "dek": "He played Col. Steve Austin in the sci-fi action series. He also appeared in other television series, such as “The Big Valley” and “The Fall Guy.”",
+   "opening": "",
+   "published": "2026-12-13T20:15:53+00:00",
+   "link": "https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Are altered allegiances affecting the Ukraine war?",
+   "dek": "Diplomatic relations between the United States, Russia and Ukraine are shifting.",
+   "opening": "",
+   "published": "2026-12-13T19:50:40+00:00",
+   "link": "https://www.aljazeera.com/video/inside-story/2026/12/13/are-altered-allegiances-affecting-the-ukraine-war?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "obj_bill_hjres-119-210": [
+     "united",
+     "states"
+    ],
+    "obj_bill_hjres-119-213": [
+     "united",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Lawrence: Huang's 'CATASTROPHE' is a PROBLEM for Trump | The Last Word Weekly Highlights",
+   "dek": "Watch some of the best segments this week from 'The Last Word with Lawrence O'Donnell' and watch weeknights at 10pm EST on MS NOW. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/ #Trump #JensenHuang #Nvidia",
+   "opening": "",
+   "published": "2026-12-13T19:47:12+00:00",
+   "link": "https://www.youtube.com/watch?v=Lq8WcMPWlRI",
+   "videoId": "Lq8WcMPWlRI",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_thehouse_ceo-classified-hearing-house": [
+     "nvidia",
+     "huang"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste.",
+   "dek": "There is a stubborn dispute over tariffs on the spirits in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.",
+   "opening": "",
+   "published": "2026-12-13T17:56:46+00:00",
+   "link": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "tariffs": [
+     "tariff",
+     "trade deal"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Can Congress appoint a special prosecutor to look into Nvidia?",
+   "dek": "This week on “Answers with Andrew Weissmann,” Andrew Weissmann answers Member-submitted questions on how to combat a two-tiered justice system, one Member’s idea for Supreme Court reform and what he thinks about Todd Blanche’s recent AI memo. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of ou",
+   "opening": "",
+   "published": "2026-12-13T17:39:23+00:00",
+   "link": "https://www.youtube.com/shorts/H1Li8CRTmis",
+   "videoId": "H1Li8CRTmis",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_commerce_before-congress-house-lutnick": [
+     "congress",
+     "nvidia"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Maddow on the new initiative aimed at FIXING the DOJ post-Trump",
+   "dek": "As Democrats prepare to investigate the Justice Department in the new Congress, former DOJ and FBI officials are looking at efforts to restore the department after Trump leaves office. @ Rachel Maddow breaks down a new initiative aimed at doing just that. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important ",
+   "opening": "",
+   "published": "2026-12-13T17:08:09+00:00",
+   "link": "https://www.youtube.com/shorts/8mUdmn9rz2g",
+   "videoId": "8mUdmn9rz2g",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thesupre_allowing-bill-department-epstein": [
+     "justice",
+     "department"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "BREAKING: Louisiana Republicans win remaining House seats of 2026 midterms",
+   "dek": "Republicans won the final House races of the 2026 midterms. Republican State Representative Gabe Firment won Louisiana’s 5th District, and Republican State Senator Blake Miguez won Louisiana’s 6th District. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now",
+   "opening": "",
+   "published": "2026-12-13T17:06:00+00:00",
+   "link": "https://www.youtube.com/shorts/QEaJX5O_yts",
+   "videoId": "QEaJX5O_yts",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "midterms": [
+     "midterm",
+     "house race"
+    ],
+    "obj_thehouse_approves-boost-house-maps": [
+     "republican",
+     "seats"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Kara Swisher on “sad, pathetic” Jensen Huang and the “REALLY DUMB” thing he overlooked",
+   "dek": "What makes Jensen Huang think that beautiful women wanted him for his mind?” Nicolle Wallace asks Kara Swisher on this week’s episode of The Best People. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/",
+   "opening": "",
+   "published": "2026-12-13T17:04:06+00:00",
+   "link": "https://www.youtube.com/shorts/i7UtpRO5Wzw",
+   "videoId": "i7UtpRO5Wzw",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thehouse_ceo-classified-hearing-house": [
+     "jensen",
+     "huang"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "HOT SEAT: Lutnick ‘better prepare’ to be GRILLED",
+   "dek": "Commerce Secretary Howard Lutnick is expected to appear on Capitol Hill and face questions about the administration’s handling of Nvidia, the export of advanced AI chips, and whether the Commerce Department did enough to prevent sensitive American technology from ending up in Chinese hands. MS NOW political analyst Molly Jong-Fast and former top congressional investigator for Senate Democratic leader Chuck Schumer, Jim Secreto, join “The Weekend” to discuss. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow Become an MS NOW Member! Join u",
+   "opening": "",
+   "published": "2026-12-13T17:00:09+00:00",
+   "link": "https://www.youtube.com/watch?v=V8NHNnslNds",
+   "videoId": "V8NHNnslNds",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_thesenat_appearance-backs-chair-china": [
+     "lutnick",
+     "nvidia"
+    ],
+    "obj_commerce_before-congress-house-lutnick": [
+     "lutnick",
+     "nvidia"
+    ],
+    "obj_commerce_agrees-before-committee-howard": [
+     "howard",
+     "lutnick"
+    ],
+    "obj_x_alleges-china-chips-facilitated": [
+     "nvidia",
+     "chips"
+    ],
+    "obj_x_congressional-how-influence-nvidia": [
+     "nvidia",
+     "congressional"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "India and Canada strike landmark trade deal after years of tensions",
+   "dek": "India and Canada have finalised a landmark deal, aiming to double bilateral trade by 2030.",
+   "opening": "",
+   "published": "2026-12-13T16:55:58+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "tariffs": [
+     "trade deal"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Iran’s FM makes historic Libya visit in push for African ties",
+   "dek": "Iran’s Foreign Minister Abbas Araghchi is visiting Libya and Niger as Tehran seeks new markets amid a US naval blockade.",
+   "opening": "",
+   "published": "2026-12-13T16:41:14+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/irans-fm-makes-historic-libya-visit-in-push-for-african-ties?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran",
+     "tehran"
+    ],
+    "iran-terms": [
+     "naval blockade"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
+   "dek": "Europe has long been in the middle of superpower jockeying for tech supremacy. Now it’s balancing its interests amid suspicions heightened by evidence of a lax U.S.",
+   "opening": "",
+   "published": "2026-12-13T16:23:19+00:00",
+   "link": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_thesenat_appearance-backs-chair-china": [
+     "nvidia",
+     "china"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "This war is so won #DailyShow #IranWar #Trump",
+   "dek": "",
+   "opening": "",
+   "published": "2026-12-13T16:00:18+00:00",
+   "link": "https://www.youtube.com/shorts/bnhZ0s9LZ2c",
+   "videoId": "bnhZ0s9LZ2c",
+   "publication": "daily-show",
+   "source": "daily-show",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Six Colombian soldiers killed in attack near Venezuelan border",
+   "dek": "President Abelardo de la Espriella has pledged to pursue those responsible as violence by armed groups escalates.",
+   "opening": "",
+   "published": "2026-12-13T16:00:03+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "venezuela": [
+     "venezuela"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Iran’s authorities defiant as US eyes squeezed Chinese oil exports",
+   "dek": "China has reduced consumption and bought from other suppliers, but is expected to resume Iranian imports.",
+   "opening": "",
+   "published": "2026-12-13T15:41:55+00:00",
+   "link": "https://www.aljazeera.com/economy/2026/12/13/irans-authorities-defiant-as-us-eyes-squeezed-chinese-oil-exports?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump to host Israel's new leader for pivotal talks in Florida after Netanyahu era",
+   "dek": "President Donald Trump will take a break from his holiday to host Israeli Prime Minister Gadi Eisenkot for talks on Iran, Gaza and other issues at Mar-a-Lago, a U.S. official says.",
+   "opening": "President Donald Trump will host newly installed Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago in Palm Beach, Florida, for talks on Iran, Gaza and other issues, according to reports. Citing a U.S. official, The Associated Press reported Trump will take a break from his Christmas holiday to meet with Eisenkot. Eisenkot became Israel’s prime minister last week after the Knesset approved his minority government in a 58-50 confidence vote, with 11 abstentions. He succeeded Benjamin Netanyahu. This is a developing story. Please check back for updates.",
+   "published": "2026-12-13T15:13:21-05:00",
+   "link": "https://www.foxnews.com/politics/trump-host-israels-new-leader-pivotal-talks-florida-after-netanyahu-era",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Iraqi foreign minister: ‘Decision-making is coming back into Iraqi hands’",
+   "dek": "Fuad Hussein says balancing relationships with Tehran and Washington is key to regional stability.",
+   "opening": "",
+   "published": "2026-12-13T15:12:09+00:00",
+   "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/13/iraqi-foreign-minister-decision-making-is-coming-back-into-iraqi-hands?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "tehran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Bucs' social media team freaks out players with one simple question: 'This is a f—ing set up'",
+   "dek": "The Tampa Bay Buccaneers&apos; social media team stumped Baker Mayfield, Vita Vea and Cody Mauch with a voting question that left players visibly wary.",
+   "opening": "What terrifies the Tampa Bay Buccaneers the most? Hint: It definitely has nothing to do with anyone they face off against on the field as far as anyone can tell. It might actually be their social media team. THE CRAIG CARTON SHOW–UNFILTERED, UNAPOLOGETIC AND UNMISSABLE. DOWNLOAD HIS DAILY PODCAST NOW! The Buccaneers’ own band of swashbuckling social media creators posed a simple question to players as they were walking around the locker room: \"Who did you vote for?\" Some players, including star quarterback Baker Mayfield , were stopped dead in their tracks. \"In what?\" Mayfield responded. \"This is a f—ing set up.\" Defensive back Keion Scott stepped away from the camera. Defensive tackle Vita Vea had a sly smile. Offensive lineman Cody Mauch said he voted for Paralympian superstar Ezra Frech, who was on \"Dancing with the Stars.\" It wasn’t exactly what the social media team wanted to hear. \"I didn’t get a chance to vote yet. Who’s on the ballot?\" wide receiver Tez Johnson asked. CLICK HERE FOR MORE OUTKICK SPORTS COVERAGE Finally, the person behind the camera told the players that he meant who they voted for the Pro Bowl. \"Where are you getting these videos?\" Mayfield asked. \"And these ideas?\" There was a sign of relief from each player when they realized the creators were talking about the Pro Bowl and not for anything too consequential. The Bucs’ social media account added votes for Bucky Irving, Zyon McCollum, Tristan Wirfs, Alex Anzalone, Chase McLaughlin and Kevin Knowles I",
+   "published": "2026-12-13T14:43:33-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/bucs-social-media-freaks-players-simple-question-f-ing-set-up",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_benefits-can-clear-designed": [
+     "when",
+     "social"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Lakers big man asked to impregnate stranger's sister while walking around Beverly Hills",
+   "dek": "Sandro Mamukelashvili was caught on camera in Beverly Hills being asked twice by a stranger to get his sister pregnant. He said, &quot;Nah, man. Respect.&quot;",
+   "opening": "So, you want to be in the NBA ? Do you think you can handle the scrutiny when things aren't going well? What about the praise when everything is clicking and the game slows down for you? Do you think you can handle that? What about being recognized on the street by complete strangers? That takes some getting used to. You know what you probably won't ever get used to is having one of those strangers ask you to impregnate their sister. ZERO BS. JUST DAKICH. TAKE THE DON’T @ ME PODCAST ON THE ROAD. DOWNLOAD NOW! That takes the awkwardness to a whole new level. Do you still want to be in the NBA and have to deal with all of that? Sure, the millions of dollars are nice, but what about being able to do some shopping in Beverly Hills without being bothered? Even if your name is Sandro Mamukelashvili. That's not possible. The Los Angeles Lakers big man, whose signing is being questioned , faced this oddly specific scenario after being recognized while walking on the sidewalk this weekend. A man noticed the almost seven-footer approaching and asked him on camera if he was in the NBA. Sandro replied with a \"Nah\" that Chewbacca would be proud of. ANGEL REESE BLOCKS SOCIAL MEDIA INFLUENCER'S 'MARRIAGE PROPOSAL' AFTER WNBA FINALS GAME Without missing a beat, the man then asked one of the most off-the-wall followup questions you'll ever hear. He went from asking if he was an NBA player to \"Can you get my sister pregnant?\" That line of questioning, understandably, crossed Sandro up momentar",
+   "published": "2026-12-13T14:31:37-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/lakers-big-man-asked-impregnate-strangers-sister-walking-around-beverly-hills",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ],
+    "obj_x_benefits-can-clear-designed": [
+     "when",
+     "social"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Talor Gooch files $25 million claim against LIV Golf after finishing third on all-time earnings list",
+   "dek": "Talor Gooch claims LIV Golf owes him $25 million as the bankrupt league&apos;s Chapter 11 wind-down hearing nears, outpacing claims from Jon Rahm and others.",
+   "opening": "Talor Gooch earned roughly $75 million in on-course earnings alone during his five-year run on LIV Golf , but the 35-year-old is looking to squeeze another $25 million out of the now-bankrupt league. While LIV Golf filed for Chapter 11 bankruptcy in September, the proceedings are scheduled for a \"wind-down plan\" hearing on January 7. This left LIV's players up until December 11 to submit further claims, and Gooch was among a group of players to do so. According to Sujeet Indap of the Financial Times, Gooch filed a request seeking $25 million, claiming that LIV owes him the large sum of money. JON RAHM OFFICIALLY WALKS AWAY FROM LIV GOLF AND THE ESTIMATED $100M STILL OWED TO HIM IN DEAL If a claim seeking $25 million seems like a large one, it's because it is. There is a long list of creditors who have filed claims seeking payments they claim they are owed, but Gooch's stands well above the rest. Jon Rahm's initial filing claims he is owed $7.4 million in past-due payments, while the likes of Cameron Smith, Dustin Johnson and Bryson DeChambeau say they are each owed between $3.5 million and $5.7 million. THE CRAIG CARTON SHOW–UNFILTERED, UNAPOLOGETIC AND UNMISSABLE. DOWNLOAD HIS DAILY PODCAST NOW! Gooch finished third on the LIV Golf career earnings list behind only Joaquin Niemann ($82 million) and Rahm ($105 million) after winning three LIV events in 2023 and another in 2025. Gooch making headlines even after LIV Golf has shut its doors is wildly on brand when looking back a",
+   "published": "2026-12-13T14:17:03-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/talor-gooch-files-25-million-claim-against-liv-golf-finishing-third-all-time-earnings-list",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "war-funding": [
+     "december 11"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "DHS official says US was ‘naive’ on legal immigration as Trump tightens visa vetting process",
+   "dek": "DHS general counsel Jimmy Percival says the United States has been &quot;naive&quot; about legal immigration as President Donald Trump moves to tighten visa vetting.",
+   "opening": "A senior Department of Homeland Security official said the United States has been \"naive\" about its legal immigration system as President Donald Trump moves to strengthen the vetting process for U.S. visa applicants. DHS general counsel Jimmy Percival said on \" Fox &amp; Friends Weekend \" that the Trump administration's initial focus was securing the border and deporting illegal immigrants, but it will now embark on a more \"holistic approach\" to screening visa applicants. \"I think we've been naive for a long time about our legal immigration system. There are a lot of people who are coming into this country who, frankly, shouldn't for one reason or another,\" Percival said on Sunday. On Thursday, Trump signed an executive order called \"Protecting Americans from Foreign Extremism, Violence, and Fraud,\" which aims to tighten the screening of foreign nationals seeking to enter the United States, requiring visa officers to consider whether applicants harbor hostility toward Americans or have engaged in or expressed support for specified criminal conduct. That conduct includes : VOTING RIGHTS GROUPS ALLEGE HIDDEN MOTIVE IN GOP BID TO END NONCITIZEN VOTING: ‘STATE-MADE ARTIFICIAL BARRIER’ EXCLUSIVE: STATE DEPARTMENT REVOKES OVER 250,000 VISAS IN BROAD IMMIGRATION VETTING CRACKDOWN The White House pointed to the case of Christopher Allan Tisoy, a Philippine national admitted to the U.S. on an H-1B visa in September 2024, despite his alleged involvement in a child sexual exploitation s",
+   "published": "2026-12-13T14:13:08-05:00",
+   "link": "https://www.foxnews.com/media/dhs-official-says-us-naive-legal-immigration-trump-tightens-visa-vetting-process",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_bill_hjres-119-210": [
+     "united",
+     "states"
+    ],
+    "obj_bill_hjres-119-213": [
+     "united",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "JK Rowling announces she will skip HBO's 'Harry Potter' premiere as boycott calls mount",
+   "dek": "J.K. Rowling says family commitments kept her from the &quot;Harry Potter&quot; premiere in London as Nicola Coughlan and Grace Campbell boycott the HBO series.",
+   "opening": "J.K. Rowling confirmed Saturday that she will not attend the world premiere of HBO’s new \"Harry Potter\" television series in London on Wednesday, citing family commitments as calls to boycott the adaptation over her views on transgender ideology. Rowling’s absence comes as several Hollywood figures have distanced themselves from the production. \"Bridgerton\" actress Nicola Coughlan told The Observer in November that despite her affection for Rowling’s original books, she would not support the television adaptation. \"I will not be watching the new 'Harry Potter' show and I would never be in it,\" Coughlan said. 'HARRY POTTER' DIRECTOR CALLS JK ROWLING'S LEGACY 'SLIGHTLY TAINTED' FROM SPEAKING OUT ON TRANS ISSUES A representative for Rowling directed Fox News Digital to the author's recent posts on X when asked whether backlash, security concerns or discussions with HBO influenced her decision to skip the premiere. In a Saturday post on X , Rowling explained her absence while expressing enthusiasm for the upcoming series. \"I'm not attending because I've got family stuff on and (tbh) red carpets aren't my favourite haunts,\" Rowling said. \"I'm delighted with the series and hope fans love it as much as I do. Don't despair of the backlash, though. My ruin and total capitulation are surely right around the corner.\" MINNESOTA YARN SHOP APOLOGIZES FOR SELLING 'HARRY POTTER' KITS, DONATES PROCEEDS TO TRANS CARE GROUP The author also dismissed speculation that she had been excluded from t",
+   "published": "2026-12-13T14:00:43-05:00",
+   "link": "https://www.foxnews.com/media/jk-rowling-announces-skip-hbo-harry-potter-premiere-boycott-calls-mount",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_benefits-can-clear-designed": [
+     "when",
+     "security"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Bills-Packers predictions and props: Why James Cook is the key to Sunday night",
+   "dek": "Bills vs. Packers Sunday Night Football picks and props: Bills -2.5, James Cook over rushing yards and anytime touchdown, plus Under 49.5.",
+   "opening": "It's a massive primetime showdown as both the Packers and Bills desperately need a win as Sunday Night Football heads to Lambeau Field. The forecast is perfect: 28 degrees and clear. That's handoff weather in December. The Bills (10-2) come in as the better team and a short road favorite. The Packers (7-5) need this one badly to stay in the NFC playoff race. But the way this game should be won, on the ground in the cold, points straight at Buffalo's best weapon. WHAT IS A MONEYLINE BET? — HOW MONEYLINE ODDS, PAYOUTS AND FAVORITES WORK Odds via FanDuel Buffalo is 10-2, 8-3-1 against the spread, and has the most efficient rushing attack in the league by EPA per rush. That last part matters most on Sunday night. Green Bay's run defense is in trouble. The Packers allow about 133 rushing yards per game and 4.4 yards per carry, and they rank 31st against opposing running backs. When one team can run the ball whenever it wants and the other can't stop it, the game usually goes the way you'd expect. Buffalo can shorten this game, keep Jordan Love on the sideline and protect Josh Allen from a ball-hawking Green Bay secondary. At less than a field goal, you're just asking the better team, with the right game plan for the conditions, to win. Pick: Bills -2.5 (-115) This is the centerpiece of the card. Cook is second in the NFL with 1,230 rushing yards on 256 carries, about 21 per game, and he's averaging 96.7 rushing yards per game on the road. Now he gets one of the worst run defenses ",
+   "published": "2026-12-13T13:50:03-05:00",
+   "link": "https://www.foxnews.com/outkick-betting/bills-packers-predictions-props-why-james-cook-key-sunday-night",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_benefits-can-clear-designed": [
+     "when",
+     "clear"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Journey drummer Deen Castronovo dead at 62, days after stepping away from band over health concerns",
+   "dek": "Journey drummer Deen Castronovo died at 62 after a medical emergency at Scottsdale Stadium, days after announcing his permanent exit from the band.",
+   "opening": "Longtime Journey drummer and vocalist Deen Castronovo has died, following a medical emergency at Scottsdale Stadium in Arizona on Saturday night. He was 62. In a statement to Fox News Digital, Scottsdale Police Sgt. Allison Sempsis said Scottsdale police and fire crews responded to the clubhouse at Scottsdale Stadium around 8:55 p.m. on Dec. 12 for a medical emergency involving Castronovo, whose full name is Deen Joseph Castronovo. \"Fire personnel initiated lifesaving measures, and Castronovo was transported to a hospital, where he tragically died,\" Sempsis said in the statement. \"The Maricopa County Office of the Medical Examiner will determine the official cause of death. Based on the preliminary investigation, there are no indications of foul play. Our condolences go out to his family and loved ones during this difficult time.\" DURAN DURAN GUITARIST ANDY TAYLOR DIES AT 65; BANDMATES PAY EMOTIONAL TRIBUTE GET ENTERTAINMENT SCOOP DELIVERED RIGHT TO YOUR EMAIL BY CLICKING HERE Castronovo’s family confirmed his death in a statement shared Sunday morning on his official Instagram account . \"It is with profoundly heavy hearts that we share the heartbreaking news of the sudden passing of our beloved Deen,\" the statement read. \"To the world, Deen was an extraordinarily gifted drummer and vocalist whose music touched millions of lives. To those who knew and loved him, he was so much more. His infectious laughter, generous spirit, kindness and enormous heart were just a few of the t",
+   "published": "2026-12-13T13:39:05-05:00",
+   "link": "https://www.foxnews.com/entertainment/journey-drummer-deen-castronovo-dead-62-days-after-stepping-away-band-health-concerns",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_afederal_billion-concerns-court-deal": [
+     "health",
+     "concerns"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "ICE posts Christmas-themed message for how illegal immigrants can get on the ‘Nice List’",
+   "dek": "ICE&apos;s holiday post urges illegal immigrants onto Santa&apos;s &quot;Nice List&quot; via the CBP Home app, which now grants a $3,000 exit bonus for self-deportation.",
+   "opening": "Illegal immigrants who self-deport can get $3,000 in their stocking this Christmas. U.S. Immigration and Customs Enforcement (ICE) rolled out a holiday-themed push Sunday on X, urging illegal immigrants to voluntarily leave the United States through a federal mobile app that now offers a $3,000 self-deportation payout. \"Dear Illegal Aliens: Get on the Nice List this Christmas,\" ICE wrote in a Sunday morning post on X. \"Self-Deport NOW using the CBP HOME app.\" TRUMP ENDORSES THE IDEA OF CHANGING ICE TO NICE The post features an AI-generated illustration of Santa Claus wearing tactical gear marked \"ICE\" on his vest, sleeve and hat while reading a scroll, alongside a reindeer in tactical gear and a Grinch-like character standing in front of an \"ICE Airways\" sign on the back of what looks like Santa's sleigh. Text at the bottom of the graphic divides recipients into two categories: \"NAUGHTY: Criminal Illegal Aliens in Detention\" and \"NICE: Illegal Aliens who Self-deport using CBP HOME.\" FEDERAL JUDGE BLOCKS TRUMP ADMINISTRATION FINES OF UP TO $1.8M FOR MIGRANTS Sunday's social media post echoed remarks President Donald Trump made Thursday during a speech at the FBI's graduation ceremony, where he joked about wanting to rebrand the agency from ICE to NICE by adding \"National\" to its name. \"I wanted to add the word 'National' onto their title, and that would call them NICE,\" Trump said. \"The only problem I had? The people of ICE are so proud of the job they did, they didn't want it",
+   "published": "2026-12-13T13:03:37-05:00",
+   "link": "https://www.foxnews.com/politics/ice-posts-christmas-themed-message-illegal-immigrants-nice-list",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_afederal_activist-baez-fired-folk": [
+     "immigration",
+     "judge"
+    ],
+    "obj_bill_sjres-119-213": [
+     "title",
+     "united"
+    ],
+    "obj_bill_hjres-119-210": [
+     "title",
+     "united",
+     "states"
+    ],
+    "obj_bill_hjres-119-213": [
+     "title",
+     "united",
+     "states"
+    ],
+    "obj_bill_sjres-119-204": [
+     "title",
+     "united"
+    ],
+    "obj_afederal_blocks-federal-file-judge": [
+     "judge",
+     "blocks"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Lee Majors, star of 'The Six Million Dollar Man' and 'The Fall Guy,' dies at 87",
+   "dek": "Majors became a big star as the title character in \"The Six Million Dollar Man,\" playing Steve Austin, an injured astronaut who is rebuilt by the government with atom-powered artificial limbs and other parts that give him superhuman strength, speed and eyesight.",
+   "opening": "",
+   "published": "2026-12-13T13:03:36-05:00",
+   "link": "https://www.pbs.org/newshour/arts/lee-majors-star-of-the-six-million-dollar-man-and-the-fall-guy-dies-at-87",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Ex-NFL star shares brutal way he discovered former girlfriend was seeing someone else",
+   "dek": "Chad Johnson got emotional recalling how a Wii character in his girlfriend&apos;s apartment exposed her affair with a Bengals teammate back in 2006.",
+   "opening": "Former NFL star Chad Johnson may have topped everyone when a social media user asked, \"What’s the wildest way you found out you were being cheated on?\" The six-time Pro Bowl wide receiver shared his own personal story about how he found out the woman he was dating at the time had been unfaithful. THE CRAIG CARTON SHOW–UNFILTERED, UNAPOLOGETIC AND UNMISSABLE. DOWNLOAD HIS DAILY PODCAST NOW! \"In 2006 i was dating this chick, i went to her apartment after a Bengals game , i turned on her Wii to play &amp; one my teammates had a character of himself already made,\" he wrote on X. The former Cincinnati Bengals wide receiver expounded on his post during an episode of \"Nightcap\" with his co-hosts Shannon Sharpe and former Brooklyn Nets star Joe Johnson. \"Every time I think about that, I get emotional,\" Johnson said with a tear streaming down his face. \"Sometimes you get got and sometimes you the one doing the getting. This is one of the situations, yeah, I got got. No, I didn’t know.\" As Johnson explained, he was coming off a good game on the field. He was celebrating with some of his friends and texted a woman he was with at the time and planned to hang out with her and relax. CLICK HERE FOR MORE OUTKICK SPORTS COVERAGE He got to her apartment and they started talking about his game. Johnson said the woman went to take a shower and he decided to turn the Wii on and make a character. \"And I’m looking, and I’m like, wait a minute, that’s my teammate. He got the name. He got the face l",
+   "published": "2026-12-13T12:56:26-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/ex-nfl-star-shares-brutal-way-discovered-former-girlfriend-seeing-someone-else",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_benefits-can-clear-designed": [
+     "when",
+     "social"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Big birthday weekend for Danielle Collins as she announces return to tennis following return to bikinis",
+   "dek": "Danielle Collins announced her 2027 return to tennis on Instagram, promising more passion, energy and sass after a back injury and egg-freezing procedures.",
+   "opening": "Let's first start off by wishing Danielle Collins a happy birthday. Sunday is her 33rd trip around the sun, and she decided to make a big weekend out of it. The former Top 10 women's tennis player announced on Friday that she is making her return to the sport in 2027, and she will be a toned down version of herself. Just kidding. We can expect even more of the same from one of the most entertaining figures in tennis who doesn't shy away from mixing it up with others . ZERO BS. JUST DAKICH. TAKE THE DON’T @ ME PODCAST ON THE ROAD. DOWNLOAD NOW! \"Coming to a court near you in 2027…,\" Collins wrote on Instagram announcing her return. \"with even more PASSION, ENERGY, and a little bit of sass.\" That's what you want from Danielle Collins. She hasn’t gone soft in her time away while missing the entire 2026 season. The more than-a-year break following the 2025 US Open was for recovering from a back injury and undergoing egg-freezing procedures, reports WTA Tennis . DUAL-THREAT TENNIS PLAYER AND LINGERIE MODEL CAMILA GIORGI IS ENDING HER RETIREMENT AFTER TAX DRAMA Her work as an analyst with the Tennis Channel wasn’t her quietly retiring. She's back and the announcement came following a return to bikinis for Collins. She checked in from a beach in Costa Rica last week, just a couple of days before kicking off her birthday weekend, and it made for a strong content combination. Is there a better way to throw an \"I'm coming back\" haymaker than by first leading with a stiff bikini jab? I ",
+   "published": "2026-12-13T12:50:47-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/big-birthday-weekend-danielle-collins-announces-return-tennis-following-return-bikinis",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "me-sen": [
+     "collins"
+    ],
+    "obj_thepresi_bill-energy-investment-permitting": [
+     "energy",
+     "promising"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Giants vs Seahawks picks and props: Three plays for Sunday afternoon in Seattle",
+   "dek": "Giants vs. Seahawks Week 14 picks and props: Giants +9.5, Under 40.5 and Malik Nabers receptions for Sunday afternoon at Lumen Field.",
+   "opening": "This is a fun one for Sunday's afternoon slate. The Giants are 7-4-1 and lead the NFC East, and they're getting more than a touchdown. That number has climbed all week. Seattle opened at -7, and the line has since moved to -9.5 at most books. Some of that is fair: New York is on its backup quarterback with Jaxson Dart on injured reserve, and it's coming off a 33-23 loss to San Francisco. But a team that's won enough to lead its division shouldn't be getting nearly 10 points from a 7-5 team that can't take care of the football. WHAT IS A MONEYLINE BET? — HOW MONEYLINE ODDS, PAYOUTS AND FAVORITES WORK In a game with a total around 40, a spread of 9.5 asks Seattle to win by more than a fifth of the points expected to be scored. That's a lot to ask of this Seahawks offense. Sam Darnold has thrown interceptions on 4.4% of his attempts, and Seattle ranks just 15th in scoring. That's an offense that keeps underdogs in games. The Seahawks' defense is excellent, but defenses don't cover big spreads alone. You need an offense that keeps putting up points, and Seattle hasn't shown that. The Giants are also getting healthier. Running back Cam Skattebo (calf) and edge rusher Abdul Carter (neck) are both expected back after missing last week. Skattebo gives McCarthy a physical run game to lean on, and Carter gives New York a pass rusher who can force Darnold into the mistakes he's been prone to all season. McCarthy doesn't need to win this game. He needs to avoid losing it badly, and he'll",
+   "published": "2026-12-13T12:31:31-05:00",
+   "link": "https://www.foxnews.com/outkick-betting/giants-vs-seahawks-picks-props-three-plays-sunday-afternoon-seattle",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thehouse_avoid-backup-broader-government": [
+     "backup",
+     "avoid"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump working with Xi Jinping to help family of Jacky Liang visit US for funeral",
+   "dek": "Donald Trump says he called Xi Jinping to get 14 relatives of slain chef Jacky Liang from China to New York for his funeral after the subway killing.",
+   "opening": "President Donald Trump says he worked with Chinese leader Xi Jinping to approve family members of murdered chef Jacky Liang to visit the U.S. for his funeral. Trump made the statement while speaking to reporters outside Air Force One on Saturday, pointing to the call with Xi as evidence of a solid relationship between Washington and Beijing. Some 14 of Liang's family members will travel to New York for the Friday funeral, Trump said. \"I called up President XI and we got about 14 relatives of the chef from China who was killed by this brutal kid, this brutal. I call him a brutal 12 year old. He shouldn't be released,\" Trump told reporters. MAMDANI SAYS TRUMP TO SECURE VISAS FOR FAMILY OF NYC SUBWAY HOMICIDE VICTIM \"They want to release him after a year and a half. It's ridiculous. He's born to kill. But I called the president. He was able to get just about his entire family and friends out of China, which was great. I appreciate President Xi for doing that, and they'll be there and they're going to have a funeral on Friday. So his family from China would now be there,\" Trump said. Liang's 11-year-old son recently arrived in the United States from China, though relatives have waited for all family members to gather before telling the boy of his father's death. The family of Liang told Fox News Digital this weekend that they believe \"the system has failed them,\" as the 12-year-old suspect accused of stomping Liang to death faces a maximum penalty of just 18 months of incarcerati",
+   "published": "2026-12-13T12:30:47-05:00",
+   "link": "https://www.foxnews.com/politics/trump-working-xi-jinping-help-family-jacky-liang-visit-us-funeral",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thehouse_bill-compel-epstein-house": [
+     "release",
+     "force"
+    ],
+    "obj_thepenta_china-pentagon-recently-space": [
+     "china",
+     "recently"
+    ],
+    "obj_bill_hjres-119-210": [
+     "united",
+     "states"
+    ],
+    "obj_bill_hjres-119-213": [
+     "united",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Pirro calls to scrap age cutoffs for violent youth offenders after NYC chef subway killing",
+   "dek": "Jeanine Pirro says New York must stop using chronological age to judge young offenders after chef Jacky Liang&apos;s subway beating death in Brooklyn.",
+   "opening": "U.S. Attorney for the District of Columbia Jeanine Pirro called for a \"paradigm shift\" in how juvenile offenders are prosecuted following the killing of New York City chef Jie Cai \"Jacky\" Liang . \"I figured out something that I think will work, and that is that we've got to stop using the chronological age to determine whether or not someone should be criminally liable,\" Pirro said during \" Saturday in America. \" \"We've got to look at a young person's prior violent acts. It's a paradigm shift.\" Society should not \"coddle\" and \"protect\" these juveniles, Pirro continued, \"but instead to look at them as a danger to society.\" Liang was commuting home from a restaurant shift in Brooklyn on Nov. 25 when he was confronted on a train and beaten on a subway platform. He remained in a coma until his death on Dec. 4 . Three teens are in custody in connection with the attack: a 15-year-old girl, a 17-year-old boy and a 13-year-old boy, who was 12 at the time of the attack. Prosecutors charged both boys with second-degree murder and first-degree manslaughter. Under New York state law, 13 years old is the minimum age at which a child can be charged as a juvenile offender in adult criminal court, and even then, 13-year-olds can only be charged with second-degree murder. Since the youngest suspect was 12 when the attack took place, his case falls under the jurisdiction of New York Family Court, which can send him to a state-run youth facility for an initial period of up to 18 months, with ex",
+   "published": "2026-12-13T11:57:54-05:00",
+   "link": "https://www.foxnews.com/media/pirro-calls-to-scrap-age-cutoffs-for-violent-youth-offenders-nyc-chef-subway-killing",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_afederal_appear-charged-court-east": [
+     "charged",
+     "girl",
+     "home"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Judge blocks Trump's golf course redo in latest setback for the president's D.C. revamp",
+   "dek": "\"The purpose of a preliminary injunction is merely to preserve the relative positions of the parties until a trial on the merits can be held,\" U.S. District Judge Ana Reyes said in the order late Saturday.",
+   "opening": "",
+   "published": "2026-12-13T11:17:16-05:00",
+   "link": "https://www.pbs.org/newshour/politics/judge-blocks-trumps-golf-course-redo-in-latest-setback-for-the-presidents-d-c-revamp",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_afederal_blocks-federal-file-judge": [
+     "judge",
+     "blocks"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died",
+   "dek": "In The Six Million Dollar Man , Majors played Steve Austin, an astronaut who receives bionic implants that give him superhuman strength. At first, he wasn't sure he wanted the role.",
+   "opening": "The Six Million Dollar Man .'/> In The Six Million Dollar Man , Majors played Steve Austin, an astronaut who receives bionic implants that give him superhuman strength. At first, he wasn't sure he wanted the role. (Image credit: Silver Screen Collection/Getty Images)",
+   "published": "2026-12-13T11:15:09-05:00",
+   "link": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Republicans win 2 Louisiana runoffs, the last U.S. House contests of the midterms",
+   "dek": "The runoffs result in a net Republican gain of one seat in the state, enabled by a major Supreme Court decision that hollowed out a key part of the Voting Rights Act that was meant to promote minority representation.",
+   "opening": "",
+   "published": "2026-12-13T11:07:58-05:00",
+   "link": "https://www.pbs.org/newshour/politics/republicans-win-2-louisiana-runoffs-the-last-u-s-house-contests-of-the-midterms",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ],
+    "obj_afederal_2027-ahead-approves-court": [
+     "supreme",
+     "voting"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "14 Numbers That Tell the Story of the 2026 Midterm Elections",
+   "dek": "A final tally of 260 House seats. More than $12 billion spent on ads. With the last races settled in Louisiana this weekend, here are the figures that defined this year’s Democratic landslide.",
+   "opening": "",
+   "published": "2026-12-13T10:00:45+00:00",
+   "link": "https://www.nytimes.com/2026/12/13/us/politics/midterm-elections-by-the-numbers.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Fed Chair Kevin Warsh says rate hike aims to protect Americans’ buying power",
+   "dek": "Federal Reserve Chair Kevin Warsh says inflation erodes purchasing power and Main Street needs stable money after the Fed hiked rates by 25 basis points.",
+   "opening": "Federal Reserve Chair Kevin Warsh discussed how inflation hits consumers and why it's important for the central bank to restore price stability by curbing inflation. The Fed hiked the benchmark federal funds rate by 25 basis points on Wednesday as policymakers focus on bringing inflation back to its 2% target. The most recent reading of the Fed's preferred inflation gauge, the personal consumption expenditures (PCE) index, showed that headline PCE grew 3.8% over the last year as of October. Warsh was asked during the Federal Open Market Committee's post-meeting press conference about his comment that the \"true test of policy isn't just whether it's working on Wall Street, but whether it works for Main Street,\" and how he would explain the rate hike as helping to address Americans' affordability concerns. \"Inflation erodes people's sense of well-being. That's what I said in my remarks. To make it concrete for the economists among us, it erodes their purchasing power,\" Warsh said. FED OFFICIALS SIGNAL AT LEAST 2 MORE RATE HIKES IN 2027 TO CURB INFLATION The Fed chair added that in his experience, Wall Street is \"often looking for cheap money,\" while Main Street needs \"stable money.\" \"Main Street needs to know that its purchasing power is going to last,\" he said. \"I think the good news that we have to offer to Wall Street is we're on the case, we are going to bring inflation to target well within the forecasted period. And in so doing, we'll make it such that real take-home pay ",
+   "published": "2026-12-13T09:00:53-05:00",
+   "link": "https://www.foxbusiness.com/economy/fed-chair-kevin-warsh-says-rate-hike-aims-protect-americans-buying-power",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "fed": [
+     "rate hike",
+     "warsh",
+     "basis point"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "READ THE DOCS: FBI’s failed hunt for Trump-Russia collusion included alleged ‘honey pot’ operation",
+   "dek": "The White House declassified an FBI review revealing 13 employees were referred for misconduct after agents called Crossfire Hurricane evidence &quot;thin.&quot;",
+   "opening": "The White House released a newly declassified FBI report Wednesday revealing that 13 bureau employees were referred for possible disciplinary action over their handling of Crossfire Hurricane , the investigation into alleged ties between Donald Trump's 2016 presidential campaign and Russia. The previously secret review by the FBI Inspection Division’s Internal Affairs Section revealed that agents continued investigating the Trump campaign despite internal concerns about how \"thin\" the evidence was. The review also found that investigators failed to share evidence that undercut their case with the Justice Department and the Foreign Intelligence Surveillance Court, which approves surveillance warrants. The FBI ran an overseas undercover operation against a Trump campaign adviser that one witness described as a honey trap operation, according to the newly released documents. DAN BONGINO REVEALS HE FOUND 'MOTHER LODE' OF SECRET RUSSIAGATE FILES INSIDE FBI BURN BAGS The investigation into alleged coordination between Russia and members of Donald Trump's 2016 presidential campaign ultimately failed to establish that the campaign conspired or coordinated with the Russian government in its election interference efforts. Fox News Digital reached out to the office of former President Barack Obama for comment. Fox News Digital reached out to the FBI, the Justice Department and several former FBI officials named in the newly released documents for comment. The White House released nearly",
+   "published": "2026-12-13T09:00:01-05:00",
+   "link": "https://www.foxnews.com/politics/read-docs-fbis-failed-hunt-trump-russia-collusion-included-alleged-honey-pot-operation",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thehouse_bill-compel-epstein-house": [
+     "approves",
+     "files"
+    ],
+    "obj_thesupre_allowing-bill-department-epstein": [
+     "justice",
+     "department"
+    ],
+    "obj_thesenat_act-approves-epstein-files": [
+     "approves",
+     "files"
+    ],
+    "obj_afederal_alleged-approves-epstein-estate": [
+     "approves",
+     "alleged"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump’s Florida schedule packs in CEOs, foreign leaders and policy meetings",
+   "dek": "Donald Trump&apos;s Florida December schedule includes a business summit, technology CEOs, intelligence briefings and calls with NORAD and service members.",
+   "opening": "FIRST ON FOX: President Donald Trump is set to spend the rest of December in Florida after hosting the G-20 Summit in Doral, with plans for meetings with business leaders and foreign dignitaries, policy discussions and calls with U.S. service members, according to a White House official. Fox News Digital reviewed the president’s December schedule, which lists sessions with business and technology leaders, visits from foreign leaders, policy discussions and media events. Trump is also slated to receive intelligence briefings and make a press announcement. \"After hosting the G20 Summit in Doral, President Trump will maintain a robust schedule from Florida – including policy discussions, meetings with business leaders and foreign dignitaries, press conferences, and more,\" White House principal deputy press secretary Anna Kelly told Fox News Digital. \"The President is the hardest-working man in politics and never stops delivering for the American people,\" she added. MAPPED: TRUMP’S NONSTOP CAMPAIGN BLITZ SWEEPS KEY STATES The Florida schedule follows a midterm campaign blitz in which Trump traveled to battleground states to rally support for Republicans ahead of the elections. Trump's listed engagements begin Wednesday, Dec. 16, with a business summit and a meeting with technology CEOs. A private media engagement is scheduled for Thursday, Dec. 17, followed by a foreign leader visit Friday and a meeting with media CEOs Saturday. The following week, Trump is scheduled to receive a",
+   "published": "2026-12-13T08:52:50-05:00",
+   "link": "https://www.foxnews.com/politics/trumps-florida-schedule-packs-ceos-foreign-leaders-policy-meetings",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Legendary American city bets its future on moving beyond the vice that made it famous",
+   "dek": "Atlantic City, N.J. leaders bet on economic diversification with a waterpark, medical school and luxury condos as crime falls more than 12% since 2022.",
+   "opening": "America Up Close is a Fox News Digital Politics series taking the country’s biggest political debates beyond Washington to uncover their real-world costs for the Americans living with the results. Atlantic City, N.J. — Once the stomping grounds of stars like Marilyn Monroe and Frank Sinatra, Atlantic City was sent to the brink of ruin by the global financial crisis and mounting competition from casinos in neighboring states. Casinos shuttered, Hurricane Sandy disrupted recovery efforts, crime spiked and the city’s balance sheet fell so far into the red that the state had to take over. Now, amid political shake-ups, leaders in the town once dubbed \"America’s Playground\" are making a comeback bet — reducing their reliance on what made the city famous in a bid to make its economy more resilient. Fox News Digital visited Atlantic City to discuss that plan with stakeholders and see what, if any, evidence there is on the ground for its success. Since the early 20th century, Atlantic City has kept the lights on by selling vice. Rising to prominence as a safe haven for bootleggers and illicit gamblers during the Prohibition era, the resort town naturally attracted organized crime . Slowly, following the legalization of casino gambling and a series of federal racketeering prosecutions, crime families' influence over Atlantic City waned, though a general feeling of disorder remains. DETROIT DEVELOPER CITES 'SUBSTANTIAL TAXES' AS REASON BIG BLUE CITIES LIKE NYC ARE IN TROUBLE Legalized ",
+   "published": "2026-12-13T08:00:04-05:00",
+   "link": "https://www.foxnews.com/politics/legendary-american-city-bets-future-moving-beyond-vice-made-it-famous",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran-war": [
+     "safe haven"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump and Xi Jingping to meet again after Nvidia scandal exposes tensions",
+   "dek": "Trump and Xi Jinping&apos;s G20 dinner comes as the U.S.-China trade truce nears January expiration, with Trump expected to raise Chinese espionage accusations.",
+   "opening": "President Donald Trump is set to meet face-to-face with Chinese leader Xi Jinping this week, their first meeting since the explosive scandal at Nvidia revealed raw tensions between Washington and Beijing. Trump will meet the Chinese leader for a personal dinner after the G-20 summit in Miami concludes on Tuesday. The event comes as a U.S.-China trade truce is set to expire in early January, and Trump is also expected to raise accusations of Chinese espionage on major U.S. tech companies. TRUMP BRINGS TWO DIVIDED CABINET HEAVYWEIGHTS TO CHINA AS CONTROVERSY HANGS OVER HIGH-STAKES TALKS Nvidia CEO Jensen Huang's affair with a suspected Chinese intelligence asset rocked the tech and AI industries in November. Trump's administration remains determined to limit China's access to the most advanced chips that allow American companies to remain on the cutting edge of AI development. CONGRESS NEEDS TO WORK TOGETHER TO PROTECT AMERICA AND KEEP OUR TECH LEAD AGAINST CHINA Since Trump and Xi met last month at a summit in Shenzhen, China, there has been a bipartisan push by U.S. lawmakers to further restrict Beijing’s access to advanced chips because of the Nvidia scandal. They argue maintaining the U.S. edge in artificial intelligence and staying ahead of China on national security matters depend on stronger safeguards for top-tier computing power. Trump has already expressed his intention to extend the trade truce come January, though Beijing has not reciprocated the idea. TRUMP'S HISTO",
+   "published": "2026-12-13T07:29:36-05:00",
+   "link": "https://www.foxnews.com/politics/trump-xi-jinping-meet-nvidia-scandal-exposes-tensions",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_thesenat_appearance-backs-chair-china": [
+     "nvidia",
+     "china"
+    ],
+    "obj_commerce_before-congress-house-lutnick": [
+     "congress",
+     "nvidia"
+    ],
+    "obj_x_alleges-china-chips-facilitated": [
+     "nvidia",
+     "chips"
+    ],
+    "obj_thehouse_ceo-classified-hearing-house": [
+     "nvidia",
+     "jensen",
+     "huang"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "How midterm losses are emboldening Republicans to push back against Trump",
+   "dek": "China is a source of many of the challenges facing the Trump administration at the moment.",
+   "opening": "China is a source of many of the challenges facing the Trump administration at the moment.",
+   "published": "2026-12-13T07:15:52-05:00",
+   "link": "https://www.npr.org/2026/12/13/nx-s1-6072470/how-midterm-losses-are-emboldening-republicans-to-push-back-against-trump",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
+   "dek": "A federal judge issued a preliminary injunction to halt potential work the Trump administration planned for Washington's historic East Potomac Park golf course, citing recent administration actions",
+   "opening": "A federal judge issued a preliminary injunction to halt potential work the Trump administration planned for Washington's historic East Potomac Park golf course, citing recent administration actions (Image credit: Julia Demaree Nikhinson)",
+   "published": "2026-12-13T07:04:23-05:00",
+   "link": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_afederal_approved-athletes-ban-halts": [
+     "judge",
+     "washington"
+    ],
+    "obj_thepenta_aid-government-halt-hegseth": [
+     "halt",
+     "potential"
+    ],
+    "obj_afederal_blocks-federal-file-judge": [
+     "judge",
+     "blocks"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course",
+   "dek": "The decision was part of a larger confrontation over the future of East Potomac Park, where President Trump wants to build a championship-level course.",
+   "opening": "",
+   "published": "2026-12-13T06:02:02+00:00",
+   "link": "https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_afederal_blocks-federal-file-judge": [
+     "judge",
+     "blocks"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump’s G-20 guest list leaves last year’s host out in the cold ahead of trade deadline",
+   "dek": "South Africa&apos;s exclusion from Donald Trump&apos;s Miami G-20 summit lands just weeks before the Jan. 1 deadline to end its duty-free AGOA trade benefits.",
+   "opening": "President Donald Trump is barring South Africa from next week’s G-20 summit in Miami, shutting last year’s host out of the room just weeks before his administration plans to end duty-free treatment for qualifying South African exports. The Dec. 14-15 summit marks the second straight year the two countries won’t sit across from each other at the G-20. Trump boycotted last year’s summit in Johannesburg. This year, South Africa, the bloc’s only African member country, was left off the guest list. The G-20 brings together economies that account for roughly 85% of global GDP and three-quarters of world trade. The summit gives leaders two days to shape a shared agenda on trade, energy and investment and to negotiate directly on the sidelines. For South Africa, the timing matters: its leaders will miss that chance to make their case in Miami just weeks before Washington plans to end duty-free treatment for qualifying South African exports. \"South Africa will NOT be receiving an invitation to the 2026 G20,\" Trump announced on Truth Social over a year in advance in November 2025. 'WHO IS THE BOSS, TRUMP OR PUTIN?' ZELENSKYY DARES RUSSIAN LEADER TO MEET HIM AFTER G20 SNUB \"The farmers in South Africa are being treated brutally,\" Trump told reporters in May 2025. \"But they happen to be White, and if they were Black, I’d do the exact same thing.\" Trump has also accused Pretoria of discriminating against White South Africans and pointed to a law that allows the government to expropriate l",
+   "published": "2026-12-13T06:00:39-05:00",
+   "link": "https://www.foxnews.com/politics/trumps-g20-guest-list-leaves-last-years-host-cold-ahead-trade-deadline",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_benefits-can-clear-designed": [
+     "social",
+     "benefits"
+    ],
+    "obj_afederal_2027-ahead-approves-court": [
+     "miss",
+     "ahead"
+    ],
+    "obj_thepresi_bill-energy-investment-permitting": [
+     "energy",
+     "investment"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Judge blocks Trump admin from closing historic DC public golf park amid legal fight over renovation projects",
+   "dek": "A judge has blocked the Trump administration from shutting down and overhauling D.C.’s historic East Potomac Park and its public golf courses while a lawsuit proceeds.",
+   "opening": "A federal judge issued a preliminary injunction on Saturday blocking President Donald Trump’s renovation of a historic public golf course in the nation's capital, marking the latest legal blow to the president's beautification projects in the Washington, D.C., area. Trump has wanted to update the three courses that make up the East Potomac Park Golf Links into a world-class professional location, but the plaintiffs' lawsuit against the Department of the Interior asked U.S. District Judge Ana Reyes to stop the federal government's construction plans. \"The purpose of a preliminary injunction is merely to preserve the relative positions of the parties until a trial on the merits can be held,\" Reyes said in the order blocking the president's scheduled renovation. Reyes said the government must keep East Potomac Golf Course \"open and accessible to the public, except for routine, temporary closures consistent with the Course’s historic seasonal operating practices, and except as needed to address articulated, imminent threats to public safety.\" FEDERAL JUDGE BLOCKS TRUMP'S RENOVATIONS OF DC GOLF COURSE HOURS BEFORE ITS CLOSURE The course must continue to be operational for play per seasonal schedules, the judge wrote. \"Whether Defendants enter into a contract to operate East Potomac Golf Course is solely within their discretion. All other portions of East Potomac Park south of Buckeye Drive SW, including Ohio Drive SW, shall remain open to the public pursuant to historic seasonal h",
+   "published": "2026-12-13T05:49:33-05:00",
+   "link": "https://www.foxnews.com/politics/judge-blocks-trump-admin-closing-historic-dc-public-golf-park-amid-legal-fight-renovation-projects",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_afederal_approved-athletes-ban-halts": [
+     "judge",
+     "washington"
+    ],
+    "obj_afederal_blocks-federal-file-judge": [
+     "judge",
+     "blocks"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "White farmers score under-the-radar discrimination win that could open doors for generations: 'Final straw'",
+   "dek": "America Up Close examines the federal court-approved Texas Farm Bureau settlement ending race- and sex-based USDA aid preferences in NAP and EQIP programs.",
+   "opening": "America Up Close is a Fox News Digital Politics series taking the country’s biggest political debates beyond Washington to uncover their real-world costs for the Americans living with the results. The Texas Farm Bureau (TFB) and two White male farmers scored a nationwide legal victory that ends preferential treatment based on race or sex in key U.S. Department of Agriculture (USDA) assistance programs, which could open the door for future generations of farmers who rely on federal aid to stay in business. The lawsuit, filed by the Southeastern Legal Foundation (SLF) last year on behalf of TFB and farmers Mark Cadra and Timothy Assiter, challenged a \"socially disadvantaged\" designation in two congressionally mandated programs, arguing some farmers were left to fend for themselves. The case follows SLF’s previous successful challenges to similar preferences in USDA disaster and pandemic relief programs implemented under former President Joe Biden. \"Weather is not discriminatory when it comes to who it affects, right?\" TFB President Russell Boening told Fox News Digital. \"It affects all farmers, especially if it's in a particular area. It doesn't make any difference what race you are, what gender you are, so it's very important that they be administered, that farmers have access to them.\" MINNESOTA YANKS RACE-BASED GRANT AFTER DOJ INITIATED CIVIL RIGHTS REVIEW, DOJ REVEALS Boening said the settlement will not only benefit current farmers but also have lasting impacts on future a",
+   "published": "2026-12-13T05:00:23-05:00",
+   "link": "https://www.foxnews.com/politics/white-farmers-score-under-radar-discrimination-win-could-open-doors-generations-final-straw",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_afederal_approved-athletes-ban-halts": [
+     "washington",
+     "approved"
+    ],
+    "obj_x_cartel-claims-costs-driving": [
+     "lawsuit",
+     "farm"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Voting rights groups allege hidden motive in GOP bid to end noncitizen voting: ‘State-made artificial barrier’",
+   "dek": "Voting rights groups including Mi Familia Vota say the GOP targets Latino voters as the Supreme Court weighs Arizona&apos;s proof of citizenship laws.",
+   "opening": "Voting rights groups accused Republicans of trying to suppress Latino participation in federal elections as the fight over tighter voter verification reaches the Supreme Court. \"The Republicans are trying to make it harder for some communities, particularly Latinos, to get access to the democratic process,\" President and CEO of Mi Familia Vota Héctor Sánchez Barba told Fox News Digital. \"We need to stop the attacks from Donald Trump and Republicans excluding Latinos,\" Barba said. The Supreme Court held oral arguments Tuesday in Republican National Committee v. Mi Familia Vota, a case Republicans are framing as a pivotal step toward ensuring election integrity ahead of the 2028 presidential election. But voting rights groups on the opposing side believe this is a GOP effort to make voter registration more difficult for the \"tsunami of voters coming in future generations\" — particularly Latino communities. LATINO VOTERS SWING BACK TO DEMOCRATS AHEAD OF MIDTERM ELECTIONS: POLL \"I think it's really a state-made artificial barrier, an attempt to slow the inevitable, which is the Latino and communities of color population growth exceeds any other population across the nation,\" communications director for the League of United Latin American Citizens David Cruz said. \"So this is a way to slow what we believe is a tsunami of voters coming in future generations,\" Cruz said. While Republicans and the Trump administration are pushing for stricter guardrails in voter registration, voting ",
+   "published": "2026-12-13T04:00:43-05:00",
+   "link": "https://www.foxnews.com/politics/voting-rights-groups-allege-hidden-motive-gop-bid-end-noncitizen-voting-state-made-artificial-barrier",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ],
+    "obj_afederal_can-court-employees-sue": [
+     "supreme",
+     "weighs"
+    ],
+    "obj_afederal_2027-ahead-approves-court": [
+     "supreme",
+     "voting",
+     "ahead"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The Final Midterms: What to Know About Louisiana’s House Runoffs on Saturday.",
+   "dek": "President Trump won both districts by more than 30 points in 2024. Democratic victories would give the party its 261st and 262nd seats in Congress.",
+   "opening": "",
+   "published": "2026-12-13T01:09:50+00:00",
+   "link": "https://www.nytimes.com/2026/12/12/us/politics/the-final-midterms-what-to-know-about-louisianas-house-runoffs-on-saturday.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Canada and India Reach Sweeping Trade Deal",
+   "dek": "Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade.",
+   "opening": "",
+   "published": "2026-12-12T23:22:38+00:00",
+   "link": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "tariffs": [
+     "tariff",
+     "trade deal"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "GOP scores Trump country victory in remaining midterm race to pad new House minority posture",
+   "dek": "State Rep. Gabe Firment&apos;s projected win over state Rep. Pat Moore in Louisiana&apos;s 5th Congressional District hands Republicans a late boost ahead of the 2028 election.",
+   "opening": "Republican state Rep. Gabe Firment defeated Democratic state Rep. Pat Moore in Louisiana's 5th Congressional District runoff election Saturday, according to a race call by The Associated Press. The outcome delivers a late electoral victory for Republicans following the party's bruising midterm losses last month and helps bolster ranks as the GOP prepares to enter the House minority in January. Firment will succeed Rep. Julia Letlow, R-La., who was elected to the Senate . GOP MIDTERM BLOODBATH DEEPENS AS MINNESOTA HOUSE REPUBLICAN FALLS The Republican, who represents Louisiana's 22nd state House District and chairs the Louisiana House Insurance Committee, brings more than two decades of experience in the insurance and construction industries to Washington. According to iVoterGuide , Firment spent 12 years as the owner of Horizon Claims Service and five years as a manager and claims adjuster at Quality Claims Service. His official legislative biography lists his occupation as an insurance consultant. Firment's legislative record has drawn attention as Louisiana homeowners grapple with rising insurance premiums and affordability concerns. The Republican worked alongside Louisiana Insurance Commissioner Tim Temple to advance a sweeping insurance deregulation package in 2024, including legislation rolling back protections that prevented insurers from dropping certain homeowners. SEN-ELECT JULIA LETLOW ANNOUNCES MARRIAGE: 'WE FEEL SO BLESSED TO HAVE FOUND ONE ANOTHER' The reforms h",
+   "published": "2026-12-12T22:47:35-05:00",
+   "link": "https://www.foxnews.com/politics/gop-scores-trump-country-victory-remaining-midterm-race-pad-new-house-minority-posture",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ],
+    "obj_thehouse_approves-boost-house-maps": [
+     "boost",
+     "republican"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "2A champion defeats Dem who used slavery jab against MAGA Republicans in final midterm showdown",
+   "dek": "State Sen. Blake Miguez defeated Democrat Chauna Banks in Louisiana&apos;s 6th Congressional District runoff, boosting Republicans ahead of the House minority in January.",
+   "opening": "Republican state Sen. Blake Miguez defeated Democrat Chauna Banks in Louisiana's 6th Congressional District runoff election Saturday, according to a race call by The Associated Press. Miguez's win delivers a late electoral victory for Republicans as the party looks to rebuild following its bruising midterm losses. The Republican secured victory in a district President Donald Trump reportedly carried by 32 percentage points in 2024 and which the Cook Political Report rated as \"Solid Republican.\" The outcome also helps bolster the GOP's ranks as Republicans prepare to enter the House minority in January. TRUMP SAYS VANCE, RUBIO ARE 'DOING FANTASTICALLY' AHEAD OF 2028 REPUBLICAN PRESIDENTIAL PRIMARY Miguez, a Louisiana state senator and staunch supporter of Trump's agenda, has championed conservative priorities throughout his decade in the state Legislature, including introducing 18 firearm-related bills aimed at expanding gun rights . His congressional campaign, however, faced scrutiny from Republican rivals over his residency, outside campaign spending and the Louisiana Republican Party's endorsement process. In September, Republican state Sen. Rick Edmonds publicized a complaint alleging Miguez did not reside in his state Senate district. Edmonds also criticized campaign spending on Miguez's behalf by the Club for Growth, accusing the organization of opposing disaster relief and flood insurance funding crucial to Louisiana residents. Miguez also faced renewed scrutiny over a ",
+   "published": "2026-12-12T22:36:44-05:00",
+   "link": "https://www.foxnews.com/politics/2a-champion-defeats-dem-slavery-jab-maga-republicans-final-midterm-showdown",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Vance declares 'era of globalism is over,' challenges CEOs to put American workers first",
+   "dek": "JD Vance declared the &quot;era of globalism is over&quot; at the G20 summit, urging executives to bring manufacturing home and put American workers first.",
+   "opening": "Vice President JD Vance declared Saturday that the \"era of globalism is over,\" challenging corporate titans to put American workers first just two days before President Donald Trump welcomes world leaders to Florida for the G20 summit. Addressing the G20 Global Business Leaders Summit in Doral, Vance outlined what he called \"economic patriotism,\" urging executives to bring manufacturing home and give American workers a greater stake in corporate prosperity as artificial intelligence transforms the global economy. \"I think it's clear that Donald Trump won the argument today, just as Ronald Reagan had won it 40 years ago,\" Vance said. TRUMP SAYS VANCE DID ‘VERY GOOD JOB’ IN SPEECH ABOUT REPUBLICAN PARTY’S FUTURE AFTER MIDTERMS \"It's that the era of globalism is over. We are in a new economic era, a new economic paradigm.\" White House communications director Steven Cheung praised the address Saturday. \"This speech is incredible. Hits on all the right notes about making sure America has the competitive edge and always putting American workers first,\" Cheung wrote on X. \"President Trump and Vice President Vance will never back down to the globalists. They will always fight for every single American.\" Vance showcased the administration's tax relief for working Americans, its efforts to restore domestic manufacturing and a deregulatory agenda. He called on businesses to reciprocate by prioritizing American workers. KEY AMERICAN INDUSTRY SEEING BLUE-COLLAR JOBS BOOM AS TRUMP'S RE-SHO",
+   "published": "2026-12-12T22:12:04-05:00",
+   "link": "https://www.foxnews.com/politics/vance-declares-era-globalism-over-challenges-ceos-put-american-workers-first",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "A Federal Ban on Hemp Sales Is in Effect: Here’s What to Know.",
+   "dek": "New restrictions on the sale of hemp-derived products began on Friday, effectively outlawing a multibillion-dollar industry of beverages, gummies, cookies and vapes.",
+   "opening": "",
+   "published": "2026-12-12T20:09:35+00:00",
+   "link": "https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Netanyahu vows political comeback as supporters rally against Israel's new government: 'We will return'",
+   "dek": "Benjamin Netanyahu vowed to fight his way back to power as thousands rallied in Tel Aviv against Israel&apos;s new government just two days after his ouster.",
+   "opening": "Benjamin Netanyahu is not going quietly. Israel's longest-serving prime minister and longtime counterpart of President Donald Trump vowed to fight his way back to power Saturday as supporters rallied in Tel Aviv against the country's new government, just two days after his ouster. \"Thank you from the bottom of my heart to the thousands of right-wing protesters in Kaplan tonight. We're fighting together!\" Netanyahu wrote on X, according to the platform's translation. \"We're just getting started.\" TRUMP RENDERS VERDICT ON NETANYAHU EXIT Netanyahu shared footage of demonstrators waving Israeli flags along Kaplan Street, previously a focal point for protests against his own government. The demonstrations followed a defiant Shabbat message Friday in which Netanyahu pledged to defend Israel's security and its identity as a Jewish state. \"Do not lose heart. Stand tall,\" Netanyahu wrote. \"We are not going anywhere. We will lead a strong, national, and determined opposition.\" Netanyahu was the first foreign leader Trump welcomed to the White House during his second term in February 2025. Their years of cooperation included the Abraham Accords and efforts to prevent Iran from acquiring a nuclear weapon. TRUMP SAYS NETANYAHU NEEDS TO BE RE-ELECTED, OR ELSE US WILL HAVE TO 'FINISH THE JOB’ AGAINST IRAN ALONE In July 2025, Netanyahu personally presented Trump with a letter nominating him for the Nobel Peace Prize during a White House dinner. But Trump appeared ready to turn the page on Ne",
+   "published": "2026-12-12T18:47:36-05:00",
+   "link": "https://www.foxnews.com/world/netanyahu-vows-political-comeback-supporters-rally-against-israels-new-government-we-will-return",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "ICE Claims Authority to Investigate Its Own Shootings",
+   "dek": "The Homeland Security secretary’s memo comes amid frustrations in the Justice Department and F.B.I. over how to investigate shootings by immigration agents.",
+   "opening": "",
+   "published": "2026-12-12T18:21:12+00:00",
+   "link": "https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_thesupre_allowing-bill-department-epstein": [
+     "justice",
+     "department"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Canada and India reach free trade deal as Modi echoes Carney's Davos message",
+   "dek": "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi head next to President Donald Trump's Group of 20 summit in Florida with a trade deal between their countries as both seek to diversify away from the U.S.",
+   "opening": "",
+   "published": "2026-12-12T17:41:32-05:00",
+   "link": "https://www.pbs.org/newshour/world/canada-and-india-conclude-trade-talks-to-cut-or-eliminate-tariffs-on-over-95-of-trade-carney-says",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "tariffs": [
+     "trade deal"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "A majority of states will soon be led by Democratic governors",
+   "dek": "In January, there will be more Democrats running states than Republicans after major wins up and down the ballot in the midterm election, raising questions about priorities amid divided government.",
+   "opening": "In January, there will be more Democrats running states than Republicans after major wins up and down the ballot in the midterm election, raising questions about priorities amid divided government.",
+   "published": "2026-12-12T17:33:42-05:00",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6068103/a-majority-of-states-will-soon-be-led-by-democratic-governors",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
+   "dek": "The decision could make it harder for some people who are out of work — especially those making new claims — to get benefits. But the exact impact depends on how states use the federal information and what adjustments they could make now.",
+   "opening": "",
+   "published": "2026-12-12T16:20:19-05:00",
+   "link": "https://www.pbs.org/newshour/nation/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_x_benefits-can-clear-designed": [
+     "social",
+     "security",
+     "benefits"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says",
+   "dek": "The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.",
+   "opening": "",
+   "published": "2026-12-12T16:03:04+00:00",
+   "link": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran",
+     "houthi"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Jensen Huang is just a simple guy, making simple, deadly AI computers #DailyShow #JensenHuang",
+   "dek": "",
+   "opening": "",
+   "published": "2026-12-12T16:00:23+00:00",
+   "link": "https://www.youtube.com/shorts/Je3wY8xoqN4",
+   "videoId": "Je3wY8xoqN4",
+   "publication": "daily-show",
+   "source": "daily-show",
+   "station": "LI",
+   "matched": {
+    "obj_thehouse_ceo-classified-hearing-house": [
+     "jensen",
+     "huang"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump signs bill that keeps the government open and averts shutdown",
+   "dek": "Senators had passed the short-term measure Friday night, hours before a midnight deadline. The bill sets up another spending debate before the next deadline, when Democrats will control both the House and Senate after their gains in the November midterm election.",
+   "opening": "",
+   "published": "2026-12-12T13:53:16-05:00",
+   "link": "https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ],
+    "shutdown": [
+     "shutdown"
+    ],
+    "obj_thesenat_avoid-clock-deal-government": [
+     "senators",
+     "shutdown"
+    ],
+    "obj_thehouse_avert-bill-budget-congress": [
+     "shutdown",
+     "next"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Half a million passengers' data potentially breached in cyberattack on budget airliners",
+   "dek": "Ryanair, Wizz Air and Jet2 say hackers accessed passenger data through payment processor APEXX Global, exposing over half a million people in a breach.",
+   "opening": "More than half a million people were likely victims of a data breach after three European airlines were hacked in what is the latest incident in a growing epidemic of global cyberattacks . European budget airlines Ryanair , Wizz Air and Jet2 all confirmed that passenger data was compromised after hackers accessed data from third-party payment processor APEXX Global in a breach. \"We are notifying all affected customers and implementing measures to protect these bookings from unauthorized interference,\" Irish carrier Ryanair said in a statement. \"Pending full resolution of the incident, APEXX is not processing any Ryanair payments.\" RYANAIR PASSENGER RECOUNTS BEING PARTLY SUCKED OUT AIRPLANE WINDOW: 'I AM LUCKY' British carrier Jet2 said 75,000 of its customers were affected in the breach, claiming 23 people had their payment information revealed to the hackers. Hungarian airline Wizz Air said none of its customers’ payment information was accessed, though it did say an \"unauthorized third party\" gained access to customers’ email addresses and passwords. In a statement, APEXX said it had \"recently identified a security incident affecting part of our systems\" but noted that the breach had been \"quickly contained.\" US MOVES TO RECOVER OVER $1B IN CRYPTO STOLEN BY NORTH KOREAN HACKERS IN BINANCE HEIST The incident is the latest in a long series of cyberattacks and internet service outages that some experts say are the result of both hackers and systems architects gaining access to",
+   "published": "2026-12-12T13:01:37-05:00",
+   "link": "https://www.foxbusiness.com/technology/half-million-passengers-data-potentially-breached-cyberattack-budget-airliners",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_afederal_alleged-approves-epstein-estate": [
+     "million",
+     "victims"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Ethel Caterham, the world's oldest person, dies at 117",
+   "dek": "Caterham was born Ethel May Collins in Shipton Bellinger in southern England on Aug. 21, 1909, five years before the outbreak of World War I.",
+   "opening": "",
+   "published": "2026-12-12T12:25:37-05:00",
+   "link": "https://www.pbs.org/newshour/world/ethel-caterham-the-worlds-oldest-person-dies-at-117",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "me-sen": [
+     "collins"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Week in review: Fed hikes rates, Tesla-SpaceX talks collapse, shutdown averted",
+   "dek": "From a last-minute Senate funding deal and Fed rate hike to Nvidia’s Capitol Hill grilling, collapsed Tesla-SpaceX merger talks and NYC tax plans, here’s the week’s news.",
+   "opening": "Congress worked late Friday to avert a government shutdown and as the week brought major economic and corporate news. The Federal Reserve raised interest rates amid affordability concerns. Nvidia CEO Jensen Huang remained in the hot seat. Tesla and SpaceX ended merger talks. And New York City Mayor Zohran Mamdani unveiled his \"tax the rich\" proposal. Here are some of the top stories from the week: The Federal Reserve on Wednesday hiked its benchmark federal funds rate for the second time this year by 25 basis points to a new target range of 4% to 4.25%. The Fed’s decision was followed by the Labor Department’s report that inflation dipped 0.1% in November from the previous month, the first monthly drop since June. The overall annual inflation rate was 3.7%. FEDERAL RESERVE RAISES KEY INTEREST RATE AMID INFLATION CONCERNS The one-two economic punch rattled the stock market, and all three major indexes closed down by more than 3% Thursday. The Senate voted to avert a government shutdown in the eleventh hour Friday night, passing a stopgap that will continue most government funding through March. Senators voted 82-14, ending a week of debate over varying spending plans from House Speaker Mike Johnson, R-La., and Senate Majority Leader John Thune, R-S.D. GOVERNMENT SHUTDOWN AVERTED AS FUNDING MEASURE HEADS TO TRUMP’S DESK \"The House [stopgap bill] is very much aligned with the priorities of [Sens.] Patty Murray and Chuck Schumer and [House Minority Leader] Hakeem Jeffries, let’s ",
+   "published": "2026-12-12T11:13:50-05:00",
+   "link": "https://www.foxbusiness.com/economy/week-review-fed-hikes-rates-tesla-spacex-talks-collapse-shutdown-averted",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "shutdown": [
+     "shutdown"
+    ],
+    "fed": [
+     "rate hike",
+     "basis point"
+    ],
+    "obj_thepresi_baaja-bill-bipartisan-desk": [
+     "heads",
+     "desk"
+    ],
+    "obj_commerce_before-congress-house-lutnick": [
+     "congress",
+     "nvidia"
+    ],
+    "obj_thesenat_avoid-clock-deal-government": [
+     "senators",
+     "shutdown"
+    ],
+    "obj_thepenta_aid-government-halt-hegseth": [
+     "shutdown",
+     "report"
+    ],
+    "obj_thehouse_avert-bill-budget-congress": [
+     "avert",
+     "shutdown"
+    ],
+    "obj_thehouse_ceo-classified-hearing-house": [
+     "nvidia",
+     "jensen",
+     "huang"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Inside Israel’s diplomatic reset: Eisenkot government looks to rebuild US ties, reshape Middle East alliances",
+   "dek": "Israel&apos;s new government is advancing President Donald Trump&apos;s Middle East agenda and reversing settler policies, but experts warn a reset takes more.",
+   "opening": "Israel's new government is embarking on an ambitious diplomatic reset, seeking to rebuild American support, advance President Donald Trump's Middle East agenda and translate years of military achievements into lasting regional agreements. But experts warn that repairing Israel's international standing may require more than replacing Benjamin Netanyahu. Less than 24 hours after Prime Minister Gadi Eisenkot was sworn in, his government began reversing policies on West Bank settler violence, launching an extensive diplomatic outreach campaign and signaling its intention to pursue closer cooperation with Washington and its Arab allies. In interviews with Fox News Digital, Israeli policymakers, former U.S. officials and foreign policy experts outlined where Eisenkot could depart from his predecessor, from restoring bipartisan support for Israel in Washington to pursuing diplomatic opportunities in Syria and Lebanon and potentially adopting a different approach to confronting Iran. NETANYAHU ERA ENDS FOR NOW AS GADI EISENKOT BECOMES ISRAEL’S NEW PRIME MINISTER Trump has already signaled his willingness to embrace Israel's new leadership, telling Axios Friday it was time for Netanyahu to go and expressing hope that his successor would improve Israel's international standing. When asked about it, the White House referred Fox News Digital back to Trump's comments. Eisenkot said Friday that he and Trump had discussed regional opportunities during a phone call Thursday night and agreed ",
+   "published": "2026-12-12T10:00:33-05:00",
+   "link": "https://www.foxnews.com/world/inside-israels-diplomatic-reset-eisenkot-government-looks-rebuild-us-ties-reshape-middle-east-alliances",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Biden was ‘proud’ of his clemency record; now, inmates he freed are accused of returning to their old crimes",
+   "dek": "Charles Edward Harrington, freed early by President Joe Biden&apos;s commutation, faces new crack cocaine-dealing charges while on supervised release, DOJ says.",
+   "opening": "A man convicted of possession with intent to distribute crack cocaine and released early by President Joe Biden is facing the same federal charge again, the Department of Justice announced Wednesday. The drug dealing charge, which could lead to 30 years in prison if proven, adds to a growing list of individuals freed during Biden’s unprecedented last-second wave of commutations who have been arrested again. During his final days in office, Biden commuted the sentences of nearly 2,500 individuals convicted of what his administration described as nonviolent drug offenses, arguing they were serving disproportionately long sentences under outdated sentencing policies. \"I am proud of my record on clemency,\" the former president said Jan. 17, 2025. MADURO'S ALLEGED 'BAG MAN' ALEX SAAB ARRESTED LESS THAN 3 YEARS AFTER BIDEN PARDON: REPORT Charles Edward Harrington, 41, of Wilmington, North Carolina, had served just six years of his eight-year federal prison sentence when Biden granted him clemency in January 2025. Authorities began investigating Harrington in April 2026 over reports he was selling crack cocaine while still under federal supervision. He has remained in custody since his July 9 arrest and was indicted Sept. 22, according to the Justice Department’s announcement Wednesday. Harrington was not the first convicted drug offender freed by Biden to face fresh criminal charges after his release. Among Biden’s more controversial commutations was that of Oscar Fowler, who had b",
+   "published": "2026-12-12T10:00:15-05:00",
+   "link": "https://www.foxnews.com/politics/biden-proud-clemency-record-inmates-freed-accused-returning-old-crimes",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "venezuela": [
+     "maduro"
+    ],
+    "obj_thesupre_allowing-bill-department-epstein": [
+     "justice",
+     "department"
+    ],
+    "obj_thepresi_act-air-charges-clean": [
+     "clemency",
+     "drug",
+     "charges"
+    ]
+   },
+   "baseline": false
+  }
+ ],
+ "log": []
+}
