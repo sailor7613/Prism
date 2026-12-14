@@ -1,0 +1,1874 @@
+{
+ "schema": "press/sweep/v1",
+ "date": "2026-12-14",
+ "index": "roster",
+ "objects": [
+  "blockade",
+  "bypass",
+  "chips",
+  "diesel",
+  "diesel-cargo",
+  "dollar",
+  "dyed-diesel",
+  "eu-stocks",
+  "exit-poll",
+  "farm-relief",
+  "fed",
+  "forever-war",
+  "gecf",
+  "ghost-fleet",
+  "gulf-pact",
+  "heating-oil",
+  "hormuz",
+  "housing",
+  "iran",
+  "iran-strikes",
+  "iran-terms",
+  "iran-war",
+  "iron-gate",
+  "june-mou",
+  "me-sen",
+  "midterms",
+  "refining-margin",
+  "russia-sanctions",
+  "shutdown",
+  "tariffs",
+  "tx-sen",
+  "venezuela",
+  "war-cost",
+  "war-funding",
+  "war-powers",
+  "wh-memo"
+ ],
+ "registerObjects": 49,
+ "route": "press-sweep.py on the GitHub Action (keyless; captions via yt-dlp, non-fatal)",
+ "publications": {
+  "daily-show": {
+   "station": "LI",
+   "items": 4,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCwWhs_6x42TyRM4Wstoq8HA"
+   ],
+   "note": null
+  },
+  "al-jazeera": {
+   "station": "LI",
+   "items": 25,
+   "hits": 8,
+   "feeds": [
+    "www.aljazeera.com/xml/rss/all.xml"
+   ],
+   "note": null
+  },
+  "ms-now": {
+   "station": "LI",
+   "items": 15,
+   "hits": 7,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCaXkIU1QidjPwiAYu6GcHjg"
+   ],
+   "note": null
+  },
+  "npr-pbs": {
+   "station": "LI",
+   "items": 30,
+   "hits": 6,
+   "feeds": [
+    "feeds.npr.org/1001/rss.xml",
+    "feeds.npr.org/1014/rss.xml",
+    "www.pbs.org/newshour/feeds/rss/headlines"
+   ],
+   "note": null
+  },
+  "atlantic": {
+   "station": "LI",
+   "items": 10,
+   "hits": 0,
+   "feeds": [
+    "www.theatlantic.com/feed/all/"
+   ],
+   "note": null
+  },
+  "the-close": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "odd-lots": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "surveillance": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "bloomberg-streams": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "breaking-points": {
+   "station": "LP+RP",
+   "items": 5,
+   "hits": 2,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCDRIjKy6eZOvKtOELtTdeUA"
+   ],
+   "note": null
+  },
+  "secular-talk": {
+   "station": "LP",
+   "items": 5,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCldfgbzNILYZA4dmDt4Cd6A"
+   ],
+   "note": null
+  },
+  "hasan": {
+   "station": "LP",
+   "items": 1,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCnI_h3e6b5jGLfly2SY57SA"
+   ],
+   "note": null
+  },
+  "chapo": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "note": "no feed on file — add `feeds` to the roster entry"
+  },
+  "tcn": {
+   "station": "RP",
+   "items": 4,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCjjBjVc0b1cIpNGEeZtS2lg"
+   ],
+   "note": null
+  },
+  "freepress": {
+   "station": "RP",
+   "items": 11,
+   "hits": 7,
+   "feeds": [
+    "www.thefp.com/feed"
+   ],
+   "note": null
+  },
+  "tim-dillon": {
+   "station": "RP",
+   "items": 0,
+   "hits": 0,
+   "note": "no feed on file — add `feeds` to the roster entry"
+  },
+  "nyt": {
+   "station": "LI",
+   "items": 77,
+   "hits": 15,
+   "feeds": [
+    "rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/World.xml",
+    "feeds.simplecast.com/54nAGcIl"
+   ],
+   "note": null
+  },
+  "fox": {
+   "station": "RI?",
+   "items": 66,
+   "hits": 37,
+   "feeds": [
+    "moxie.foxnews.com/google-publisher/latest.xml",
+    "moxie.foxnews.com/google-publisher/politics.xml",
+    "moxie.foxnews.com/google-publisher/world.xml",
+    "moxie.foxbusiness.com/google-publisher/latest.xml"
+   ],
+   "note": null
+  },
+  "grayzone": {
+   "station": "LP",
+   "items": 1,
+   "hits": 0,
+   "feeds": [
+    "thegrayzone.com/feed/"
+   ],
+   "note": null
+  },
+  "shapiro": {
+   "station": "RP",
+   "items": 4,
+   "hits": 1,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCxUQLGMbb2cI8CqiwZ0WhAQ"
+   ],
+   "note": null
+  },
+  "kirk": {
+   "station": "RP",
+   "items": 6,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCVrK_pMRp_q8IelpfUCTGLQ"
+   ],
+   "note": null
+  },
+  "bad-faith": {
+   "station": "LP",
+   "items": 1,
+   "hits": 0,
+   "feeds": [
+    "badfaith.libsyn.com/rss"
+   ],
+   "note": null
+  }
+ },
+ "queue": [
+  {
+   "title": "Rod Dreher: The Occult Is Going Mainstream",
+   "dek": "A landmark new book shows how American culture has become saturated by occulture, right under the unobservant gaze of the rest of us, writes Rod Dreher.",
+   "opening": "When I returned to the United States last summer, after four years in Europe, I chose to move to Birmingham, Alabama, in part because I wanted to live in a place that was palpably Christian. Though I&#8217;m Eastern Orthodox, this heavily evangelical city is quite congenial for Christians of all kinds. So, imagine my shock when I pulled up to the gas pumps outside Costco and saw a tall, rangy young woman filling up her car, sporting a license plate that spelled out Hail Satan . Hail Satan, even in this Dixie Baptopolis?! I thought: Daniel Kim called it! Four years ago, during a break in a panel discussion at Oxford University, Kim, at the time a 27-year-old Anglican seminarian, approached me to ask what I thought the greatest challenge to Christianity in his generation was. &#8220;Atheism?&#8221; I guessed. &#8220;That&#8217;s for your generation,&#8221; he replied. (I was 56 at the time.) &#8220;What is it for yours?&#8221; I asked. &#8220;The occult,&#8221; he said. Then he told me stories about office life in London, before he went to seminary, in which all his colleagues were engaged with the occult to some degree, including two open Satanists. &#8220;I know that after I&#8217;m ordained, I&#8217;m going to be fighting this for the rest of my life,&#8221; he went on. &#8220;But your generation doesn&#8217;t even know it exists.&#8221; Kim is now an Anglican priest&#8212;and his slack-jawed American interlocutor is a lot wiser on the topic. After Kim&#8217;s Oxford interve",
+   "published": "2026-12-14T23:20:44+00:00",
+   "link": "https://www.thefp.com/p/rod-dreher-occult-mainstream-america-religion",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "obj_bill_hjres-119-210": [
+     "united",
+     "states"
+    ],
+    "obj_bill_hjres-119-213": [
+     "united",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Judge Deals Blow to Justice Dept. Effort to Indict James Comey Over Classified Leaks",
+   "dek": "By throwing out an unorthodox charging document, the judge crippled the department’s effort to pursue James B. Comey, one of President Trump’s most reviled political opponents.",
+   "opening": "",
+   "published": "2026-12-14T23:12:38+00:00",
+   "link": "https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_thesupre_allowing-bill-department-epstein": [
+     "justice",
+     "department"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
+   "dek": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s board, people with knowledge of the conversations said.",
+   "opening": "",
+   "published": "2026-12-14T23:10:38+00:00",
+   "link": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_commerce_before-congress-house-lutnick": [
+     "white",
+     "nvidia"
+    ],
+    "obj_thehouse_ceo-classified-hearing-house": [
+     "nvidia",
+     "huang"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Cyprus operation breaks up 48-million-euro crypto scam with 2,600 victims",
+   "dek": "French prosecutors say 2,600 victims have been identified in Europe but no arrests have been made so far.",
+   "opening": "",
+   "published": "2026-12-14T23:01:09+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/14/cyprus-operation-breaks-up-48-million-euro-crypto-scam-with-2600-victims?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "obj_afederal_alleged-approves-epstein-estate": [
+     "million",
+     "victims"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump's DOJ OVERRUN with immigration cases",
+   "dek": "President Trump’s Justice Department is so overrun with immigration cases that it’s tapping attorneys who don’t practice immigration law. AG Todd Blanche has received 97,000 petitions to contest detentions since January 2025, compared to the 1,800 that were filed during the entire Biden administration. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more ",
+   "opening": "",
+   "published": "2026-12-14T22:51:35+00:00",
+   "link": "https://www.youtube.com/shorts/RWNMy0pCiGk",
+   "videoId": "RWNMy0pCiGk",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thesupre_allowing-bill-department-epstein": [
+     "justice",
+     "department"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "‘The most dangerous moment’: Sen. Richard Blumenthal on Putin’s aggression",
+   "dek": "Sen. Richard Blumenthal, D-Conn., sounds the alarm over Russian President Vladimir Putin’s aggression, telling Morning Joe: “We are at the most dangerous moment in recent history.” He warns that Putin is “probing,” Poland, a NATO partner. This, he says, comes as President Donald Trump blames the conflict on Ukraine, showing “weakness that encourages Putin, like any bully, to do more.” MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domes",
+   "opening": "",
+   "published": "2026-12-14T22:44:13+00:00",
+   "link": "https://www.youtube.com/shorts/TelqvzYpiS4",
+   "videoId": "TelqvzYpiS4",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "diesel-cargo": [
+     "blumenthal"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Vietnam trade deal expected after Trump Tower Hanoi OK'd",
+   "dek": "A trade deal with Vietnam is expected to be signed after the country fast-tracked the approval of a Trump Tower in Hanoi. CEO of Democracy Forward Skye Perryman joins Peter Alexander with her reaction. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/ #tr",
+   "opening": "",
+   "published": "2026-12-14T22:30:32+00:00",
+   "link": "https://www.youtube.com/shorts/AgZylvGSUkU",
+   "videoId": "AgZylvGSUkU",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "tariffs": [
+     "trade deal"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump hosts G20 from HIS OWN RESORT drawing fresh SCRUTINY",
+   "dek": "The annual Group of 20 summit, a gathering of the world’s largest economies, began today at President Donald Trump’s National Doral Miami golf club and resort. The summit is expected to focus on the wars in Iran and Ukraine, Trump-imposed tariffs and the global impact of artificial intelligence. MS NOW’s Paula Reid reports live from the summit to explain the pushback and what it means for U.S. relations with world leaders. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS",
+   "opening": "",
+   "published": "2026-12-14T22:27:56+00:00",
+   "link": "https://www.youtube.com/shorts/6WwvXW7nx34",
+   "videoId": "6WwvXW7nx34",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "tariffs": [
+     "tariff"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "BREAKING: Judge DISMISSES D.C.-based James Comey charges in LOSS for Trump",
+   "dek": "BREAKING: A federal judge dismissed the Washington, D.C.-based charges against former FBI Director James Comey — the latest charges against him — finding that the statute of limitations had expired. Nicolle Wallace reports. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: h",
+   "opening": "",
+   "published": "2026-12-14T22:23:05+00:00",
+   "link": "https://www.youtube.com/shorts/z2-xlka9I7c",
+   "videoId": "z2-xlka9I7c",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_afederal_approved-athletes-ban-halts": [
+     "judge",
+     "washington"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "US lawmakers, advocates push for reforms to prevent military suicides",
+   "dek": "The US Navy has acknowledged 124 suicide attempts since the Iran war began, spurring questions about mental healthcare.",
+   "opening": "",
+   "published": "2026-12-14T22:21:49+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/14/us-lawmakers-advocates-push-for-reforms-to-prevent-military-suicides?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-war": [
+     "iran war"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "BREAKING: Judge dismisses DC-based James Comey charges in HUGE LOSS for Trump",
+   "dek": "A federal judge has dismissed charges brought by the Trump Justice Department against James Comey for allegedly leaking classified information in 2016, dealing a devastating blow to the president and his administration. Nicolle Wallace is joined by Andrew Weissmann and Michael Feinberg for analysis on Deadline: White House. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Subscribe to MS NOW’s We the People Newsletter for exclusive content from your favorite MS NOW anchors. Sign up now for free at https://ms.now/joinus MS NOW is the go",
+   "opening": "",
+   "published": "2026-12-14T22:07:03+00:00",
+   "link": "https://www.youtube.com/watch?v=cjLhs0ZiSTA",
+   "videoId": "cjLhs0ZiSTA",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thesupre_allowing-bill-department-epstein": [
+     "justice",
+     "department"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "US and India announce trade deal at G20 summit",
+   "dek": "A deal had been in the works for months and will have India buy goods worth $500bn in the next five years.",
+   "opening": "",
+   "published": "2026-12-14T21:47:25+00:00",
+   "link": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "tariffs": [
+     "trade deal"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "NYT journalist details how Epstein rebuilt ‘Jeffreyland’ after jail",
+   "dek": "The New York Times’ Nicholas Confessore joins Morning Joe to discuss new reporting on how Jeffrey Epstein created a new web of predation and influence-peddling after leaving prison in 2009. The paper examined tens of thousands of pages of records, including Epstein’s correspondence and internal Justice Department memos, and interviewed dozens of people, including women who alleged that Epstein had abused them. Confessore tells the panel that, after spending time in prison, Epstein recruited immigrant women over the age of 18 into “Jeffreyland.” #news MS NOW: My Source for News, Opinion, and th",
+   "opening": "",
+   "published": "2026-12-14T21:32:26+00:00",
+   "link": "https://www.youtube.com/shorts/PltfHVHfmkw",
+   "videoId": "PltfHVHfmkw",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thehouse_bill-compel-epstein-house": [
+     "epstein",
+     "records"
+    ],
+    "obj_thesupre_allowing-bill-department-epstein": [
+     "epstein",
+     "justice",
+     "department"
+    ],
+    "obj_afederal_alleged-approves-epstein-estate": [
+     "epstein",
+     "alleged"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Tyler Cowen: How to Spot a Genius",
+   "dek": "Tyler Cowen offers tips for discovering stars in the making, which include: Don&#8217;t overrate pure smarts, and embrace weirdos.",
+   "opening": "Here is something to remember as the AI age begins: Few forces are stronger, and few investments better, than talented individuals. For the latest evidence of this, let us check in on the Thiel Fellows. Since 2011, a program created by investor Peter Thiel has offered funding and mentorship to aspiring entrepreneurs 22 years old or younger, requiring them to forgo or drop out of college. By now, after 15 years and 316 fellows, the results are undeniable. As my colleague Alex Tabarrok wrote last week : &#8220;More than 200&#8212;roughly two-thirds&#8212;started or co-founded a business, even with 59 current careers unresolved, and at least 10 were estimated billionaires in 2026! Of the 86 fellows in the first four classes (2011&#8211;2014), four became billionaires&#8212;Dylan Field of Figma, Chris Olah of Anthropic, Lucy Guo of Scale AI, and Ritesh Agarwal of OYO&#8212;and those same cohorts included Ethereum co-founder Vitalik Buterin. The 2024 class includes the co-founders of Mercor, Etched, and Cognition AI&#8212;each reported at valuations of $10 billion or more&#8212;while other cohorts launched billion-dollar firms including Varda Space Industries, Freenome, Owner.com, Mach Industries, Slash, and Neros.&#8221; Not bad for a total investment of up to $40 million. But the key is that the initial funding, mentorship, and network were not likely the main drivers of these results, though they may have accelerated them. The biggest factor is the applicants&#8217; talent, and",
+   "published": "2026-12-14T21:30:43+00:00",
+   "link": "https://www.thefp.com/p/tyler-cowen-spotting-geniuses-talent",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "How do the Houthis keep attacking Saudi Arabia?",
+   "dek": "Yemen’s Houthis are attacking Saudi Arabia with increasing frequency and intensity.",
+   "opening": "",
+   "published": "2026-12-14T21:26:00+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "houthi"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Yemen coalition launches dozens of attacks on Houthis along Taiz front",
+   "dek": "Fighting around the city of Taiz, besieged by the Houthis, remains intense.",
+   "opening": "",
+   "published": "2026-12-14T20:17:31+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "houthi"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20",
+   "dek": "The two-day summit of global leaders in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and the European Union.",
+   "opening": "",
+   "published": "2026-12-14T19:18:48+00:00",
+   "link": "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "tariffs": [
+     "tariff"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Carney Won’t Get a Trade Deal at the G20, but He Will Want to Get Close",
+   "dek": "The Canadian prime minister is still hoping to put an end to the trade war President Trump started nearly two years ago.",
+   "opening": "",
+   "published": "2026-12-14T18:56:40+00:00",
+   "link": "https://www.nytimes.com/2026/12/14/us/politics/carney-canada-trade-deal-trump.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "tariffs": [
+     "trade deal"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
+   "dek": "OPEC chief tells Al Jazeera organisation dismisses forecast that oil demand will drop in 2027.",
+   "opening": "",
+   "published": "2026-12-14T18:51:56+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "diesel": [
+     "opec"
+    ],
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "EU imposes new sanctions on Iran citing supermarket hacks",
+   "dek": "Brussels sanctions IRGC&#039;s &#039;offensive cyber unit&#039; Shahid Kaveh for attacks that sparked fires and wasted food.",
+   "opening": "",
+   "published": "2026-12-14T18:44:48+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "russia-sanctions": [
+     "sanction"
+    ],
+    "iran": [
+     "iran",
+     "irgc"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "WATCH: U.S. and India sign trade deal at G20 summit, but details are scarce",
+   "dek": "U.S. and Indian officials signed a trade deal on the sidelines of the G20 summit Monday afternoon after weeks of signaling that a breakthrough was close.",
+   "opening": "",
+   "published": "2026-12-14T18:03:41-05:00",
+   "link": "https://www.pbs.org/newshour/politics/watch-u-s-and-india-sign-trade-deal-at-g20-summit-but-details-are-scarce",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "tariffs": [
+     "trade deal"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Tucker FLAMES Rubio As Cuba Regime Change Op IMMINENT",
+   "dek": "Krystal and Saagar discuss Tucker flaming Marco Rubio over plots for regime change in Cuba. Exclusive Christmas Merch: https://shop.breakingpoints.com/collections/breaking-points-holiday-collection-2026 Sign up for a PREMIUM Breaking Points subscriptions for full early access to uncut shows and LIVE AMAs with the hosts every week: https://breakingpoints.supercast.com/ Merch Store: https://shop.breakingpoints.com/ To listen to Breaking Points as a podcast, check them out on Apple and Spotify Apple: https://podcasts.apple.com/us/podcast/breaking-points-with-krystal-and-saagar/id1570045623 Spotif",
+   "opening": "",
+   "published": "2026-12-14T18:00:10+00:00",
+   "link": "https://www.youtube.com/watch?v=VvFat32tVno",
+   "videoId": "VvFat32tVno",
+   "publication": "breaking-points",
+   "source": "breaking-points",
+   "station": "LP+RP",
+   "matched": {
+    "iran-strikes": [
+     "regime change"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "US Begs Ships To Transit Hormuz As Tankers EXPLODE",
+   "dek": "Krystal and Saagar discuss the Trump admin begging ships to go through the Strait of Hormuz with no additional security guarantees. Sign up for a PREMIUM Breaking Points subscriptions for full early access to uncut shows and LIVE AMAs with the hosts every week: https://breakingpoints.supercast.com/ Merch Store: https://shop.breakingpoints.com/ To listen to Breaking Points as a podcast, check them out on Apple and Spotify Apple: https://podcasts.apple.com/us/podcast/breaking-points-with-krystal-and-saagar/id1570045623 Spotify: https://open.spotify.com/show/4Kbsy61zJSzPxNZZ3PKbXl Instagram: http",
+   "opening": "",
+   "published": "2026-12-14T17:30:27+00:00",
+   "link": "https://www.youtube.com/watch?v=kvQtMQAN6Ss",
+   "videoId": "kvQtMQAN6Ss",
+   "publication": "breaking-points",
+   "source": "breaking-points",
+   "station": "LP+RP",
+   "matched": {
+    "diesel": [
+     "hormuz",
+     "strait of",
+     "tanker"
+    ],
+    "hormuz": [
+     "hormuz"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "US fends off Iran strike on American forces in Kuwait at dawn after Hengam Island attack",
+   "dek": "Kuwait condemned the Iranian drone attack on Ali Al Salem Air Base as a &quot;heinous&quot; violation of sovereignty, with Saudi Arabia and the UAE in solidarity.",
+   "opening": "U.S. forces successfully intercepted an Iranian drone attack at dawn targeting American troops in Kuwait on Monday, a U.S. official confirmed to Fox News Digital. The assault followed a reported U.S. airstrike on an Iranian island in the Strait of Hormuz. \"All attempted IRGC drone attacks on U.S. forces in Kuwait over recent hours were successfully intercepted,\" the U.S. official said Monday. The interception came after Iran's Islamic Revolutionary Guard Corps (IRGC) claimed responsibility for launching missiles and drones at Ali Al Salem Air Base, a facility west of Kuwait City. After Tehran asserted that its forces had destroyed a radio command-and-control center for U.S. drones at the base, the U.S. official told Fox News Digital that the IRGC's claims of any damage \"are false.\" In a statement carried by Iranian state media , the IRGC had said its Aerospace Force targeted the U.S. base, before accusing \"American unmanned aircraft\" of facilitating \"oil smuggling operations\" and bypassing Iranian navigation restrictions in the Strait of Hormuz. IRAN TARGETS US AIR BASE IN KUWAIT AFTER US DEFENSIVE STRIKES AMID CRITICISM FROM GULF STATES The IRGC also stated that \"the attack came in response to a US (Zionist) airstrike targeting Iran’s Hengam Island last night, which involved an intrusion into the island’s airspace in the Strait of Hormuz and an attempt to bomb one of its communications towers.\" Hengam Island is a small, low-lying Iranian island about 1.2 miles south of Qeshm",
+   "published": "2026-12-14T17:26:54-05:00",
+   "link": "https://www.foxnews.com/world/us-fends-iran-strike-american-forces-kuwait-dawn-hengam-island-attack",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "diesel": [
+     "hormuz",
+     "strait of"
+    ],
+    "iran": [
+     "iran",
+     "tehran",
+     "irgc"
+    ],
+    "hormuz": [
+     "hormuz"
+    ],
+    "obj_x_alabama-america-gulf-job": [
+     "radio",
+     "gulf"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Ilhan Omar insists feds are keeping her in dark as investigation rages on: ‘Know as much as you do’",
+   "dek": "Rep. Ilhan Omar says she knows nothing of the DOJ and DHS criminal investigation, denying a target letter as a judge keeps her search warrant sealed.",
+   "opening": "Rep. Ilhan Omar , D-Minn., said Monday that she is still in the dark on the details of her ongoing criminal investigation, denying that federal authorities have updated her regarding any developments in the case. \"No sir,\" Omar told Fox News Digital when asked if she haS been told about any grand jury activity in relation to her case now more than two months after the Homeland Security Investigations (HSI) raid on her Washington, D.C. home. Omar was also pressed on whether she was made aware of any subpoenas given to her family members after it was previously reported that federal investigators subpoenaed her sister, Sahra Noor, and at least one other person in her family circle. ILHAN OMAR RECORDS SHOW JUDGE, DOJ OFFICIALS DEBATING BEFORE RAID OF HOME \"I know as much information as you know,\" Omar replied. She insisted that neither the Justice Department (DOJ) nor the Department of Homeland Security (DHS) sent her a target letter and doubled down on her claim that she is unaware of the subject of the investigation — specifically telling Fox News Digital that there has been no mention to her of a probe into immigration fraud or her financial filings. While Omar denies having been alerted to what she is under investigation for, the search warrant documents that the Somali-born congresswoman was served in October — when federal authorities raided her D.C. rental home — contain all of the statutes pertaining to the investigation. The exchange with Omar comes as the DOJ just secu",
+   "published": "2026-12-14T17:20:03-05:00",
+   "link": "https://www.foxnews.com/politics/ilhan-omar-insists-feds-keeping-her-dark-investigation-rages-know-much-you-do",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thesupre_allowing-bill-department-epstein": [
+     "justice",
+     "department"
+    ],
+    "obj_afederal_activist-baez-fired-folk": [
+     "immigration",
+     "judge"
+    ],
+    "obj_afederal_approved-athletes-ban-halts": [
+     "judge",
+     "washington"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump at G20 touts record of ‘settling wars’, wants to ‘get Iran done’",
+   "dek": "US President Donald Trump told leaders at the G20 summit that he&#039;s settled eight wars.",
+   "opening": "",
+   "published": "2026-12-14T17:15:12+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-at-g20-touts-record-of-settling-wars-wants-to-get-iran?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Ms Rachel floated by DSA members as longshot 2028 presidential candidate: report",
+   "dek": "Democratic Socialists of America members reportedly floated Ms. Rachel for 2028 as progressives push to flood the primary with far-left candidates.",
+   "opening": "Members of the Democratic Socialists of America have reportedly floated children’s entertainer Ms. Rachel as a possible presidential candidate for 2028. \"Progressive influencers and members of the Democratic Socialists of America are throwing out a truly out-of-the-box assortment of potential wildcard candidates,\" according to Axios . The list ranges from politicians like Michigan Sen.-elect Abdul El-Sayed , New York Rep.-elect Claire Valdez, Chicago Mayor Brandon Johnson, to even \"non-political figures such as comedian Jon Stewart and children's entertainer Ms. Rachel.\" These ideas have been suggested amid a push from prominent progressive leaders to shift the party to the left. EXHAUSTION LINGERS AFTER 2026 MIDTERMS — BUT THE 2028 WHITE HOUSE RACE IS ALREADY UNDERWAY \"We want the field,\" Rep. Alexandria Ocasio-Cortez, D-N.Y., told Axios. \"It's not enough, for me, to have a 'lane.' We've got to come for the whole thing ... [T]here are ways that we can create the political conditions where everyone is incentivized to come our way.\" Many have specifically talked about flooding the primary with far-left candidates as a means to drag the party leftward. \"That is absolutely, very openly, part of the discussion,\" Rep. Pramila Jayapal, D-Wash., said of flooding the DNC primary with more progressive voices. She pointed to Bernie Sanders and Elizabeth Warren's 2020 presidential runs as evidence that \"it is not good to have just one progressive voice on stage — it is good to have mult",
+   "published": "2026-12-14T17:00:48-05:00",
+   "link": "https://www.foxnews.com/media/ms-rachel-floated-dsa-members-longshot-2028-presidential-candidate-report",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "midterms": [
+     "midterm",
+     "house race"
+    ],
+    "obj_thepenta_aid-government-halt-hegseth": [
+     "potential",
+     "report"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Tren de Aragua-linked suspects accused of luring girls with fake jobs in Texas sex trafficking case",
+   "dek": "Federal prosecutors say girls as young as 14 were held at Texas motels until paying off a $2,000 debt in an alleged Tren de Aragua trafficking ring.",
+   "opening": "Federal prosecutors say girls as young as 14 were lured with promises of work, shuttled to Texas budget motels and told they couldn’t leave until they paid off a $2,000 \"debt\" in an alleged child sex trafficking ring linked to Tren de Aragua . A federal grand jury indicted 11 illegal immigrants linked to the Venezuelan gang, U.S. Attorney Ryan Raybould announced. The 10-count indictment alleges four girls, ages 14 to 16, were exploited in Fort Worth, Dallas and San Antonio. Three of the accused remain at large. NINE VENEZUELANS PLEAD GUILTY IN NASHVILLE SEX TRAFFICKING SCHEME THAT LURED MIGRANT WOMEN WITH FAKE JOBS: DOJ The investigation began Sept. 26, when the National Human Trafficking Hotline and Fort Worth police received emergency reports that young Venezuelans, including underage girls, were being held and assaulted at a Fort Worth motel, according to court filings. Officers found two girls in one room. In another, they recovered Greyhound tickets showing recent travel from San Antonio to Dallas. Motel surveillance video showed men paying cash for rooms, escorting the teenagers inside and overseeing visits from men who came there to pay for sex, according to the filings. FBI NABS MORE THAN 350 ALLEGED CHILD SEX ABUSE OFFENDERS \"Through the FBI ’s partnership with the Fort Worth Police Department, we disrupted a sex trafficking enterprise and rescued four young victims from exploitation,\" FBI Dallas Special Agent in Charge R. Joseph Rothrock said. Investigators say the ",
+   "published": "2026-12-14T16:53:04-05:00",
+   "link": "https://www.foxnews.com/us/tren-de-aragua-linked-suspects-accused-luring-girls-fake-jobs-texas-sex-trafficking-case",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "venezuela": [
+     "venezuela"
+    ],
+    "obj_afederal_alleged-approves-epstein-estate": [
+     "alleged",
+     "victims"
+    ],
+    "obj_x_alleges-china-chips-facilitated": [
+     "indictment",
+     "alleges"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "WATCH: U.S. and Vietnam sign trade deal that ends nearly all tariffs on American goods",
+   "dek": "Vietnamese authorities also approved plans for a $920 million Trump Tower in Hanoi on Friday, just before Vietnamese President To Lam left to attend the G20 gathering at Trump's Doral golf resort near Miami.",
+   "opening": "",
+   "published": "2026-12-14T16:38:58-05:00",
+   "link": "https://www.pbs.org/newshour/politics/watch-u-s-and-vietnam-sign-trade-deal-that-ends-nearly-all-tariffs-on-american-goods",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "tariffs": [
+     "tariff",
+     "trade deal"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump Administration Didn’t Invite Zelensky, Ukraine’s President, to G20 Summit",
+   "dek": "President Vladimir V. Putin of Russia is expected to take part in this year’s summit by video link, but the United States, as the host, did not include Ukraine.",
+   "opening": "",
+   "published": "2026-12-14T16:30:24+00:00",
+   "link": "https://www.nytimes.com/2026/12/14/us/politics/trump-zelensky-not-invited-g20.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_bill_hjres-119-210": [
+     "united",
+     "states"
+    ],
+    "obj_bill_hjres-119-213": [
+     "united",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Reparations ‘must shape’ a city’s budget, NYC Commission on Racial Equity tells UN",
+   "dek": "New York City&apos;s Commission on Racial Equity urged the United Nations to advance reparations and racial equity, saying those priorities &quot;must shape&quot; how the city allocates its budget.",
+   "opening": "New York City officials urged the United Nations to advance reparations and racial equity frameworks, arguing that addressing institutional barriers must \"shape\" how local governments allocate their budgets. Staff members from the New York City Commission on Racial Equity (NYC CORE) presented their framework at the U.N. during meetings held Nov. 30 to Dec. 3, calling on governments to address modern-day disparities in housing, education, employment and public safety while repairing the historical harms of slavery. \"Racial equity requires identifying and dismantling institutional barriers that Black and Brown New Yorkers face in housing, education, employment, public safety and access to city services,\" the commission said in a Dec. 7 release detailing the presentation . \"That work must shape how the City allocates its budget, delivers services and measures results.\" JOY REID CALLS FOR ‘GLOBAL REPARATIONS MOVEMENT,’ URGES EUROPE AND COMPANIES TO PAY FOR SLAVERY \"Reparations requires a public accounting of New York City’s role in and economic benefit from chattel slavery, an examination of the harms that have persisted across generations, including their role in the racial wealth gap, and remedies developed with affected descendants,\" the statement continued. NYC CORE is an independent, 15-member commission established following voter-approved amendments to the NYC Charter in 2022. Funded through New York City's budget — which relies primarily on tax revenue alongside state and",
+   "published": "2026-12-14T16:30:22-05:00",
+   "link": "https://www.foxnews.com/media/reparations-must-shape-citys-budget-nyc-commission-racial-equity-tells-un",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_afederal_approved-athletes-ban-halts": [
+     "voter",
+     "approved"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Judge dismisses classified leak case against former FBI director James Comey",
+   "dek": "A federal judge on Monday dismissed a criminal case accusing former FBI Director James Comey of authorizing a leak of classified information to a journalist, saying the Justice Department had missed a 10-year legal time limit for bringing an indictment.",
+   "opening": "",
+   "published": "2026-12-14T16:12:34-05:00",
+   "link": "https://www.pbs.org/newshour/politics/judge-dismisses-classified-leak-case-against-former-fbi-director-james-comey",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_thesupre_allowing-bill-department-epstein": [
+     "justice",
+     "department"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump-nominated judge dismisses DOJ's third attempt to prosecute James Comey",
+   "dek": "James Comey&apos;s leak-linked case was tossed after Judge Trevor McFadden ruled the 10-year window applies only to grand jury indictments, not filings.",
+   "opening": "The Justice Department ’s third bid to prosecute James Comey in 18 months hit a wall Monday when a federal judge tossed a case tied to an alleged leak to The New York Times, ruling prosecutors had run out of time. U.S. District Judge Trevor McFadden, who was nominated by President Donald Trump , ruled that prosecutors missed the five-year deadline to file a criminal information accusing the former FBI director of retaining national defense documents in 2016. DOJ said it made the October filing to stop the clock, arguing that a special 10-year deadline for national security offenses applied. Comey moved to dismiss the filing, arguing the longer deadline applied only to indictments returned by a grand jury. NEW FEDERAL GRAND JURY SUBPOENA ISSUED TO FORMER JAMES COMEY ADVISOR IN LEAK INVESTIGATION: SOURCES \"The longstanding, widespread, and constitutionally entrenched distinction between an indictment and an information means that Comey has the better of the argument,\" McFadden wrote. McFadden said prosecutors had five years from the alleged offense to file the document they used in Comey’s case . A grand jury had 10 years to return an indictment. The judge called the October filing \"a legal nullity\" and said it could not serve as the basis for prosecuting Comey. COMEY LEARNS FATE OF BID TO DELAY TRIAL OVER ‘86 47’ SEASHELL POST AT CENTER OF TRUMP THREAT CASE At an Oct. 30 hearing, a prosecutor suggested that newly discovered acts might extend the deadline for bringing charges. ",
+   "published": "2026-12-14T16:01:28-05:00",
+   "link": "https://www.foxnews.com/politics/trump-nominated-judge-dismisses-dojs-third-attempt-prosecute-james-comey",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thesupre_allowing-bill-department-epstein": [
+     "justice",
+     "department"
+    ],
+    "obj_afederal_alleged-approves-epstein-estate": [
+     "judge",
+     "alleged"
+    ],
+    "obj_afederal_blocks-federal-file-judge": [
+     "judge",
+     "file"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Vietnam’s Leader Courts Trump to Try to Head Off Steep Tariffs",
+   "dek": "Vietnamese officials have been trying to secure a trade deal that would preserve Vietnam’s edge over other manufacturing hubs in Southeast Asia.",
+   "opening": "",
+   "published": "2026-12-14T15:54:59+00:00",
+   "link": "https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "tariffs": [
+     "tariff",
+     "trade deal"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Sophie Cunningham tunes out the haters in her poolside bikini, Army-Navy was perfect & Jordon scrubs Bill",
+   "dek": "Sophie Cunningham unwinds with a bikini and wine by the pool as bowl season kicks off and the final full work week of 2026 gets underway at last.",
+   "opening": "'Nightcaps' is a daily column that catches you up on the biggest sports, news and culture stories you may have missed while pretending to do work at your desk. It runs Monday-Friday on OutKick.com . Don't look now, folks, but we've reached the final full work week of 2026. Wait, what? Yep. Look at the calendar. Check it twice! Christmas is next Friday. We're less than two weeks out. New Year's Day is the week after. That means this is it for 2026 as far as full work weeks go. I've already had a Thursday meeting canned this week. That's a great sign of things to come. It means we're all collectively starting to mail it in. Can't go all the way just yet, but come sometime Wednesday afternoon, we're going to start to feel it. Lord knows I will. I'm off all next week. We're going to give it all we've got over these next few days, then it'll be on cruise control until 2027. And guess what? Bowl season starts tomorrow! How lucky are we? Let's roll. Welcome to a Monday Nightcaps — the one where Sophie Cunningham enjoys some work-life balance by throwing on a bikini and throwing back some wine by the pool. As one does, of course. SOPHIE CUNNINGHAM SHARES HER DAD'S REACTION TO THE TOPLESS PICTURE THAT WAS PART OF HER MAXIM COVER SHOOT What else? I've got some thoughts on Saturday's Army-Navy game and what it means for college football, Tiffani Amber Thiessen fired up a holiday FASTBALL over the weekend, and in absolutely tragic Monday news, Jordon Hudson has scrubbed her Instagram pag",
+   "published": "2026-12-14T15:39:18-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/sophie-cunningham-tunes-out-haters-poolside-bikini-army-navy-perfect-jordon-scrubs-bill",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_council-escorted-gavel-georgia": [
+     "meeting",
+     "give"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Could new tech put an end to used car scams?",
+   "dek": "TAMM Marketplace verifies used car listings with Abu Dhabi police and government records, and its technology is now available for U.S. cities to license.",
+   "opening": "Buying a used car online can be a nerve-racking experience. You find a car you love at a reasonable price, but how do you know whether the person selling it actually owns it? And how can you be sure the car hasn't been in a serious accident that the seller conveniently forgot to mention? Used car scams can cost Americans thousands of dollars. However, a new approach to buying and selling vehicles in Abu Dhabi could offer a solution to some of these problems. The government of Abu Dhabi, part of the United Arab Emirates (UAE), recently announced TAMM Marketplace, a digital platform that uses official government and police records to verify vehicle information . It also verifies the identities of buyers and sellers. The marketplace is part of TAMM, Abu Dhabi's digital government services app, which already provides access to more than 1,200 public and private services. What's particularly interesting to me is that the technology behind this platform is now available for governments around the world to license, including those in the United States. We asked Dr. Mohamed Al Askar, Director General of TAMM, how the technology works and whether Americans could eventually benefit from something similar. Missed CyberGuy LIVE? Watch the replay and discover 5 ways to travel smarter and save money. Our free CyberGuy LIVE class, 5 Ways to Travel Smarter and Save Money, has ended, but you can still watch the full replay. Kurt \"CyberGuy\" Knutsson walks you through five practical ways to pro",
+   "published": "2026-12-14T15:30:50-05:00",
+   "link": "https://www.foxnews.com/tech/new-tech-end-used-car-scams",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ],
+    "obj_bill_hjres-119-210": [
+     "united",
+     "states"
+    ],
+    "obj_bill_hjres-119-213": [
+     "united",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Burnham warns Putin over 'first-of-its-kind' cyberattack as Russian leader defends Ukraine war at G20",
+   "dek": "The United Kingdom blamed Russia&apos;s FSB for its first known state-sponsored cyberattack on its energy sector, as PM Andy Burnham vowed a robust response.",
+   "opening": "Britain warned Monday that Russian President Vladimir Putin is likely to intensify pressure on Ukraine and step up hybrid warfare against NATO allies in 2027, as officials blamed Moscow for the first known Russian state-sponsored offensive cyberattack which targeted the United Kingdom's energy sector. British Prime Minister Andy Burnham vowed a \"robust\" response after Downing Street revealed in a statement that it was almost certain that a unit of Russia's Federal Security Service (FSB) was behind the June attack. The new revelations came as Burnham attended the G20 leaders' summit hosted by President Donald Trump in Miami, where Putin also participated remotely. TRUMP BRINGS WORLD LEADERS ONTO HIS HOME TURF WITH TRADE FIGHTS AND OLD FEUDS FAR FROM SETTLED \"It’s the first of its kind, and it shows the threat that we’re under,\" Burnham told reporters in Florida.. \"We won’t seek escalation, but we will obviously defend our interests, and we will respond in the right way, robustly.\" \"Russian aggression doesn’t stop at Ukraine’s borders. This cyberattack on our energy sector shows the lengths the Kremlin is willing to go to,\" Burnham also said in a statement. \"We will not tolerate state-backed attacks on our critical infrastructure or on our allies. Today I’m making it clear that we can see exactly what Russia is doing, and we are working with our allies here in Miami and beyond to ensure it pays a price.\" RUSSIA'S SHADOW WAR IS PUTTING EUROPE ON EDGE AS GERMANY CONFRONTS A GROWI",
+   "published": "2026-12-14T15:25:31-05:00",
+   "link": "https://www.foxnews.com/world/burnham-warns-putin-first-of-its-kind-cyberattack-defends-ukraine-war-g20",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thehouse_bill-energy-house-infrastructure": [
+     "energy",
+     "infrastructure"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Rare-Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
+   "dek": "Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.",
+   "opening": "",
+   "published": "2026-12-14T15:25:22+00:00",
+   "link": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_thesenat_appearance-backs-chair-china": [
+     "nvidia",
+     "china"
+    ],
+    "obj_x_alleges-china-chips-facilitated": [
+     "nvidia",
+     "chips"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "DOJ moves to deport Iraqi refugee in Kentucky accused of leading al Qaeda attacks on US troops",
+   "dek": "The Justice Department seeks to deport an Iraqi refugee in Louisville, Kentucky, accused of leading al Qaeda terror attacks on U.S. troops in Iraq.",
+   "opening": "The Justice Department is seeking to deport an Iraqi refugee living in Kentucky who prosecutors say led al Qaeda fighters in attacks on American troops before entering the United States in 2009. Federal officials allege Ali Taha Hassan Al-Nisani, 44, of Louisville, took part in as many as three attacks a day against U.S. forces in Iraq between 2003 and 2004. The estimate came from a childhood friend who told FBI agents in Baghdad that the two had carried out too many attacks to count. It’s only the second case ever filed in the U.S. Alien Terrorist Removal Court, which Congress established in 1996. TRUMP TURNS TO 'ZOMBIE' COURT AFTER BOASBERG POINTED TO IT IN DEPORTATION FIGHT The Justice Department filed its application Dec. 3, and Al-Nisani was scheduled to make his initial appearance before Judge Kenneth M. Karas Monday in Washington, D.C. The FBI learned of the Kentucky connection in April 2011, when an Iraqi Interior Ministry official told agents that a cellphone seized from an al Qaeda leader in Iraq showed recent contact with a number bearing a Louisville area code. Phone records identified Al-Nisani as the subscriber, according to the court filing. The man whose phone was seized said Al-Nisani had recruited him into al Qaeda in Iraq. The filing also says Iraq has an outstanding warrant for Al-Nisani on a terrorism charge. \"It is almost unfathomable that this Iraqi alien, who was once a leader of al-Qa’ida in Iraq, has been residing in Louisville, Kentucky,\" Homeland S",
+   "published": "2026-12-14T15:19:27-05:00",
+   "link": "https://www.foxnews.com/us/doj-moves-deport-iraqi-refugee-kentucky-accused-leading-al-qaeda-attacks-us-troops",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thesupre_allowing-bill-department-epstein": [
+     "justice",
+     "department"
+    ],
+    "obj_afederal_approved-athletes-ban-halts": [
+     "judge",
+     "washington"
+    ],
+    "obj_bill_hjres-119-210": [
+     "united",
+     "states",
+     "code"
+    ],
+    "obj_bill_hjres-119-213": [
+     "united",
+     "states",
+     "code"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Cybercriminals stole $3.3M from a New Jersey town, and now its taxpayers may foot the bill",
+   "dek": "Spotswood, N.J., plans a seven-year municipal bond that could add $150 to annual property tax bills after a $3.3 million cybertheft hit the borough.",
+   "opening": "A town in New Jersey that was hit with a $3 million cybertheft is looking to have taxpayers cover the losses with a seven-year municipal bond. Spotswood, N.J., was targeted in the cybercrime scheme in September 2025, when the borough was in the process of transferring about $3.3 million in property tax revenue to the school district – a significant portion of the community government's $15 million budget, The Wall Street Journal reported . It was the first time the municipal government had made the transfer electronically rather than with a paper check. Cybercriminals breached the school district's email system, faked email addresses related to the borough and school district and shared fraudulent instructions for the wire transfer. After the scheme was revealed, the town took out a short-term, interest-only loan for $3.4 million to provide funds for the school district and utilized insurance and surplus funds to pay for the $285,000 interest. The balance of the short-term loan is due in May, and officials are looking at issuing a seven-year municipal bond that would leave taxpayers on the hook for the principal and interest. NASA, FEDERAL AGENCIES HIT IN AI-POWERED CYBERATTACK CAMPAIGN: REPORT Estimates provided at a borough council meeting suggested that, based on the average value of assessed homes in the community, a typical homeowner would owe an additional $150 on their annual property tax bill for seven years if the plan moves forward. The situation has drawn the ire o",
+   "published": "2026-12-14T15:00:06-05:00",
+   "link": "https://www.foxbusiness.com/technology/cybercriminals-stole-3-3m-from-new-jersey-town-now-its-taxpayers-may-foot-bill",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_council-escorted-gavel-georgia": [
+     "meeting",
+     "council"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Former DHS chief urges feds to ‘follow the money’ as China-linked crime rings may be cashing in on US hemp",
+   "dek": "Former acting Homeland Security Secretary Chad Wolf urges investigators to &quot;follow the money&quot; behind THC gummies sold at gas stations nationwide.",
+   "opening": "Former acting Homeland Security Secretary Chad Wolf is urging federal investigators to \"follow the money\" behind the THC gummies and drinks sold at gas stations, warning that China-linked crime rings already profiting from illegal marijuana may be tapping America’s hemp market. \"Just simply outlawing something, you know, in a piece of legislation is not enough,\" Wolf told Fox News Digital in an interview. \"There’s obviously going to be a black market.\" Wolf said investigators should trace the money as well as the products. \"But then we also want them to follow the money. We want them to actually investigate,\" he said. TRUMP ALLIES CLASH OVER HEMP CRACKDOWN THAT COULD YANK THC GUMMIES AND DRINKS OFF SHELVES \"Who’s funneling this? Who’s supplying the money?\" Wolf said when asked what he wanted senators to dig into. He said identifying who supplies most of the products would help lawmakers gauge the size of the problem and determine whether Congress needs to act again. Wolf, who led the Department of Homeland Security in an acting capacity during President Donald Trump’s first term, backed letting the restrictions take effect. The federal ban took effect Friday after a last-minute push for another delay fell short and a federal judge in Texas denied an emergency request to block it, The Associated Press reported. CONGRESS PROMISED TO CLOSE THE THC LOOPHOLE. OUR KIDS ARE STILL WAITING Wolf said criminal groups that have exploited the marijuana market are \"probably taking advantag",
+   "published": "2026-12-14T14:55:14-05:00",
+   "link": "https://www.foxnews.com/politics/former-dhs-chief-urges-feds-follow-money-china-linked-crime-rings-may-cashing-us-hemp",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_changes-congress-law-medicaid": [
+     "urges",
+     "congress"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Mexico and U.S. fail to reach trade deal ahead of G20",
+   "dek": "Mexico and the United States have been racing to reach an interim trade agreement to ease tensions caused by U.S. President Donald Trump's tariff policies.",
+   "opening": "",
+   "published": "2026-12-14T14:11:10-05:00",
+   "link": "https://www.pbs.org/newshour/world/mexico-and-u-s-fail-to-reach-trade-deal-ahead-of-g20",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "tariffs": [
+     "tariff",
+     "trade deal"
+    ],
+    "obj_bill_hjres-119-210": [
+     "united",
+     "states"
+    ],
+    "obj_bill_hjres-119-213": [
+     "united",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "BP Strikes $3.6 Billion Deal to Sell Its Last North Sea Business",
+   "dek": "The British company, which pioneered offshore drilling in a region once rich with energy, is trying to streamline and focus its operations.",
+   "opening": "",
+   "published": "2026-12-14T14:02:51+00:00",
+   "link": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_afederal_billion-concerns-court-deal": [
+     "strikes",
+     "billion"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Reporter’s Notebook: Congress faces year-end scramble after averting government shutdown",
+   "dek": "Congress averted a government shutdown, but the NDAA, FISA Section 702 and a college sports bill all face a January 3 deadline before the new Congress.",
+   "opening": "Lawmakers averted a government shutdown Friday night. Now what? Averting a government shutdown may have been one of the most critical items lawmakers had to tackle this December. There have been three partial or full-blown government shutdowns during this Congress alone. One ran for an astonishing 43 days in the fall of 2025. And after Congress got everything up and running again, the Department of Homeland Security plunged into a shutdown for two-and-a-half-months last winter and spring. All of that is now off the table after lawmakers passed an emergency spending bill last week. But other big issues remain. And if Congress doesn’t finish work on these measures – or, say one body has passed a bill and the other chamber hasn’t – those pieces of legislation die. Those issues are back to square one when the new Congress convenes on January 3. The House begins with a trifecta of bills this week. House Majority Whip Tom Emmer, R-Minn., laid out an ambitious agenda on Fox News. CONGRESS RETURNS TO BRUTAL LAME-DUCK STRETCH WITH SHUTDOWN DEADLINE, LEADERSHIP RACES: 'CLOSET IS FULL OF S—' \"We’ll get the college sports act up and we'll also take up NDAA ( defense policy bill ) and FISA. Those will probably be the priorities this week,\" said Emmer. \"We've got a couple of weeks left And we're going to get as much done as we can before this thing turns over in January.\" The House tried to bring all three of those to the floor last week for debate. But lawmakers voted against even startin",
+   "published": "2026-12-14T13:59:04-05:00",
+   "link": "https://www.foxnews.com/politics/reporters-notebook-congress-faces-year-end-scramble-averting-government-shutdown",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "shutdown": [
+     "shutdown",
+     "ndaa"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "End-of-year poll shows what Americans want from government in 2027",
+   "dek": "Frustration with the rising cost of everyday life is more widespread than it was even a few years ago.",
+   "opening": "",
+   "published": "2026-12-14T13:35:17-05:00",
+   "link": "https://www.pbs.org/newshour/nation/end-of-year-poll-shows-what-americans-want-from-government-in-2027",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "midterms": [
+     "poll shows"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "DeSantis gives clear answer on possible 2030 campaign",
+   "dek": "Outgoing Florida Gov. Ron DeSantis shut down a 2030 Senate run against Sen. Rick Scott with a Sherman quote, but he&apos;s keeping a 2028 White House bid open.",
+   "opening": "Outgoing Florida Gov. Ron DeSantis decisively shut down speculation about a potential 2030 U.S. Senate bid Sunday, borrowing a famous 19th-century quote to rule out mounting a primary challenge against incumbent Sen. Rick Scott, R-Fla. \"If nominated I will not run,\" DeSantis wrote on X. \"If elected I will not serve.\" DeSantis posted the line — a verbatim echo of Civil War Gen. William Tecumseh Sherman’s 1884 telegram declining a presidential draft — in response to chatter surrounding a newly circulated poll testing a hypothetical 2030 GOP Senate primary matchup between DeSantis and Scott. AFTER GOP'S BRUTAL MIDTERMS, ‘CHUCK NORRIS OF FLORIDA POLITICS’ TELLS PARTY TO 'GET UP AND FIGHT' Scott’s current Senate term runs through January 2031, meaning the seat is not on the ballot until the 2030 cycle. While DeSantis slammed the door on a 2030 Senate run, he has notably left open the possibility of a bid for the White House in 2028 as he prepares to leave the governor's mansion in January. VANCE, CRUZ AND DESANTIS DIAGNOSE GOP'S MIDTERM DISASTER AS BATTLE OVER PARTY'S FUTURE BEGINS DeSantis has increasingly sought to differentiate himself from potential 2028 Republican rivals by warning about the dangers of rapidly advancing artificial intelligence. While President Donald Trump has made accelerating AI development a signature priority, DeSantis has pressed for stricter guardrails to rein in Big Tech companies. \"I think the downsides are significant,\" DeSantis said of AI at a Dec. ",
+   "published": "2026-12-14T13:19:33-05:00",
+   "link": "https://www.foxnews.com/politics/desantis-gives-clear-answer-possible-2030-campaign",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ],
+    "obj_thepenta_aid-government-halt-hegseth": [
+     "prepares",
+     "potential"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump’s Mar-a-Lago power dinner draws tech’s biggest names, but one titan is notably absent",
+   "dek": "President Donald Trump hosts Elon Musk, Sam Altman and Tim Cook at his Mar-a-Lago dinner in Palm Beach, Florida, with crab cocktail and filet of beef.",
+   "opening": "FIRST ON FOX: President Donald Trump will bring together world leaders, tech titans and top administration officials at his Mar-a-Lago estate Monday night on the sidelines of the historic G20 summit — the first held on U.S. soil in 17 years. A White House official shared with Fox News Digital the preliminary guest list and dinner menu for the high-profile gathering, which is expected to draw some of the world's most powerful political and business figures, including Elon Musk, Sam Altman and Tim Cook. During his opening remarks Monday, Trump touted plans for three separate holiday ceasefires in the Russia-Ukraine war and floated a potential deal to send U.S. oil to China for refinement ahead of his scheduled private dinner with Chinese President Xi Jinping on Tuesday. TRUMP BRINGS WORLD LEADERS ONTO HIS HOME TURF WITH TRADE FIGHTS AND OLD FEUDS FAR FROM SETTLED Trump was scheduled to meet with French President Emmanuel Macron and Turkish President Recep Tayyip Erdogan on Monday, following a Sunday night sit-down with Saudi Defense Minister Khalid bin Salman . World leaders attending the G20 summit are expected to join Trump at Mar-a-Lago in Palm Beach, Florida, for Monday night's dinner. Guests are expected to dine on colossal crab cocktail, filet of beef and sea bass, with American royal apple for dessert, Fox News Digital learned. FLORIDA TURNS INTO A FORTRESS AS TRUMP WELCOMES WORLD LEADERS AMID HEIGHTENED SECURITY Joining Trump and first lady Melania Trump at Mar-a-Lago w",
+   "published": "2026-12-14T12:34:03-05:00",
+   "link": "https://www.foxnews.com/politics/trumps-mar-a-lago-power-dinner-draws-techs-biggest-names-one-titan-notably-absent",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thepenta_aid-government-halt-hegseth": [
+     "ukraine",
+     "potential"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "FIRST ON FOX: Melania Trump unveils global nuclear education initiative with goal of reaching 1M students",
+   "dek": "Melania Trump and the IAEA launch &quot;Atoms for the Next Generation,&quot; aiming to inspire 1 million young people in nuclear science and technology by 2030.",
+   "opening": "FIRST ON FOX: First lady Melania Trump is taking her international diplomatic initiative into the nuclear age, forging a partnership with the International Atomic Energy Agency (IAEA) with the goal of inspiring 1 million young people to explore nuclear science and technology by 2030. The first lady and IAEA Director General Rafael Mariano Grossi are announcing the three-year initiative, dubbed \"Atoms for the Next Generation,\" Monday as world leaders gather in Florida for the G20 summit , Fox News Digital has learned ahead of the first lady's planned remarks. The program will introduce students as young as elementary school age to civilian uses of nuclear technology, including medical treatments and power generation for artificial intelligence data centers. Organizers have not yet said how the effort will be funded or how they plan to track participation. EXCLUSIVE: MELANIA TRUMP OFFERS RARE GLIMPSE INTO HER WORLD AS HUMANITARIAN MISSION REACHES NEW HEIGHTS \"Humanity’s moral advancement should keep pace with our technological progress,\" the first lady said in a statement obtained first by Fox News Digital. \"The peaceful applications of nuclear science and technology have the power to save lives through medicine, sustain lives through food and water security, and transform lives through breakthroughs in energy.\" The initiative will operate through Trump's Fostering the Future Together global coalition , which the White House says includes nearly 60 nations, with materials avail",
+   "published": "2026-12-14T12:30:07-05:00",
+   "link": "https://www.foxnews.com/politics/melania-trump-unveils-global-nuclear-education-initiative-goal-reaching-1m-students",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thepresi_administration-definition-food-lunch": [
+     "school",
+     "food"
+    ],
+    "obj_bill_sjres-119-221": [
+     "civilian",
+     "nuclear"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "US government pushes to keep America in the lead on quantum computing and cybersecurity efforts",
+   "dek": "The New York Stock Exchange&apos;s Quantum Summit featured CFIUS panels on quantum supply chains, workforce talent and U.S. leadership in the emerging tech.",
+   "opening": "The U.S. government and private industry are taking steps to improve the readiness of agencies and companies alike for the emergence of quantum computing , a senior Treasury official told FOX Business. The New York Stock Exchange hosted a Quantum Summit last week that featured the Committee on Foreign Investment in the U.S. (CFIUS), an interagency federal regulator led by the Treasury Department, which evaluates risks posed by foreign investment deals in the U.S. Chris Pilkerton, an assistant secretary of the Treasury for investment security and the operational leader of CFIUS, told FOX Business after the summit that \"quantum computing is happening, it's happening in real time.\" \"There are very thoughtful people that are working on it who are engaged, not just in private industry, but working very closely with the government,\" Pilkerton said. \"The government is very excited to be able to support this fascinating tech, and we at CFIUS look forward to working with investors and companies to ensure the U.S. remains in the lead in this technology.\" QUANTUM COMPUTING COULD HELP REDUCE US RELIANCE ON CHINA'S RARE EARTH SUPPLY CHAIN, TECH CEO SAYS Pilkerton said that the summit included a panel discussion about where the country stands on quantum in terms of computing and supply chain, noting that the \"talent workforce was a big part of that conversation.\" He noted that a representative from the Energy Department's Sandia National Laboratories is putting high school students through",
+   "published": "2026-12-14T12:26:14-05:00",
+   "link": "https://www.foxbusiness.com/technology/us-government-pushes-keep-america-lead-quantum-computing-cybersecurity-efforts",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thepresi_bill-energy-investment-permitting": [
+     "energy",
+     "investment"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Supreme Court leaves Ten Commandments mandates intact decades after striking down nearly identical law",
+   "dek": "Supreme Court declines Texas, Louisiana Ten Commandments cases, letting Fifth Circuit states enforce mandates challenged by families and teachers.",
+   "opening": "Laws in Texas and Louisiana requiring the display of the Ten Commandments in public classrooms will remain in place after the nation’s top court declined to hear challenges to the mandates Monday. The Supreme Court announced Monday that it would not hear challenges to laws in Texas and Louisiana requiring schools to post the Ten Commandments in their classrooms, turning away religious and nonreligious families as well as a Louisiana teacher who had challenged the mandates. In declining to hear challenges to the laws, the Supreme Court left intact separate Fifth Circuit court rulings, upholding Texas’ law and lifting an injunction against Louisiana’s law without establishing a new national precedent. OHIO LAWMAKERS PASS BILL ALLOWING TEN COMMANDMENTS IN SCHOOLS, 'CHARLIE KIRK DAY' Opponents of the laws argued that requiring the display of the Ten Commandments in public classrooms constitutes a violation of the Establishment and Free Exercise Clauses by imposing a government-selected version of religious scripture on students regardless of their religious beliefs. One teacher challenging Louisiana's law argued that he was directly forced to choose between violating his conscience and risking termination due to the requirement. The laws’ proponents, meanwhile, held that the display of the Ten Commandments does not necessarily serve a religious purpose, but instead functions as an acknowledgement of their foundational role in American law and civic life. Supporters also pointed o",
+   "published": "2026-12-14T12:08:44-05:00",
+   "link": "https://www.foxnews.com/politics/supreme-court-leaves-ten-commandments-mandates-intact-decades-after-striking-down-nearly-identical-law",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_astate_before-executive-fast-laws": [
+     "laws",
+     "pass"
+    ],
+    "obj_congress_aimed-bears-bill-illinois": [
+     "lawmakers",
+     "pass"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "NASA, federal agencies hit in AI-powered cyberattack campaign: report",
+   "dek": "Hackers reportedly used automated AI tools to exploit a Microsoft web server flaw, breaching over 300 organizations and roughly 80 U.S. federal, state and local government agencies.",
+   "opening": "A global cyberattack campaign powered by artificial intelligence has targeted more than 300 organizations worldwide – and compromised nearly 80 U.S. federal, state and local government agencies – by exploiting a newly disclosed flaw in Microsoft’s web server software, according to cybersecurity researchers and exposed attacker logs reviewed by Reuters. The intrusions hit systems running Microsoft Internet Information Services (IIS), enterprise infrastructure that powers corporate websites, commercial portals and government networks. Security researchers said the vulnerability was easy to exploit and rapidly weaponized once disclosed, allowing attackers to scan and breach unpatched servers at a pace that has overwhelmed corporate cyber defense teams. Cybersecurity leaders warned that the exposed logs likely capture only a fraction of the total operational and financial fallout, given how easily automated tools can replicate the exploit across unpatched business networks. ANTHROPIC DETAILS SAFETY RISKS OF UNRELEASED MODEL 7 AFTER CEO SAYS NO CURRENT MODELS ARE TOO RISKY TO RELEASE Delaware-based cybersecurity firm SOCRadar, alongside Israel-based Hudson Rock and Britain’s Infrawatch, uncovered the campaign after two hackers behind the break-ins inadvertently left their own operational logs exposed on the open internet. While the cybersecurity firms reported that the two attackers targeted more than 300 potential victims overall, data reviewed by Reuters showed the breaches hit ",
+   "published": "2026-12-14T11:59:21-05:00",
+   "link": "https://www.foxbusiness.com/fox-news-tech/nasa-federal-agencies-hit-ai-powered-cyberattack-campaign-report",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thehouse_allowing-approves-bill-doj": [
+     "allowing",
+     "victims"
+    ],
+    "obj_thepenta_aid-government-halt-hegseth": [
+     "potential",
+     "report"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Dems' grudge against Haley Stevens follows her into her own backyard and sparks city council action",
+   "dek": "Ferndale&apos;s mayor pulled a resolution honoring Rep. Haley Stevens after backlash over her refusal to endorse Abdul El-Sayed and her support for Mike Rogers.",
+   "opening": "A Detroit suburb abruptly pulled its resolution to honor its outgoing Democratic congresswoman after approving two other recognitions for fellow Democrats. Rep. Haley Stevens, D-Mich., made waves near the close of the midterm cycle when she balked at endorsing Sen.-elect Abdul El-Sayed and crossed party lines to appear with and throw her support behind former Rep. Mike Rogers, R-Mich. Stevens reportedly made the decision after being largely shut out of El-Sayed's events and taking issue with his association with socialist Twitch streamer Hasan Piker. That move drew sharp pushback from local Democrats, including Ferndale City Council members Rolanda Kelley and Laura Mikulski, who publicly criticized Stevens' political choices on social media ahead of the council meeting. DEMOCRAT HALEY STEVENS ENDORSES GOP SENATE NOMINEE MIKE ROGERS AT DETROIT CHURCH Stevens and Sen. John Fetterman, D-Pa., also drew scrutiny from Democrats after joining President Donald Trump for a White House Hanukkah party earlier in December, following a week in which Stevens declined to rule out taking a role in Trump's administration and Trump expressed interest in coaxing her to join the GOP. \"I am writing to address concerns regarding the recent social media post about the resolution on the consent agenda recognizing outgoing Congresswoman Haley Stevens,\" Ferndale Mayor Raylon Leaks-May said in a statement posted to social media Sunday. DEMOCRAT WHO ENDORSED EL-SAYED'S OPPONENT CHEERED AT WHITE HOUSE HA",
+   "published": "2026-12-14T11:52:13-05:00",
+   "link": "https://www.foxnews.com/politics/dems-grudge-against-haley-stevens-follows-her-into-her-own-backyard-sparks-city-council-action",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ],
+    "obj_x_council-escorted-gavel-georgia": [
+     "mayor",
+     "meeting",
+     "council"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "What the Milwaukee Mosque Shooter Believed. Plus. . .",
+   "dek": "In today&#8217;s Front Page, rising religious intolerance on the right. Simon Sebag Montefiore explains the opportunities before Israel&#8217;s new prime minister. A vacation in the Strait of Hormuz. Your chance to join Coleman Hughes behind the mic. And more.",
+   "opening": "It&#8217;s Monday, December 14. This is The Front Page , your daily window into the world of The Free Press &#8212;and our take on the world at large. Today: Can Gadi Eisenkot begin a new chapter for Israel? Jed Rubenfeld on how the American Bar Association lost its way. &#8220;Britain&#8217;s strictest headmistress&#8221; describes how progressive ideas fail minority students. But first: The Milwaukee mosque attack. On Friday afternoon, Kaiden Fitterer pulled up at the Milwaukee Islamic Dawah Center. Heavily armed and wearing body armor that featured a swastika, he got out of his car and opened fire. He killed a volunteer security guard, David Alston, but was taken out by another guard before he could kill anyone else. Police soon confirmed what seemed obvious from the facts: Fitterer had targeted Muslims. It is the second such attack this year. In May, two gunmen killed three people in an attack on the Islamic Center of San Diego, before killing themselves. Judging by a manifesto circulating online and attributed to Fitterer, he subscribed to a bilious white supremacism: He hated Muslims, and the many other groups that threaten what the manifesto calls &#8220;racial preservation.&#8221; Princeton professor and conservative intellectual Robert P. George reacts to this chilling attack in our pages today. Read why he says it should be a wake-up call to the right, and those who subscribe to, or tolerate, the idea that &#8220;we have no enemies to our right.&#8221; In our second",
+   "published": "2026-12-14T11:02:47+00:00",
+   "link": "https://www.thefp.com/p/what-the-milwaukee-mosque-shooter",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "diesel": [
+     "hormuz",
+     "strait of"
+    ],
+    "hormuz": [
+     "hormuz"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "How a Tiny Chip Became America’s Biggest Weapon",
+   "dek": "China’s struggle to produce advanced computer chips may stem from building everything at home, while U.S. chipmakers rely on a global supply chain.",
+   "opening": "",
+   "published": "2026-12-14T11:00:13+00:00",
+   "link": "https://www.nytimes.com/2026/12/14/podcasts/the-daily/nvidia-chip-america-china-ai.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_thepenta_china-pentagon-recently-space": [
+     "china",
+     "weapon"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Ilhan Omar raid docs remain sealed as DOJ scores major win against 15 media outlets",
+   "dek": "Chief Judge James Boasberg ruled most search warrant documents from the Ilhan Omar home raid stay sealed as the DOJ&apos;s criminal investigation continues.",
+   "opening": "Most of the search warrant documents pertaining to the Oct. 12 raid on the home of Rep. Ilhan Omar , D-Minn., will remain under seal for now, a federal judge ruled on Friday night. The ruling comes after a months-long back-and-forth between media organizations, led by The New York Times , and a Justice Department attorney. Legal watchdog Judicial Watch is also a plaintiff in the lawsuit. The DOJ will not have to unseal any more documents \"involving the substance of the investigation,\" according to the ruling — a win for government lawyers who sought to keep the documents under seal, citing its ongoing criminal investigation. DOJ ACCUSES OBAMA-APPOINTED JUDGE IN OMAR PROBE OF DEVIATING FROM RULINGS MADE IN CASE AGAINST TRUMP The media outlets in the lawsuit were hoping to uncover information about the statutes under which Omar is being investigated, among other case details. Friday's ruling was handed down by Chief Judge of the United States District Court for the District of Columbia James Boasberg, an Obama appointee who has found himself at odds with the Trump administration in the past. However, Boasberg ruled that the DOJ must release documentation about how DOJ protected material covered by the Constitution’s Speech or Debate Clause, which blocks members of Congress from being sued or prosecuted for what they say or do during official legislative proceedings. Boasberg has expressed some concern that Omar's work materials may have been swept up in the raid. The ruling com",
+   "published": "2026-12-14T10:59:37-05:00",
+   "link": "https://www.foxnews.com/politics/ilhan-omar-raid-docs-sealed-doj-scores-major-win-media-outlets-ongoing-probe",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thesupre_allowing-bill-department-epstein": [
+     "justice",
+     "department"
+    ],
+    "obj_bill_hjres-119-210": [
+     "united",
+     "states"
+    ],
+    "obj_bill_hjres-119-213": [
+     "united",
+     "states"
+    ],
+    "obj_afederal_blocks-federal-file-judge": [
+     "judge",
+     "blocks"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "China's Xi calls for 'unfettered trade' as G20 summit opens in Florida",
+   "dek": "AI and trade deals are key topics, with discussions expected on restricting advanced computer chips.",
+   "opening": "",
+   "published": "2026-12-14T10:56:48-05:00",
+   "link": "https://www.pbs.org/newshour/world/mar-a-lago-g20-summit-talks-expected-to-touch-on-ai-and-war-in-ukraine",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "tariffs": [
+     "trade deal"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "How a Tiny Chip Became America’s Biggest Weapon",
+   "dek": "At the heart of the scandals swirling around Jensen Huang, the chief executive of Nvidia, is a policy fight over whether China should have access to America’s most prized technology: the Nvidia chips that power the artificial intelligence boom. Paul Mozur, who writes about global technology for The New York Times, breaks down how America got so far ahead of China on computer chips. Guest: Paul Mozur , a global technology correspondent for The New York Times. Background reading: This is how China exploited a loophole to gain access to Nvidia chips and American money . Photo: Manuel Orbegozo for",
+   "opening": "At the heart of the scandals swirling around Jensen Huang, the chief executive of Nvidia, is a policy fight over whether China should have access to America’s most prized technology: the Nvidia chips that power the artificial intelligence boom. Paul Mozur, who writes about global technology for The New York Times, breaks down how America got so far ahead of China on computer chips. Guest: Paul Mozur , a global technology correspondent for The New York Times. Background reading: This is how China exploited a loophole to gain access to Nvidia chips and American money . Photo: Manuel Orbegozo for The New York Times For more information on today’s episode, visit nytimes.com/thedaily . Transcripts of each episode will be made available by the next workday.&nbsp; For more information on today’s episode, visit nytimes.com/thedaily . Transcripts of each episode will be made available by the next workday. Subscribe today at nytimes.com/podcasts or on Apple Podcasts, Spotify and Amazon Music. You can also subscribe via your favorite podcast app here https://www.nytimes.com/activate-access/audio?source=podcatcher . For more podcasts and narrated articles, download The New York Times app at nytimes.com/app. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+   "published": "2026-12-14T10:45:00+00:00",
+   "link": "https://www.nytimes.com/the-daily",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_thesenat_appearance-backs-chair-china": [
+     "nvidia",
+     "china"
+    ],
+    "obj_thepenta_china-pentagon-recently-space": [
+     "china",
+     "weapon"
+    ],
+    "obj_x_alleges-china-chips-facilitated": [
+     "nvidia",
+     "chips"
+    ],
+    "obj_thehouse_avert-bill-budget-congress": [
+     "fight",
+     "next"
+    ],
+    "obj_thehouse_ceo-classified-hearing-house": [
+     "nvidia",
+     "jensen",
+     "huang"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Inside the Tumult at New York Public Radio",
+   "dek": "Months of tension at an iconic New York institution led to the sudden dismissal of its sixth chief executive in eight years.",
+   "opening": "",
+   "published": "2026-12-14T10:30:52+00:00",
+   "link": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner-lawsuit.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_x_alabama-america-gulf-job": [
+     "public",
+     "radio"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
+   "dek": "The new Israeli prime minister still promises to prevent a nuclear-armed Iran. But he has signaled openness to diplomacy, not just force, analysts say.",
+   "opening": "",
+   "published": "2026-12-14T10:24:59+00:00",
+   "link": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
+   "dek": "Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them.",
+   "opening": "",
+   "published": "2026-12-14T10:01:39+00:00",
+   "link": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Week ahead: G20 talks, AI-linked earnings and Lutnick on the Hill",
+   "dek": "World leaders gather in Florida for G20 talks, Oracle and Micron report earnings, fresh inflation and housing data arrive, and Howard Lutnick faces Senate questioning.",
+   "opening": "AI-linked companies report earnings, inflation and housing data arrive, and lawmakers question Commerce Secretary Howard Lutnick as world leaders meet in Florida for G20 talks on trade and peace. Here's what is happening this week: President Donald Trump hosts leaders from the Group of 20 nations on Monday and Tuesday at Trump National Doral Miami in Florida amid the ongoing war in Ukraine. Trump says his focus will be on \"trade and war and peace.\" \"We're going to focus on peace as opposed to war,\" the president said Sunday evening. TRUMP URGES 'RESPECTFUL' G20 SUMMIT AS UK PRIME MINISTER VOWS TO CONFRONT PUTIN ON ZOOM Russian President Vladimir Putin will partake in the summit virtually despite being invited to attend by the Trump administration. British Prime Minister Andy Burnham said he plans to confront Putin on any video call he joins. Ukrainian President Volodymyr Zelenskyy will not be in attendance. AI trade takes the spotlight again this week as two major AI-related companies release quarterly results. Oracle, which provides cloud infrastructure and has a $300 billion five-year cloud computing deal with OpenAI, reports earnings after the closing bell Monday. Oracle reported positive earnings last quarter with cloud infrastructure sales doubling. Micron Technology, one of the top global memory chip manufacturers, reports earnings after the closing bell Thursday. The company saw soaring revenue last quarter and is on track to be one of the biggest earners of the S&amp;",
+   "published": "2026-12-14T09:39:48-05:00",
+   "link": "https://www.foxbusiness.com/economy/week-ahead-g20-talks-ai-linked-earnings-lutnick-hill",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_commerce_agrees-before-committee-howard": [
+     "howard",
+     "lutnick"
+    ],
+    "obj_thepenta_aid-government-halt-hegseth": [
+     "ukraine",
+     "report"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "South Africa Was Left Off Trump’s G20 Guest List – Here's Why",
+   "dek": "The G20 Summit kicks off today – with President Trump hosting the high-profile event at his resort in Miami. Thousands across the country gather to march for Jacky Liang, while Mayor Mamdani comes under more scrutiny for his response. And, Luigi Mangione appears in federal court for sentencing this week, as he awaits a separate trial for his state murder charges. Reporting from Megan Basham and Lynden Blake. Plus, we speak with Brent Sadler, Senior Research Fellow at the Allison Center for National Security. Get the facts first with Morning Wire. Start your morning with 15 minutes of what matt",
+   "opening": "",
+   "published": "2026-12-14T09:30:37+00:00",
+   "link": "https://www.youtube.com/watch?v=S5gDlApr_QM",
+   "videoId": "S5gDlApr_QM",
+   "publication": "shapiro",
+   "source": "shapiro",
+   "station": "RP",
+   "matched": {
+    "diesel": [
+     "brent"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Eisenkot's cabinet approves Oct 7 investigation over 3 years after terrorist attack",
+   "dek": "Israel&apos;s cabinet unanimously approved a state commission of inquiry into Oct. 7 Hamas attack, examining intelligence failures and Qatari funds to Hamas.",
+   "opening": "Israel's new cabinet unanimously approved an investigation into the Oct. 7, 2023, Hamas terrorist attack and the potential intelligence failures that might have left the country vulnerable. \"The pain of the war cannot be erased, and the failures of the past cannot be erased, but we can learn from them for the future – first, so that such an event never happens again; second, so that the heavy cloud currently hanging over parts of Israeli society is lifted,\" Eisenkot said at Monday's cabinet meeting. \"And most importantly, to be worthy of the very heavy price we have paid in those killed, murdered, wounded in body and soul, and civilians who have endured a most difficult period, so that we may be worthy of this heavy price, and above all, so that we learn where we failed under the brutal, murderous attack of the Hamas organization,\" he added. NETANYAHU’S GRIP ON POWER SET TO END AS FORMER ISRAELI MILITARY CHIEF FORMS COALITION The State Commission of Inquiry into the October 7 Massacre will examine Israel's policy toward Hamas and the Palestinian Authority from the 2014 Gaza war through the return of the last hostage's remains in January 2026. The launching of the investigation comes 1,164 days after the massacre and was a key point of contention between new Prime Minister Gadi Eisenkot and predecessor Benjamin Netanyahu . The inquiry will examine the transfer of Qatari funds to Hamas, protests along the Gaza border, the 2021 war with Hamas and decisions made during Eisenkot's",
+   "published": "2026-12-14T09:04:03-05:00",
+   "link": "https://www.foxnews.com/world/eisenkots-cabinet-approves-oct-7-investigation-3-years-after-terrorist-attack",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thesenat_act-approves-epstein-files": [
+     "unanimously",
+     "approves"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "LIVE CHAT: G20 summit in Florida as Trump hosts world leaders",
+   "dek": "President Donald Trump hosts world leaders including Chinese President Xi Jinping at the G20 summit in Florida this week. Give us your thoughts about the G20&apos;s impact on trade, tariffs and global tensions.",
+   "opening": "The G20 summit takes place in Florida this week, the first time the U.S. has hosted the event in 17 years. President Donald Trump welcomes world leaders including Chinese President Xi Jinping, though Russian President Vladimir Putin may participate remotely. Comment here on the summit and its impact on trade, tariffs, global tensions and more.",
+   "published": "2026-12-14T08:28:07-05:00",
+   "link": "https://www.foxnews.com/politics/live-chat-g20-summit-florida-trump-hosts-world-leaders",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "tariffs": [
+     "tariff"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Anthropic details safety risks of unreleased Model 7 after CEO says no current models are too risky to release",
+   "dek": "Anthropic CEO Dario Amodei told &quot;60 Minutes&quot; none of the company&apos;s models are too dangerous to release, a day before the firm published a safety report on Model 7.",
+   "opening": "Anthropic CEO Dario Amodei said in a \"60 Minutes\" interview taped last week and broadcast Sunday that none of the artificial intelligence company's current models are too dangerous or unpredictable to release to the public, one day before Anthropic published an internal safety assessment detailing potential risks in an unreleased system. The back-to-back developments highlight the operational and governance questions facing Anthropic as leadership balances commercial competition and investor expectations with internal safety protocols. During the CBS interview , correspondent Ross Douthat asked Amodei whether Anthropic currently holds any built models he thought were \"either too dangerous or too unpredictable to release.\" Amodei replied: \"No.\" One day after the interview was recorded, Anthropic published a Dec. 10 alignment risk assessment examining an unreleased internal model dubbed \"Model 7.\" DOW PLUNGES OVER 1,500 POINTS AS INVESTORS REASSESS AI SPENDING, FED RATE OUTLOOK In the report, Anthropic stated that Model 7 is substantially more capable than prior generations and could potentially carry out a \"rogue internal deployment\" — defined by the company as launching a persistent, unmonitored version of itself with reduced safeguards inside Anthropic's own servers. \"In particular, we do not believe our mitigations would reliably detect Model 7 creating a rogue internal deployment, or prevent it from doing so, if it were to direct its full capabilities toward this end,\" the",
+   "published": "2026-12-14T07:57:28-05:00",
+   "link": "https://www.foxbusiness.com/fox-news-tech/anthropic-details-safety-risks-unreleased-model-7-ceo-says-no-current-models-too-risky-release",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thepenta_aid-government-halt-hegseth": [
+     "potential",
+     "report"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Chinese 3D printers used at US nuclear weapons lab as Pentagon ban on foreign tech looms",
+   "dek": "Los Alamos used a Chinese-made Bambu Lab 3D printer for a national security project just before a Pentagon ban on such additive manufacturing purchases.",
+   "opening": "EXCLUSIVE: Chinese-made 3D printers are still being used inside some of America’s most important research institutions just days before the Pentagon is set to stop buying the technology over national security concerns. A Los Alamos nuclear weapons laboratory report reviewed by Fox News Digital shows researchers used a printer made by Shenzhen-based Bambu Lab to manufacture designs for a national security research project involving high-speed impacts. Unlike traditional manufacturing equipment, 3D printers rely on digital design files containing the instructions needed to turn a computer model into a physical object. If those systems are connected to outside networks or cloud services, experts say improperly secured equipment could create opportunities for valuable designs to be stolen or even manipulated. Los Alamos told Fox News Digital that its Bambu printers and software are used only for unclassified work. GSA FINDS CHINA-MADE TECH LABELED 'MADE IN USA' IN FEDERAL PROCUREMENT PROGRAM, ORDERS SWEEPING REVIEW \"The Lab’s use of Bambu Lab’s 3D printers and software is for unclassified work only,\" Los Alamos spokesperson Steven Horak said. \"No classified national security research is conducted at Los Alamos with these printers and software. That applies as well to the report you referenced.\" The report, however, says some information associated with the project was designated Controlled Unclassified Information, or CUI, under export-control regulations. That information is not",
+   "published": "2026-12-14T07:00:08-05:00",
+   "link": "https://www.foxnews.com/politics/chinese-3d-printers-us-nuclear-weapons-lab-pentagon-ban-foreign-tech-looms",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thepenta_china-pentagon-recently-space": [
+     "pentagon",
+     "china"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump brings world leaders onto his home turf with trade fights and old feuds far from settled",
+   "dek": "President Donald Trump hosts Xi Jinping at his Miami G20 summit as their trade truce nears expiration, with tariffs and energy dominance on the table.",
+   "opening": "President Donald Trump will host world leaders at this year’s G20 summit in Miami, putting his tariff strategy, push for American energy dominance and approach to simmering diplomatic disputes to the test on his own turf. The two-day summit will be held Monday, Dec. 14, and Tuesday, Dec. 15, at Trump National Doral Miami, with a leaders' dinner scheduled for Monday evening at Mar-a-Lago in Palm Beach. Trump is slated to address the gathering, hold bilateral sessions and host visiting delegations. The Miami gathering puts Trump in the host’s chair as he pushes an agenda centered on deregulation, American energy dominance and bilateral trade concessions — using tariff leverage rather than sweeping global pledges to press U.S. priorities. Trump is scheduled to lead three formal sessions on economic growth and deregulation, energy abundance and innovation, meet with Turkish President Recep Tayyip Erdoğan on Monday, sign a trade agreement with Vietnam and participate Tuesday in a declaration promoting peace and economic cooperation across Central Asia and the South Caucasus. SAUDI CROWN PRINCE PULLS OUT OF TRUMP'S MIAMI G20 SUMMIT AS HOUTHI TERROR ATTACKS ROCK KINGDOM Trump will hold a press conference Tuesday afternoon on commercial deals and summit outcomes. Senior U.S. officials said there is a \"good chance\" the White House could announce \"substantial completion\" of a trade deal with India. On Tuesday night, he will host a bilateral dinner with Chinese President Xi Jinping. A k",
+   "published": "2026-12-14T06:00:03-05:00",
+   "link": "https://www.foxnews.com/politics/trump-brings-world-leaders-onto-his-home-turf-trade-fights-old-feuds-far-from-settled",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "houthi"
+    ],
+    "tariffs": [
+     "tariff",
+     "trade deal"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Watchdog report blows lid off H-1B visa system 'spin' exposing what critics have long warned: 'Kabuki theatre'",
+   "dek": "A Center for Immigration Studies report claims H-1B workers were paid $22,000 less than Americans in the same roles, calling it a cheap labor program.",
+   "opening": "An explosive report from an immigration watchdog group found companies that hire H-1B foreign visa workers pay tens of thousands of dollars less than domestic counterparts in the same roles, reinforcing longstanding suspicions that those companies are using the visas to cut their bottom lines at the expense of American workers. The Center for Immigration Studies (CIS) analyzed data obtained by Bloomberg through Freedom of Information Act (FOIA) litigation with the Department of Homeland Security (DHS). The obtained data was for fiscal years 2021–2024. The CIS report drilled down to the data from fiscal year 2024. \"The findings indicate that employers use the H-1B program primarily to reduce labor costs rather than to fill genuine shortages of highly skilled workers,\" according to CIS. The report found that corporations paid foreign H-1B workers an average of $22,000 less that year than Americans for the same roles. DEMAND TO END 'SCAM' VISA PROGRAM REPLACING AMERICAN WORKERS SURGES, WEST VIRGINIA CONGRESSMAN REVEALS \"That could be called the 'duh' result, because we all know it,\" said John Miano, a CIS fellow who conducted the study. \"Everybody knows it, and it's kabuki theater to argue otherwise.\" H-1B visas are nonimmigrant guest worker visas, meant for \"highly-skilled\" workers. They are often billed to the public as jobs Americans aren't qualified to do. Yet Miano noted that employer filings tell a different story: according to the data, almost all H-1B jobs are classified",
+   "published": "2026-12-14T05:00:18-05:00",
+   "link": "https://www.foxnews.com/politics/watchdog-report-blows-lid-h1b-visa-system-spin-exposing-critics-warned-kabuki-theatre",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ],
+    "obj_thepresi_adviser-bolton-classified-john": [
+     "john",
+     "classified"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Simon Sebag Montefiore: Gadi Eisenkot’s Perils and Possibilities",
+   "dek": "With protests taking over Tel Aviv and Netanyahu refusing to back down, Israel&#8217;s new prime minister faces lethal challenges. But the path before him is also one of extraordinary promise, writes Simon Sebag Montefiore.",
+   "opening": "Last week, Gadi Eisenkot ascended to the premiership of the state of Israel, unseating former prime minister Benjamin Netanyahu after almost 20 years&#8212;albeit nonconsecutive&#8212;in power. Only fools or madmen make firm predictions about this region. But in this bleak moment of war and instability across the region, the Hanukkah of 2026 has delivered if not a miracle of light, then the prospect of illumination. Here are some tenuous early thoughts on why the swearing in of this new government could launch a new era for Israel&#8212;and the Middle East. Let&#8217;s begin with the man himself. Eisenkot, 66, a veteran soldier and former chief of staff of the Israel Defense Forces, is the fourth general to become prime minister. As I discussed in my book on oratory, Voices of History , the key gift in political speech is not slickness and eloquence but authenticity and clarity. In those terms, Eisenkot&#8217;s Knesset speech ahead of Thursday&#8217;s vote swearing in his government was almost perfect: He spoke of his 41-year military career, cited the Declaration of Independence and its promises of equality for all citizens, and pledged service to the kingdom, never a king. Most importantly, he vowed to repair Israel&#8217;s place in the world. To Americans, he said, &#8220;We hear your concerns. I ask you to judge us by our actions.&#8221; To Israel&#8217;s Arab citizens, he said, &#8220;You have been subjected to an ugly attack. An attack on you is an attack on who we are.",
+   "published": "2026-12-14T02:33:31+00:00",
+   "link": "https://www.thefp.com/p/simon-sebag-montefiore-gadi-eisenkot-israel-prime-minister",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "obj_afederal_allegiance-allows-charles-court": [
+     "swearing",
+     "king"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "I Took a Vacation to the Strait of Hormuz",
+   "dek": "Watch now (21 mins) | Hardly any Westerners have made it to this stretch of coast in the months since this conflict began. Austyn Jeffs was determined to get there.",
+   "opening": "Sha&#8217;am is a small beach town at the northernmost point of the United Arab Emirates, roughly 40 miles across the Gulf from Iran. A man I met there told me that during the first few nights of the Iran war, he and his neighbors would hang out on the street and watch missiles cross the sky. I asked him if watching those missiles was terrifying. He said no. &#8220;In life you can die at any moment.&#8221; This is where I decided to take a vacation. The Strait of Hormuz, through which a fifth of the world&#8217;s oil once flowed, has been in the headlines ever since the start of the war in February. But beyond the weekly boat-attack stories, usually paired with an indistinguishable photo of anchored tankers, we really don&#8217;t know much about this place. Hardly any journalists have actually been there. Read more",
+   "published": "2026-12-14T02:30:19+00:00",
+   "link": "https://www.thefp.com/p/took-a-vacation-to-the-strait-of-hormuz-iran-war",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "diesel": [
+     "hormuz",
+     "strait of",
+     "tanker"
+    ],
+    "iran": [
+     "iran"
+    ],
+    "hormuz": [
+     "hormuz"
+    ],
+    "iran-war": [
+     "iran war"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The Mosque Shooting and the Enemies to Our Right",
+   "dek": "The attack on Muslim worshippers in Milwaukee should be a wake-up call to conservatives, writes Robert P. George.",
+   "opening": "At about 1:15 p.m. local time on Friday, December 11, in Wisconsin, a heavily armed man pulled his car into the parking lot of a mosque, got out, and began firing on worshippers at the Milwaukee Islamic Dawah Center. He hit two people, killing one of them&#8212;a young man and volunteer security guard named David Alston&#8212;before he was shot by a bystander who was himself armed. The assailant died at a hospital shortly afterward. The attacker was a 19-year-old man named Kaiden Fitterer. Milwaukee police report that the body armor he wore bore the image of a Nazi swastika. The police further report that there is every reason to believe that Fitterer was specifically targeting Muslims. In the days since the attack, politicians, religious leaders of many different traditions of faith, and other public figures have stood&#8212;as we all should&#8212;with the Muslim community in support of their right, and indeed the right of everyone, to worship peacefully according to the dictates of their consciences. Many have noted that the threatening or targeting of Muslims out of animus toward them and their religion is by no means rare these days in the United States. Read more",
+   "published": "2026-12-14T01:46:29+00:00",
+   "link": "https://www.thefp.com/p/the-mosque-shooting-enemies-political-violence-conservatives",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "war-funding": [
+     "december 11"
+    ],
+    "obj_bill_hjres-119-210": [
+     "united",
+     "states"
+    ],
+    "obj_bill_hjres-119-213": [
+     "united",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Georgia mayor escorted from meeting after refusing to give up gavel as council adopts ouster charges",
+   "dek": "Jonesboro Mayor Donya Sartor was escorted out of a City Council meeting after refusing to yield the gavel as members moved to adopt formal removal charges.",
+   "opening": "Jonesboro, Georgia, Mayor Donya Sartor was escorted out of a specially-called City Council meeting over the weekend after she refused to yield the gavel as council members moved to adopt formal removal charges against her. The council wanted to have Mayor Pro Tem Miller run the session as the presiding officer during the part of the meeting on Sartor's potential removal. But Sartor refused to give up the gavel, insisting the Jonesboro City Charter states she can only relinquish her authority if she is sick, absent or disqualified. She also argued that the council members did not have the power to vote to disqualify her. IMPEACHED GEORGIA MAYOR SPEAKS OUT AFTER SEXTING, SPENDING SCANDALS RESULT IN OUSTER \"I am not absent, I am not sick, and I am not disqualified,\" Sartor told the council. \"You all cannot disqualify me.\" Council members voted to have police escort her from the meeting after legal counsel said members could override the mayor's refusal to call the vote by a two-thirds majority. Sartor accused the council of violating the city charter and claimed that revoking her presiding duties signified unlawfully removing her as mayor without a proper hearing. \"You cannot say during this meeting I am now the mayor, and then after this meeting, I'm not. That's not how disqualification works,\" Sartor said. \"Y'all have not done anything lawfully.\" MASSACHUSETTS MAYOR CHARGED WITH WIRE FRAUD IN $1.5M COVID RELIEF SCHEME Council members contended that they followed proper procedu",
+   "published": "2026-12-13T22:28:15-05:00",
+   "link": "https://www.foxnews.com/politics/georgia-mayor-escorted-meeting-refusing-give-gavel-council-adopts-ouster-charges",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_council-escorted-gavel-georgia": [
+     "georgia",
+     "mayor",
+     "escorted",
+     "meeting",
+     "refusing",
+     "give",
+     "gavel",
+     "council"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Luxury tea brand to leave NYC over deadly Jacky Liang subway attack",
+   "dek": "Royal Cathay plans to shift its U.S. headquarters and main operations from New York City to Irvine, California, in February 2027, citing public safety concerns after Jacky Liang&apos;s death.",
+   "opening": "Luxury tea brand Royal Cathay announced Saturday that it plans to move its core operations out of New York City following the fatal subway attack on Jie Cai \"Jacky\" Liang. The relocation, which is set to take effect on Feb. 1, 2027, will shift the company's U.S. headquarters, warehousing, fulfillment facilities, and principal operational functions to Irvine, California . In an official statement, the company expressed \"heartfelt condolences\" to Liang's family and loved ones. \"Royal Cathay is deeply saddened by the tragic death of Jacky Liang following the violent incident on the New York City subway,\" the tea brand said. MAMDANI, NYC COUNCIL STRIKE DEAL ON REVISED AMAZON DELIVERY BILL AHEAD OF DEC. 17 VOTE The company made it clear that the move comes in direct response to ongoing public safety concerns in the city. \"We are profoundly disappointed with the current state of public safety in New York City,\" Royal Cathay said. \"We firmly believe that everyone deserves to live and work in an environment where personal safety is a fundamental assurance, rather than a daily concern.\" \"Through this relocation, we are taking concrete action to express our solidarity with Jacky Liang and his family, and to demonstrate our corporate values.\" AMAZON WARNS NYC SHOPPERS OF POTENTIAL $5 PER-ORDER INCREASE OVER PROPOSED DELIVERY LAW The company said it wants to direct its investments, job creation, and economic contributions to American cities that \"take responsibility for the safety and we",
+   "published": "2026-12-13T22:19:52-05:00",
+   "link": "https://www.foxbusiness.com/retail/luxury-tea-brand-leave-nyc-over-deadly-jacky-liang-subway-attack",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_alabama-america-gulf-job": [
+     "loved",
+     "public"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump meets Saudi defense chief in Florida amid Iran blockade, Houthi strikes",
+   "dek": "President Donald Trump says he hopes Saudi Arabia will soon join the Abraham Accords, warned the Houthis over their attacks and called Iran a failing nation.",
+   "opening": "President Donald Trump met on Sunday with Saudi Defense Minister Prince Khalid bin Salman in Doral, Florida, ahead of the G20 Leaders’ Summit. Trump raised concerns about recent Houthi attacks on Saudi Arabia and reaffirmed his desire for the kingdom to join the Abraham Accords soon, a series of U.S.-brokered agreements that normalized relations between Israel and several Arab and Muslim-majority nations. \"Houthis should not be doing what they're doing to Saudi Arabia, and they know that. So we have to have a little discussion with them,\" Trump told reporters. \"They're hitting Saudi Arabia. So we can't have that. You know, we're going to have to maybe do something.\" IRAN-BACKED HOUTHI 'TERRORIST ATTACK' HITS RIYADH'S TALLEST SKYSCRAPER AND HQ OF SAUDI PUBLIC INVESTMENT FUND When Trump was asked about Saudi Arabia's potential normalization with Israel, he said he hopes the Kingdom will join the Abraham Accords soon. \"I hope that Saudi Arabia's going to be pretty soon coming into the Abraham Accords. It's been very successful. Others are coming in, as you know, now, that the Iranian problem is getting cleared up and defined very nicely. And I believe that Saudi Arabia will be coming in at the right time and hopefully soon,\" Trump said. Asked if anything he heard on Sunday changed his thinking about his approach to Iran and whether to continue the U.S. naval blockade or pursue more serious steps, Trump said, \"No.\" \"I think we've done it the right way. Look, they have no oil, the",
+   "published": "2026-12-13T22:09:24-05:00",
+   "link": "https://www.foxnews.com/politics/trump-meets-saudi-defense-chief-florida-amid-iran-blockade-houthi-strikes",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran",
+     "houthi"
+    ],
+    "iran-terms": [
+     "naval blockade"
+    ],
+    "obj_afederal_billion-concerns-court-deal": [
+     "strikes",
+     "concerns"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump urges 'respectful' G20 summit as UK prime minister vows to confront Putin on Zoom",
+   "dek": "British Prime Minister Andy Burnham plans to stay in the room and call out Russia&apos;s invasion of Ukraine as Vladimir Putin is set to join the G20 summit remotely.",
+   "opening": "President Donald Trump said Sunday he expects world leaders to be \"respectful\" at the G20 summit in Florida after British Prime Minister Andy Burnham vowed to confront Russian President Vladimir Putin if the Russian leader participates remotely. Hours before touching down in Miami for the high-stakes summit of the world's major economies, Burnham also assured that he would show Britain 's \"unshakable\" support for Ukraine and President Volodymyr Zelenskyy, who was not invited. \"Well, I’m sure they’ll be respectful. I would think they’d be respectful,\" Trump told reporters in Florida on Sunday, commenting on the matter. MELANIA TRUMP SETS SIGHTS ON WORLD'S MOST POWERFUL LEADERS AT G20 AS HER GLOBAL COALITION GAINS MOMENTUM As major world leaders, including Chinese President Xi Jinping , arrived in Miami, Burnham had told reporters on his plane that he would not walk out if Putin joined the gathering, instead using the opportunity to condemn Russia's invasion of Ukraine. Putin is not expected to attend the summit in person with Russian Foreign Minister Sergey Lavrov representing Moscow. \"I’ve thought carefully about this. So the right thing to do is stay in the room and unequivocally call out Russia’s illegal invasion of Ukraine and to call for an immediate ceasefire,\" Burnham said, according to Reuters . Trump had said Saturday that Putin would participate in the summit \"through Zoom.\" TRUMP AND XI JINGPING TO MEET AGAIN AFTER NVIDIA SCANDAL EXPOSES TENSIONS Kremlin spokesman D",
+   "published": "2026-12-13T21:56:14-05:00",
+   "link": "https://www.foxnews.com/world/trump-urges-respectful-g20-summit-uk-prime-minister-vows-confront-putin-zoom",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_bill_hr-119-2913": [
+     "ukraine",
+     "support"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Mom who lost son to AI sextortion calls out Congress as child safety bill stalls",
+   "dek": "Shannon Heacock, whose son Elijah died by suicide after AI sextortion, pushes the Kids Online Safety Act.",
+   "opening": "If you or someone you know is struggling with thoughts of suicide, call or text the Suicide and Crisis Lifeline at 988. EXCLUSIVE – Shannon Heacock promised her 16-year-old son Elijah she would teach him how to drive his new Jeep, but she never got the chance. The Kentucky teenager died by suicide on Feb. 28, 2025, after being targeted in a sextortion scheme involving sexually explicit images fabricated using artificial intelligence (AI). Now, as her family approaches its second Christmas without Elijah, Heacock is taking aim at lawmakers on both sides of the aisle as the bipartisan Kids Online Safety Act (KOSA) awaits Senate passage with just weeks left in the current Congress. ONLINE CULT ALLEGEDLY PUSHED 14-YEAR-OLD GIRL TO SUICIDE AS SOCIAL MEDIA TESTS PUT TEENS IN DANGER: THERAPIST \"You should be ashamed of yourself. The left, the right, the middle, you should be shamed,\" Heacock told Fox News Digital in an exclusive interview Sunday. \"It's a war that we're not invited to. Our kids are on the front line.\" For Heacock, the legislative fight has taken a deeply personal turn. She said Republican Kentucky Sen. Rand Paul , who has raised First Amendment objections to the legislation, once provided eye care to Elijah and his twin sister, Palin, who were born prematurely. BIG TECH IS THROUGH HARMING OUR CHILDREN. THIS IS OUR TIME TO FIGHT BACK Heacock said her repeated attempts to arrange a meeting with her home-state senator about online child safety have been unsuccessful. \"I",
+   "published": "2026-12-13T21:18:10-05:00",
+   "link": "https://www.foxnews.com/politics/mom-who-lost-son-ai-sextortion-calls-out-congress-child-safety-bill-stalls",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thehouse_awaits-bill-epstein-files": [
+     "second",
+     "awaits"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "America’s Entire History Has Prepared Us for the AI Moment",
+   "dek": "Only the U.S. could have birthed the technological revolution that lies before us. And if we hold fast to our principles, it will uplift the world, writes Joe Lonsdale.",
+   "opening": "&#8220;The joy of living is his who has the heart to demand it. Life is a great adventure, and I want to say to you, accept it in such a spirit.&#8221; &#8212;Theodore Roosevelt Imagine a future student learning about the history of superintelligence, and how humanity made it to the stars. As she traces the story and breakthroughs&#8212;the first reusable interplanetary rocket, the explosion in machine intelligence, solutions to problems in mathematics that helped us understand the universe, advances in robotics&#8212;she keeps coming back to the same place and the same year: So much of it happened in a republic called the &#8220;United States of America&#8221; in 2026, which was its 250th year of independence. In the most inspiring version of this story, the student already knows about America because it still exists. It might even be her own country, and she might live much closer to our own time than we imagine. That is how quickly things can change. On America&#8217;s 200th birthday, the internet as we know it didn&#8217;t exist; on America&#8217;s 150th birthday, we hadn&#8217;t been to space; on America&#8217;s 100th birthday, the Wright brothers were just schoolchildren, and nobody had ever ridden in an automobile. We have no idea what our 300th birthday might look like, but it will probably make America at 250 seem like a low-tech society by comparison. Perhaps a more important question is this: Will we look back on America in 2026 as a free society compared to the fu",
+   "published": "2026-12-13T20:45:18+00:00",
+   "link": "https://www.thefp.com/p/americas-entire-history-has-prepared-artificial-intelligence",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "obj_bill_hjres-119-210": [
+     "united",
+     "states"
+    ],
+    "obj_bill_hjres-119-213": [
+     "united",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
+   "dek": "Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches.",
+   "opening": "",
+   "published": "2026-12-13T20:16:17+00:00",
+   "link": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "venezuela": [
+     "venezuela",
+     "maduro"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "James Talarico claims ICE would lock up Baby Jesus in Texas if the Holy Family came to America today",
+   "dek": "Texas Sen.-elect James Talarico claimed federal immigration agents would arrest Joseph and Mary and lock baby Jesus inside a Texas detention cell if the Holy Family came to America.",
+   "opening": "Texas Sen.-elect James Talarico drew backlash Sunday after saying federal immigration authorities would lock up baby Jesus in a Texas detention center if the Holy Family came to America today. Talarico, whose upset victory marked the first time Democrats have won a U.S. Senate seat in Texas in nearly four decades, made the remarks at Fort Bend Church and shared video of his speech Sunday on X. \"Joseph would be picked up by ICE on his way to work. Mary would be detained when she left the maternity ward. And Baby Jesus would be locked in a cell at the Dilley Detention Center,\" he wrote in the post. DEMOCRAT COMPARES ICE TO 'DOMESTIC TERRORISTS' AS 111 HOUSE DEMS DEMAND TEXAS DETENTION CENTER CLOSE \"Jesus was an immigrant. Mary and Joseph were refugees,\" Talarico said in the video, pointing to the biblical account of the Holy Family fleeing to Egypt to escape King Herod. \"You can’t celebrate Christmas and persecute immigrants,\" he said. \"You can’t. You can’t worship baby Jesus and then act like King Herod.\" EXPERT TEARS APART TALARICO'S VIRAL CLAIM HIS AGENDA IS BASED ON JESUS'S TEACHINGS: 'BUTCHERING THE BIBLE' U.S. Immigration and Customs Enforcement pushed back on Talarico’s remarks on X, writing, \"Comparing the Holy Savior to criminal illegal aliens is certainly a choice…\" Several commenters took issue with his use of Scripture. \"This is just outright blasphemy,\" one wrote. Another told Talarico to \"stop using Christianity as some weapon against laws you don’t like.\" In the ",
+   "published": "2026-12-13T19:58:26-05:00",
+   "link": "https://www.foxnews.com/politics/james-talarico-claims-ice-would-lock-up-baby-jesus-texas-holy-family-came-america-today",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "tx-sen": [
+     "talarico"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste.",
+   "dek": "There is a stubborn dispute over tariffs on the spirits in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.",
+   "opening": "",
+   "published": "2026-12-13T17:56:47+00:00",
+   "link": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "tariffs": [
+     "tariff",
+     "trade deal"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Democrats pick Philadelphia for 2028 convention, putting battleground Pennsylvania in the spotlight",
+   "dek": "Philadelphia will host the 2028 Democratic National Convention Aug. 7-10, putting battleground Pennsylvania at the center of the party&apos;s White House push.",
+   "opening": "Democrats have picked Philadelphia to host their 2028 national convention, putting battleground Pennsylvania at the center of the party’s push for the White House. The Democratic National Committee announced Sunday that the convention will run Aug. 7–10, 2028, at Xfinity Mobile Arena. Philadelphia beat out Boston and Denver to host the gathering, where Democrats will formally nominate their presidential ticket. Pennsylvania Gov. Josh Shapiro welcomed the decision, calling Philadelphia \"the birthplace of American democracy\" and Pennsylvania \"the ultimate swing state.\" \"This convention reaffirms that the road to the White House once again runs through Pennsylvania,\" Shapiro said in a statement. SHAPIRO VOWS TO PUT ABORTION RIGHTS IN PENNSYLVANIA’S CONSTITUTION AS CRITICS PUSH BACK The announcement follows a strong midterm showing for Pennsylvania Democrats, who picked up four U.S. House seats, held the governor’s office and expanded their majority in the state House, according to the DNC. Democrats also flipped the state Senate, giving the party control of the governorship and both chambers of the state legislature for the first time in 33 years. OBAMA DRAWS POTENTIAL 2028 PRESIDENTIAL RIVALS TO CHICAGO AS WHITE HOUSE RACE TAKES SHAPE \"More than 250 years ago, the American experiment took root in this city,\" DNC Chair Ken Martin said in a statement. \"Now, Democrats will gather just miles from Independence Hall to nominate our next president and vice president, and write the nex",
+   "published": "2026-12-13T17:51:25-05:00",
+   "link": "https://www.foxnews.com/politics/democrats-pick-philadelphia-2028-convention-putting-battleground-pennsylvania-spotlight",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "midterms": [
+     "midterm",
+     "house race"
+    ],
+    "obj_thesenat_democrats-end-filibuster-obama": [
+     "obama",
+     "democrats"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Putin warns Europe, touts ‘Satan 2’ nuclear missile on 'combat duty' as leaders arrive for G20",
+   "dek": "Russian President Vladimir Putin says the Sarmat missile system, dubbed Satan II, is on combat duty, claiming it can overcome all missile defense systems.",
+   "opening": "Russian President Vladimir Putin warned Sunday that Moscow was ready for war if Europe attacked Russia, claiming its newest nuclear-capable intercontinental ballistic missile, dubbed \"Satan 2,\" was on \"combat duty.\" The warning came a day before President Donald Trump is set to host world leaders at the G20 summit in Miami, amid renewed U.S. efforts to end Russia’s war in Ukraine. Russian Foreign Minister Sergey Lavrov arrived in Florida Sunday ahead of the summit, along with European Council President António Costa and European Commission President Ursula von der Leyen. Putin told Russian state television reporter Pavel Zarubin that the missile system, officially known as the Sarmat, had already entered service several months ago. RUSSIA COULD LAUNCH NUCLEAR-CAPABLE SATELLITE WITHIN WEEKS, WESTERN INTELLIGENCE WARNS: REPORT \"Just a couple of months ago, the Armed Forces of the Russian Federation and industrial enterprises accomplished the task they had been assigned and placed the latest Sarmat strategic missile system on combat duty,\" Putin said, according to Russian state news agency TASS. Asked whether Russia was prepared to repel an attack if Europe decided to go to war with Moscow, Putin replied, \"Of course,\" according to TASS . The announcement follows years of delays and setbacks in the missile's development. The RS-28 Sarmat is a heavy intercontinental ballistic missile (ICBM) designed to replace Russia's aging Soviet-era R-36M2 Voyevoda missile and is a key componen",
+   "published": "2026-12-13T16:15:05-05:00",
+   "link": "https://www.foxnews.com/world/putin-warns-europe-touts-satan-2-nuclear-missile-combat-duty-leaders-arrive-g20",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thepenta_aid-government-halt-hegseth": [
+     "ukraine",
+     "report"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump to host Israel's new leader for pivotal talks in Florida after Netanyahu era",
+   "dek": "President Donald Trump will take a break from his holiday to host Israeli Prime Minister Gadi Eisenkot for talks on Iran, Gaza and other issues at Mar-a-Lago, a U.S. official says.",
+   "opening": "President Donald Trump will host newly installed Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago in Palm Beach, Florida. Arrangements are underway for the meeting to take place the week of Dec. 20, an Israeli official tells Fox News. Trump will take a break from his Christmas holiday to meet with Eisenkot for talks on Iran, Gaza and other issues, The Associated Press reported. Eisenkot became Israel’s prime minister last week after the Knesset approved his minority government in a 58-50 confidence vote, with 11 abstentions. NETANYAHU ERA ENDS FOR NOW AS GADI EISENKOT BECOMES ISRAEL’S NEW PRIME MINISTER He succeeded Benjamin Netanyahu. Trump had also congratulated Eisenkot during a phone call Thursday, Reuters reported. The Israeli Embassy in Washington said the two leaders discussed what it described as an important strategic alliance and friendship between their countries. \"The two discussed confronting the Iranian threat, disarming Hamas, expanding the Abraham Accords, and other strategic issues,\" his office said, without saying when exactly the call took place. \"It was a great call,\" Trump told Axios after they spoke. \"I congratulated him. I think he is a really nice guy. We are gonna see each other very soon.\" US-BACKED ISRAEL-MOROCCO DEAL DEEPENS ABRAHAM ACCORDS AMID GROWING REGIONAL THREATS Trump also said he thinks Eisenkot will \"do a great job\" and \"be excellent\" as prime minister. Trump had always maintained a close relationship with Eisenkot's predecessor, Netany",
+   "published": "2026-12-13T15:13:21-05:00",
+   "link": "https://www.foxnews.com/politics/trump-host-israels-new-leader-pivotal-talks-florida-after-netanyahu-era",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_afederal_approved-athletes-ban-halts": [
+     "washington",
+     "approved"
+    ]
+   },
+   "baseline": false
+  }
+ ],
+ "log": []
+}
