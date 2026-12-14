@@ -1,20 +1,24 @@
-# Newsroom digest — 2026-12-13
+# Newsroom digest — 2026-12-14
 
-Register: 268 objects · this scan: 1 new, 0 seen again, 0 returned.
+Register: 268 objects · this scan: 0 new, 1 seen again, 0 returned.
 
 ## Queued for drafting (0)
 - (nothing cleared the bar)
 
 ## Permanence breaks (went silent while unresolved)
-- **The Latest : US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China** — indictment · charged · holder: ? · formed 2026-12-08 · 3 outlets (peak 3) · `obj_x_alleges-china-chips-facilitated` · silent 5d after 7 scans
-- **Hegseth prepares to halt aid to Ukraine amid potential government shutdown : report** — ruling · ruled · holder: the Pentagon · formed 2026-12-08 · 3 outlets (peak 3) · `obj_thepenta_aid-government-halt-hegseth` · silent 5d after 6 scans
-- **A joint resolution providing for congressional disapproval of the agreement for civilian nuclear cooperation between the United States and the Kingdom of Saudi Arabia pursuant to section 123 of the Atomic Energy Act of 1954. — Senate the motion to proceed (Motion to Proceed Rejected)** — bill · voted · holder: the Senate · formed 2026-12-08 · 0 outlets (peak 0) · `obj_bill_sjres-119-221` · silent 0d after 16 scans
+- **Spanberger urges new Congress to repeal Medicaid , SNAP changes under Trump law** — rule · ruled (agency) · holder: Congress · formed 2026-12-09 · 3 outlets (peak 3) · `obj_congress_changes-congress-law-medicaid` · silent 5d after 4 scans
+- **Federal judge blocks more unredacted USAID file releases** — ruling · ruled · holder: a federal court · formed 2026-12-09 · 3 outlets (peak 3) · `obj_afederal_blocks-federal-file-judge` · silent 5d after 3 scans
+- **Missouri lawsuit claims a fertilizer industry cartel is driving up farm and food costs** — suit · sued · holder: ? · formed 2026-12-09 · 5 outlets (peak 5) · `obj_x_cartel-claims-costs-driving` · silent 5d after 4 scans
+- **Kenya court strikes down $2 . 45 Billion U . S . health deal over patient privacy concerns** — ruling · ruled · holder: a federal court · formed 2026-12-09 · 3 outlets (peak 3) · `obj_afederal_billion-concerns-court-deal` · silent 5d after 3 scans
+- **Ukraine Support Act — Senate cloture on the motion to proceed (Cloture on the Motion to Proceed Rejected)** — bill · voted · holder: the Senate · formed 2026-12-09 · 0 outlets (peak 0) · `obj_bill_hr-119-2913` · silent 0d after 13 scans
+- **Obama Urges Democrats To End Senate Filibuster** — vote · voted · holder: the Senate · formed 2026-12-09 · 12 outlets (peak 12) · `obj_thesenat_democrats-end-filibuster-obama` · silent 5d after 2 scans
+- **House Passes Bill To Avert Shutdown , Punts Budget Fight To Next Democrat - Controlled Congress** — vote · voted · holder: the House · formed 2026-12-09 · 12 outlets (peak 12) · `obj_thehouse_avert-bill-budget-congress` · silent 5d after 2 scans
 
 ## Returned after a break
 - none today
 
 ## New objects (all)
-- **Doechii sued by singer Gotye for sample on her song Anxiety** — suit · sued · holder: ? · formed 2026-12-13 · 4 outlets (peak 4) · `obj_x_anxiety-doechii-gotye-sample`
+- none
 
 ## Watching (73)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
