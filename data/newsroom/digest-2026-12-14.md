@@ -10,7 +10,7 @@ Register: 268 objects · this scan: 0 new, 1 seen again, 0 returned.
 - **Federal judge blocks more unredacted USAID file releases** — ruling · ruled · holder: a federal court · formed 2026-12-09 · 3 outlets (peak 3) · `obj_afederal_blocks-federal-file-judge` · silent 5d after 3 scans
 - **Missouri lawsuit claims a fertilizer industry cartel is driving up farm and food costs** — suit · sued · holder: ? · formed 2026-12-09 · 5 outlets (peak 5) · `obj_x_cartel-claims-costs-driving` · silent 5d after 4 scans
 - **Kenya court strikes down $2 . 45 Billion U . S . health deal over patient privacy concerns** — ruling · ruled · holder: a federal court · formed 2026-12-09 · 3 outlets (peak 3) · `obj_afederal_billion-concerns-court-deal` · silent 5d after 3 scans
-- **Ukraine Support Act — Senate cloture on the motion to proceed (Cloture on the Motion to Proceed Rejected)** — bill · voted · holder: the Senate · formed 2026-12-09 · 0 outlets (peak 0) · `obj_bill_hr-119-2913` · silent 0d after 14 scans
+- **Ukraine Support Act — Senate cloture on the motion to proceed (Cloture on the Motion to Proceed Rejected)** — bill · voted · holder: the Senate · formed 2026-12-09 · 0 outlets (peak 0) · `obj_bill_hr-119-2913` · silent 0d after 15 scans
 - **Obama Urges Democrats To End Senate Filibuster** — vote · voted · holder: the Senate · formed 2026-12-09 · 12 outlets (peak 12) · `obj_thesenat_democrats-end-filibuster-obama` · silent 5d after 2 scans
 - **House Passes Bill To Avert Shutdown , Punts Budget Fight To Next Democrat - Controlled Congress** — vote · voted · holder: the House · formed 2026-12-09 · 12 outlets (peak 12) · `obj_thehouse_avert-bill-budget-congress` · silent 5d after 2 scans
 
