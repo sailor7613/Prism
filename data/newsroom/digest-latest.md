@@ -1,24 +1,23 @@
-# Newsroom digest — 2026-12-14
+# Newsroom digest — 2026-12-15
 
-Register: 269 objects · this scan: 1 new, 0 seen again, 0 returned.
+Register: 271 objects · this scan: 2 new, 1 seen again, 0 returned.
 
-## Queued for drafting (0)
-- (nothing cleared the bar)
+## Queued for drafting (2)
+- **Senate sends Melania Trump backed foster care bill to Trump** — vote · voted · holder: Congress · formed 2026-12-15 · 3 outlets (peak 3) · `obj_congress_backed-bill-care-foster`
+- **Judge again orders Trump administration to remove immigration enforcement rules from FEMA grants** — ruling · ruled · holder: a federal court · formed 2026-12-15 · 3 outlets (peak 3) · `obj_afederal_administration-again-enforcement-fema`
 
 ## Permanence breaks (went silent while unresolved)
-- **Spanberger urges new Congress to repeal Medicaid , SNAP changes under Trump law** — rule · ruled (agency) · holder: Congress · formed 2026-12-09 · 3 outlets (peak 3) · `obj_congress_changes-congress-law-medicaid` · silent 5d after 4 scans
-- **Federal judge blocks more unredacted USAID file releases** — ruling · ruled · holder: a federal court · formed 2026-12-09 · 3 outlets (peak 3) · `obj_afederal_blocks-federal-file-judge` · silent 5d after 3 scans
-- **Missouri lawsuit claims a fertilizer industry cartel is driving up farm and food costs** — suit · sued · holder: ? · formed 2026-12-09 · 5 outlets (peak 5) · `obj_x_cartel-claims-costs-driving` · silent 5d after 4 scans
-- **Kenya court strikes down $2 . 45 Billion U . S . health deal over patient privacy concerns** — ruling · ruled · holder: a federal court · formed 2026-12-09 · 3 outlets (peak 3) · `obj_afederal_billion-concerns-court-deal` · silent 5d after 3 scans
-- **Ukraine Support Act — Senate cloture on the motion to proceed (Cloture on the Motion to Proceed Rejected)** — bill · voted · holder: the Senate · formed 2026-12-09 · 0 outlets (peak 0) · `obj_bill_hr-119-2913` · silent 0d after 16 scans
-- **Obama Urges Democrats To End Senate Filibuster** — vote · voted · holder: the Senate · formed 2026-12-09 · 12 outlets (peak 12) · `obj_thesenat_democrats-end-filibuster-obama` · silent 5d after 2 scans
-- **House Passes Bill To Avert Shutdown , Punts Budget Fight To Next Democrat - Controlled Congress** — vote · voted · holder: the House · formed 2026-12-09 · 12 outlets (peak 12) · `obj_thehouse_avert-bill-budget-congress` · silent 5d after 2 scans
+- **House Votes To Ban Chinese Cars In The U . S .** — vote · voted · holder: the House · formed 2026-12-10 · 6 outlets (peak 6) · `obj_thehouse_ban-cars-chinese-house` · silent 5d after 3 scans
+- **House readies backup to avoid government shutdown as Senate weighs broader plan** — appropriation · funding · holder: the House · formed 2026-12-10 · 5 outlets (peak 5) · `obj_thehouse_avoid-backup-broader-government` · silent 5d after 6 scans
+- **Nvidia CEO Jensen Huang returning to House for classified hearing** — hearing · compelled · holder: the House · formed 2026-12-10 · 3 outlets (peak 3) · `obj_thehouse_ceo-classified-hearing-house` · silent 5d after 3 scans
+- **How Nvidia has tried to influence congressional regulation** — rule · ruled (agency) · holder: ? · formed 2026-12-10 · 3 outlets (peak 3) · `obj_x_congressional-how-influence-nvidia` · silent 5d after 3 scans
 
 ## Returned after a break
 - none today
 
 ## New objects (all)
-- **Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her** — appointment · personnel · holder: ? · formed 2026-12-14 · 23 outlets (peak 23) · `obj_x_council-escorted-gavel-georgia`
+- **Senate sends Melania Trump backed foster care bill to Trump** — vote · voted · holder: Congress · formed 2026-12-15 · 3 outlets (peak 3) · `obj_congress_backed-bill-care-foster`
+- **Judge again orders Trump administration to remove immigration enforcement rules from FEMA grants** — ruling · ruled · holder: a federal court · formed 2026-12-15 · 3 outlets (peak 3) · `obj_afederal_administration-again-enforcement-fema`
 
 ## Watching (73)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
