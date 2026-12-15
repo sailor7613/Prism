@@ -20931,7 +20931,7 @@
    "formedOn": "2026-12-02",
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-02",
-   "scans": 46,
+   "scans": 47,
    "outlets": 0,
    "peakOutlets": 0,
    "status": "queued",
@@ -21697,7 +21697,7 @@
    "formedOn": "2026-12-03",
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-03",
-   "scans": 43,
+   "scans": 44,
    "outlets": 0,
    "peakOutlets": 0,
    "status": "queued",
@@ -21796,7 +21796,7 @@
    "formedOn": "2026-12-03",
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-03",
-   "scans": 43,
+   "scans": 44,
    "outlets": 0,
    "peakOutlets": 0,
    "status": "watch",
@@ -21893,7 +21893,7 @@
    "formedOn": "2026-12-03",
    "firstSeen": "2026-12-03",
    "lastSeen": "2026-12-03",
-   "scans": 43,
+   "scans": 44,
    "outlets": 0,
    "peakOutlets": 0,
    "status": "watch",
@@ -22465,7 +22465,7 @@
    "formedOn": "2026-12-08",
    "firstSeen": "2026-12-08",
    "lastSeen": "2026-12-08",
-   "scans": 21,
+   "scans": 22,
    "outlets": 0,
    "peakOutlets": 0,
    "status": "queued",
@@ -22810,7 +22810,7 @@
    "formedOn": "2026-12-09",
    "firstSeen": "2026-12-09",
    "lastSeen": "2026-12-09",
-   "scans": 17,
+   "scans": 18,
    "outlets": 0,
    "peakOutlets": 0,
    "status": "queued",
@@ -23494,7 +23494,7 @@
    "peakOutlets": 23,
    "status": "new",
    "permanence": {
-    "silentDays": 0,
+    "silentDays": 1,
     "breaks": [],
     "returns": []
    },
@@ -23608,7 +23608,7 @@
    "formedOn": "2026-12-15",
    "firstSeen": "2026-12-15T04:30:00Z",
    "lastSeen": "2026-12-15T04:30:00Z",
-   "scans": 1,
+   "scans": 2,
    "outlets": 3,
    "peakOutlets": 3,
    "status": "queued",
@@ -23705,18 +23705,81 @@
    ],
    "aliases": [],
    "queuedOn": "2026-12-15"
+  },
+  {
+   "oid": "obj_bill_hr-119-11270",
+   "headline": "Farm, Food, and National Security Act of 2026 — Senate cloture on the motion to proceed (Cloture on the Motion to Proceed Agreed to)",
+   "tokens": [
+    "farm",
+    "food",
+    "national",
+    "security",
+    "act",
+    "2026"
+   ],
+   "kind": "bill",
+   "verb": "voted",
+   "holder": "the Senate",
+   "formedOn": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "lastSeen": "2026-12-14",
+   "scans": 1,
+   "outlets": 0,
+   "peakOutlets": 0,
+   "status": "queued",
+   "permanence": {
+    "silentDays": 0,
+    "breaks": [],
+    "returns": []
+   },
+   "inversions": [],
+   "drafts": {},
+   "live": null,
+   "articles": [],
+   "aliases": [],
+   "legislation": {
+    "billId": "hr-119-11270",
+    "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+    "salience": 0.494,
+    "lastVote": {
+     "on": "2026-12-14",
+     "chamber": "senate",
+     "question": "On Cloture on the Motion to Proceed",
+     "result": "Cloture on the Motion to Proceed Agreed to",
+     "totals": {
+      "yea": 83,
+      "nay": 6,
+      "present": 0,
+      "notVoting": 11
+     },
+     "party": {
+      "D": {
+       "yea": 42,
+       "nay": 0
+      },
+      "R": {
+       "yea": 39,
+       "nay": 6
+      },
+      "I": {
+       "yea": 2,
+       "nay": 0
+      }
+     }
+    },
+    "roll": 1
+   },
+   "tethers": [
+    {
+     "billId": "hr-119-11270",
+     "relation": "object",
+     "statusAsOf": "2026-12-14 On Cloture on the Motion to Proceed — Cloture on the Motion to Proceed Agreed to"
+    }
+   ],
+   "queuedOn": "2026-12-15"
   }
  ],
  "scans": [
-  {
-   "on": "2026-11-28",
-   "at": "2026-11-28T20:28:07.510Z",
-   "articles": 136,
-   "clusters": 60,
-   "new": 2,
-   "queued": [],
-   "fixture": false
-  },
   {
    "on": "2026-11-28",
    "at": "2026-11-28T23:50:38.136Z",
@@ -24287,8 +24350,19 @@
     "obj_afederal_administration-again-enforcement-fema"
    ],
    "fixture": false
+  },
+  {
+   "on": "2026-12-15",
+   "at": "2026-12-15T15:35:05.604Z",
+   "articles": 48,
+   "clusters": 35,
+   "new": 0,
+   "queued": [
+    "obj_bill_hr-119-11270"
+   ],
+   "fixture": false
   }
  ],
- "updatedAt": "2026-12-15T10:14:52.502Z",
+ "updatedAt": "2026-12-15T15:35:05.604Z",
  "overlayAppliedAt": "2026-11-10T08:03:15.187Z"
 }
