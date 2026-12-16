@@ -1,15 +1,15 @@
 // Auto-generated — legislative: scripts/fetch-activity.js · news: scripts/fetch-news.js
-// 2026-12-16T08:43:20.015Z · 12 legislative + 3 news (GDELT, 3d)
+// 2026-12-16T19:32:34.530Z · 12 legislative + 4 news (GDELT, 3d)
 // Consumed by the admin-surface 📡 newsroom → PrismDB.importCandidates
 window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-221",
     "source": "legislative",
-    "ts": 1797410580407,
+    "ts": 1797449492195,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-221",
-      "salience": 0.849,
+      "salience": 0.847,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/221",
       "votes": [
         {
@@ -262,11 +262,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-2913",
     "source": "legislative",
-    "ts": 1797410580408,
+    "ts": 1797449492195,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-2913",
-      "salience": 0.834,
+      "salience": 0.832,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2913",
       "votes": [
         {
@@ -534,11 +534,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hjres-119-210",
     "source": "legislative",
-    "ts": 1797410580407,
+    "ts": 1797449492195,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hjres-119-210",
-      "salience": 0.807,
+      "salience": 0.805,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/210",
       "votes": [
         {
@@ -789,11 +789,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-213",
     "source": "legislative",
-    "ts": 1797410580407,
+    "ts": 1797449492195,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-213",
-      "salience": 0.799,
+      "salience": 0.797,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/213",
       "votes": [
         {
@@ -1045,11 +1045,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hjres-119-213",
     "source": "legislative",
-    "ts": 1797410580407,
+    "ts": 1797449492195,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hjres-119-213",
-      "salience": 0.776,
+      "salience": 0.774,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/213",
       "votes": [
         {
@@ -1292,11 +1292,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-204",
     "source": "legislative",
-    "ts": 1797410580407,
+    "ts": 1797449492195,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-204",
-      "salience": 0.754,
+      "salience": 0.752,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/204",
       "votes": [
         {
@@ -1537,11 +1537,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-2347",
     "source": "legislative",
-    "ts": 1797410580407,
+    "ts": 1797449492195,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-2347",
-      "salience": 0.705,
+      "salience": 0.703,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
       "votes": [
         {
@@ -2064,11 +2064,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-197",
     "source": "legislative",
-    "ts": 1797410580407,
+    "ts": 1797449492195,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-197",
-      "salience": 0.528,
+      "salience": 0.526,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/197",
       "votes": [
         {
@@ -2321,11 +2321,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-7008",
     "source": "legislative",
-    "ts": 1797410580407,
+    "ts": 1797449492195,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-7008",
-      "salience": 0.519,
+      "salience": 0.517,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/7008",
       "votes": [
         {
@@ -2578,11 +2578,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-11270",
     "source": "legislative",
-    "ts": 1797410580408,
+    "ts": 1797449492195,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-11270",
-      "salience": 0.491,
+      "salience": 0.489,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
       "votes": [
         {
@@ -2825,11 +2825,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-9340",
     "source": "legislative",
-    "ts": 1797410580407,
+    "ts": 1797449492195,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-9340",
-      "salience": 0.483,
+      "salience": 0.481,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9340",
       "votes": [
         {
@@ -3082,11 +3082,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_s-119-4668",
     "source": "legislative",
-    "ts": 1797410580407,
+    "ts": 1797449492195,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "s-119-4668",
-      "salience": 0.334,
+      "salience": 0.294,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
       "votes": [
         {
@@ -3223,146 +3223,11 @@ window.PRISM_CANDIDATES = [
               "T000476"
             ]
           }
-        },
-        {
-          "voteId": "s-119-2-236",
-          "chamber": "senate",
-          "date": "September 17, 2026,  12:00 PM",
-          "question": "On the Motion to Proceed",
-          "result": "Motion to Proceed Agreed to",
-          "margin": 0.556,
-          "totals": {
-            "yea": 77,
-            "nay": 22,
-            "present": 0,
-            "notVoting": 1
-          },
-          "party": {
-            "D": {
-              "yea": 27,
-              "nay": 18
-            },
-            "R": {
-              "yea": 49,
-              "nay": 3
-            },
-            "I": {
-              "yea": 1,
-              "nay": 1
-            }
-          },
-          "positions": {
-            "yea": [
-              "B001230",
-              "B001299",
-              "B001261",
-              "B001267",
-              "B001243",
-              "B001236",
-              "B001319",
-              "B001305",
-              "C000127",
-              "C001047",
-              "C001075",
-              "C001035",
-              "C001088",
-              "C001056",
-              "C001113",
-              "C001095",
-              "C001096",
-              "C000880",
-              "C001098",
-              "C001114",
-              "D000618",
-              "E000295",
-              "F000479",
-              "F000463",
-              "G000574",
-              "G000359",
-              "G000386",
-              "H000601",
-              "H001076",
-              "H001089",
-              "H001046",
-              "H000273",
-              "H001042",
-              "H001061",
-              "H001104",
-              "H001079",
-              "J000293",
-              "J000312",
-              "K000393",
-              "K000383",
-              "K000367",
-              "L000575",
-              "L000577",
-              "L000571",
-              "M001198",
-              "M000355",
-              "M001243",
-              "M001242",
-              "M001153",
-              "M001111",
-              "O000174",
-              "P000145",
-              "P000595",
-              "R000122",
-              "R000618",
-              "R000584",
-              "R000608",
-              "R000605",
-              "S001194",
-              "S001227",
-              "S000148",
-              "S001184",
-              "S001181",
-              "S001232",
-              "S001208",
-              "S001203",
-              "S001198",
-              "T000250",
-              "T000476",
-              "T000278",
-              "W000805",
-              "W000800",
-              "W000437",
-              "W000779",
-              "Y000064"
-            ],
-            "nay": [
-              "A000382",
-              "B001277",
-              "B001303",
-              "B001288",
-              "D000622",
-              "D000563",
-              "G000555",
-              "K000384",
-              "K000377",
-              "K000394",
-              "M000133",
-              "M001176",
-              "M001244",
-              "M001169",
-              "P000603",
-              "S000033",
-              "S001150",
-              "S001217",
-              "V000128",
-              "W000790",
-              "W000817",
-              "W000802"
-            ],
-            "present": [],
-            "notVoting": [
-              "M000934"
-            ]
-          }
         }
       ]
     },
-    "title": "Protect College Sports Act of 2026 (2 roll calls)",
-    "summary": "2026-09-24 senate: On the Cloture Motion — Cloture Motion Agreed to (74-25; D 24-21 · R 49-3 · I 1-1)\n2026-09-17 senate: On the Motion to Proceed — Motion to Proceed Agreed to (77-22; D 27-18 · R 49-3 · I 1-1)",
+    "title": "Protect College Sports Act of 2026",
+    "summary": "2026-09-24 senate: On the Cloture Motion — Cloture Motion Agreed to (74-25; D 24-21 · R 49-3 · I 1-1)",
     "framingDraft": null,
     "suggestedAxes": null,
     "prevalentAxisGuess": null,
@@ -3463,8 +3328,7 @@ window.PRISM_CANDIDATES = [
       "W000790",
       "W000817",
       "W000802",
-      "W000779",
-      "T000476"
+      "W000779"
     ],
     "bills": [
       "s-119-4668"
@@ -3473,14 +3337,71 @@ window.PRISM_CANDIDATES = [
     "status": "new"
   },
   {
-    "cid": "cand_news_actively-cook-department",
+    "cid": "cand_news_again-drop-firm",
     "source": "news",
-    "ts": 1797410600013,
+    "ts": 1797449554528,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.494,
+      "salience": 0.481,
+      "articles": [
+        {
+          "title": "Trump media firm shifts focus again , this time to nuclear fusion , after huge drop in stock",
+          "url": "https://www.orovillemr.com/2026/12/14/trump-media-merger/",
+          "domain": "orovillemr.com",
+          "seendate": "2026-12-15T04:30:00Z",
+          "image": "https://www.orovillemr.com/wp-content/uploads/2026/12/Trump_Media_Merger_61974.jpg"
+        },
+        {
+          "title": "Trump media firm shifts focus again , this time to nuclear fusion , after huge drop in stock",
+          "url": "https://www.dailygazette.com/the_recorder/ap/business/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in/article_6a2fefaa-ef24-5b2c-ae82-d69660cdd1b4.html",
+          "domain": "dailygazette.com",
+          "seendate": "2026-12-15T04:30:00Z",
+          "image": "https://bloximages.chicago2.vip.townnews.com/dailygazette.com/content/tncms/assets/v3/editorial/9/ae/9aef9b3f-60e7-570f-88ab-8238c2ec1680/6b207dd150beb.image.jpg?crop=1763%2C926%2C0%2C124"
+        },
+        {
+          "title": "Trump media firm shifts focus again , this time to nuclear fusion , after huge drop in stock",
+          "url": "https://www.ktvo.com/news/nation-world/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in/article_a9e4814a-2a11-5e9f-9dfa-1ee0ecb5e390.html",
+          "domain": "ktvo.com",
+          "seendate": "2026-12-15T04:30:00Z",
+          "image": "https://bloximages.chicago2.vip.townnews.com/ktvo.com/content/tncms/assets/v3/editorial/6/cf/6cf58741-af95-5e29-943e-3152a1bcb0da/6b207e0cbf2a2.image.jpg?crop=1763%2C926%2C0%2C124"
+        },
+        {
+          "title": "Trump media firm shifts focus again , this time to nuclear fusion , after huge drop in stock",
+          "url": "https://www.news4jax.com/business/2026/12/14/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/",
+          "domain": "news4jax.com",
+          "seendate": "2026-12-15T03:30:00Z",
+          "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/DEZ2QIA7FFE53NN3KKBVWMSVYE.jpg?api_key=news4jax_3f10b25586458189"
+        },
+        {
+          "title": "Trump media firm shifts focus again , this time to nuclear fusion , after huge drop in stock",
+          "url": "https://www.akronnewsreporter.com/2026/12/14/trump-media-merger/",
+          "domain": "akronnewsreporter.com",
+          "seendate": "2026-12-15T03:30:00Z",
+          "image": "https://www.akronnewsreporter.com/wp-content/uploads/2026/12/Trump_Media_Merger_61974.jpg"
+        }
+      ]
+    },
+    "title": "Trump media firm shifts focus again , this time to nuclear fusion , after huge drop in stock",
+    "summary": "2026-12-15 orovillemr.com: Trump media firm shifts focus again , this time to nuclear fusion , after huge drop in stock\n2026-12-15 dailygazette.com: Trump media firm shifts focus again , this time to nuclear fusion , after huge drop in stock\n2026-12-15 ktvo.com: Trump media firm shifts focus again , this time to nuclear fusion , after huge drop in stock\n2026-12-15 news4jax.com: Trump media firm shifts focus again , this time to nuclear fusion , after huge drop in stock\n2026-12-15 akronnewsreporter.com: Trump media firm shifts focus again , this time to nuclear fusion , after huge drop in stock",
+    "framingDraft": null,
+    "suggestedAxes": null,
+    "prevalentAxisGuess": null,
+    "members": [],
+    "bills": [],
+    "fitness": null,
+    "status": "new"
+  },
+  {
+    "cid": "cand_news_actively-cook-department",
+    "source": "news",
+    "ts": 1797449554528,
+    "raw": {
+      "method": "gdelt_docapi_v1",
+      "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
+      "timespan": "3d",
+      "salience": 0.426,
       "articles": [
         {
           "title": "White House says Justice Department is not actively investigating Fed Gov Lisa Cook",
@@ -3525,12 +3446,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_breaking-government-inquiry",
     "source": "news",
-    "ts": 1797410600013,
+    "ts": 1797449554528,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.481,
+      "salience": 0.414,
       "articles": [
         {
           "title": "Breaking with Netanyahu , Israel new government launches Oct . 7 inquiry",
@@ -3582,12 +3503,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_bill-care-foster",
     "source": "news",
-    "ts": 1797410600013,
+    "ts": 1797449554528,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.439,
+      "salience": 0.371,
       "articles": [
         {
           "title": "Senate sends foster care bill backed by Melania Trump to the president",
