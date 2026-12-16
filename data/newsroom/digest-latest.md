@@ -1,15 +1,12 @@
-# Newsroom digest — 2026-12-15
+# Newsroom digest — 2026-12-16
 
-Register: 272 objects · this scan: 0 new, 1 seen again, 0 returned.
+Register: 272 objects · this scan: 0 new, 3 seen again, 0 returned.
 
-## Queued for drafting (1)
-- **Farm, Food, and National Security Act of 2026 — Senate cloture on the motion to proceed (Cloture on the Motion to Proceed Agreed to)** — bill · voted · holder: the Senate · formed 2026-12-14 · 0 outlets (peak 0) · `obj_bill_hr-119-11270`
+## Queued for drafting (0)
+- (nothing cleared the bar)
 
 ## Permanence breaks (went silent while unresolved)
-- **House Votes To Ban Chinese Cars In The U . S .** — vote · voted · holder: the House · formed 2026-12-10 · 6 outlets (peak 6) · `obj_thehouse_ban-cars-chinese-house` · silent 5d after 3 scans
-- **House readies backup to avoid government shutdown as Senate weighs broader plan** — appropriation · funding · holder: the House · formed 2026-12-10 · 5 outlets (peak 5) · `obj_thehouse_avoid-backup-broader-government` · silent 5d after 6 scans
-- **Nvidia CEO Jensen Huang returning to House for classified hearing** — hearing · compelled · holder: the House · formed 2026-12-10 · 3 outlets (peak 3) · `obj_thehouse_ceo-classified-hearing-house` · silent 5d after 3 scans
-- **How Nvidia has tried to influence congressional regulation** — rule · ruled (agency) · holder: ? · formed 2026-12-10 · 3 outlets (peak 3) · `obj_x_congressional-how-influence-nvidia` · silent 5d after 3 scans
+- none today
 
 ## Returned after a break
 - none today
