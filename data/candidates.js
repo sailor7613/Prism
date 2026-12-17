@@ -1,15 +1,15 @@
 // Auto-generated — legislative: scripts/fetch-activity.js · news: scripts/fetch-news.js
-// 2026-12-16T19:32:34.530Z · 12 legislative + 4 news (GDELT, 3d)
+// 2026-12-17T01:50:47.707Z · 12 legislative + 7 news (GDELT, 3d)
 // Consumed by the admin-surface 📡 newsroom → PrismDB.importCandidates
 window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-221",
     "source": "legislative",
-    "ts": 1797449492195,
+    "ts": 1797472193330,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-221",
-      "salience": 0.847,
+      "salience": 0.846,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/221",
       "votes": [
         {
@@ -262,11 +262,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-2913",
     "source": "legislative",
-    "ts": 1797449492195,
+    "ts": 1797472193330,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-2913",
-      "salience": 0.832,
+      "salience": 0.831,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2913",
       "votes": [
         {
@@ -534,11 +534,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hjres-119-210",
     "source": "legislative",
-    "ts": 1797449492195,
+    "ts": 1797472193330,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hjres-119-210",
-      "salience": 0.805,
+      "salience": 0.804,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/210",
       "votes": [
         {
@@ -789,11 +789,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-213",
     "source": "legislative",
-    "ts": 1797449492195,
+    "ts": 1797472193330,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-213",
-      "salience": 0.797,
+      "salience": 0.796,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/213",
       "votes": [
         {
@@ -1045,11 +1045,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hjres-119-213",
     "source": "legislative",
-    "ts": 1797449492195,
+    "ts": 1797472193330,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hjres-119-213",
-      "salience": 0.774,
+      "salience": 0.772,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/213",
       "votes": [
         {
@@ -1292,11 +1292,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-204",
     "source": "legislative",
-    "ts": 1797449492195,
+    "ts": 1797472193330,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-204",
-      "salience": 0.752,
+      "salience": 0.751,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/204",
       "votes": [
         {
@@ -1537,11 +1537,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-2347",
     "source": "legislative",
-    "ts": 1797449492195,
+    "ts": 1797472193330,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-2347",
-      "salience": 0.703,
+      "salience": 0.702,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
       "votes": [
         {
@@ -2064,11 +2064,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-197",
     "source": "legislative",
-    "ts": 1797449492195,
+    "ts": 1797472193330,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-197",
-      "salience": 0.526,
+      "salience": 0.525,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/197",
       "votes": [
         {
@@ -2321,11 +2321,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-7008",
     "source": "legislative",
-    "ts": 1797449492195,
+    "ts": 1797472193330,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-7008",
-      "salience": 0.517,
+      "salience": 0.516,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/7008",
       "votes": [
         {
@@ -2578,11 +2578,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-11270",
     "source": "legislative",
-    "ts": 1797449492195,
+    "ts": 1797472193330,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-11270",
-      "salience": 0.489,
+      "salience": 0.488,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
       "votes": [
         {
@@ -2825,11 +2825,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-9340",
     "source": "legislative",
-    "ts": 1797449492195,
+    "ts": 1797472193330,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-9340",
-      "salience": 0.481,
+      "salience": 0.48,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9340",
       "votes": [
         {
@@ -3082,11 +3082,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_s-119-4668",
     "source": "legislative",
-    "ts": 1797449492195,
+    "ts": 1797472193329,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "s-119-4668",
-      "salience": 0.294,
+      "salience": 0.293,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
       "votes": [
         {
@@ -3337,54 +3337,225 @@ window.PRISM_CANDIDATES = [
     "status": "new"
   },
   {
-    "cid": "cand_news_again-drop-firm",
+    "cid": "cand_news_alabama-congressional-court",
     "source": "news",
-    "ts": 1797449554528,
+    "ts": 1797472247705,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.481,
+      "salience": 0.696,
       "articles": [
         {
-          "title": "Trump media firm shifts focus again , this time to nuclear fusion , after huge drop in stock",
-          "url": "https://www.orovillemr.com/2026/12/14/trump-media-merger/",
-          "domain": "orovillemr.com",
-          "seendate": "2026-12-15T04:30:00Z",
-          "image": "https://www.orovillemr.com/wp-content/uploads/2026/12/Trump_Media_Merger_61974.jpg"
+          "title": "Supreme Court tosses lower court ruling , permits Alabama GOP congressional map",
+          "url": "https://news3lv.com/news/nation-world/supreme-court-tosses-lower-court-ruling-permits-alabama-gop-congressional-map-voting-rights-act-ketanji-brown-jackson-louisiana-midterm-elections-rrt",
+          "domain": "news3lv.com",
+          "seendate": "2026-12-16T21:15:00Z",
+          "image": "https://news3lv.com/resources/media2/16x9/1023/1320/0x106/90/1e2099d1-5eb5-49a4-98c2-d2f8e998bfd4-AP26320695929850.jpg"
         },
         {
-          "title": "Trump media firm shifts focus again , this time to nuclear fusion , after huge drop in stock",
-          "url": "https://www.dailygazette.com/the_recorder/ap/business/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in/article_6a2fefaa-ef24-5b2c-ae82-d69660cdd1b4.html",
-          "domain": "dailygazette.com",
-          "seendate": "2026-12-15T04:30:00Z",
-          "image": "https://bloximages.chicago2.vip.townnews.com/dailygazette.com/content/tncms/assets/v3/editorial/9/ae/9aef9b3f-60e7-570f-88ab-8238c2ec1680/6b207dd150beb.image.jpg?crop=1763%2C926%2C0%2C124"
+          "title": "Supreme Court tosses lower court ruling , permits Alabama GOP congressional map",
+          "url": "https://fox11online.com/news/nation-world/supreme-court-tosses-lower-court-ruling-permits-alabama-gop-congressional-map-voting-rights-act-ketanji-brown-jackson-louisiana-midterm-elections-rrt",
+          "domain": "fox11online.com",
+          "seendate": "2026-12-16T21:15:00Z",
+          "image": "https://fox11online.com/resources/media2/16x9/1023/1320/0x106/90/1e2099d1-5eb5-49a4-98c2-d2f8e998bfd4-AP26320695929850.jpg"
         },
         {
-          "title": "Trump media firm shifts focus again , this time to nuclear fusion , after huge drop in stock",
-          "url": "https://www.ktvo.com/news/nation-world/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in/article_a9e4814a-2a11-5e9f-9dfa-1ee0ecb5e390.html",
-          "domain": "ktvo.com",
-          "seendate": "2026-12-15T04:30:00Z",
-          "image": "https://bloximages.chicago2.vip.townnews.com/ktvo.com/content/tncms/assets/v3/editorial/6/cf/6cf58741-af95-5e29-943e-3152a1bcb0da/6b207e0cbf2a2.image.jpg?crop=1763%2C926%2C0%2C124"
+          "title": "Supreme Court tosses lower court ruling , permits Alabama GOP congressional map",
+          "url": "https://nebraska.tv/news/nation-world/supreme-court-tosses-lower-court-ruling-permits-alabama-gop-congressional-map-voting-rights-act-ketanji-brown-jackson-louisiana-midterm-elections-rrt",
+          "domain": "nebraska.tv",
+          "seendate": "2026-12-16T21:15:00Z",
+          "image": "https://nebraska.tv/resources/media2/16x9/1023/1320/0x106/90/1e2099d1-5eb5-49a4-98c2-d2f8e998bfd4-AP26320695929850.jpg"
         },
         {
-          "title": "Trump media firm shifts focus again , this time to nuclear fusion , after huge drop in stock",
-          "url": "https://www.news4jax.com/business/2026/12/14/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/",
-          "domain": "news4jax.com",
-          "seendate": "2026-12-15T03:30:00Z",
-          "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/DEZ2QIA7FFE53NN3KKBVWMSVYE.jpg?api_key=news4jax_3f10b25586458189"
+          "title": "Supreme Court tosses lower court ruling , permits Alabama GOP congressional map",
+          "url": "https://wgme.com/news/nation-world/supreme-court-tosses-lower-court-ruling-permits-alabama-gop-congressional-map-voting-rights-act-ketanji-brown-jackson-louisiana-midterm-elections-rrt",
+          "domain": "wgme.com",
+          "seendate": "2026-12-16T21:15:00Z",
+          "image": "https://wgme.com/resources/media2/16x9/1023/1320/0x106/90/1e2099d1-5eb5-49a4-98c2-d2f8e998bfd4-AP26320695929850.jpg"
         },
         {
-          "title": "Trump media firm shifts focus again , this time to nuclear fusion , after huge drop in stock",
-          "url": "https://www.akronnewsreporter.com/2026/12/14/trump-media-merger/",
-          "domain": "akronnewsreporter.com",
-          "seendate": "2026-12-15T03:30:00Z",
-          "image": "https://www.akronnewsreporter.com/wp-content/uploads/2026/12/Trump_Media_Merger_61974.jpg"
+          "title": "Supreme Court tosses lower court ruling , permits Alabama GOP congressional map",
+          "url": "https://abc23.com/news/nation-world/supreme-court-tosses-lower-court-ruling-permits-alabama-gop-congressional-map-voting-rights-act-ketanji-brown-jackson-louisiana-midterm-elections-rrt",
+          "domain": "abc23.com",
+          "seendate": "2026-12-16T21:15:00Z",
+          "image": "https://abc23.com/resources/media2/16x9/1023/1320/0x106/90/1e2099d1-5eb5-49a4-98c2-d2f8e998bfd4-AP26320695929850.jpg"
         }
       ]
     },
-    "title": "Trump media firm shifts focus again , this time to nuclear fusion , after huge drop in stock",
-    "summary": "2026-12-15 orovillemr.com: Trump media firm shifts focus again , this time to nuclear fusion , after huge drop in stock\n2026-12-15 dailygazette.com: Trump media firm shifts focus again , this time to nuclear fusion , after huge drop in stock\n2026-12-15 ktvo.com: Trump media firm shifts focus again , this time to nuclear fusion , after huge drop in stock\n2026-12-15 news4jax.com: Trump media firm shifts focus again , this time to nuclear fusion , after huge drop in stock\n2026-12-15 akronnewsreporter.com: Trump media firm shifts focus again , this time to nuclear fusion , after huge drop in stock",
+    "title": "Supreme Court tosses lower court ruling , permits Alabama GOP congressional map",
+    "summary": "2026-12-16 news3lv.com: Supreme Court tosses lower court ruling , permits Alabama GOP congressional map\n2026-12-16 fox11online.com: Supreme Court tosses lower court ruling , permits Alabama GOP congressional map\n2026-12-16 nebraska.tv: Supreme Court tosses lower court ruling , permits Alabama GOP congressional map\n2026-12-16 wgme.com: Supreme Court tosses lower court ruling , permits Alabama GOP congressional map\n2026-12-16 abc23.com: Supreme Court tosses lower court ruling , permits Alabama GOP congressional map",
+    "framingDraft": null,
+    "suggestedAxes": null,
+    "prevalentAxisGuess": null,
+    "members": [],
+    "bills": [],
+    "fitness": null,
+    "status": "new"
+  },
+  {
+    "cid": "cand_news_close-come-decades",
+    "source": "news",
+    "ts": 1797472247705,
+    "raw": {
+      "method": "gdelt_docapi_v1",
+      "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
+      "timespan": "3d",
+      "salience": 0.696,
+      "articles": [
+        {
+          "title": "Mitch McConnell official portrait unveiled as decades of Senate service come to a close",
+          "url": "https://news3lv.com/news/nation-world/mitch-mcconnell-official-portrait-unveiled-decades-of-senate-service-come-to-a-close-42-years-republican-kentucky-paul-ryan-george-bush-thune-supreme-court-politics-health-medical-emergency-recovery-legacy",
+          "domain": "news3lv.com",
+          "seendate": "2026-12-16T21:15:00Z",
+          "image": "https://news3lv.com/resources/media2/16x9/8186/1320/0x204/90/ead17d1b-f318-42ab-b147-3cd9dc5626b3-GettyImages2204947609.jpg"
+        },
+        {
+          "title": "Mitch McConnell official portrait unveiled as decades of Senate service come to a close",
+          "url": "https://fox11online.com/news/nation-world/mitch-mcconnell-official-portrait-unveiled-decades-of-senate-service-come-to-a-close-42-years-republican-kentucky-paul-ryan-george-bush-thune-supreme-court-politics-health-medical-emergency-recovery-legacy",
+          "domain": "fox11online.com",
+          "seendate": "2026-12-16T21:15:00Z",
+          "image": "https://fox11online.com/resources/media2/16x9/8186/1320/0x204/90/ead17d1b-f318-42ab-b147-3cd9dc5626b3-GettyImages2204947609.jpg"
+        },
+        {
+          "title": "Mitch McConnell official portrait unveiled as decades of Senate service come to a close",
+          "url": "https://wgme.com/news/nation-world/mitch-mcconnell-official-portrait-unveiled-decades-of-senate-service-come-to-a-close-42-years-republican-kentucky-paul-ryan-george-bush-thune-supreme-court-politics-health-medical-emergency-recovery-legacy",
+          "domain": "wgme.com",
+          "seendate": "2026-12-16T21:15:00Z",
+          "image": "https://wgme.com/resources/media2/16x9/8186/1320/0x204/90/ead17d1b-f318-42ab-b147-3cd9dc5626b3-GettyImages2204947609.jpg"
+        },
+        {
+          "title": "Mitch McConnell official portrait unveiled as decades of Senate service come to a close",
+          "url": "https://abc23.com/news/nation-world/mitch-mcconnell-official-portrait-unveiled-decades-of-senate-service-come-to-a-close-42-years-republican-kentucky-paul-ryan-george-bush-thune-supreme-court-politics-health-medical-emergency-recovery-legacy",
+          "domain": "abc23.com",
+          "seendate": "2026-12-16T21:15:00Z",
+          "image": "https://abc23.com/resources/media2/16x9/8186/1320/0x204/90/ead17d1b-f318-42ab-b147-3cd9dc5626b3-GettyImages2204947609.jpg"
+        },
+        {
+          "title": "Mitch McConnell official portrait unveiled as decades of Senate service come to a close",
+          "url": "https://nebraska.tv/news/nation-world/mitch-mcconnell-official-portrait-unveiled-decades-of-senate-service-come-to-a-close-42-years-republican-kentucky-paul-ryan-george-bush-thune-supreme-court-politics-health-medical-emergency-recovery-legacy",
+          "domain": "nebraska.tv",
+          "seendate": "2026-12-16T21:15:00Z",
+          "image": "https://nebraska.tv/resources/media2/16x9/8186/1320/0x204/90/ead17d1b-f318-42ab-b147-3cd9dc5626b3-GettyImages2204947609.jpg"
+        }
+      ]
+    },
+    "title": "Mitch McConnell official portrait unveiled as decades of Senate service come to a close",
+    "summary": "2026-12-16 news3lv.com: Mitch McConnell official portrait unveiled as decades of Senate service come to a close\n2026-12-16 fox11online.com: Mitch McConnell official portrait unveiled as decades of Senate service come to a close\n2026-12-16 wgme.com: Mitch McConnell official portrait unveiled as decades of Senate service come to a close\n2026-12-16 abc23.com: Mitch McConnell official portrait unveiled as decades of Senate service come to a close\n2026-12-16 nebraska.tv: Mitch McConnell official portrait unveiled as decades of Senate service come to a close",
+    "framingDraft": null,
+    "suggestedAxes": null,
+    "prevalentAxisGuess": null,
+    "members": [],
+    "bills": [],
+    "fitness": null,
+    "status": "new"
+  },
+  {
+    "cid": "cand_news_alabama-congressional-court",
+    "source": "news",
+    "ts": 1797472247705,
+    "raw": {
+      "method": "gdelt_docapi_v1",
+      "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
+      "timespan": "3d",
+      "salience": 0.696,
+      "articles": [
+        {
+          "title": "Supreme Court Overturns Ruling On Alabama Congressional Maps",
+          "url": "https://kfyi.iheart.com/content/2026-12-16-supreme-court-overturns-ruling-on-alabama-congressional-maps/",
+          "domain": "kfyi.iheart.com",
+          "seendate": "2026-12-16T21:15:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b22da13091bf8f79b854bdf?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        },
+        {
+          "title": "Supreme Court Overturns Ruling On Alabama Congressional Maps",
+          "url": "https://newsradio1470.iheart.com/content/2026-12-16-supreme-court-overturns-ruling-on-alabama-congressional-maps/",
+          "domain": "newsradio1470.iheart.com",
+          "seendate": "2026-12-16T21:15:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b22da13091bf8f79b854bdf?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        },
+        {
+          "title": "Supreme Court Overturns Ruling On Alabama Congressional Maps",
+          "url": "https://talkradio1080.iheart.com/content/2026-12-16-supreme-court-overturns-ruling-on-alabama-congressional-maps/",
+          "domain": "talkradio1080.iheart.com",
+          "seendate": "2026-12-16T21:15:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b22da13091bf8f79b854bdf?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        },
+        {
+          "title": "Supreme Court Overturns Ruling On Alabama Congressional Maps",
+          "url": "https://patriotla.iheart.com/content/2026-12-16-supreme-court-overturns-ruling-on-alabama-congressional-maps/",
+          "domain": "patriotla.iheart.com",
+          "seendate": "2026-12-16T21:15:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b22da13091bf8f79b854bdf?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        },
+        {
+          "title": "Supreme Court Overturns Ruling On Alabama Congressional Maps",
+          "url": "https://kste.iheart.com/content/2026-12-16-supreme-court-overturns-ruling-on-alabama-congressional-maps/",
+          "domain": "kste.iheart.com",
+          "seendate": "2026-12-16T21:15:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b22da13091bf8f79b854bdf?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        }
+      ]
+    },
+    "title": "Supreme Court Overturns Ruling On Alabama Congressional Maps",
+    "summary": "2026-12-16 kfyi.iheart.com: Supreme Court Overturns Ruling On Alabama Congressional Maps\n2026-12-16 newsradio1470.iheart.com: Supreme Court Overturns Ruling On Alabama Congressional Maps\n2026-12-16 talkradio1080.iheart.com: Supreme Court Overturns Ruling On Alabama Congressional Maps\n2026-12-16 patriotla.iheart.com: Supreme Court Overturns Ruling On Alabama Congressional Maps\n2026-12-16 kste.iheart.com: Supreme Court Overturns Ruling On Alabama Congressional Maps",
+    "framingDraft": null,
+    "suggestedAxes": null,
+    "prevalentAxisGuess": null,
+    "members": [],
+    "bills": [],
+    "fitness": null,
+    "status": "new"
+  },
+  {
+    "cid": "cand_news_case-court-gun",
+    "source": "news",
+    "ts": 1797472247705,
+    "raw": {
+      "method": "gdelt_docapi_v1",
+      "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
+      "timespan": "3d",
+      "salience": 0.696,
+      "articles": [
+        {
+          "title": "Supreme Court To Hear New Jersey Gun Magazine Case",
+          "url": "https://kfyi.iheart.com/content/2026-12-16-supreme-court-to-hear-new-jersey-gun-magazine-case/",
+          "domain": "kfyi.iheart.com",
+          "seendate": "2026-12-16T21:15:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b22db8b4d8079a1666ace38?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        },
+        {
+          "title": "Supreme Court To Hear New Jersey Gun Magazine Case | The Patriot KEIB AM 1150",
+          "url": "https://patriotla.iheart.com/content/2026-12-16-supreme-court-to-hear-new-jersey-gun-magazine-case/",
+          "domain": "patriotla.iheart.com",
+          "seendate": "2026-12-16T21:15:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b22db8b4d8079a1666ace38?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        },
+        {
+          "title": "Supreme Court To Hear New Jersey Gun Magazine Case",
+          "url": "https://talkradio1080.iheart.com/content/2026-12-16-supreme-court-to-hear-new-jersey-gun-magazine-case/",
+          "domain": "talkradio1080.iheart.com",
+          "seendate": "2026-12-16T21:15:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b22db8b4d8079a1666ace38?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        },
+        {
+          "title": "Supreme Court To Hear New Jersey Gun Magazine Case",
+          "url": "https://kste.iheart.com/content/2026-12-16-supreme-court-to-hear-new-jersey-gun-magazine-case/",
+          "domain": "kste.iheart.com",
+          "seendate": "2026-12-16T21:15:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b22db8b4d8079a1666ace38?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        },
+        {
+          "title": "Supreme Court To Hear New Jersey Gun Magazine Case",
+          "url": "https://newsradio1470.iheart.com/content/2026-12-16-supreme-court-to-hear-new-jersey-gun-magazine-case/",
+          "domain": "newsradio1470.iheart.com",
+          "seendate": "2026-12-16T21:15:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b22db8b4d8079a1666ace38?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        }
+      ]
+    },
+    "title": "Supreme Court To Hear New Jersey Gun Magazine Case",
+    "summary": "2026-12-16 kfyi.iheart.com: Supreme Court To Hear New Jersey Gun Magazine Case\n2026-12-16 patriotla.iheart.com: Supreme Court To Hear New Jersey Gun Magazine Case | The Patriot KEIB AM 1150\n2026-12-16 talkradio1080.iheart.com: Supreme Court To Hear New Jersey Gun Magazine Case\n2026-12-16 kste.iheart.com: Supreme Court To Hear New Jersey Gun Magazine Case\n2026-12-16 newsradio1470.iheart.com: Supreme Court To Hear New Jersey Gun Magazine Case",
     "framingDraft": null,
     "suggestedAxes": null,
     "prevalentAxisGuess": null,
@@ -3396,12 +3567,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_actively-cook-department",
     "source": "news",
-    "ts": 1797449554528,
+    "ts": 1797472247705,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.426,
+      "salience": 0.387,
       "articles": [
         {
           "title": "White House says Justice Department is not actively investigating Fed Gov Lisa Cook",
@@ -3446,12 +3617,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_breaking-government-inquiry",
     "source": "news",
-    "ts": 1797449554528,
+    "ts": 1797472247706,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.414,
+      "salience": 0.374,
       "articles": [
         {
           "title": "Breaking with Netanyahu , Israel new government launches Oct . 7 inquiry",
@@ -3503,12 +3674,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_bill-care-foster",
     "source": "news",
-    "ts": 1797449554528,
+    "ts": 1797472247705,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.371,
+      "salience": 0.332,
       "articles": [
         {
           "title": "Senate sends foster care bill backed by Melania Trump to the president",

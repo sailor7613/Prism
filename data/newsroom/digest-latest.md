@@ -1,12 +1,12 @@
-# Newsroom digest — 2026-12-16
+# Newsroom digest — 2026-12-17
 
-Register: 272 objects · this scan: 0 new, 2 seen again, 0 returned.
+Register: 272 objects · this scan: 0 new, 1 seen again, 0 returned.
 
 ## Queued for drafting (0)
 - (nothing cleared the bar)
 
 ## Permanence breaks (went silent while unresolved)
-- none today
+- **Mississippi approves new House and Senate maps to boost Republican seats** — vote · voted · holder: the House · formed 2026-12-12 · 3 outlets (peak 3) · `obj_thehouse_approves-boost-house-maps` · silent 5d after 6 scans
 
 ## Returned after a break
 - none today
