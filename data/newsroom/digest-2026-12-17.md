@@ -1,9 +1,9 @@
 # Newsroom digest — 2026-12-17
 
-Register: 275 objects · this scan: 1 new, 0 seen again, 0 returned.
+Register: 275 objects · this scan: 0 new, 1 seen again, 0 returned.
 
-## Queued for drafting (1)
-- **Trump Vetoes Bill Releasing More Epstein Files | News Radio 690 KTSM** — veto · vetoed · holder: the President · formed 2026-12-17 · 4 outlets (peak 4) · `obj_thepresi_690-bill-epstein-files`
+## Queued for drafting (0)
+- (nothing cleared the bar)
 
 ## Permanence breaks (went silent while unresolved)
 - **Mississippi approves new House and Senate maps to boost Republican seats** — vote · voted · holder: the House · formed 2026-12-12 · 3 outlets (peak 3) · `obj_thehouse_approves-boost-house-maps` · silent 5d after 6 scans
@@ -12,7 +12,7 @@ Register: 275 objects · this scan: 1 new, 0 seen again, 0 returned.
 - none today
 
 ## New objects (all)
-- **Trump Vetoes Bill Releasing More Epstein Files | News Radio 690 KTSM** — veto · vetoed · holder: the President · formed 2026-12-17 · 4 outlets (peak 4) · `obj_thepresi_690-bill-epstein-files`
+- none
 
 ## Watching (73)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
