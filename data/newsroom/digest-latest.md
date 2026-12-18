@@ -1,4 +1,4 @@
-# Newsroom digest — 2026-12-17
+# Newsroom digest — 2026-12-18
 
 Register: 275 objects · this scan: 0 new, 1 seen again, 0 returned.
 
@@ -6,7 +6,7 @@ Register: 275 objects · this scan: 0 new, 1 seen again, 0 returned.
 - (nothing cleared the bar)
 
 ## Permanence breaks (went silent while unresolved)
-- **Mississippi approves new House and Senate maps to boost Republican seats** — vote · voted · holder: the House · formed 2026-12-12 · 3 outlets (peak 3) · `obj_thehouse_approves-boost-house-maps` · silent 5d after 6 scans
+- **Doechii sued by singer Gotye for sample on her song Anxiety** — suit · sued · holder: ? · formed 2026-12-13 · 4 outlets (peak 4) · `obj_x_anxiety-doechii-gotye-sample` · silent 5d after 3 scans
 
 ## Returned after a break
 - none today
