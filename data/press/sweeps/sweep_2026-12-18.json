@@ -1,0 +1,2132 @@
+{
+ "schema": "press/sweep/v1",
+ "date": "2026-12-18",
+ "index": "roster",
+ "objects": [
+  "blockade",
+  "bypass",
+  "chips",
+  "diesel",
+  "diesel-cargo",
+  "dollar",
+  "dyed-diesel",
+  "eu-stocks",
+  "exit-poll",
+  "farm-relief",
+  "fed",
+  "forever-war",
+  "gecf",
+  "ghost-fleet",
+  "gulf-pact",
+  "heating-oil",
+  "hormuz",
+  "housing",
+  "iran",
+  "iran-strikes",
+  "iran-terms",
+  "iran-war",
+  "iron-gate",
+  "june-mou",
+  "me-sen",
+  "midterms",
+  "refining-margin",
+  "russia-sanctions",
+  "shutdown",
+  "tariffs",
+  "tx-sen",
+  "venezuela",
+  "war-cost",
+  "war-funding",
+  "war-powers",
+  "wh-memo"
+ ],
+ "registerObjects": 24,
+ "route": "press-sweep.py on the GitHub Action (keyless; captions via yt-dlp, non-fatal)",
+ "publications": {
+  "daily-show": {
+   "station": "LI",
+   "items": 2,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCwWhs_6x42TyRM4Wstoq8HA"
+   ],
+   "note": null
+  },
+  "al-jazeera": {
+   "station": "LI",
+   "items": 25,
+   "hits": 4,
+   "feeds": [
+    "www.aljazeera.com/xml/rss/all.xml"
+   ],
+   "note": null
+  },
+  "ms-now": {
+   "station": "LI",
+   "items": 15,
+   "hits": 13,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCaXkIU1QidjPwiAYu6GcHjg"
+   ],
+   "note": null
+  },
+  "npr-pbs": {
+   "station": "LI",
+   "items": 38,
+   "hits": 13,
+   "feeds": [
+    "feeds.npr.org/1001/rss.xml",
+    "feeds.npr.org/1014/rss.xml",
+    "www.pbs.org/newshour/feeds/rss/headlines"
+   ],
+   "note": null
+  },
+  "atlantic": {
+   "station": "LI",
+   "items": 13,
+   "hits": 1,
+   "feeds": [
+    "www.theatlantic.com/feed/all/"
+   ],
+   "note": null
+  },
+  "the-close": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "odd-lots": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "surveillance": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "bloomberg-streams": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "breaking-points": {
+   "station": "LP+RP",
+   "items": 8,
+   "hits": 5,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCDRIjKy6eZOvKtOELtTdeUA"
+   ],
+   "note": null
+  },
+  "secular-talk": {
+   "station": "LP",
+   "items": 9,
+   "hits": 1,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCldfgbzNILYZA4dmDt4Cd6A"
+   ],
+   "note": null
+  },
+  "hasan": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCnI_h3e6b5jGLfly2SY57SA"
+   ],
+   "note": null
+  },
+  "chapo": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "note": "no feed on file — add `feeds` to the roster entry"
+  },
+  "tcn": {
+   "station": "RP",
+   "items": 2,
+   "hits": 2,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCjjBjVc0b1cIpNGEeZtS2lg"
+   ],
+   "note": null
+  },
+  "freepress": {
+   "station": "RP",
+   "items": 9,
+   "hits": 6,
+   "feeds": [
+    "www.thefp.com/feed"
+   ],
+   "note": null
+  },
+  "tim-dillon": {
+   "station": "RP",
+   "items": 0,
+   "hits": 0,
+   "note": "no feed on file — add `feeds` to the roster entry"
+  },
+  "nyt": {
+   "station": "LI",
+   "items": 100,
+   "hits": 23,
+   "feeds": [
+    "rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/World.xml",
+    "feeds.simplecast.com/54nAGcIl"
+   ],
+   "note": null
+  },
+  "fox": {
+   "station": "RI?",
+   "items": 62,
+   "hits": 32,
+   "feeds": [
+    "moxie.foxnews.com/google-publisher/latest.xml",
+    "moxie.foxnews.com/google-publisher/politics.xml",
+    "moxie.foxnews.com/google-publisher/world.xml",
+    "moxie.foxbusiness.com/google-publisher/latest.xml"
+   ],
+   "note": null
+  },
+  "grayzone": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "thegrayzone.com/feed/"
+   ],
+   "note": null
+  },
+  "shapiro": {
+   "station": "RP",
+   "items": 3,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCxUQLGMbb2cI8CqiwZ0WhAQ"
+   ],
+   "note": null
+  },
+  "kirk": {
+   "station": "RP",
+   "items": 9,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCVrK_pMRp_q8IelpfUCTGLQ"
+   ],
+   "note": null
+  },
+  "bad-faith": {
+   "station": "LP",
+   "items": 1,
+   "hits": 1,
+   "feeds": [
+    "badfaith.libsyn.com/rss"
+   ],
+   "note": null
+  }
+ },
+ "queue": [
+  {
+   "title": "Laurence Tribe: There’s no “sex predators’ privilege” in the Constitution",
+   "dek": "“What do they suggest? Maybe there’s a sex predators’ privilege in the Constitution?” Laurence Tribe – perhaps the country’s most distinguished constitutional law scholar – blasts Donald Trump and Todd Blanche for claiming that the Epstein Files Transparency Act 2 is unconstitutional. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news c",
+   "opening": "",
+   "published": "2026-12-18T11:38:35+00:00",
+   "link": "https://www.youtube.com/shorts/dqwxMS1ZFRc",
+   "videoId": "dqwxMS1ZFRc",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "'Stop engaging in this COVER-UP': Rep. Walkinshaw on Epstein override, upcoming Dem oversight",
+   "dek": "Democratic Congressman James Walkinshaw of Virginia joins Way Too Early to discuss Congress overriding President Trump’s veto of the Epstein files bill, making it law. He calls the vote a stunning rebuke and says the measure gives Congress power to demand specific Justice Department documents. Walkinshaw says survivors can seek records related to their own cases, while state attorneys general can sue for access to files. He describes these provisions as tools for transparency and accountability. The conversation also looks at how the House Oversight Committee may use the new law to seek more i",
+   "opening": "",
+   "published": "2026-12-18T11:31:16+00:00",
+   "link": "https://www.youtube.com/watch?v=tXQK4lElHPk",
+   "videoId": "tXQK4lElHPk",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "TGIF: The Birds and the Buildings",
+   "dek": "This week in TGIF: Geneva fights crack with cocaine, AI exposes scientific fraud, Hamas&#8217;s extracurriculars, NPR&#8217;s Tiny Desk turf war, and so much more.",
+   "opening": "Welcome back to our very serious news review. It&#8217;s the dregs of 2026 but our national chaos never sleeps. First, some housekeeping: Today is Day Six of the 12 Days of The Free Press , where giving a Free Press subscription can win you prizes. Today&#8217;s prize: two tickets to every Free Press event in 2027&#8212;and we have a whole lot planned for the year ahead. You can also enter for the grand prize: dinner with me, Bar, and Suzy in New York City. To enter, give a yearly Free Press subscription to someone you love. If you want to double your chances, give a premium subscription. To the news! &#8594; U.S. Mint selling Trump coins: The U.S. Mint pressed 47 golden Trump coins, if you would like to remember our Great Leader in precious metal. There is an eagle. There is a dollar sign. There is a stern-looking (and, might I add, svelte-looking) Trump, with one eyebrow raised, his fists on a desk. I remember reading that Trump wanted his presidential image to be Churchillian, so he likes to scowl. And we can see that displayed here. They&#8217;ve sold well at auction, by the way, for between $130,000 and $440,000 a pop. Be honest, you&#8217;ll miss this level of trashy come 2028: &#8594; Animals are the only uncontroversial choice: Speaking of currency: Across the pond, the Europeans have been in knots over their banknotes . Who can possibly represent Europe on currency? What universally beloved figures belong in everyone&#8217;s wallets? There must be someone. No, sweet ",
+   "published": "2026-12-18T11:02:37+00:00",
+   "link": "https://www.thefp.com/p/tgif-the-birds-and-the-buildings",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "'Performing for an AUDIENCE OF ONE: Lutnick's 'BLAME GAME' Nvidia testimony",
+   "dek": "MS NOW White House reporter Akayla Gardner joins Way Too Early to discuss Commerce Secretary Howard Lutnick’s Senate Banking Committee testimony on Nvidia and chip export controls. She describes bipartisan scrutiny of how the rules were enforced and Lutnick’s effort to point to other administration officials. Gardner also discusses Lutnick’s account of a text from Nvidia CEO Jensen Huang and questions it raised at the hearing. She calls Lutnick’s performance “for an audience of one,” while committee chair –Sen. Tim Scott of South Carolina– said lawmakers heard facts but did not get to the trut",
+   "opening": "",
+   "published": "2026-12-18T10:49:13+00:00",
+   "link": "https://www.youtube.com/watch?v=qtKyyKh1fhA",
+   "videoId": "qtKyyKh1fhA",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "export control",
+     "nvidia"
+    ],
+    "obj_thehouse_ceo-classified-hearing-house": [
+     "nvidia",
+     "jensen",
+     "huang",
+     "hearing"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Defiance and Blame: The Commerce Secretary Goes Before Congress",
+   "dek": "Commerce Secretary Howard Lutnick testified on Thursday in the second high-profile Senate hearing prompted by the scandals surrounding Nvidia’s chief executive, Jensen Huang. Mr. Lutnick used the opportunity to deny responsibility for allowing chips to be smuggled into China and instead blamed his fellow Trump administration officials. Today, Maggie Haberman, a White House correspondent for The New York Times, explains what we learned from the commerce secretary’s defiant testimony. Guest: Maggie Haberman , a White House correspondent for The New York Times. Background reading:&nbsp; Mr. Lutni",
+   "opening": "Commerce Secretary Howard Lutnick testified on Thursday in the second high-profile Senate hearing prompted by the scandals surrounding Nvidia’s chief executive, Jensen Huang. Mr. Lutnick used the opportunity to deny responsibility for allowing chips to be smuggled into China and instead blamed his fellow Trump administration officials. Today, Maggie Haberman, a White House correspondent for The New York Times, explains what we learned from the commerce secretary’s defiant testimony. Guest: Maggie Haberman , a White House correspondent for The New York Times. Background reading:&nbsp; Mr. Lutnick endured a grilling from the Senate on Thursday over his treatment of Nvidia. In three hours of testimony, Mr. Lutnick repeatedly deflected blame. Here are several key takeaways from the hearing . Photo: Haiyun Jiang/The New York Times For more information on today’s episode, visit nytimes.com/thedaily . Transcripts of each episode will be made available by the next workday.&nbsp; For more information on today’s episode, visit nytimes.com/thedaily . Transcripts of each episode will be made available by the next workday. Subscribe today at nytimes.com/podcasts or on Apple Podcasts, Spotify and Amazon Music. You can also subscribe via your favorite podcast app here https://www.nytimes.com/activate-access/audio?source=podcatcher . For more podcasts and narrated articles, download The New York Times app at nytimes.com/app. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for i",
+   "published": "2026-12-18T10:45:00+00:00",
+   "link": "https://www.nytimes.com/the-daily",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_x_alleges-china-chips-facilitated": [
+     "nvidia",
+     "chips"
+    ],
+    "obj_thehouse_ceo-classified-hearing-house": [
+     "nvidia",
+     "jensen",
+     "huang",
+     "hearing"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+   "dek": "A surge in tanker strikes and a US aircraft carrier kept at sea raise questions over how long the US can last.",
+   "opening": "",
+   "published": "2026-12-18T10:35:35+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "diesel": [
+     "hormuz",
+     "tanker"
+    ],
+    "iran": [
+     "iran"
+    ],
+    "hormuz": [
+     "hormuz"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The AI Movie Coming to Theaters, with Zack London",
+   "dek": "This week on Second Thought, filmmaker Zack London argues that AI just crossed a new Rubicon: It&#8217;s making movies we might actually want to see.",
+   "opening": "If AI makes a movie, is it still art? Zack London, better known as Gossip Goblin, is the filmmaker behind Gods Don&#8217;t Give Gifts , a massive sci-fi action spectacle that should have cost half a billion dollars to make but was produced for relative peanuts, thanks to the use of generative AI. The film opened in Los Angeles in early December and rolls out mor&#8230; Read more",
+   "published": "2026-12-18T10:01:57+00:00",
+   "link": "https://www.thefp.com/p/the-ai-movie-coming-to-theaters-with-zack-london-gossip-goblin",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "What Howard Lutnick Won’t Say About Sending Chips to China",
+   "dek": "Export controls help policymakers balance commercial and national security interests. How well do they work?",
+   "opening": "",
+   "published": "2026-12-18T10:01:29+00:00",
+   "link": "https://www.nytimes.com/2026/12/18/magazine/howard-lutnick-chips-china.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "export control"
+    ],
+    "obj_bill_hr-119-11270": [
+     "national",
+     "security"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
+   "dek": "CoreWeave’s founders turned a “hobby,” as one put it, into an empire of data centers that feed Microsoft, OpenAI, Nvidia and others. It’s now teetering atop a mountain of debt.",
+   "opening": "",
+   "published": "2026-12-18T10:00:32+00:00",
+   "link": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Epstein survivors' fight for justice enters new phase",
+   "dek": "The Epstein Files Transparency Act goes into effect after Congress overrides Trump's veto. Some survivors immediately file lawsuits against the Justice Department. Survivors Lara Blume McGee and Sharlene Rochard join the 11th Hour with Ali Velshi. #donaldtrump #congress #jeffreyepstein #politics",
+   "opening": "",
+   "published": "2026-12-18T09:19:37+00:00",
+   "link": "https://www.youtube.com/watch?v=saXzVryL1zE",
+   "videoId": "saXzVryL1zE",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "\"At each other's throats\": Lutnick testimony reveals rift with Bessent and Trump cabinet",
+   "dek": "\"It's a very tangled web at the moment and we don't know who's responsible,\" says Ron Insana. \"But the Commerce Department is not only the one who investigates but also enforces export controls. The Commerce Secretary threw the Treasury Secretary and Trade Representatives under the bus.\" #donaldtrump #nvidia #congress #howardlutnick #politics",
+   "opening": "",
+   "published": "2026-12-18T09:16:46+00:00",
+   "link": "https://www.youtube.com/watch?v=n1CYbc_otio",
+   "videoId": "n1CYbc_otio",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "export control",
+     "nvidia"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Qatar continuing mediation efforts between US and Iran, prime minister says",
+   "dek": "Doha has played key mediation role between Washington and Tehran in efforts to keep dialogue open and avoid escalation.",
+   "opening": "",
+   "published": "2026-12-18T07:57:35+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran",
+     "tehran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Expert picks apart Trump’s defence of Epstein files veto",
+   "dek": "Expert picks apart Trump’s defence of Epstein files veto",
+   "opening": "",
+   "published": "2026-12-18T07:54:49+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/expert-picks-apart-trumps-defence-of-epstein-files-veto?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Late Night Blasts Trump’s ‘Donny De-Veto’ on Releasing More Epstein Files",
+   "dek": "Jimmy Kimmel said that the president was trying to “distance himself from his B.F.-Jeff.”",
+   "opening": "",
+   "published": "2026-12-18T07:45:26+00:00",
+   "link": "https://www.nytimes.com/2026/12/18/arts/television/late-night-trump-epstein-files.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "releasing",
+     "epstein",
+     "files"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "US’s Bessent says the dollar’s reign will endure. Why he’s probably right",
+   "dek": "The greenback still has no serious challenger, despite the efforts of Washington&#039;s rivals.",
+   "opening": "",
+   "published": "2026-12-18T07:41:40+00:00",
+   "link": "https://www.aljazeera.com/economy/2026/12/18/uss-bessent-says-the-dollars-reign-will-endure-why-hes-probably-right?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "STINGING REBUKE: Instant Reaction to Congress overriding Trump's Epstein bill veto",
+   "dek": "MS NOW reacts to the latest on Congress overriding Trump’s Epstein bill veto. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Subscribe to MS NOW’s We the People Newsletter for exclusive content from your favorite MS NOW anchors. Sign up now for free at https://ms.now/joinus MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/ #epsteinfiles #trump #veto",
+   "opening": "",
+   "published": "2026-12-18T07:23:07+00:00",
+   "link": "https://www.youtube.com/watch?v=IydLUepVbiM",
+   "videoId": "IydLUepVbiM",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "California Democrat AG Rob Bonta sues school district for policy barring males from girls' sports",
+   "dek": "California Attorney General Rob Bonta sued Chino Valley Unified School District in San Bernardino County Superior Court to block its girls sports policy.",
+   "opening": "California Attorney General Rob Bonta is taking a school district to court over its policy barring biological males from girls’ sports, escalating a fight with the district where parental rights advocate Sonja Shaw challenged the state’s transgender student policies. Bonta’s office announced Wednesday that it had submitted a lawsuit for filing in San Bernardino County Superior Court against Chino Valley Unified School District. He is seeking to block rules governing athletic eligibility and access to locker rooms and other school facilities. CLICK HERE FOR MORE OUTKICK SPORTS COVERAGE The board approved the Shaw-authored policy 4-1 on Nov. 19 during her final meeting on the board. \"Yesterday we passed a policy I authored that went beyond statements and resolutions,\" Shaw previously told OutKick after the vote. The district’s policy reserves girls’ teams for biological females and separates restrooms, locker rooms, showers and overnight lodging by sex. It also provides individual alternatives for students seeking privacy and allows students to participate on open or coed teams regardless of gender identity. The policy cites fairness, athletic opportunity, safety and privacy as reasons for the restrictions. It also states that students whose gender identities differ from their sex are entitled to respect and protection from bullying and harassment. Bonta argues the rules violate California Education Code Section 221.5(f), which permits students to participate in school sports a",
+   "published": "2026-12-18T06:35:13-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/california-democrat-ag-rob-bonta-sues-school-district-policy-barring-males-girls-sports",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thehouse_avert-bill-budget-congress": [
+     "fight",
+     "democrat"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Michael Irvin weighs in on Texas Tech's QB controversy before CFP game against Miami: 'Rules are the rules'",
+   "dek": "Michael Irvin said Texas Tech quarterback Thomas Castellanos shouldn&apos;t play against the Miami Hurricanes after being ruled ineligible again, saying the rules are the rules.",
+   "opening": "Former Miami star and Pro Football Hall of Famer Michael Irvin feels bad for Thomas Castellanos and Texas Tech for everything that’s going on, but he does not think the Red Raiders quarterback should be playing in college football. Castellanos participated in a rookie minicamp tryout with the Miami Dolphins in May after going undrafted in the NFL Draft. He didn’t get signed to a team and returned to college football to play for Texas Tech after the NCAA Division I Cabinet unanimously approved a new five-year, age-based eligibility model in August. THE CRAIG CARTON SHOW–UNFILTERED, UNAPOLOGETIC AND UNMISSABLE. DOWNLOAD HIS DAILY PODCAST NOW! Castellanos was granted a temporary injunction in August but was ruled ineligible on Tuesday for the second time since returning to college football after the NCAA dissolved his injunction. Irvin doesn’t think Castellanos should be able to play against his Miami Hurricanes on Saturday. \"The reality is, though, I feel poorly, I feel badly for the kid and I feel badly for his teammates. But, I do believe in what they're trying to do here and not allow guys to go and try out for the NFL or get cut, don't make it, be in training camp, be at OTAs work, and then come back to college and say, well, I'll go back to college and play because of the NIL (model) now,\" Irvin told OutKick in a recent interview. \"You know, in the school, it's the money running the system. It's the money running the system. Once you go pro, you're a pro. Don't try to come",
+   "published": "2026-12-18T06:24:59-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/michael-irvin-weighs-texas-tech-qb-controversy-cfp-game-miami-rules-are-rules",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_afederal_administration-again-enforcement-fema": [
+     "again",
+     "rules"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Iconic imported brew beats out longtime American classics for No. 1 spot",
+   "dek": "The Mexican lager beats Guinness and Budweiser in YouGov&apos;s poll, yet NielsenIQ data shows Modelo and Michelob Ultra lead real spending at the register.",
+   "opening": "An imported brew has been named America's favorite beer , beating out longtime domestic classics. Corona claimed the No. 1 spot in market research company YouGov's third-quarter 2026 rankings, with 60% of U.S. adults saying they have a positive opinion of the Mexican lager. Guinness came in second place at 56%, followed by Budweiser at 54%, according to the rankings. AMERICA'S BIGGEST BEER-LOVING STATES REVEALED — SEE WHERE YOURS RANKS Samuel Adams and Heineken tied for fourth place at 49%, while Modelo was just behind at 48%. While popularity polls measure consumer opinion, actual retail spending tells a different story. Bump Williams Consulting told Fox News Digital that NielsenIQ (NIQ) data tracks what shoppers actually buy at the register rather than what they say they intend to buy. \"They may 'intend' to buy a Guinness as their first choice, but they actually spend their [money] on Modelo Especial or [Michelob] Ultra,\" the Connecticut-based firm said. BEER COCKTAILS ARE THE NEXT BIG TREND AFTER THE SPRITZ CRAZE, BEVERAGE CONSULTANT SAYS Year-to-date NIQ retail dollar sales across U.S. stores show Modelo ranking first in consumer spending, followed by Michelob Ultra, Bud Light, Corona Extra and Coors Light, according to the firm. Jennifer Hauke, the Florida-based founder and CEO of Draftline Technologies, also told Fox News Digital that the YouGov rankings highlight growing demand for imported beers , even if they do not mirror total sales. \"The list is very interesting b",
+   "published": "2026-12-18T06:00:22-05:00",
+   "link": "https://www.foxnews.com/food-drink/iconic-imported-brew-beats-out-longtime-american-classics-no-1-spot",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "'Give me a frigging break!': Psaki not buying Trump's Epstein bill veto excuse",
+   "dek": "Jen Psaki reacts to Donald Trump's claim that he vetoed the new Epstein Files Transparency Act II to protect the victims, and talks with Rep. Jamie Raskin about the sudden streak of independence in Congress that produced the largest veto override in American history. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Subscribe to MS NOW’s We the People Newsletter for exclusive content from your favorite MS NOW anchors. Sign up now for free at https://ms.now/joinus MS NOW is the go-to destination for domestic and international breaking ne",
+   "opening": "",
+   "published": "2026-12-18T05:32:59+00:00",
+   "link": "https://www.youtube.com/watch?v=8K0Uz2FqayM",
+   "videoId": "8K0Uz2FqayM",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "'The end of Trump's reign': Congress shows new teeth to Trump's commerce secretary",
+   "dek": "Jen Psaki shares highlights of the frantic tapdancing of Donald Trump's commerce secretary, Howard Lutnick, facing intense grilling from both parties about his role in the Nvidia scandal as Republicans appear to have taken the message of the Democrats' midterm election blow out to heart even before the official transfer of power to the new Congress. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Subscribe to MS NOW’s We the People Newsletter for exclusive content from your favorite MS NOW anchors. Sign up now for free at https://ms.n",
+   "opening": "",
+   "published": "2026-12-18T05:20:39+00:00",
+   "link": "https://www.youtube.com/watch?v=6Z9q2r8PMyo",
+   "videoId": "6Z9q2r8PMyo",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ],
+    "chips": [
+     "nvidia"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Small towns don’t need rescuing. They need Washington to leave them alone",
+   "dek": "A new USDA report finds fewer rural Americans working than 25 years ago, as mill closures in Louisiana and Arkansas deepen the crisis in small towns.",
+   "opening": "As America marks its 250th anniversary, a new USDA report shows fewer rural Americans are working today than 25 years ago. We built trillion-dollar companies and created staggering wealth. Yet in many of the towns that built this country, the advice ambitious kids hear is simple. Leave. Small towns across America share a familiar cast. The diner where they know your order before you sit down. The high school gym that becomes the living room on Friday nights. The volunteer fire department, the church supper, the hardware store where a stranger is a neighbor in 10 minutes. These places and the people in them are the backbone of America. They don’t ask for much. They ask for the chance to work. One of us (Jesse) grew up in Libby, Montana. The other (Willie) is from West Monroe, Louisiana. We know what a small town can do when Washington gets out of the way, and we know what it looks like when it doesn’t. RURAL VOTERS REVOLTED BECAUSE THEY WANTED REPUBLICANS TO HELP THEM. GOP DIDN’T DELIVER Not long ago, a kid in many of these towns could walk out of high school on Friday and start a high-paying job at the mill, the mine, the factory or the power plant on Monday. The work was hard. The deal was clear. Show up, learn the job, and you could buy a house in your 20s, raise a family, and stay in your hometown. Parents could tell their kids that if they were willing to work, the town would work for them. That path has narrowed. Manufacturing employment fell 35 percent between 1979 and ",
+   "published": "2026-12-18T05:00:43-05:00",
+   "link": "https://www.foxnews.com/opinion/small-towns-dont-need-rescuing-need-washington-leave-them-alone",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Another big gun battle lands at the Supreme Court. This time it’s a fight over magazines",
+   "dek": "The United States Supreme Court accepted New Jersey&apos;s bid to review its large-capacity magazine ban after the Third Circuit struck the restriction down.",
+   "opening": "Just two short weeks after the United States Supreme Court heard oral arguments in Khaya v. Cook County , in which the justices will decide the ownership of AR-15s and similar rifles for 30 million-plus law-abiding Americans, it has decided to hear another case: Davenport v. Association of New Jersey Rifle and Pistol Clubs (ANJRPC). This case will decide the legality of owning large-capacity magazines (LCMs), which are magazines that hold 10-plus rounds. The 1994 federal assault weapons ban, which expired in 2004, included LCMs. In 2018, former New Jersey Democrat Gov. Phil Murphy signed legislation that reduced the state’s magazine capacity limit from 15 to 10 rounds; residents were given 180 days to comply. ANJRPC challenged this by filing a federal lawsuit against New Jersey the same day the restriction became law. In September 2020, in a 2-1 decision, the U.S. Court of Appeals for the Third Circuit ruled against ANJRPC. In April 2021, ANJRPC petitioned the Supreme Court for certiorari. In June 2022, SCOTUS handed down the Bruen decision, and vacated the Third Circuit’s judgment; remanding the case back down. Two months later, in August 2022, the Third Circuit sent the case back to the federal district court for reconsideration under Bruen. Two years later, in July 2024, the federal district court again upheld New Jersey’s LCM ban. ANJRPC appealed this ruling back to the U.S. Court of Appeals for the Third Circuit, which struck down New Jersey’s LCM ban. FEDERAL APPEALS CO",
+   "published": "2026-12-18T05:00:12-05:00",
+   "link": "https://www.foxnews.com/opinion/big-gun-battle-lands-supreme-court-fight-over-magazines",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thehouse_avert-bill-budget-congress": [
+     "fight",
+     "democrat"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "AOC and the Democrats’ ‘tax the rich’ push threatens your American Dream",
+   "dek": "Zohran Mamdani rallied in Brooklyn to &quot;tax the rich,&quot; but history shows Henry Ford and John D. Rockefeller thrived amid similar attacks on wealth.",
+   "opening": "At his \"Tax the Rich to Cut Our Costs\" rally in Brooklyn on December 8, New York City Mayor Zohran Mamdani said, with his characteristic smile, it is time to really \"tax the rich.\" He explained that \"billionaires like Jeff Bezos and trillionaires like Elon Musk … will be terrified of what happens here in New York, because they know that when New York leads, the nation follows.\" Rep. Alexandria Ocasio-Cortez (AOC) (D-NY), and soon-to-be U.S. Senate candidate, would certainly like to massively punish the very successful with more federal taxes. At a Met Gala 2021, she even wore a white gown with the words \"TAX THE RICH\" written in red letters across her back. \"You can’t earn a billion dollars,\" claimed AOC on Ilana Glazer’s podcast. \"You just can’t earn that. You can get market power. You can break rules. You can do all sorts of things. You can abuse labor laws. You can pay people less than what they’re worth. But you can’t earn that … . And so, you have to create a myth … you have to create a myth of earning it.\" AOC DOUBLES DOWN ON ‘MYTH’ OF EARNING A BILLION DOLLARS, CLAIMS FORTUNES ARE BUILT ON ‘ABUSE’ These sentiments can now be found all over the views of the Democrats' incoming majority. But will this grievance politics work? After all, this blame-the-rich scheme needs resentment to propel it. To result in federal legislation, it needs a majority of American voters who are willing to blame the very successful for stopping them from getting whatever it is they need or wan",
+   "published": "2026-12-18T05:00:05-05:00",
+   "link": "https://www.foxnews.com/opinion/aoc-democrats-tax-rich-push-threaten-american-dream",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Conservatives at Turning Point Gathering Say They are Disappointed with Trump",
+   "dek": "The first day of the annual convention was supposed to focus on uniting Republicans, but it unfolded as President Trump fought with his own party over the Epstein files.",
+   "opening": "",
+   "published": "2026-12-18T04:44:29+00:00",
+   "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-turning-point-epstein.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Lawrence: We've never heard anything in the 228 pre-Trump years like Lutnick's Senate hearing",
+   "dek": "MS NOW Lawrence O'Donnell reflects on a Senate hearing unlike anything in the 228 years before Donald Trump took office, as Commerce Secretary Howard Lutnick faced a bipartisan grilling over the diversion of advanced NVIDIA AI chips to China. Senators challenged Lutnick's explanations for the Commerce Department's failures to enforce export controls and Lutnick's attempt to announce impending indictments that Trump AG Todd Blanche has refused to confirm. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow MS NOW is the go-to destination for",
+   "opening": "",
+   "published": "2026-12-18T04:20:33+00:00",
+   "link": "https://www.youtube.com/watch?v=m1U2pjodG5k",
+   "videoId": "m1U2pjodG5k",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "export control",
+     "nvidia"
+    ],
+    "obj_x_alleges-china-chips-facilitated": [
+     "nvidia",
+     "chips"
+    ],
+    "obj_thehouse_ceo-classified-hearing-house": [
+     "nvidia",
+     "hearing"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "'BURN THIS VETO DOWN!'… Congress overrides Trump’s Epstein Files veto",
+   "dek": "MS NOW’s Lawrence O’Donnell talks to Rep. Robert Garcia (D-CA), the incoming chair of the House Oversight Committee, about what’s next after Congress nearly unanimously voted to override Donald Trump’s veto of the Epstein Files Transparency Act II. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/ #donaldtrump #epstein",
+   "opening": "",
+   "published": "2026-12-18T04:18:43+00:00",
+   "link": "https://www.youtube.com/watch?v=ED1qZCkqw9k",
+   "videoId": "ED1qZCkqw9k",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Morning news brief",
+   "dek": "Commerce Secretary Lutnick faced tough questions in Senate, Congress overrides President's veto of Epstein law, Mangione to be sentenced in federal court over killing of healthcare executive",
+   "opening": "Commerce Secretary Lutnick faced tough questions in Senate, Congress overrides President's veto of Epstein law, Mangione to be sentenced in federal court over killing of healthcare executive",
+   "published": "2026-12-18T04:01:41-05:00",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6075972/morning-news-brief",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Symone on Lutnick’s 'whiny' testimony: 'What happened to the macho men?'",
+   "dek": "Donald Trump is coming to the defense of Commerce Secretary Howard Lutnick after Senators grilled him on his agency’s handling of the Nvidia scandal. Symone weighs in. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/ #lutnick #testimony #trump",
+   "opening": "",
+   "published": "2026-12-18T03:01:49+00:00",
+   "link": "https://www.youtube.com/shorts/vpimGzNUZSU",
+   "videoId": "vpimGzNUZSU",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "WHAT TO KNOW: Epstein survivors SUE DOJ after Congress DEFIES Trump",
+   "dek": "“Survivors are leaping into action.” MS NOW’s Lisa Rubin breaks down how survivors of Jeffrey Epstein are using the Epstein Transparency Act II, after Congress overwhelmingly overrode President Trump’s veto of the bill. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https",
+   "opening": "",
+   "published": "2026-12-18T02:45:33+00:00",
+   "link": "https://www.youtube.com/shorts/FB4q3wMnuOI",
+   "videoId": "FB4q3wMnuOI",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
+   "dek": "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
+   "opening": "",
+   "published": "2026-12-18T02:34:47+00:00",
+   "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_x_alleges-china-chips-facilitated": [
+     "smuggling",
+     "nvidia"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Christmas break in New York's public school system sparks backlash from frustrated parents and teachers",
+   "dek": "New York City public schools get just 11 days off for winter recess, and a viral post about the short break from Long Island teacher Courtney Macleod is fueling parent outrage.",
+   "opening": "Some New York parents and teachers are expressing frustration over this year's short Christmas break, with students in many school districts attending classes through Dec. 23 and returning shortly after New Year's Day. New York City public schools are scheduled to close for winter recess on Christmas Eve, with classes resuming Jan. 4, leaving students with just 11 consecutive days off, including weekends. New York City is far from alone. More than half of New York's public school districts follow the same winter recess schedule, with students attending classes through Dec. 23. MAMDANI UNDER FIRE OVER NYC SCHOOLS AS CRITICS SAY MAYOR IS DEVOID OF EDUCATION AGENDA DESPITE $38B BUDGET \"The hill I will die on is that schools should always have off for two weeks at Christmas,\" wrote Courtney Macleod, a Long Island teacher and mother whose Instagram post drew widespread attention. \"All schools should be done this Friday,\" Macleod added. \"Teaching until the 22nd or 23rd is diabolical.\" The post racked up more than 2,300 likes and hundreds of comments from users weighing in on both sides of the debate. \"Teaching until the 23rd is wild,\" one user wrote. Another quipped that they were tempted to take off next Monday and Tuesday \"out of spite.\" Others emphasized that families should have ample time to enjoy the holiday season. NEARLY 121.5M AMERICANS BRACE FOR TRAVEL RUSH AS AVERAGE TICKET SURGES TO $1,000 \"I think in general people should have 2 weeks off,\" one person commented. \"Such ",
+   "published": "2026-12-18T02:21:10-05:00",
+   "link": "https://www.foxnews.com/us/christmas-break-new-yorks-public-school-system-sparks-backlash-from-frustrated-parents-teachers",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thehouse_avert-bill-budget-congress": [
+     "budget",
+     "next"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "REACTION INCOMING – Luke: 'You don’t have the yips, Mr. President?'",
+   "dek": "Donald Trump is lashing out over his own diminishing standing with Republicans, after his veto on the second Epstein Files Transparency Act was overridden by Congress. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/ #trump #epsteinfiles #GOP",
+   "opening": "",
+   "published": "2026-12-18T02:08:45+00:00",
+   "link": "https://www.youtube.com/shorts/jabQtRfG_8E",
+   "videoId": "jabQtRfG_8E",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The Trump Era Is Done…",
+   "dek": "Watch the full conversation here: https://www.youtube.com/watch?v=DGy0dUwb_V0 Watch more here: https://watchtcn.co/49CDF2t #TuckerCarlson #Epstein #Trump #government #news #breaking #politics #podcast #veto",
+   "opening": "",
+   "published": "2026-12-18T02:00:34+00:00",
+   "link": "https://www.youtube.com/shorts/9R6mPhgwRr8",
+   "videoId": "9R6mPhgwRr8",
+   "publication": "tcn",
+   "source": "tcn",
+   "station": "RP",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "EXCLUSIVE: Elizabeth Holmes Says She Has New Evidence Proving Her Innocence",
+   "dek": "The Theranos founder and convicted fraudster claims in a new federal filing that she discovered 17.9 terabytes of data proving the blood-testing technology actually worked, reports Frannie Block.",
+   "opening": "Elizabeth Holmes, the founder of biotech start-up Theranos currently serving a 10-year sentence in federal prison for investor fraud, says she&#8217;s discovered new evidence that could exonerate her. The claim comes from a petition filed by Holmes in the Northern District of California on Thursday which alleges that the U.S. government suppressed critical evidence in her 2021 trial that could have proven the Theranos blood-testing devices worked&#8212;thus supporting Holmes&#8217;s innocence. The petition seeking post-conviction relief goes so far as to claim the government engaged in &#8220;prosecutorial misconduct&#8221; and &#8220;willful blindness,&#8221; and calls on the court to vacate Holmes&#8217;s sentence on the grounds that her Fifth Amendment rights to due process were violated. The move is her latest gambit to try to get out of prison&#8212;and clear her name&#8212;after her appeal was denied last year and she failed to obtain a commutation from Donald Trump. Holmes&#8217;s partner, Billy Evans, told The Free Press that Holmes has &#8220;never wavered in maintaining her innocence.&#8221; &#8220;When the whole world has already decided you&#8217;re guilty, proving your innocence can feel nearly impossible. It&#8217;s been a grueling process, and despite facing resistance at every step, she&#8217;s never backed down,&#8221; Evans said. Read more",
+   "published": "2026-12-18T01:51:37+00:00",
+   "link": "https://www.thefp.com/p/exclusive-elizabeth-holmes-says-she",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "obj_x_alleges-china-chips-facilitated": [
+     "latest",
+     "alleges"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Tucker Reacts to Trump Vetoing the Epstein Transparency Act",
+   "dek": "Watch the full conversation here: https://www.youtube.com/watch?v=DGy0dUwb_V0 Watch more here: https://watchtcn.co/49CDF2t #TuckerCarlson #Epstein #Trump #government #news #breaking #politics #podcast #veto",
+   "opening": "",
+   "published": "2026-12-18T00:00:36+00:00",
+   "link": "https://www.youtube.com/watch?v=8sJeToYs5oc",
+   "videoId": "8sJeToYs5oc",
+   "publication": "tcn",
+   "source": "tcn",
+   "station": "RP",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
+   "dek": "Commerce Secretary Howard Lutnick faced a grilling from the Senate on Thursday over his treatment of Nvidia and technology sales his department oversees.",
+   "opening": "",
+   "published": "2026-12-17T23:09:06+00:00",
+   "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_x_alleges-china-chips-facilitated": [
+     "nvidia",
+     "chips"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Republican Demons DON’T GIVE A F*CK About Little Girls We Bombed In Iran | The Kyle Kulinski Show",
+   "dek": "Support The Show On Patreon!: https://www.patreon.com/seculartalk Subscribe to Krystal Kyle & Friends On Substack!: https://krystalkyleandfriends.substack.com Join our Discord!: https://discord.gg/teyN4ce Follow Kyle on Twitter: http://www.twitter.com/kylekulinski \"The first time I ever really listened to Kyle Kulinski’s show was in the back of a cab last summer. The driver had his phone hooked up through the stereo and was pumping out an episode through the car speakers — loudly, as if looking to convert a captive audience. “Do you like Kyle Kulinski?” The driver, Ahmed, was a recent immigran",
+   "opening": "",
+   "published": "2026-12-17T22:15:02+00:00",
+   "link": "https://www.youtube.com/watch?v=1PLeTeNiuk0",
+   "videoId": "1PLeTeNiuk0",
+   "publication": "secular-talk",
+   "source": "secular-talk",
+   "station": "LP",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Episode 630 - BAAJA Blast (w/ Jeff Hauser & Aaron Regunberg)",
+   "dek": "Executive director of Revolving Door Project Jeff Hauser, & former State Rep. & contributing editor to The New Republic, Aaron Regunberg, join Bad Faith to break down the post-midterm effort to reestablish \"Abundance\" as a priority for the Democratic Party, in lieu of economic populism and anti corruption discourse. They discuss Regunberg's New Republic piece, The Abundance Movement Shows Its True Colors, and break down Obama's recent appearance on the Ezra Klein podcast during which he praises Abundance as not at all anti-progressive. Plus, the two talk about how the new BAAJA bill plays into",
+   "opening": "Executive director of Revolving Door Project Jeff Hauser, & former State Rep. & contributing editor to The New Republic, Aaron Regunberg, join Bad Faith to break down the post-midterm effort to reestablish \"Abundance\" as a priority for the Democratic Party, in lieu of economic populism and anti corruption discourse. They discuss Regunberg's New Republic piece, The Abundance Movement Shows Its True Colors, and break down Obama's recent appearance on the Ezra Klein podcast during which he praises Abundance as not at all anti-progressive. Plus, the two talk about how the new BAAJA bill plays into Democrats' embrace of the covertly anti-regulatory Abundance agenda. (Apologies for the late post!) Find Bad Faith on Apple , Spotify , Stitcher , and Google Podcasts . Or subscribe to our RSS feed . Follow Bad Faith on Twitter (@badfaithpod) and Instagram (@badfaithpod) . Subscribe for an additional Monday episode at patreon.com/badfaithpodcast. Theme by Nick Thorburn (@ nickfromislands ). Produced by (@armandaviram)",
+   "published": "2026-12-17T22:02:00+00:00",
+   "link": "https://www.patreon.com/badfaithpodcast/posts/episode-630-w-178582168?pr=true",
+   "publication": "bad-faith",
+   "source": "bad-faith",
+   "station": "LP",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ],
+    "obj_thesenat_democrats-end-filibuster-obama": [
+     "obama",
+     "democrats"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Epstein Files Bill Becomes Law After Congress Overrides Trump’s Veto",
+   "dek": "The overwhelming votes in both the House and Senate amounted to an extraordinary clash between the president and his party on an issue that has continued to dog him.",
+   "opening": "",
+   "published": "2026-12-17T21:51:58+00:00",
+   "link": "https://www.nytimes.com/2026/12/17/us/politics/epstein-trump-veto-congress-override.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "EXCLUSIVE: Report details assaults, death threats against conservative students on US college campuses",
+   "dek": "Young America&apos;s Foundation&apos;s &quot;Dirty Dozen&quot; report accuses universities of failing students, citing threats invoking Charlie Kirk&apos;s assassination.",
+   "opening": "EXCLUSIVE: Death threats invoking Charlie Kirk 's assassination, physical assaults and the vandalism of a 9/11 memorial are among the incidents documented in a new report detailing hostility toward conservative students on America's college campuses in 2026. Young America's Foundation (YAF) compiled 12 incidents for its annual \"Dirty Dozen\" report and shared it with Fox News Digital, accusing university administrators of failing to protect conservative students exercising their free speech rights. \"Conservative students are always being harassed, intimidated, and threatened on campus,\" YAF media coordinator Rob Tandy told Fox News Digital in an interview. 30% OF COLLEGE STUDENTS SAY VIOLENCE ACCEPTABLE WAY TO STOP SPEAKERS ON CAMPUSES, SURVEY FINDS Tandy said the organization observed an uptick in hostility following Kirk's assassination , although he did not provide figures quantifying the increase. Several incidents documented in the report involved threats invoking Kirk's murder . In February, the FBI investigated death threats against University of Alabama YAF chapter chairman Trenton Buffenbarger following a campus event titled, \"Deport Every Illegal: Change My Mind,\" according to the report. At Miami University in Ohio, a student was arrested after allegedly posting on the anonymous social media platform Yik Yak asking how many dining dollars it would take to \"Kirk\" a pro-life table on campus. The student faced four charges, including aggravated menacing and making a te",
+   "published": "2026-12-17T21:44:20-05:00",
+   "link": "https://www.foxnews.com/politics/exclusive-report-details-assaults-death-threats-conservative-students-us-college-campuses",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ],
+    "obj_x_alabama-america-gulf-job": [
+     "alabama",
+     "america"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "When Will New Epstein Files Be Released? It Could Take a While.",
+   "dek": "The new law does not require the government to release files right away. Instead, it allows victims, state officials and lawmakers to seek records in court.",
+   "opening": "",
+   "published": "2026-12-17T21:40:57+00:00",
+   "link": "https://www.nytimes.com/2026/12/17/us/epstein-files-release.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Washington ramps up high-level planning for possible military operation in Cuba: report",
+   "dek": "High-level planning for a potential U.S. military operation in Cuba is underway, per reports, as SOUTHCOM and special operations leaders join the effort.",
+   "opening": "Top U.S. military officials are conducting high-level planning for a potential operation in Cuba as the Trump administration intensifies pressure on Havana, CNN reported on Thursday. Ricky Buria, chief of staff to War Secretary Pete Hegseth , chaired a planning meeting this week that included U.S. Southern Command chief Gen. Frank Donovan and Joint Special Operations Command head Lt. Gen. Jonathan Braga, according to the network. Planning for a possible mission against the island nation 90 miles south of Florida has leaned on special operations forces, though those plans could change depending on how objectives evolve, officials said. CIA DIRECTOR REVEALS WARNING TO CUBAN REGIME AS TRUMP ADMINISTRATION TURNS ITS ATTENTION TO HAVANA Former officials said the U.S. would not need the same massive Caribbean military buildup used prior to its January operation in Venezuela. Because of Cuba’s proximity, SOUTHCOM could draw on troops and bases in Florida, along the Gulf of Mexico, in Puerto Rico and at Naval Station Guantanamo Bay. As previously reported by Fox News Digital, the administration has also said to be considering holding military exercises at Guantanamo Bay . U.S. officials plan to rotate troops and deploy roughly 200 additional personnel, including Special Operations and National Guard forces, to the base for training in the coming weeks. PENTAGON SENDS HUNDREDS OF ARMY TROOPS TO LATIN AMERICA FOR TRAINING AS DRUG-TRAFFICKING CAMPAIGN EXPANDS The planning follows months",
+   "published": "2026-12-17T21:34:54-05:00",
+   "link": "https://www.foxnews.com/world/washington-ramps-high-level-planning-possible-military-operation-cuba-report",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "venezuela": [
+     "venezuela"
+    ],
+    "obj_x_alabama-america-gulf-job": [
+     "gulf",
+     "america"
+    ],
+    "obj_thepenta_aid-government-halt-hegseth": [
+     "hegseth",
+     "potential",
+     "report"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Niall Ferguson: The Colonization of Europe",
+   "dek": "I was criticized in 2004 for warning that Muslim immigration and Europe&#8217;s declining birth rate could transform the continent. Now that transformation is well underway, writes Niall Ferguson.",
+   "opening": "When someone opens fire at a place of worship, as happened in Milwaukee last week, the only civilized reaction is one of horror. It matters less what their motivation is; shooting people at prayer is just an especially heinous form of homicide. As Robert P. George pointed out in these pages, to judge the mosque shooter Kaiden Fitterer by his alleged 14-page manifesto, not to mention the swastika he wore, he was more a neo-Nazi racist than a religious fanatic. The problem Fitterer personified, Peter Savodnik agreed , is not Islamophobia, as the usual chorus of &#8220;progressives&#8221; insisted; it is white supremacism&#8212;the belief that America is being &#8220;overrun by black and brown people.&#8221; Equally contemptuous of Muslims, Jews, and Christians, Fitterer differed little from the shooters at the Emanuel African Methodist Episcopal Church in 2015 or the Tree of Life synagogue three years later. The striking aspect of Fitterer&#8217;s apologia for his bungled massacre&#8212;&#8220;Revolt Against the Modern World&#8221;&#8212;was how much it dealt with Europe, rather than the United States: The European legacy is something to proud of and remembered with respect. In the cold winters of Europe . . . the superior race was wrought. . . . I . . .am of 100 percent European blood, mainly German with English-Anglo-Saxon and Russian in the mix . . . . To my European-blooded brothers and sisters . . .I just want you to know that I did it all for you . . . . SIEG HEIL. THIS I",
+   "published": "2026-12-17T21:33:31+00:00",
+   "link": "https://www.thefp.com/p/niall-ferguson-the-colonization-of-europe",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "obj_afederal_administration-again-enforcement-fema": [
+     "judge",
+     "immigration"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Senators Ask Nvidia’s Board and Others to Testify",
+   "dek": "Some are for closed-door interviews. The Senate Banking Committee also requested Nvidia’s general counsel and a Commerce Department official to appear in a public hearing.",
+   "opening": "",
+   "published": "2026-12-17T20:50:30+00:00",
+   "link": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_thehouse_ceo-classified-hearing-house": [
+     "nvidia",
+     "hearing"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Why Trump Fired His No. 2 Diplomat at the UN",
+   "dek": "The firing of the former TV host on Wednesday showed yet again that media savvy is no substitute for the managerial and technical experience demanded by many senior Trump administration jobs, writes Audrey Fahlberg.",
+   "opening": "Before his inauguration last year, Donald Trump received a stark warning from a political ally about a potential hire. The incoming president was considering Tammy Bruce for the job of State Department spokesperson, even though the conservative radio commentator and former Fox Nation television host had no foreign policy experience. It wasn&#8217;t unusual for Trump to pepper people close to him with questions about possible nominees and senior appointments to his administration. But the political ally cautioned Trump about Bruce, according to a person familiar with the conversation, emphasizing that the job required a high level of diplomatic precision and implying that any public misstep by her could harm U.S. foreign policy. Trump gave Bruce the job anyway, describing her as a &#8220;highly respected political analyst&#8221; who had witnessed the &#8220;lies and fraud of the Radical Left&#8221; and would &#8220;bring that same strength of conviction and fearless spirit to her new position.&#8221; What followed was a tumultuous eight months at the State Department, followed by a rocky year as deputy ambassador to the U.S. Mission to the United Nations. All that ended with Bruce&#8217;s firing on Wednesday evening. Officials at the White House&#8212;and Trump himself&#8212;finally decided that she had become too much of a liability. Read more",
+   "published": "2026-12-17T20:43:03+00:00",
+   "link": "https://www.thefp.com/p/why-trump-fired-his-no-2-diplomat-united-nations-trump",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "obj_x_alabama-america-gulf-job": [
+     "public",
+     "radio"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Epstein Victims Sue Justice Department to Slow Down Release of More Files",
+   "dek": "The lawsuit, which also demands damages, was filed shortly after Congress passed a second Epstein Files Transparency law over President Trump’s veto.",
+   "opening": "",
+   "published": "2026-12-17T20:30:58+00:00",
+   "link": "https://www.nytimes.com/2026/12/17/business/epstein-victims-lawsuit-files-release.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Rep. Tim Burchett SLAMMED Trump for his overnight veto of the Epstein Files Transparency Act 2",
+   "dek": "REP. TIM BURCHETT: “DISGUST. We don't need to be protecting pedophiles.” Republican Rep. Tim Burchett slammed Trump for his overnight veto of the Epstein Files Transparency Act 2.",
+   "opening": "",
+   "published": "2026-12-17T20:25:12+00:00",
+   "link": "https://www.youtube.com/shorts/LlRlwNFr6lQ",
+   "videoId": "LlRlwNFr6lQ",
+   "publication": "breaking-points",
+   "source": "breaking-points",
+   "station": "LP+RP",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Lukashenko threatens to fire Russian Oreshnik missile within hours of US envoys' Belarus exit",
+   "dek": "Alexander Lukashenko says he would personally press the button on Russia&apos;s Oreshnik missile system stationed in Belarus if NATO commits aggression.",
+   "opening": "Belarusian President Alexander Lukashenko threatened Thursday to personally press the launch button on Russia’s Oreshnik intermediate-range ballistic missile system if NATO commits aggression, a day after U.S. special envoys Steve Witkoff and Jared Kushner visited the country for a major prisoner swap. Addressing parliament and the All-Belarusian People’s Assembly in Minsk, Lukashenko said both Russian tactical nuclear weapons and the Oreshnik system are also actively stationed on Belarusian soil. The warning comes as Minsk projects military deterrence alongside Moscow while also seeking U.S. sanctions relief. \"If a missile from this complex is used, you will bear responsibility. Not you, the journalist. NATO,\" Lukashenko said after an Italian journalist asked whether he or Russian President Vladimir Putin would be held accountable for a launch. RUSSIA WARNS OF 'PREVENTIVE NUCLEAR ATTACK' AS MEDVEDEV CLAIMS UKRAINE, NATO CROSSED LINE \"Because the launch button for this missile will be pressed in only one case. If you commit aggression against Belarus or Russia, I will press it,\" he said. Lukashenko also boasted about his arsenal during the address. \"Dear friends, we have everything. And those who are in charge of these processes know this very well,\" he said. \"Let our citizens have no doubt. Attempts to prepare the country for annexation, intervention and the seizure of power by puppet governments, which were made both 30 years ago and quite recently, will be suppressed in th",
+   "published": "2026-12-17T19:57:37-05:00",
+   "link": "https://www.foxnews.com/world/lukashenko-threatens-fire-russian-oreshnik-missile-hours-us-envoys-belarus-exit",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "russia-sanctions": [
+     "sanction"
+    ],
+    "iran-terms": [
+     "sanctions relief"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal",
+   "dek": "Even as the commerce secretary made the disclosure during his Senate testimony, the attorney general remained noncommittal about the possibility.",
+   "opening": "",
+   "published": "2026-12-17T19:49:59+00:00",
+   "link": "https://www.nytimes.com/2026/12/17/us/politics/alice-huang-indictment-nvidia-lutnick-blanche.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_x_alleges-china-chips-facilitated": [
+     "indictment",
+     "nvidia"
+    ],
+    "obj_thehouse_ceo-classified-hearing-house": [
+     "nvidia",
+     "huang"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
+   "dek": "Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.",
+   "opening": "",
+   "published": "2026-12-17T19:22:20+00:00",
+   "link": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "export control",
+     "nvidia"
+    ],
+    "obj_x_alleges-china-chips-facilitated": [
+     "nvidia",
+     "chips"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Congress Sends Bill Banning Chinese Cars to Trump",
+   "dek": "The legislation would keep cars from Chinese companies out of the United States until at least 2042 in an attempt to protect domestic automakers.",
+   "opening": "",
+   "published": "2026-12-17T19:21:57+00:00",
+   "link": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_thehouse_ban-cars-chinese-house": [
+     "chinese",
+     "cars"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Congress pushes back against Trump, overriding his Epstein files veto",
+   "dek": "A bill that aims to force the release of more Epstein files has now become law. In a rare act of defiance, Congress voted swiftly and overwhelmingly to override President Trump's veto for the first time since he returned to the White House. The Senate approved the override with one vote against it, while the House had the largest override margin in the chamber's history. Liz Landers reports.",
+   "opening": "",
+   "published": "2026-12-17T18:55:41-05:00",
+   "link": "https://www.pbs.org/newshour/show/congress-pushes-back-against-trump-overriding-his-epstein-files-veto",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Epstein survivor on Trump's veto and the fight to make files public",
+   "dek": "Dani Bensky is an Epstein survivor who has testified before Congress about her abuse. Lauren Hersh is the CEO of World Without Exploitation, a national coalition of groups working to end human trafficking and exploitation. Liz Landers spoke with Bensky and Hersh about President Trump's veto and Congress's override.",
+   "opening": "",
+   "published": "2026-12-17T18:50:38-05:00",
+   "link": "https://www.pbs.org/newshour/show/epstein-survivor-on-trumps-veto-and-the-fight-to-make-files-public",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Lutnick defiant as bipartisan scrutiny grows over Nvidia chips reaching China",
+   "dek": "On Capitol Hill, Commerce Secretary Howard Lutnick sat before a Senate committee looking into how China obtained cutting-edge computer chips from Nvidia. That technology has massive military and economic potential. Lisa Desjardins reports.",
+   "opening": "",
+   "published": "2026-12-17T18:45:39-05:00",
+   "link": "https://www.pbs.org/newshour/show/lutnick-defiant-as-bipartisan-scrutiny-grows-over-nvidia-chips-reaching-china",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_x_alleges-china-chips-facilitated": [
+     "nvidia",
+     "chips"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Pentagon poised to send hundreds of US troops to Guantánamo Bay amid rising Cuba pressure",
+   "dek": "The Pentagon is sending hundreds of U.S. troops to Guantánamo Bay for training exercises as Donald Trump pressures Cuba&apos;s leadership, officials say.",
+   "opening": "The Pentagon is preparing to deploy hundreds of U.S. troops to Naval Station Guantánamo Bay in the coming weeks for training exercises as President Donald Trump intensifies pressure on Cuba’s leadership to cede power and weighs possible action against the island nation, according to reports. No military operation against Cuba has been ordered, officials told NBC News , and the exercises are intended in part to demonstrate the U.S. is positioned to act if Trump makes the order. \"The movement of U.S. forces in support of training and exercises around the world is a routine part of maintaining military readiness,\" a U.S. official confirmed to Fox News Digital. CASTRO INDICTMENT FUELS SPECULATION TRUMP MAY BE REVIVING MADURO PLAYBOOK AGAINST CUBA \"While we do not speculate on hypothetical or future operations, the Department of War remains a planning organization and stands ready to execute any mission directed by the commander in chief.\" The buildup follows months of escalating U.S. efforts to force the collapse of Cuba’s government, including economic sanctions and a federal indictment of 95-year-old former leader Raúl Castro. Military planners and logisticians are expected to arrive first to establish a logistical support area ahead of the drills, officials told NBC News. After the exercises end, the military could leave equipment on the base for a potential future mission, they said. One official also said that forces already stationed at Guantánamo Bay could be used in an op",
+   "published": "2026-12-17T18:43:47-05:00",
+   "link": "https://www.foxnews.com/world/pentagon-poised-send-hundreds-us-troops-guantanamo-bay-rising-cuba-pressure",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "russia-sanctions": [
+     "sanction"
+    ],
+    "venezuela": [
+     "maduro"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "U.S. can no longer trust corporations to keep AI chips out of China, GOP Sen. Banks says",
+   "dek": "Republican Sen. Jim Banks has been a vocal critic of both Nvidia and the Trump administration over the flow of advanced American chips to China. Thursday, he pressed Commerce Secretary Lutnick on why the administration didn't act sooner to stop suspected chip smuggling and whether Jensen Huang should face scrutiny from federal investigators. Sen. Banks joined Geoff Bennett to discuss more.",
+   "opening": "",
+   "published": "2026-12-17T18:40:52-05:00",
+   "link": "https://www.pbs.org/newshour/show/u-s-can-no-longer-trust-corporations-to-keep-ai-chips-out-of-china-gop-sen-banks-says",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_x_alleges-china-chips-facilitated": [
+     "smuggling",
+     "nvidia",
+     "chips"
+    ],
+    "obj_thehouse_ceo-classified-hearing-house": [
+     "nvidia",
+     "jensen",
+     "huang"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Sen. Kim alleges Lutnick 'slow-played' Nvidia probes for financial gain",
+   "dek": "For more perspective on Commerce Secretary Howard Lutnick's Capitol Hill testimony, Amna Nawaz spoke with Democratic Sen. Andy Kim of New Jersey, a member of the Senate Banking Committee.",
+   "opening": "",
+   "published": "2026-12-17T18:35:52-05:00",
+   "link": "https://www.pbs.org/newshour/show/sen-kim-alleges-lutnick-slow-played-nvidia-probes-for-financial-gain",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_x_alleges-china-chips-facilitated": [
+     "alleges",
+     "nvidia"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "\"Over in Weeks\" Jesse Watters' HILARIOUSLY WRONG Iran War Takes",
+   "dek": "Krystal and Emily discuss Republicans getting Iran war predictions horribly wrong. Sign up for a PREMIUM Breaking Points subscriptions for full early access to uncut shows and LIVE AMAs with the hosts every week: https://breakingpoints.supercast.com/ Merch Store: https://shop.breakingpoints.com/ To listen to Breaking Points as a podcast, check them out on Apple and Spotify Apple: https://podcasts.apple.com/us/podcast/breaking-points-with-krystal-and-saagar/id1570045623 Spotify: https://open.spotify.com/show/4Kbsy61zJSzPxNZZ3PKbXl Instagram: https://www.instagram.com/breakingpoints/ Facebook: h",
+   "opening": "",
+   "published": "2026-12-17T18:30:10+00:00",
+   "link": "https://www.youtube.com/watch?v=5lk5YsFhFog",
+   "videoId": "5lk5YsFhFog",
+   "publication": "breaking-points",
+   "source": "breaking-points",
+   "station": "LP+RP",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-war": [
+     "iran war"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Citing sovereign immunity, Venezuela's Maduro urges U.S. judge to end his criminal case",
+   "dek": "Nicolas Maduro and his wife appeared in a New York courthouse to try to stop the administration's case against them by arguing Maduro is protected from prosecution as a head of state.",
+   "opening": "Nicolas Maduro and his wife appeared in a New York courthouse to try to stop the administration's case against them by arguing Maduro is protected from prosecution as a head of state.",
+   "published": "2026-12-17T18:28:56-05:00",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6081715/citing-sovereign-immunity-venezuelas-maduro-urges-u-s-judge-to-end-his-criminal-case",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "venezuela": [
+     "venezuela",
+     "maduro"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Fox News Poll: Voters see cyberattacks as greatest threat to US stability",
+   "dek": "Cyberattacks top voters&apos; threat list in the Fox News Poll, with 77% calling them a major concern to U.S. stability, ahead of misinformation and Russia.",
+   "opening": "Voters see a range of foreign and domestic threats as destabilizing to the U.S., with cyberattacks topping their list of concerns. Furthermore, when it comes to cyber readiness, voters are more likely to take steps to protect their digital security rather than prepare for physical emergencies. After a series of cybersecurity incidents in recent months, the latest Fox News Poll finds three-quarters of voters (77%) say cyberattacks pose a major threat to U.S. stability, the highest of any threat tested. FOX NEWS POLL: VOTERS FEEL SAFE, WANT TOUGHER SENTENCING If a tech disruption were to happen, 61% say they’ve enabled two-factor authentication, and 52% have changed a password, though fewer have bought extra batteries or printed important documents (41% each), stockpiled food/water (39%), withdrawn cash (31%) or planned to contact family if services go down (30%). Buying a backup generator was even less common (23%). FOX NEWS POLL: VOTERS WANT LEADERS TO COMPROMISE BUT EXPECT GRIDLOCK Across most groups, changing passwords and enabling two-factor authentication are the most common steps taken to prepare for a cyberattack. Slightly more Democrats report taking digital security measures than Republicans, as have voters under 30 compared with those ages 65 and over. Republicans and voters under age 30 are more likely than their counterparts to have prepared for physical emergencies. While cyberattacks top voters’ list of threats to U.S. stability, roughly two-thirds also rate the ",
+   "published": "2026-12-17T18:00:05-05:00",
+   "link": "https://www.foxnews.com/politics/fox-news-poll-voters-see-cyberattacks-greatest-threat-us-stability",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_bill_hr-119-11270": [
+     "food",
+     "security"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Kamala Harris calls current minimum wage 'poverty wages,' urges Democrats to champion $25 hourly pay",
+   "dek": "Kamala Harris calls for a $25 federal minimum wage and scrapping the Senate filibuster as she weighs a 2028 White House run amid affordability concerns.",
+   "opening": "Former Vice President Kamala Harris wants to more than triple the federal minimum wage to $25 an hour and scrap the Senate filibuster as she weighs another run for the White House in 2028. Harris laid out her policy priorities Wednesday during an appearance on \"The Parnas Perspective,\" telling host Aaron Parnas that boosting workers’ pay should be among Democrats’ top priorities as Americans grapple with affordability concerns. \"We’ve got to come to terms with the fact that it’s a broken system and it’s failing a lot of people,\" Harris said. \"And frankly, when we talk about minimum wage being $7.25 an hour, it is absolutely irresponsible and delusional to think that any working American can afford their basic needs on those poverty wages.\" PROGRESSIVES UNVEIL $25 MINIMUM WAGE PUSH TO SOLVE AFFORDABILITY CRISIS DESPITE ECONOMIST INFLATION WARNING Harris’ proposal would amount to a nearly 245% increase over the current federal minimum wage and marks the first time she has publicly backed a $25 hourly minimum, according to Politico. The proposal drew swift pushback on social media, with critics questioning its potential impact on employers and pointing to what appeared to be a significantly lower pay rate previously offered by the Biden-Harris campaign. AOC-BACKED $30 MINIMUM WAGE PLAN COULD BACKFIRE IN UNEXPECTED WAYS, EXPERTS WARN Popular conservative social media account Libs of TikTok shared a screenshot of an apparent Biden-Harris campaign job listing advertising a part-tim",
+   "published": "2026-12-17T17:57:16-05:00",
+   "link": "https://www.foxnews.com/politics/kamala-harris-calls-current-minimum-wage-poverty-wages-urges-democrats-champion-25-hourly-pay",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thesenat_democrats-end-filibuster-obama": [
+     "urges",
+     "democrats",
+     "filibuster"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Krystal reacts to Trump's STUNNING veto of Epstein bill",
+   "dek": "Trump vetoed the Epstein Files Transparency Act II, which passed 419-4 in the House and unanimously in the Senate. The House has now voted 415-5 to override Trump's late-night veto, and the bill is heading to the Senate for a veto override vote. Krystal reacts to Trump's STUNNING veto despite overwhelming bipartisan support and questions why Trump is so desperate to prevent the further release of the files.",
+   "opening": "",
+   "published": "2026-12-17T17:53:57+00:00",
+   "link": "https://www.youtube.com/shorts/U22ZQ4aXu6k",
+   "videoId": "U22ZQ4aXu6k",
+   "publication": "breaking-points",
+   "source": "breaking-points",
+   "station": "LP+RP",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Judge releases 15-year-old girl arrested after NYC subway beating that killed Liang Jiecai",
+   "dek": "A 15-year-old girl who was arrested after the New York City subway beating that killed Chinese cook Liang Jiecai was released by a judge Thursday and will be allowed to live with her mother in Connecticut while she awaits trial.",
+   "opening": "",
+   "published": "2026-12-17T17:41:26-05:00",
+   "link": "https://www.pbs.org/newshour/nation/judge-releases-15-year-old-girl-arrested-after-nyc-subway-beating-that-killed-liang-jiecai",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_afederal_blocks-federal-file-judge": [
+     "judge",
+     "releases"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "How NYC’s delivery regulation bill targeting Amazon could become a national blueprint",
+   "dek": "Amazon warns New York City&apos;s Delivery Protection Act could slow deliveries and raise consumer costs. Mayor Mamdani backs the subcontracting crackdown.",
+   "opening": "The New York City Council on Thursday passed a bill to regulate major package delivery operators like Amazon and their use of subcontractors, which could serve as a template for other cities or states to follow suit. Amazon has been vocal in its opposition to the new rules, saying that compliance would be untenable under its current model. It said complying with the measure could slow its delivery system while raising its costs that would be passed on to consumers through higher delivery costs, while also prompting it to move operations outside of New York City. The bill, known as the Delivery Protection Act and the first of its kind in the U.S., is backed by New York City Mayor Zohran Mamdani, who said Amazon and other companies with similar delivery networks have built \"billion-dollar business models by insulating themselves from accountability through a system of exploitative subcontracting.\" \"I don't have a crystal ball, of course, but it would seem to me that this bill will absolutely be picked up as a potential model by other cities and even states,\" Benjamin Sachs, Kestnbaum professor of labor and industry at Harvard Law School, told FOX Business. MAMDANI, NYC COUNCIL STRIKE DEAL ON REVISED AMAZON DELIVERY BILL AHEAD OF DEC. 17 VOTE \"Some will probably take a wait-and-see approach, and some will be more ambitious and follow New York's lead and regulate on the assumption that Amazon needs to be in these cities, and they'll be able to figure out how to do so with a regul",
+   "published": "2026-12-17T17:37:06-05:00",
+   "link": "https://www.foxbusiness.com/politics/how-nycs-delivery-regulation-bill-targeting-amazon-could-become-national-blueprint",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ],
+    "obj_x_council-escorted-gavel-georgia": [
+     "mayor",
+     "council"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials",
+   "dek": "The International Criminal Court’s first public charges in Venezuela accuse two men of overseeing torture, rape and persecution. Both remain in government roles.",
+   "opening": "",
+   "published": "2026-12-17T17:34:05+00:00",
+   "link": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "venezuela": [
+     "venezuela"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Average U.S. 30-year mortgage rate eased to 7.15%, lowest level since mid-November",
+   "dek": "The average long-term U.S. mortgage rate eased this week to a five-week low, a welcome shift for homebuyers at a time when a mostly upward march in home loan borrowing costs this year remains a drag on the housing market.",
+   "opening": "",
+   "published": "2026-12-17T17:27:14-05:00",
+   "link": "https://www.pbs.org/newshour/economy/average-u-s-30-year-mortgage-rate-eased-to-7-15-lowest-level-since-mid-november",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "housing": [
+     "mortgage rate"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
+   "dek": "Gold is a financial lifeline for Tehran. Iran’s central bank, military financiers and companies tied to the supreme leader import the precious metal in bulk.",
+   "opening": "",
+   "published": "2026-12-17T17:17:26+00:00",
+   "link": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "russia-sanctions": [
+     "sanction"
+    ],
+    "iran": [
+     "iran",
+     "tehran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "How Nvidia’s Chips Transformed A.I. Technology",
+   "dek": "Cade Metz, a technology reporter for The New York Times, explains how Nvidia chips originally built to render graphics in video games have become critical to the artificial intelligence revolution.",
+   "opening": "",
+   "published": "2026-12-17T17:13:49+00:00",
+   "link": "https://www.nytimes.com/video/business/100000011327119/nvidia-chips-ai.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_x_alleges-china-chips-facilitated": [
+     "nvidia",
+     "chips"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "4 key takeaways from Howard Lutnick's testimony about Nvidia, AI and China",
+   "dek": "Secretary of Commerce Howard Lutnick faced intense bipartisan criticism from Senate lawmakers on Thursday about his failure to take responsibility to protect U.S. interests in the artificial intelligence race.",
+   "opening": "",
+   "published": "2026-12-17T17:07:50-05:00",
+   "link": "https://www.pbs.org/newshour/politics/4-key-takeaways-from-howard-lutnicks-testimony-about-nvidia-ai-and-china",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Warren HUMILIATES Lutnick in BRUTAL Grilling",
+   "dek": "Krystal and Emily discuss Howard Lutnick being grilled in Congress on the Nvidia chip smuggling scandal. Exclusive Christmas Merch: https://shop.breakingpoints.com/collections/breaking-points-holiday-collection-2026 Sign up for a PREMIUM Breaking Points subscriptions for full early access to uncut shows and LIVE AMAs with the hosts every week: https://breakingpoints.supercast.com/ Merch Store: https://shop.breakingpoints.com/ To listen to Breaking Points as a podcast, check them out on Apple and Spotify Apple: https://podcasts.apple.com/us/podcast/breaking-points-with-krystal-and-saagar/id1570",
+   "opening": "",
+   "published": "2026-12-17T17:00:24+00:00",
+   "link": "https://www.youtube.com/watch?v=hIGMd2Ae6No",
+   "videoId": "hIGMd2Ae6No",
+   "publication": "breaking-points",
+   "source": "breaking-points",
+   "station": "LP+RP",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_x_alleges-china-chips-facilitated": [
+     "smuggling",
+     "nvidia"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "NYC passes sweeping crackdown on Amazon contractors while outsourcing 150,000-student bus fleet",
+   "dek": "Zohran Mamdani&apos;s Delivery Protection Act targets Amazon&apos;s last-mile contractors as critics warn of 5,000 jobs and higher delivery costs in New York City.",
+   "opening": "The New York City Council voted 41-8 with zero abstentions Thursday to pass sweeping legislation backed by Mayor Zohran Mamdani aimed at curbing Amazon’s use of third-party delivery contractors — even as the city relies on a similar outsourcing model to shuttle 150,000 students daily. The Delivery Protection Act, formerly known as Intro 518 and sponsored by Democratic Socialist Councilwoman Tiffany Cabán, D-Ditmars, is supported by the mayor and would establish new city oversight of last-mile delivery facilities and restrict companies like Amazon — as well as affected operators including FedEx — from directing the operations of drivers employed by third-party subcontractors. Amazon has warned the measure could cost 5,000 local jobs and drive up delivery prices by as much as $5 per order, while New York City-based hedge fund manager Bill Ackman called the bill an effort to punish company founder Jeffrey Bezos . Ackman added that if rates increase, people will be forced to go to drugstores where simple wares like acetaminophen are locked behind cabinets due to what he described as the city’s shoplifting issue, remarking that people will skip delivery and wait \"20 minutes for a disgruntled employee who resented the fact that you pushed the button to get some assistance.\" MAMDANI-BACKED DELIVERY BILL UP FOR VOTE SPARKS AMAZON WARNING OF 5,000 LOST JOBS DAYS BEFORE CHRISTMAS \"This is a bad outcome for New Yorkers. Despite more than 250,000 constituents contacting City Council and ",
+   "published": "2026-12-17T16:43:44-05:00",
+   "link": "https://www.foxnews.com/politics/nyc-passes-sweeping-crackdown-amazon-contractors-outsourcing-150000-student-bus-fleet",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_council-escorted-gavel-georgia": [
+     "mayor",
+     "council"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "NYC Council passes delivery bill targeting Amazon despite warnings of extra fees, job losses",
+   "dek": "NYC lawmakers approved Intro 518 requiring major delivery operators to license facilities and alter contractor models, prompting pushback from Amazon and retail analysts.",
+   "opening": "The New York City Council voted 41-8 with zero abstentions on Thursday to pass the Delivery Protection Act, a first-of-its-kind measure backed by Mayor Zohran Mamdani that takes direct aim at Amazon’s third-party delivery network despite the retail giant’s warnings that the rules could tack up to $5 onto orders and threaten more than 5,000 local jobs. Mamdani celebrated the bill's passage Thursday, taking direct aim at Amazon founder Jeff Bezos. \"For years, Amazon set impossible quotas and hid behind subcontractors when people got hurt. Amazon spent more than $10 million on lobbyists, ads and push notifications to scare New Yorkers out of passing this bill. Delivery workers and their neighbors organized, and they beat Jeff Bezos,\" Mamdani said in a statement. \"I thank Council Member Cabán, Speaker Menin, Commissioner Levine and the Teamsters for standing with the working people who keep this city running.\" MAMDANI, NYC COUNCIL STRIKE DEAL ON REVISED AMAZON DELIVERY BILL AHEAD OF DEC. 17 VOTE The legislation, formerly known as Intro 518 and sponsored by Democratic Councilwoman Tiffany Cabán, requires major delivery operators making 3,000 or more monthly stops in the city to obtain a business license and meet strict safety and transparency standards. The rules apply to facilities generating high residential delivery volume while exempting hubs primarily handling grocery, pharmaceutical, newspaper and charitable deliveries. Ahead of Thursday's vote, City Council Speaker Julie Me",
+   "published": "2026-12-17T16:26:39-05:00",
+   "link": "https://www.foxbusiness.com/politics/nyc-council-passes-delivery-bill-targeting-amazon-warnings-extra-fees-job-losses",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_council-escorted-gavel-georgia": [
+     "mayor",
+     "council"
+    ],
+    "obj_afederal_administration-again-enforcement-fema": [
+     "orders",
+     "rules"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "GOP-led Congress deals Trump a defeat not seen since Carter’s presidency",
+   "dek": "Congress voted 415-5 to override Donald Trump&apos;s veto of the Epstein Files Transparency Act II, only the third override since 2008, defying the White House.",
+   "opening": "Congress delivered a rare rebuke to the White House on Thursday, voting to override President Donald Trump’s veto of the Epstein Files Transparency Act II — a political feat not accomplished by a Congress controlled by the president’s own party since the Carter administration. The Senate cleared the final hurdle with a 98-1 vote after the House voted 415-5, with both chambers securing the two-thirds supermajority required under the Constitution to bypass the president’s pen and enact the measure into law. The measure builds on the Epstein Files Transparency Act (EFTA), which Trump signed last year, allowing lawmakers, state attorneys general, other authorized state officials and victims to sue the attorney general over alleged failures to comply with the original law. CONGRESS PASSES EPSTEIN FILES BILL THAT COULD PUT FEDERAL OFFICIALS AT RISK OF CRIMINAL PROSECUTION \"President Trump has done more for Epstein’s victims than anyone and is the only President to expose Jeffrey Epstein and his accomplices. He signed the Epstein Files Transparency Act and released over 3 million documents,\" White House spokesperson Lauren Bis told Fox News Digital when asked about the matter. \"The EFTA 2.0 is not only unconstitutional, but it would weaken protections for victims and cripple the Department of Justice by stripping resources away from the thousands of human trafficking investigations. President Trump is calling on Congress to introduce the Epstein Victims Bill of Rights that would ena",
+   "published": "2026-12-17T16:22:30-05:00",
+   "link": "https://www.foxnews.com/politics/gop-led-congress-deals-trump-defeat-not-seen-since-carter-presidency",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
+   "dek": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
+   "opening": "",
+   "published": "2026-12-17T15:46:57+00:00",
+   "link": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "diesel": [
+     "diesel"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Federal judge facing antisemitic threats wants to carry a gun to synagogue — now he’s suing his county",
+   "dek": "Three Orthodox Jews, including Judge Matthew Solomson, sue Montgomery County over a firearm buffer zone they say creates a &quot;Catch-22&quot; on the Sabbath.",
+   "opening": "A federal judge and two fellow Orthodox Jews are suing a Maryland county over a gun control law they say forces them to choose between practicing their faith and exercising their constitutional right to self-defense. Montgomery County, an affluent part of Maryland located just outside Washington, D.C., generally prohibits individuals from carrying firearms in or within 100 yards of places of public assembly, including houses of worship — a restriction county officials argue is key to preventing gun violence. Chief Judge of the United States Court of Federal Claims Matthew Solomson and two fellow Orthodox Jews, however, argue that the rule actually makes them less safe, violating the Constitution in the process. Central to the plaintiffs' argument is that Montgomery County’s restriction violates both the First and Second Amendments to the Constitution. \"To walk to and attend religious services in Montgomery County synagogues, orthodox Jews must forfeit their Second Amendment right to self-defense,\" the plaintiffs' attorneys wrote in their complaint. \"That catch-22 is not how the Bill of Rights is supposed to work.\" LAWYER WHO BEAT HAWAII GUN LAW CALLS STATE’S RELIANCE ON BLACK CODE ‘DISGRACEFUL’ The Montgomery County code allows concealed carry permit holders to drive through these 100-yard exclusion zones with their handguns but provides no comparable exception for those traveling on foot. Orthodox Jewish religious observance generally prohibits driving on the Sabbath, requir",
+   "published": "2026-12-17T15:34:51-05:00",
+   "link": "https://www.foxnews.com/politics/federal-judge-facing-antisemitic-threats-wants-carry-gun-synagogue-suing-county",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_cartel-claims-costs-driving": [
+     "claims",
+     "driving"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "WATCH: 'Do you take any accountability?' Blunt Rochester asks Lutnick on China chip exports, AI race",
+   "dek": "\"Right now, in this AI race, China is six to nine months behind us and we're seeing that gap close because of smuggling and exporting of our chips,\" Blunt Rochester said during a Thursday Senate Banking Committee hearing.",
+   "opening": "",
+   "published": "2026-12-17T15:25:18-05:00",
+   "link": "https://www.pbs.org/newshour/politics/watch-do-you-take-any-accountability-blunt-rochester-asks-lutnick-on-china-chip-exports-ai-race",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_x_alleges-china-chips-facilitated": [
+     "smuggling",
+     "chips"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Families shouldn't pay for New York City's war on gas stoves, Montana AG warns Supreme Court",
+   "dek": "Montana AG Austin Knudsen urges the U.S. Supreme Court to hear a challenge to New York City&apos;s gas stove ban, arguing federal law overrides the local law.",
+   "opening": "FIRST ON FOX: Montana Attorney General Austin Knudsen, a Republican, is leading an amicus brief urging the U.S. Supreme Court to hear a case challenging New York City's effective ban on gas stoves and other fossil fuel appliances in new buildings, Fox News Digital has learned. Knudsen's amicus brief argues that the federal Energy Policy and Conservation Act (EPCA) of 1975 overrides New York City's law and also claims that New Yorkers' consumer choice \"will suffer\" under restrictions on gas appliances. \"One impact of gas bans is obvious,\" according to the brief. \"If a handful of major cities or large states bans or heavily restricts gas appliances, that influences the design and marketing choices for manufacturers throughout the country. Manufacturers will be far less eager to invest in improving the efficiency of gas appliances that can’t be sold in large markets, and some will simply cease offering gas appliances.\" Knudsen told Fox News Digital on Thursday that New York's \"attempt to ban gas stoves and appliances ignores the real world, where burning less gas at home can mean burning more at power plants to keep the electricity on.\" NEW YORK WANTS TO GOVERN IOWA AND MISSOURI — WE'RE SUING TO STOP IT COLD \"Pushing the burden out of sight doesn't magically make the electric grid any greener, and federal law is meant to keep states from going their own way on energy use,\" Knudsen continued. \"As demand for power keeps rising, Montanans and families across the nation shouldn’t be",
+   "published": "2026-12-17T15:15:38-05:00",
+   "link": "https://www.foxnews.com/politics/families-shouldnt-pay-new-york-citys-war-gas-stoves-montana-ag-warns-supreme-court",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_cartel-claims-costs-driving": [
+     "missouri",
+     "claims"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine",
+   "dek": "A new report says Moscow wants to spread the war across Europe to undercut military support for Ukraine.",
+   "opening": "",
+   "published": "2026-12-17T15:00:05+00:00",
+   "link": "https://www.nytimes.com/2026/12/17/us/politics/russia-sabotage-europe.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_thepenta_aid-government-halt-hegseth": [
+     "ukraine",
+     "report"
+    ],
+    "obj_bill_hr-119-2913": [
+     "ukraine",
+     "support"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Restaurateur who built iconic pizza chain warns restaurants must adapt to takeout boom or 'die'",
+   "dek": "The National Restaurant Association says 75% of restaurant traffic is off-premises, and California Pizza Kitchen&apos;s co-founder warns holdouts will &quot;die.&quot;",
+   "opening": "As takeout and delivery overtake sit-down dining at restaurants across the nation, the co-founder of a global pizza chain is warning that restaurateurs who fail to adapt to the shift will \"die.\" Nearly 75% of all restaurant traffic now occurs off-premises, including takeout, pickup, drive-thru and delivery, according to a report from the National Restaurant Association. California Pizza Kitchen (CPK) co-founder Rick Rosenfield assessed the startling statistic and the state of the restaurant industry in an interview with Fox News Digital. BUILT FROM SCRATCH: HOW APARTMENT-BAKED BROWNIES GREW INTO A NATIONWIDE BUSINESS \"All businesses have to evolve to the customer. You don't tell the customer what they're going to do. You react to what your customer is telling you. And, today, they want convenience,\" he said. \"Those that don't adapt will die.\" The association’s 2025 report also found that two-thirds of Gen Z and millennial consumers describe takeout as essential to their lifestyle, while more than 60% said they are ordering off-premises more often than a year ago. Rosenfield, who sold CPK for $470 million in 2011, said consumer demand for food delivery service and takeout dining accelerated during the COVID-19 pandemic in 2020. BARS FACING PLUMMETING ALCOHOL SALES RESURFACE FLASHY COCKTAILS TO WIN BACK TODAY'S DRINKERS \"It crashed the full-service business because you lost 75 or more percent of your business. So, that threw everything into turmoil. And then it changed everybod",
+   "published": "2026-12-17T15:00:01-05:00",
+   "link": "https://www.foxbusiness.com/media/restaurateur-who-built-iconic-pizza-giant-talks-food-delivery-surge-state-dining-industry",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_bill_hr-119-11270": [
+     "food",
+     "national"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Chip Makers Have Dodged Accountability for Years. Will Nvidia Be Different?",
+   "dek": "The United States has long restricted exports to its rivals. But chips continue to end up in the hands of China and Russia, with little penalty.",
+   "opening": "",
+   "published": "2026-12-17T14:44:48+00:00",
+   "link": "https://www.nytimes.com/2026/12/17/business/economy/chips-china-russia-nvidia.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_x_alleges-china-chips-facilitated": [
+     "nvidia",
+     "chips"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump OVERNIGHT VETOES Epstein Files Act 2",
+   "dek": "Krystal and Emily break the news that overnight Trump vetoed the Epstein Files Transparency Act 2. Exclusive Christmas Merch: https://shop.breakingpoints.com/collections/breaking-points-holiday-collection-2026 Sign up for a PREMIUM Breaking Points subscriptions for full early access to uncut shows and LIVE AMAs with the hosts every week: https://breakingpoints.supercast.com/ Merch Store: https://shop.breakingpoints.com/ To listen to Breaking Points as a podcast, check them out on Apple and Spotify Apple: https://podcasts.apple.com/us/podcast/breaking-points-with-krystal-and-saagar/id1570045623",
+   "opening": "",
+   "published": "2026-12-17T14:32:26+00:00",
+   "link": "https://www.youtube.com/watch?v=XsNCQsrOWto",
+   "videoId": "XsNCQsrOWto",
+   "publication": "breaking-points",
+   "source": "breaking-points",
+   "station": "LP+RP",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "vetoes",
+     "epstein",
+     "files",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Michigan's Abdul El-Sayed says he 'absolutely' supports reparations as past comments emerge on slavery",
+   "dek": "Michigan Sen.-elect Abdul El-Sayed says he &quot;absolutely&quot; supports reparations for African American descendants of slaves as he prepares to take office.",
+   "opening": "Michigan Sen.-elect Abdul El-Sayed said this week that he \"absolutely\" supports reparations for African American descendants of slaves as he prepares to take office next month, while other statements he has made about slavery have resurfaced on social media. The remarks during a recent appearance on The Joy Reid Show come after past comments, from 2019, circulated on X in which El-Sayed told an audience at a Council on American-Islamic Relations (CAIR) event that \"estimates suggest up to fifty percent of people who were brought here against their will as slaves were Muslims,\" and that they \"literally built this country.\" El-Sayed's recent comments about reparations were in response to the Republican National Committee sharing a video of his Joy Reid Show comments, writing: \"Abdul El-Sayed says he supports reparations.\" \"Yes, I absolutely do. And you support the Iran War,\" the incoming Michigan Democratic senator said. EL-SAYED WARNS DEMOCRATS NOT TO 'STAND IN THE WAY' OF HEALTHCARE DEAL BEARING TRUMP'S NAME Fox News Digital has reached out to El-Sayed's staff for further comment. \"We have a long and abiding history in these United States of America. We all know how stained our history is with the legacy of white supremacy, whether that be against our African American brothers and sisters, our Native American brothers and sisters, our Latinx brothers and sisters, we know that stain,\" El-Sayed also said at the CAIR event in 2019. That same year, Wayne State University published",
+   "published": "2026-12-17T14:17:57-05:00",
+   "link": "https://www.foxnews.com/politics/michigans-abdul-el-sayed-absolutely-supports-reparations-past-comments-emerge-slavery",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-war": [
+     "iran war"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "What’s in the Epstein Bill Trump Vetoed?",
+   "dek": "The existing law did not allow lawsuits alleging improper handling of Epstein files, and it did not have penalties for noncompliance.",
+   "opening": "",
+   "published": "2026-12-17T14:15:01+00:00",
+   "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-veto-epstein-files-bill.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Senate overrides Trump's Epstein files veto as Tuberville casts lone 'no' vote",
+   "dek": "Republicans and Democrats united to override Donald Trump&apos;s veto of the Epstein Files Transparency Act II, forcing the DOJ toward release of the files.",
+   "opening": "Congress is forcing President Donald Trump’s hand on the \"Epstein Files,\" with Republicans and Democrats banding together to override his veto against the popular legislation. The Senate voted to override Trump’s veto of the Epstein Files Transparency Act II just hours after the House overwhelmingly voted to reject the president’s veto of legislation by Reps. Thomas Massie, R-Ky., and Ro Khanna, D-Calif. Only one senator, Sen. Tommy Tuberville, R-Ala., voted against overriding Trump in what otherwise would have been a unanimous bid to nix the president’s veto. The bill gives lawmakers, states and Jeffrey Epstein's survivors legal weapons to force the Trump administration to release more of the Department of Justice’s (DOJ) trove of files related to the late financier and convicted pedophile. HOUSE VOTES TO OVERRIDE TRUMP VETO OF EPSTEIN FILES BILL, SENDS MEASURE TO SENATE But Trump and the DOJ argue that the bill is \"patently unconstitutional,\" despite initially passing through both chambers with rare ease. Trump’s resistance to the legislation spurred bipartisan disbelief in Washington. \"This is one of the most pathetic presidential vetoes of all time,\" Senate Minority Leader Chuck Schumer, D-N.Y., said on X. \"The brave, heroic survivors of Epstein’s vile crimes deserve justice,\" he continued. \"The American people deserve transparency. We will override Trump’s veto and deliver the justice Americans deserve.\" TRUMP VETOES EPSTEIN FILES BILL, CALLS LEGISLATION 'UNCONSTITUTIONA",
+   "published": "2026-12-17T14:03:08-05:00",
+   "link": "https://www.foxnews.com/politics/senate-overrides-trumps-epstein-files-veto-tuberville-casts-lone-no-vote",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "vetoes",
+     "epstein",
+     "files"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+   "dek": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.",
+   "opening": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls. (Image credit: Jim Watson)",
+   "published": "2026-12-17T13:25:13-05:00",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "export control",
+     "nvidia"
+    ],
+    "obj_x_alleges-china-chips-facilitated": [
+     "nvidia",
+     "chips"
+    ],
+    "obj_thehouse_ceo-classified-hearing-house": [
+     "nvidia",
+     "hearing"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump advocates for an Epstein Victims Bill of Rights after controversial veto",
+   "dek": "In the wake of his controversial veto of the Epstein Files Transparency Act II, President Donald Trump is urging Congress to pass an Epstein Victims Bill of Rights.",
+   "opening": "President Donald Trump , who controversially vetoed the Epstein Files Transparency Act II on Wednesday, is now urging Congress to push an Epstein Victims Bill of Rights. \"President Trump has done more for Epstein’s victims than anyone and is the only President to expose Jeffrey Epstein and his accomplices. He signed the Epstein Files Transparency Act and released over 3 million documents. The EFTA 2.0 is not only unconstitutional, but it would weaken protections for victims and cripple the Department of Justice by stripping resources away from the thousands of human trafficking investigations,\" White House spokeswoman Lauren Bis said in a statement provided to Fox News Digital. \"President Trump is calling on Congress to introduce the Epstein Victims Bill of Rights that would enact severe penalties for sex traffickers and strengthen protections for victims,\" she added. Reached by Fox News Digital by phone on Thursday, Rep. Thomas Massie — who has been championing the Epstein Files Transparency Act II — indicated that he had not heard about the proposed Epstein Victims Bill of Rights yet. Outgoing Rep. Brian Fitzpatrick, R-Pa., described the president's veto as an \"outrageous action\" during remarks on Thursday. The House voted to override Trump's veto on Thursday. HOUSE VOTES TO OVERRIDE TRUMP VETO OF EPSTEIN FILES BILL, SENDS MEASURE TO SENATE The president is calling on Congress to craft and pass this proposal that would permit \"qualifying victims and one attorney\" to examine",
+   "published": "2026-12-17T13:17:38-05:00",
+   "link": "https://www.foxnews.com/politics/trump-advocates-epstein-victims-bill-rights-controversial-veto",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Pope meets with Talarico, who said there are six sexes and compared Jesus to illegal immigrants",
+   "dek": "James Talarico called meeting and praying with Pope Leo XIV &quot;the highest honor&quot; and invited the pontiff to visit Texas, days after his Holy Family post.",
+   "opening": "Sen.-elect James Talarico, D-Texas, revealed Thursday that he met and prayed with Pope Leo XIV at the Vatican. Talarico shared a photo of him shaking the 71-year-old pontiff's hand and smiling in a post on X , calling the meeting \"the highest honor.\" \"It was the highest honor to meet and pray with Pope Leo,\" Talarico said in the post. \"I thanked him for his moral leadership on behalf of 'the least of these.'\" \"I also invited him to visit one of God’s finest works: the great state of Texas!\" POPE LEO URGES US TO WELCOME IMMIGRANTS IN AMERICA 250 SPEECH BEFORE VISITING GLOBAL MIGRANT HOT SPOT Talarico's office and the Vatican did not respond to Fox News Digital's request for comment Thursday. The meeting comes after Talarico compared the Holy Family to illegal immigrants in a video posted to X Sunday. \" If the Holy Family came to America today: Joseph would be picked up by [Immigration and Customs Enforcement (ICE)] on his way to work,\" Talarico said in the post. \"Mary would be detained when she left the maternity ward. \"And Baby Jesus would be locked in a cell at the Dilley Detention Center.\" JAMES TALARICO CLAIMS ICE WOULD LOCK UP BABY JESUS IN TEXAS IF THE HOLY FAMILY CAME TO AMERICA TODAY Talarico's remarks from Sunday drew swift criticism online, including from Rep. Brandon Gill, R-Texas, who called him a \"wolf in sheep's clothing.\" \"James Talarico isn't an idiot,\" Gill said in a social media post on Sunday. \"He's perfectly aware that what he's saying about history's great",
+   "published": "2026-12-17T13:15:06-05:00",
+   "link": "https://www.foxnews.com/politics/pope-meets-talarico-said-six-sexes-compared-jesus-illegal-immigrants",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "tx-sen": [
+     "talarico"
+    ],
+    "obj_afederal_administration-again-enforcement-fema": [
+     "immigration",
+     "enforcement"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Howard Lutnick in the Hot Seat",
+   "dek": "Commerce Secretary Howard Lutnick is expected to face bipartisan scrutiny from senators, especially over export controls on advanced A.I. processors.",
+   "opening": "",
+   "published": "2026-12-17T13:14:48+00:00",
+   "link": "https://www.nytimes.com/2026/12/17/business/dealbook/lutnick-testimony-congress.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "export control"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Senate Democrats block Dalilah Law aimed at revoking illegal immigrant CDLs",
+   "dek": "Adam Schiff blocked Jim Banks&apos; push to fast-track &quot;Dalilah Law,&quot; a bill banning commercial driver&apos;s licenses for people in the country illegally.",
+   "opening": "Sen. Adam Schiff , D-Calif., blocked an attempt by Sen. Jim Banks, R-Ind., on Wednesday to fast-track the \"Dalilah Law\" — named after California girl Dalilah Coleman, who was left in critical condition after a wreck caused by an illegal immigrant semi-truck driver. The bill would prohibit states from issuing commercial driver’s licenses (CDLs) to people in the country illegally, revoke licenses already issued to them and require CDL knowledge and skills tests to be administered in English. \"I can't wrap my mind around it: Democrats have decided that the interests of illegal immigrants is more important to them than saving families on the road,\" Banks told Fox News after Schiff objected to passing it on the Senate floor through unanimous consent, a procedural shortcut that allows legislation to advance only if no senator objects. TRUMP ADMIN INVESTIGATING 75 TRUCK DRIVER SCHOOLS FOR FRAUD, HELPING NON-CITIZENS GET LICENSES Schiff objected to the request, saying these immigrant drivers \"just want to make an honest living,\" halting the bill’s immediate passage and setting off a sharp debate over highway safety, immigration enforcement and the nation’s freight workforce. \"Today I stood with California's immigrant communities to block these xenophobic efforts,\" Schiff wrote on X. Schiff contended that immigrant drivers \"have a better safety record when it comes to deadly crashes than others,\" and warned that stripping those licenses would worsen driver shortages, disrupt supply ch",
+   "published": "2026-12-17T12:07:32-05:00",
+   "link": "https://www.foxnews.com/politics/senate-democrats-block-dalilah-law-aimed-revoking-illegal-immigrant-cdls",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_afederal_administration-again-enforcement-fema": [
+     "immigration",
+     "enforcement"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Iran's push into Africa triggers stark US sanctions warning to 3 nations",
+   "dek": "The State Department warns Mali, Burkina Faso and Niger they face secondary sanctions after a strategic deal with Iran, citing banking and energy risks.",
+   "opening": "The Trump administration has warned three African countries they face major sanctions for signing a ‘strategic’ deal with Iran . Mali, Burkina Faso and Niger signed a new agreement with the Iranian foreign minister earlier this week enabling Tehran to join the so-called Confederation of Sahel States. Relations between the three African countries and the West soured as military cooperation ended, with the end of a U.N. peacekeeping mission, the withdrawal of 1,500 French troops in 2023 and the U.S. handing over two air bases in Niger in 2024, leaving a power vacuum for Iran, Russia and other Western foes to exploit. IRAN TAPS FINANCIAL LIFELINE, RUSSIAN ARMS AS TRUMP ESCALATES 'CRUSHING' ECONOMIC WARFARE The State Department told Fox News Digital that the West African countries, in siding with Tehran, \"should expect to share in the isolation of a withering regime.\" Iran's foreign minister, Seyed Abbas Araghchi, fresh from signing an agreement with the three Sahel countries in Niamey, Niger, addressed reporters where he attacked Washington. \"We are obviously ready to share our experiences with other nations who are determined to stand fair against illegal and unjustified policies of… the United States against their country.\" The Sahel is a wide semi-arid stretch of land which runs from the Atlantic Ocean in the west toward the Red Sea in the north-east. Araghchi, in a post on X Monday highlighted the pact. \"Iran and the Confederation of Sahel States agreed to build a strategic ",
+   "published": "2026-12-17T11:18:16-05:00",
+   "link": "https://www.foxnews.com/world/irans-push-africa-triggers-stark-us-sanctions-warning-3-nations",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "russia-sanctions": [
+     "sanction"
+    ],
+    "iran": [
+     "iran",
+     "tehran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "New Asheville mayor skips Pledge of Allegiance, continuing her long-standing practice",
+   "dek": "Asheville, North Carolina, Mayor Kim Roney stood, but did not place her hand over her heart or recite the Pledge of Allegiance during a city council meeting.",
+   "opening": "Asheville, North Carolina's new mayor, Kim Roney, did not recite the Pledge of Allegiance during a Dec. 8 city council meeting. Footage of the assembly appears to show that as others recited the pledge, Roney stood silently and did not place her hand over her heart. \"As a person of faith and defender of the Constitution, I pray for discernment and work towards liberty and justice for all,\" Roney said in a statement to Fox News Digital. \"I am focused on the important work the City must do to recover fully from Hurricane Helene and deliver a safe, affordable Asheville where everyone belongs. I'm hopeful for our success because of caring neighbors who will hold us accountable to getting the work done in a way that's more transparent, inclusive, and efficient,\" the mayor added. Outgoing U.S. Rep. Nancy Mace, R-S.C., responding to footage of the episode, wrote in a post on X, \"Always the liberal white woman - they are gonna get us all killed.\" Roney, who had been serving as a city council member, won the mayoral contest last month, defeating incumbent Mayor Esther Manheimer. Refraining from reciting the Pledge of Allegiance is not a new development, as Roney had previously done the same while serving as a council member. MARCO RUBIO DELIVERS POWERFUL PATRIOTIC MESSAGE WHILE ACCEPTING PATRIOT AWARDS' TOP HONOR \"Appreciating diversity of representation, acknowledging my privilege, and respecting the rights of individuals to peacefully participate in public meetings, I personally exe",
+   "published": "2026-12-17T11:17:20-05:00",
+   "link": "https://www.foxnews.com/politics/new-asheville-mayor-skips-pledge-allegiance-continuing-her-longstanding-practice",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_council-escorted-gavel-georgia": [
+     "mayor",
+     "meeting",
+     "council"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Is It Over for Nvidia? Plus. . .",
+   "dek": "In today&#8217;s Front Page, Joe Nocera says Nvidia is in big trouble. A Fight Club over daylight saving time. Jed Rubenfeld on why Minnesota&#8217;s murder case against a Border Patrol agent could collapse. And more.",
+   "opening": "It&#8217;s Thursday, December 17. This is The Front Page , your daily window into the world of The Free Press &#8212;and our take on the world at large. Today: Jed Rubenfeld breaks down the case against the agent who killed Alex Pretti. And much more. But first: Can Jensen Huang survive? It&#8217;s been just three weeks since Jensen Huang&#8217;s shocking return as Nvidia&#8217;s CEO. There was a triumphant feel to the comeback. The scandal over his affair with an alleged Chinese intelligence asset may have been in full swing, but the company&#8217;s stock surged. Huang, it seemed for a second, was invincible. Well, fast-forward to today and Huang is looking a lot more human. The company&#8217;s stock is plumbing fresh depths; Huang reportedly admitted to more affairs with foreign nationals last week; and Howard Lutnick&#8217;s testimony in Congress today could prove as decisive to Huang&#8217;s future as to the commerce secretary&#8217;s. The upshot of the last three weeks? If Huang thought he could just ride this one out, he was sorely mistaken. But how about Nvidia? Whether or not Huang hangs on, what does the future hold for arguably the most important company in the world? Read Joe Nocera to find out. &#8212;The Editors Welcome to Day Five of the 12 Days of The Free Press , where giving a Free Press subscription can win you exclusive prizes. Today&#8217;s giveaway is a private, candid conversation with Abigail Shrier . Gift a Free Press subscription to get some tough lov",
+   "published": "2026-12-17T11:01:25+00:00",
+   "link": "https://www.thefp.com/p/is-it-over-for-nvidia-plus-daylight-saving-alex-pretti-more",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_thehouse_ceo-classified-hearing-house": [
+     "nvidia",
+     "jensen",
+     "huang"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "House votes to override Trump veto of Epstein files bill, sends measure to Senate",
+   "dek": "The House voted to override Trump’s veto of a bill requiring the Justice Department to release unredacted Jeffrey Epstein records. The measure now needs a two-thirds vote in the Senate.",
+   "opening": "The House of Representatives voted Thursday to pass the Epstein Files Transparency Act II over the veto of President Donald Trump, easily clearing the two-thirds majority needed to override a veto and send the measure to the Senate. The bill, which requires the Justice Department to release unredacted Jeffrey Epstein records and imposes criminal penalties for withholding them, now needs a two-thirds majority in the Senate to become law. The bill was initially passed by the House on Dec. 1, with just four Republicans voting against it: Reps. Tom McClintock, R-Calif., Pete Sessions, R-Texas, Clay Higgins, R-La., and John Rutherford, R-Fla. On Dec. 2, the Senate passed the legislation by unanimous consent, sending it to Trump's desk. Trump vetoed the legislation late Wednesday , calling it \"unconstitutional\" and warning it could endanger victims and witnesses. HOUSE VETOES EPSTEIN BILL, CALLS IT ‘UNCONSTITUTIONAL’ All Democrats who voted supported overriding Trump's veto, while just three Republicans voted against overriding the veto. Ahead of the vote, Rep. Nancy Mace, R-S.C., one of the bill's original sponsors, told Fox News Digital she expected the House to \"overwhelmingly\" override Trump's veto, insisting Republicans are \"not the party of pedophile protectors .\" The bill's other original sponsors — Reps. Brian Fitzpatrick, R-Pa., Thomas Massie, R-Ky., and Ro Khanna, D-Calif. — took to the House floor to challenge Trump's justification for vetoing the legislation. \"We're goi",
+   "published": "2026-12-17T10:43:59-05:00",
+   "link": "https://www.foxnews.com/politics/house-votes-override-trump-veto-epstein-files-bill-sends-measure-senate",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "vetoes",
+     "epstein",
+     "files",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Kamala Harris says she's 'actively' mulling a 2028 White House bid",
+   "dek": "Former Vice President Kamala Harris, who lost the 2024 presidential election, said that she is &quot;actively&quot; considering a 2028 White House bid.",
+   "opening": "Former Vice President Kamala Harris says that she is \"actively\" considering a 2028 presidential bid, but has not arrived at a decision yet. \"Now, a couple months after the midterms, looking ahead to 2028, are you actively considering potentially running for president again?\" reporter Aaron Parnas asked Harris on an episode of \" The Parnas Perspective .\" KAMALA HARRIS BACKS AOC'S SENATE BID, VOWS 'TO HELP HER ANY WAY' SHE CAN \"I am actively thinking about it. But I have truthfully not made a decision,\" Harris replied. She added that whoever is considering a presidential bid, \"and certainly whoever becomes president ... has to have one thing on their mind, which is about being ruthless about delivering for the American people on affordability, on accountability, on AI.\" SUNNY HOSTIN SAYS KAMALA HARRIS SHOULDN'T RUN IN 2028, NAMES HER DEMOCRATIC FRONTRUNNER The Democrat decisively lost the 2024 contest to then-former President Donald Trump. Back in April, when Rev. Al Sharpton asked Harris if she would run again, she said , \"I might. I'm thinking about it.\" HARRIS KEEPS 2028 DOOR OPEN AS SHE HITS MIDTERM CAMPAIGN TRAIL, WARNS '28 WON'T MATTER' WITHOUT 2026 If she chooses to run in 2028, it would mark her third White House bid, as she also previously announced a run in 2019, but then dropped out later that same year before voting began in the 2020 Democratic primary.",
+   "published": "2026-12-17T10:23:14-05:00",
+   "link": "https://www.foxnews.com/politics/kamala-harris-actively-mulling-2028-white-house-bid",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Hillary Clinton gives blunt 4-word answer when asked about joining 2028 Democratic ticket",
+   "dek": "Former Secretary of State Hillary Clinton says people have approached her about a 2028 vice presidential bid, but she&apos;d rather do the podcast.",
+   "opening": "Former Secretary of State Hillary Clinton revealed during a podcast interview aired Wednesday that people have approached her about joining the 2028 Democratic presidential ticket. When asked about potential 2028 female vice presidential candidates during an episode of the \"On with Kara Swisher\" podcast, which she co-hosts, Clinton also said former first lady Michelle Obama was \"totally uninterested\" in running. \"And what about being a vice presidential candidate?\" Swisher asked Clinton. \"Obviously, that's where the opportunity is.\" \"Yeah, but you don't have to run to be a vice presidential [candidate], right?\" Clinton said. KATHY HOCHUL ENTERTAINS MASSIVE POLITICAL PROMOTION AS DEMOCRATS LOOK AHEAD TO 2028 \"Is there anyone that we're not thinking about here that is, you know, besides me, Hillary,\" Swisher asked. \"Yeah. Well, I think you should launch your committee right now. You could throw your hat in the ring, Kara, don't you think?\" Clinton said. DEMOCRATIC PARTY CHAIR AGREES HE'LL BE 'FURIOUS' IF 2028 LINEUP IS ALL STRAIGHT WHITE MEN \"No, I do not think [that]. I think that would be ridiculous. But are there any women in the race you're hoping to get?\" Swisher said. \"I mean, obviously Michelle Obama's name always comes up.\" \"She is totally uninterested. She has made that abundantly clear,\" Clinton replied. FORMER FIRST LADY JILL BIDEN DOUBTS SHE'LL SEE A WOMAN PRESIDENT IN HER LIFETIME \"She loves her life. She loves her podcasting and she, you know, and she has influenc",
+   "published": "2026-12-17T09:25:53-05:00",
+   "link": "https://www.foxnews.com/politics/hillary-clinton-blunt-4-word-answer-joining-2028-democratic-ticket",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thesenat_democrats-end-filibuster-obama": [
+     "obama",
+     "democrats"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+   "dek": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
+   "opening": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president. (Image credit: Martin Bureau)",
+   "published": "2026-12-17T07:13:24-05:00",
+   "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "vetoes",
+     "epstein"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Beloved Christmas markets on high security alert amid terror fears",
+   "dek": "The U.S. and the United Kingdom are warning that Europe&apos;s popular Christmas markets could become &quot;targets for terrorist attacks&quot; and potential violence.",
+   "opening": "Europe’s beloved Christmas markets are under growing security pressure this holiday season as countries including the United States and the United Kingdom are warning they could become \"targets for terrorist attacks\" and potential violence. The developments come after German police detained a Jordanian student over suspicious social media activity just after Thanksgiving, prompting a temporary shutdown of the Christmas market in Trier. German police also reportedly detained a 38-year-old Iraqi man believed to have ties to the Islamic State terrorist group after a tip about a potential attack on a Christmas market in Cologne. The British city of Coventry, which has a population of around 350,000, recently announced that its annual Earlsdon Christmas Market, which was set to open Thursday, was canceled this year over security concerns. \"West Midlands Police has advised the event organizers that the event needs approved protective barriers that stop vehicles getting into crowded areas,\" Coventry City Council wrote on Facebook. \"Without them, they cannot support the road closure. Keeping people safe must come first.\" JORDANIAN STUDENT ARRESTED AFTER 'SERIOUS THREAT' FORCES GERMAN CHRISTMAS MARKET TO CLOSE On the U.K. government website's foreign travel section for dozens of countries — including Austria, Belgium, Czech Republic, Denmark, France, Germany , Italy, the Netherlands, Poland, Sweden and Switzerland — citizens are being advised: \"During the festive period, Christmas mar",
+   "published": "2026-12-17T07:05:14-05:00",
+   "link": "https://www.foxnews.com/world/beloved-christmas-markets-high-security-alert-amid-terror-fears",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "shutdown": [
+     "shutdown"
+    ],
+    "obj_thepenta_aid-government-halt-hegseth": [
+     "potential",
+     "shutdown"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "A Day in the Sex Life of Jensen Huang",
+   "dek": "",
+   "opening": "",
+   "published": "2026-12-17T07:00:00-05:00",
+   "link": "https://www.theatlantic.com/newsletters/2026/12/jensen-huang-sex-diaries/689806/?utm_source=feed",
+   "videoId": null,
+   "publication": "atlantic",
+   "source": "atlantic",
+   "station": "LI",
+   "matched": {
+    "obj_thehouse_ceo-classified-hearing-house": [
+     "jensen",
+     "huang"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Lone Star exodus? Wealthy Texans eye booming Florida billionaire hub after state turns blue, execs say",
+   "dek": "Even without an income tax incentive, wealthy Texans are eyeing South Florida&apos;s booming West Palm Beach market after November&apos;s midterm shift, top developers say.",
+   "opening": "EXCLUSIVE: For years, Texas and Florida went head-to-head in a two-state tug-of-war for wealthy Americans fleeing high taxes in New York and California. Now, South Florida developers and investors alike say affluent Texans themselves are packing up for the Sunshine State. On the heels of November's midterm elections , Miami-based Mast Capital is reporting growing interest from Texas-based buyers across its portfolio, including two contracts secured by Lone Star buyers at Cipriani Residences Miami in November alone and surging domestic demand at Banyan Tree Residences West Palm Beach. \"Political and economic developments can certainly influence the timing of decisions that people have already been considering,\" Mast Capital founder and CEO Camilo Miguel Jr. told Fox News Digital. \"There is, however, an important distinction between what brings a decision forward and what ultimately gives someone the conviction to make it.\" \"The desirability of Florida has been increasing over a long period of time, and I think that has to do with the lifestyle, the culture, the politics, the predictability of policy, all of those things coming together,\" Mast Capital Chief Investment Officer Jordan Kornberg also told Fox News Digital. ANTHROPIC'S $1.5 TRILLION IPO SETS OFF A FRESH WAVE OF TECH WEALTH HEADING FOR SOUTH FLORIDA \"And frankly, if you see oil businesses in Texas moving in a significant way to Florida,\" Kornberg added, \"that's only going to further drive that many more people and bu",
+   "published": "2026-12-17T06:00:28-05:00",
+   "link": "https://www.foxbusiness.com/real-estate/lone-star-exodus-wealthy-texans-eye-booming-florida-billionaire-hub-after-state-turns-blue-execs-say",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Iran War Pushed Global Coal Use to a Record High",
+   "dek": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.",
+   "opening": "",
+   "published": "2026-12-17T06:00:06+00:00",
+   "link": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "diesel": [
+     "hormuz",
+     "strait of"
+    ],
+    "iran": [
+     "iran"
+    ],
+    "hormuz": [
+     "hormuz"
+    ],
+    "iran-war": [
+     "iran war"
+    ]
+   },
+   "baseline": false
+  }
+ ],
+ "log": []
+}
