@@ -2878,8 +2878,8 @@ const LEGISLATION_DATA = [
     "name": "Farm, Food, and National Security Act of 2026",
     "meta": "H.R. 11270 · Passed House · Agriculture",
     "id": "hr-119-11270",
-    "rc": 2,
-    "mm": 0.859
+    "rc": 3,
+    "mm": 0.814
   },
   {
     "name": "Registration Review of Glyphosate Act of 2026",
