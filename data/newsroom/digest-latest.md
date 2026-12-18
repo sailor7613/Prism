@@ -1,9 +1,9 @@
 # Newsroom digest — 2026-12-18
 
-Register: 275 objects · this scan: 0 new, 3 seen again, 0 returned.
+Register: 276 objects · this scan: 0 new, 0 seen again, 0 returned.
 
-## Queued for drafting (0)
-- (nothing cleared the bar)
+## Queued for drafting (1)
+- **Epstein Files Transparency Act II — Senate overriding the veto (Veto Overridden)** — bill · voted · holder: the Senate · formed 2026-12-17 · 0 outlets (peak 0) · `obj_bill_hr-119-185`
 
 ## Permanence breaks (went silent while unresolved)
 - **Doechii sued by singer Gotye for sample on her song Anxiety** — suit · sued · holder: ? · formed 2026-12-13 · 4 outlets (peak 4) · `obj_x_anxiety-doechii-gotye-sample` · silent 5d after 3 scans

@@ -2576,7 +2576,9 @@ const LEGISLATION_DATA = [
   {
     "name": "Epstein Files Transparency Act II",
     "meta": "H.R. 185 · Vetoed · Law",
-    "id": "hr-119-185"
+    "id": "hr-119-185",
+    "rc": 1,
+    "mm": 0.98
   },
   {
     "name": "JUDGES Act of 2024",
@@ -2876,8 +2878,8 @@ const LEGISLATION_DATA = [
     "name": "Farm, Food, and National Security Act of 2026",
     "meta": "H.R. 11270 · Passed House · Agriculture",
     "id": "hr-119-11270",
-    "rc": 1,
-    "mm": 0.865
+    "rc": 2,
+    "mm": 0.859
   },
   {
     "name": "Registration Review of Glyphosate Act of 2026",
