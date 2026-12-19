@@ -1,6 +1,6 @@
 # Newsroom digest — 2026-12-19
 
-Register: 284 objects · this scan: 4 new, 0 seen again, 0 returned.
+Register: 284 objects · this scan: 0 new, 4 seen again, 0 returned.
 
 ## Queued for drafting (0)
 - (nothing cleared the bar)
@@ -12,10 +12,7 @@ Register: 284 objects · this scan: 4 new, 0 seen again, 0 returned.
 - none today
 
 ## New objects (all)
-- **NCAA Seeks To Block Texas Tech QB From Playoff Game** — ruling · ruled · holder: ? · formed 2026-12-19 · 3 outlets (peak 3) · `obj_x_block-game-ncaa-playoff`
-- **What to know about Elizabeth Holmes and her fight to get her fraud conviction thrown out** — indictment · charged · holder: ? · formed 2026-12-19 · 3 outlets (peak 3) · `obj_x_about-conviction-elizabeth-fight`
-- **Luigi Mangione apologizes at his sentencing hearing to the family of his victim , UnitedHealthcare CEO Brian Thompson** — hearing · compelled · holder: ? · formed 2026-12-19 · 3 outlets (peak 3) · `obj_x_apologizes-brian-ceo-family`
-- **US soldier convicted of wire fraud in case involving Polymarket bets on Maduro ouster in Venezuela** — indictment · charged · holder: ? · formed 2026-12-19 · 3 outlets (peak 3) · `obj_x_bets-case-convicted-fraud`
+- none
 
 ## Watching (74)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
