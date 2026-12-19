@@ -1,4 +1,4 @@
-# Newsroom digest — 2026-12-18
+# Newsroom digest — 2026-12-19
 
 Register: 276 objects · this scan: 0 new, 1 seen again, 0 returned.
 
@@ -6,7 +6,7 @@ Register: 276 objects · this scan: 0 new, 1 seen again, 0 returned.
 - (nothing cleared the bar)
 
 ## Permanence breaks (went silent while unresolved)
-- **Doechii sued by singer Gotye for sample on her song Anxiety** — suit · sued · holder: ? · formed 2026-12-13 · 4 outlets (peak 4) · `obj_x_anxiety-doechii-gotye-sample` · silent 5d after 3 scans
+- **Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her** — appointment · personnel · holder: ? · formed 2026-12-14 · 23 outlets (peak 23) · `obj_x_council-escorted-gavel-georgia` · silent 5d after 5 scans
 
 ## Returned after a break
 - none today

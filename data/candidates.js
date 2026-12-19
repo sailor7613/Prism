@@ -1,15 +1,15 @@
 // Auto-generated — legislative: scripts/fetch-activity.js · news: scripts/fetch-news.js
-// 2026-12-18T19:52:30.490Z · 13 legislative + 5 news (GDELT, 3d)
+// 2026-12-19T00:43:26.844Z · 13 legislative + 5 news (GDELT, 3d)
 // Consumed by the admin-surface 📡 newsroom → PrismDB.importCandidates
 window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-221",
     "source": "legislative",
-    "ts": 1797623518179,
+    "ts": 1797640959122,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-221",
-      "salience": 0.838,
+      "salience": 0.837,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/221",
       "votes": [
         {
@@ -262,11 +262,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-2913",
     "source": "legislative",
-    "ts": 1797623518179,
+    "ts": 1797640959122,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-2913",
-      "salience": 0.823,
+      "salience": 0.822,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2913",
       "votes": [
         {
@@ -534,11 +534,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hjres-119-210",
     "source": "legislative",
-    "ts": 1797623518179,
+    "ts": 1797640959122,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hjres-119-210",
-      "salience": 0.796,
+      "salience": 0.795,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/210",
       "votes": [
         {
@@ -789,11 +789,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-213",
     "source": "legislative",
-    "ts": 1797623518179,
+    "ts": 1797640959122,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-213",
-      "salience": 0.788,
+      "salience": 0.787,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/213",
       "votes": [
         {
@@ -1045,11 +1045,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hjres-119-213",
     "source": "legislative",
-    "ts": 1797623518179,
+    "ts": 1797640959122,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hjres-119-213",
-      "salience": 0.765,
+      "salience": 0.764,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/213",
       "votes": [
         {
@@ -1292,11 +1292,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-204",
     "source": "legislative",
-    "ts": 1797623518179,
+    "ts": 1797640959122,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-204",
-      "salience": 0.743,
+      "salience": 0.742,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/204",
       "votes": [
         {
@@ -1537,7 +1537,7 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-2347",
     "source": "legislative",
-    "ts": 1797623518179,
+    "ts": 1797640959122,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-2347",
@@ -2064,11 +2064,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-11270",
     "source": "legislative",
-    "ts": 1797623518179,
+    "ts": 1797640959122,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-11270",
-      "salience": 0.594,
+      "salience": 0.593,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
       "votes": [
         {
@@ -2589,7 +2589,7 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-197",
     "source": "legislative",
-    "ts": 1797623518179,
+    "ts": 1797640959122,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-197",
@@ -2846,11 +2846,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-7008",
     "source": "legislative",
-    "ts": 1797623518179,
+    "ts": 1797640959122,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-7008",
-      "salience": 0.508,
+      "salience": 0.507,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/7008",
       "votes": [
         {
@@ -3103,11 +3103,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-9340",
     "source": "legislative",
-    "ts": 1797623518179,
+    "ts": 1797640959122,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-9340",
-      "salience": 0.472,
+      "salience": 0.471,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9340",
       "votes": [
         {
@@ -3360,11 +3360,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-185",
     "source": "legislative",
-    "ts": 1797623518179,
+    "ts": 1797640959122,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-185",
-      "salience": 0.441,
+      "salience": 0.44,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/185",
       "votes": [
         {
@@ -3615,7 +3615,7 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_s-119-4668",
     "source": "legislative",
-    "ts": 1797623518179,
+    "ts": 1797640959122,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "s-119-4668",
@@ -3872,12 +3872,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_bill-epstein-files",
     "source": "news",
-    "ts": 1797623550488,
+    "ts": 1797641006841,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.458,
+      "salience": 0.428,
       "articles": [
         {
           "title": "Trump Vetoes Bill Releasing More Epstein Files | News Radio 690 KTSM",
@@ -3922,12 +3922,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_alabama-congressional-court",
     "source": "news",
-    "ts": 1797623550488,
+    "ts": 1797641006841,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.434,
+      "salience": 0.403,
       "articles": [
         {
           "title": "Supreme Court tosses lower court ruling , permits Alabama GOP congressional map",
@@ -3979,12 +3979,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_close-come-decades",
     "source": "news",
-    "ts": 1797623550488,
+    "ts": 1797641006841,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.434,
+      "salience": 0.403,
       "articles": [
         {
           "title": "Mitch McConnell official portrait unveiled as decades of Senate service come to a close",
@@ -4036,12 +4036,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_alabama-congressional-court",
     "source": "news",
-    "ts": 1797623550488,
+    "ts": 1797641006841,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.434,
+      "salience": 0.403,
       "articles": [
         {
           "title": "Supreme Court Overturns Ruling On Alabama Congressional Maps",
@@ -4093,12 +4093,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_case-court-gun",
     "source": "news",
-    "ts": 1797623550488,
+    "ts": 1797641006841,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.434,
+      "salience": 0.403,
       "articles": [
         {
           "title": "Supreme Court To Hear New Jersey Gun Magazine Case",
