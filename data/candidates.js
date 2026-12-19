@@ -1,15 +1,15 @@
 // Auto-generated — legislative: scripts/fetch-activity.js · news: scripts/fetch-news.js
-// 2026-12-19T00:43:26.844Z · 13 legislative + 5 news (GDELT, 3d)
+// 2026-12-19T09:27:37.888Z · 13 legislative + 9 news (GDELT, 3d)
 // Consumed by the admin-surface 📡 newsroom → PrismDB.importCandidates
 window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-221",
     "source": "legislative",
-    "ts": 1797640959122,
+    "ts": 1797672446995,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-221",
-      "salience": 0.837,
+      "salience": 0.836,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/221",
       "votes": [
         {
@@ -262,11 +262,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-2913",
     "source": "legislative",
-    "ts": 1797640959122,
+    "ts": 1797672446995,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-2913",
-      "salience": 0.822,
+      "salience": 0.821,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2913",
       "votes": [
         {
@@ -534,11 +534,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hjres-119-210",
     "source": "legislative",
-    "ts": 1797640959122,
+    "ts": 1797672446995,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hjres-119-210",
-      "salience": 0.795,
+      "salience": 0.793,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/210",
       "votes": [
         {
@@ -789,11 +789,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-213",
     "source": "legislative",
-    "ts": 1797640959122,
+    "ts": 1797672446995,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-213",
-      "salience": 0.787,
+      "salience": 0.785,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/213",
       "votes": [
         {
@@ -1045,11 +1045,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hjres-119-213",
     "source": "legislative",
-    "ts": 1797640959122,
+    "ts": 1797672446995,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hjres-119-213",
-      "salience": 0.764,
+      "salience": 0.762,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/213",
       "votes": [
         {
@@ -1292,11 +1292,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-204",
     "source": "legislative",
-    "ts": 1797640959122,
+    "ts": 1797672446995,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-204",
-      "salience": 0.742,
+      "salience": 0.741,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/204",
       "votes": [
         {
@@ -1537,11 +1537,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-2347",
     "source": "legislative",
-    "ts": 1797640959122,
+    "ts": 1797672446995,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-2347",
-      "salience": 0.694,
+      "salience": 0.692,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
       "votes": [
         {
@@ -2064,11 +2064,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-11270",
     "source": "legislative",
-    "ts": 1797640959122,
+    "ts": 1797672446995,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-11270",
-      "salience": 0.593,
+      "salience": 0.592,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
       "votes": [
         {
@@ -2589,11 +2589,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-197",
     "source": "legislative",
-    "ts": 1797640959122,
+    "ts": 1797672446995,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-197",
-      "salience": 0.517,
+      "salience": 0.515,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/197",
       "votes": [
         {
@@ -2846,11 +2846,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-7008",
     "source": "legislative",
-    "ts": 1797640959122,
+    "ts": 1797672446995,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-7008",
-      "salience": 0.507,
+      "salience": 0.505,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/7008",
       "votes": [
         {
@@ -3103,11 +3103,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-9340",
     "source": "legislative",
-    "ts": 1797640959122,
+    "ts": 1797672446995,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-9340",
-      "salience": 0.471,
+      "salience": 0.47,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9340",
       "votes": [
         {
@@ -3360,11 +3360,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-185",
     "source": "legislative",
-    "ts": 1797640959122,
+    "ts": 1797672446995,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-185",
-      "salience": 0.44,
+      "salience": 0.438,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/185",
       "votes": [
         {
@@ -3615,11 +3615,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_s-119-4668",
     "source": "legislative",
-    "ts": 1797640959122,
+    "ts": 1797672446995,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "s-119-4668",
-      "salience": 0.285,
+      "salience": 0.283,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
       "votes": [
         {
@@ -3870,14 +3870,157 @@ window.PRISM_CANDIDATES = [
     "status": "new"
   },
   {
-    "cid": "cand_news_bill-epstein-files",
+    "cid": "cand_news_2028-gallego-possible",
     "source": "news",
-    "ts": 1797641006841,
+    "ts": 1797672457887,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.428,
+      "salience": 0.672,
+      "articles": [
+        {
+          "title": "Sen . Gallego Talks Possible 2028 Presidential Run | KOA 850 AM & 94 . 1 FM",
+          "url": "https://koacolorado.iheart.com/content/2026-12-18-sen-gallego-talks-possible-2028-presidential-run/",
+          "domain": "koacolorado.iheart.com",
+          "seendate": "2026-12-19T01:00:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b259be227aca846fd6b78b9?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        },
+        {
+          "title": "Sen . Gallego Talks Possible 2028 Presidential Run",
+          "url": "https://700wlw.iheart.com/content/2026-12-18-sen-gallego-talks-possible-2028-presidential-run/",
+          "domain": "700wlw.iheart.com",
+          "seendate": "2026-12-19T01:00:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b259be227aca846fd6b78b9?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        },
+        {
+          "title": "Sen . Gallego Talks Possible 2028 Presidential Run",
+          "url": "https://943wsc.iheart.com/content/2026-12-18-sen-gallego-talks-possible-2028-presidential-run/",
+          "domain": "943wsc.iheart.com",
+          "seendate": "2026-12-19T01:00:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b259be227aca846fd6b78b9?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        },
+        {
+          "title": "Sen . Gallego Talks Possible 2028 Presidential Run",
+          "url": "https://talkradio1080.iheart.com/content/2026-12-18-sen-gallego-talks-possible-2028-presidential-run/",
+          "domain": "talkradio1080.iheart.com",
+          "seendate": "2026-12-19T01:00:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b259be227aca846fd6b78b9?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        },
+        {
+          "title": "Sen . Gallego Talks Possible 2028 Presidential Run | News Radio 105 . 5 WERC",
+          "url": "https://wercfm.iheart.com/content/2026-12-18-sen-gallego-talks-possible-2028-presidential-run/",
+          "domain": "wercfm.iheart.com",
+          "seendate": "2026-12-19T01:00:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b259be227aca846fd6b78b9?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        }
+      ]
+    },
+    "title": "Sen . Gallego Talks Possible 2028 Presidential Run",
+    "summary": "2026-12-19 koacolorado.iheart.com: Sen . Gallego Talks Possible 2028 Presidential Run | KOA 850 AM & 94 . 1 FM\n2026-12-19 700wlw.iheart.com: Sen . Gallego Talks Possible 2028 Presidential Run\n2026-12-19 943wsc.iheart.com: Sen . Gallego Talks Possible 2028 Presidential Run\n2026-12-19 talkradio1080.iheart.com: Sen . Gallego Talks Possible 2028 Presidential Run\n2026-12-19 wercfm.iheart.com: Sen . Gallego Talks Possible 2028 Presidential Run | News Radio 105 . 5 WERC",
+    "framingDraft": null,
+    "suggestedAxes": null,
+    "prevalentAxisGuess": null,
+    "members": [],
+    "bills": [],
+    "fitness": null,
+    "status": "new"
+  },
+  {
+    "cid": "cand_news_100-agenda-congress",
+    "source": "news",
+    "ts": 1797672457886,
+    "raw": {
+      "method": "gdelt_docapi_v1",
+      "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
+      "timespan": "3d",
+      "salience": 0.562,
+      "articles": [
+        {
+          "title": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
+          "url": "https://www.ksat.com/news/politics/2026/12/18/democratic-leader-jeffries-unveils-agenda-for-the-first-100-hours-of-the-new-congress/",
+          "domain": "ksat.com",
+          "seendate": "2026-12-19T01:00:00Z",
+          "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/XABIMKE63ZAVVI5WRYSC7DOWTA.jpg?api_key=ksat_9a37fc89631abedf"
+        },
+        {
+          "title": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
+          "url": "https://www.nvdaily.com/associated_press_national/democratic-leader-jeffries-unveils-agenda-for-the-first-100-hours-of-the-new-congress/article_939d1b54-8ada-5ddf-95c7-b679a45bd987.html",
+          "domain": "nvdaily.com",
+          "seendate": "2026-12-19T01:00:00Z",
+          "image": "https://bloximages.newyork1.vip.townnews.com/nvdaily.com/content/tncms/assets/v3/editorial/9/68/968a8838-9574-5a09-b561-6a08a07aacab/6b2439f175786.image.jpg?crop=1763%2C926%2C0%2C124"
+        },
+        {
+          "title": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
+          "url": "https://mymotherlode.com/news/national/general-election/11400766/democratic-leader-jeffries-unveils-agenda-for-the-first-100-hours-of-the-new-congress.html",
+          "domain": "mymotherlode.com",
+          "seendate": "2026-12-19T01:00:00Z",
+          "image": "https://mymotherlode.com/wp-content/uploads/2026/12/AP_0ad98b89f6654dc49919f166ddd25076_f7b846cf7f.jpg"
+        }
+      ]
+    },
+    "title": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
+    "summary": "2026-12-19 ksat.com: Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress\n2026-12-19 nvdaily.com: Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress\n2026-12-19 mymotherlode.com: Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
+    "framingDraft": null,
+    "suggestedAxes": null,
+    "prevalentAxisGuess": null,
+    "members": [],
+    "bills": [],
+    "fitness": null,
+    "status": "new"
+  },
+  {
+    "cid": "cand_news_becomes-doj-epstein",
+    "source": "news",
+    "ts": 1797672457887,
+    "raw": {
+      "method": "gdelt_docapi_v1",
+      "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
+      "timespan": "3d",
+      "salience": 0.562,
+      "articles": [
+        {
+          "title": "Republican - led state becomes first to sue DOJ over Epstein after Trump veto override",
+          "url": "https://wiky.com/2026/12/18/republican-led-state-becomes-first-to-sue-doj-over-epstein-after-trump-veto-override/",
+          "domain": "wiky.com",
+          "seendate": "2026-12-19T01:00:00Z",
+          "image": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/18/2026-12-18T224646Z_1_LYNXNPEMBH240_RTROPTP_3_USA-TRUMP-EPSTEIN.JPG"
+        },
+        {
+          "title": "Republican - led state becomes first to sue DOJ over Epstein after Trump veto override",
+          "url": "https://mymixfm.com/2026/12/18/republican-led-state-becomes-first-to-sue-doj-over-epstein-after-trump-veto-override/",
+          "domain": "mymixfm.com",
+          "seendate": "2026-12-19T01:00:00Z",
+          "image": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/18/2026-12-18T224646Z_1_LYNXNPEMBH240_RTROPTP_3_USA-TRUMP-EPSTEIN.JPG"
+        },
+        {
+          "title": "Republican - led state becomes first to sue DOJ over Epstein after Trump veto override",
+          "url": "https://hot96.com/2026/12/18/republican-led-state-becomes-first-to-sue-doj-over-epstein-after-trump-veto-override/",
+          "domain": "hot96.com",
+          "seendate": "2026-12-19T01:00:00Z",
+          "image": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/18/2026-12-18T224646Z_1_LYNXNPEMBH240_RTROPTP_3_USA-TRUMP-EPSTEIN.JPG"
+        }
+      ]
+    },
+    "title": "Republican - led state becomes first to sue DOJ over Epstein after Trump veto override",
+    "summary": "2026-12-19 wiky.com: Republican - led state becomes first to sue DOJ over Epstein after Trump veto override\n2026-12-19 mymixfm.com: Republican - led state becomes first to sue DOJ over Epstein after Trump veto override\n2026-12-19 hot96.com: Republican - led state becomes first to sue DOJ over Epstein after Trump veto override",
+    "framingDraft": null,
+    "suggestedAxes": null,
+    "prevalentAxisGuess": null,
+    "members": [],
+    "bills": [],
+    "fitness": null,
+    "status": "new"
+  },
+  {
+    "cid": "cand_news_bill-epstein-files",
+    "source": "news",
+    "ts": 1797672457887,
+    "raw": {
+      "method": "gdelt_docapi_v1",
+      "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
+      "timespan": "3d",
+      "salience": 0.373,
       "articles": [
         {
           "title": "Trump Vetoes Bill Releasing More Epstein Files | News Radio 690 KTSM",
@@ -3922,12 +4065,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_alabama-congressional-court",
     "source": "news",
-    "ts": 1797641006841,
+    "ts": 1797672457886,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.403,
+      "salience": 0.349,
       "articles": [
         {
           "title": "Supreme Court tosses lower court ruling , permits Alabama GOP congressional map",
@@ -3979,12 +4122,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_close-come-decades",
     "source": "news",
-    "ts": 1797641006841,
+    "ts": 1797672457887,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.403,
+      "salience": 0.349,
       "articles": [
         {
           "title": "Mitch McConnell official portrait unveiled as decades of Senate service come to a close",
@@ -4036,12 +4179,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_alabama-congressional-court",
     "source": "news",
-    "ts": 1797641006841,
+    "ts": 1797672457887,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.403,
+      "salience": 0.349,
       "articles": [
         {
           "title": "Supreme Court Overturns Ruling On Alabama Congressional Maps",
@@ -4093,12 +4236,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_case-court-gun",
     "source": "news",
-    "ts": 1797641006841,
+    "ts": 1797672457887,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.403,
+      "salience": 0.349,
       "articles": [
         {
           "title": "Supreme Court To Hear New Jersey Gun Magazine Case",
@@ -4139,6 +4282,63 @@ window.PRISM_CANDIDATES = [
     },
     "title": "Supreme Court To Hear New Jersey Gun Magazine Case",
     "summary": "2026-12-16 kste.iheart.com: Supreme Court To Hear New Jersey Gun Magazine Case\n2026-12-16 newsradio1470.iheart.com: Supreme Court To Hear New Jersey Gun Magazine Case\n2026-12-16 kfyi.iheart.com: Supreme Court To Hear New Jersey Gun Magazine Case\n2026-12-16 patriotla.iheart.com: Supreme Court To Hear New Jersey Gun Magazine Case | The Patriot KEIB AM 1150\n2026-12-16 talkradio1080.iheart.com: Supreme Court To Hear New Jersey Gun Magazine Case",
+    "framingDraft": null,
+    "suggestedAxes": null,
+    "prevalentAxisGuess": null,
+    "members": [],
+    "bills": [],
+    "fitness": null,
+    "status": "new"
+  },
+  {
+    "cid": "cand_news_banking-bias-details",
+    "source": "news",
+    "ts": 1797672457887,
+    "raw": {
+      "method": "gdelt_docapi_v1",
+      "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
+      "timespan": "3d",
+      "salience": 0.349,
+      "articles": [
+        {
+          "title": "Pirro Details Probe Into Possible Banking Bias | The Patriot KEIB AM 1150",
+          "url": "https://patriotla.iheart.com/content/2026-12-16-pirro-details-probe-into-possible-banking-bias/",
+          "domain": "patriotla.iheart.com",
+          "seendate": "2026-12-16T21:15:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b22c6aff6e3eb64210d8a93?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        },
+        {
+          "title": "Pirro Details Probe Into Possible Banking Bias",
+          "url": "https://talkradio1080.iheart.com/content/2026-12-16-pirro-details-probe-into-possible-banking-bias/",
+          "domain": "talkradio1080.iheart.com",
+          "seendate": "2026-12-16T21:15:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b22c6aff6e3eb64210d8a93?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        },
+        {
+          "title": "Pirro Details Probe Into Possible Banking Bias",
+          "url": "https://kste.iheart.com/content/2026-12-16-pirro-details-probe-into-possible-banking-bias/",
+          "domain": "kste.iheart.com",
+          "seendate": "2026-12-16T21:15:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b22c6aff6e3eb64210d8a93?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        },
+        {
+          "title": "Pirro Details Probe Into Possible Banking Bias",
+          "url": "https://kfyi.iheart.com/content/2026-12-16-pirro-details-probe-into-possible-banking-bias/",
+          "domain": "kfyi.iheart.com",
+          "seendate": "2026-12-16T21:15:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b22c6aff6e3eb64210d8a93?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        },
+        {
+          "title": "Pirro Details Probe Into Possible Banking Bias",
+          "url": "https://newsradio1470.iheart.com/content/2026-12-16-pirro-details-probe-into-possible-banking-bias/",
+          "domain": "newsradio1470.iheart.com",
+          "seendate": "2026-12-16T21:15:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b22c6aff6e3eb64210d8a93?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        }
+      ]
+    },
+    "title": "Pirro Details Probe Into Possible Banking Bias",
+    "summary": "2026-12-16 patriotla.iheart.com: Pirro Details Probe Into Possible Banking Bias | The Patriot KEIB AM 1150\n2026-12-16 talkradio1080.iheart.com: Pirro Details Probe Into Possible Banking Bias\n2026-12-16 kste.iheart.com: Pirro Details Probe Into Possible Banking Bias\n2026-12-16 kfyi.iheart.com: Pirro Details Probe Into Possible Banking Bias\n2026-12-16 newsradio1470.iheart.com: Pirro Details Probe Into Possible Banking Bias",
     "framingDraft": null,
     "suggestedAxes": null,
     "prevalentAxisGuess": null,
