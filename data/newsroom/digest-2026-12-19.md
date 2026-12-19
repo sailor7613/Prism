@@ -1,11 +1,9 @@
 # Newsroom digest — 2026-12-19
 
-Register: 280 objects · this scan: 4 new, 1 seen again, 0 returned.
+Register: 284 objects · this scan: 4 new, 0 seen again, 0 returned.
 
-## Queued for drafting (3)
-- **It life - changing : Congress passes sweeping veterans benefit package** — vote · voted · holder: Congress · formed 2026-12-19 · 3 outlets (peak 3) · `obj_congress_benefit-changing-congress-life`
-- **Hours after veto override , first Epstein lawsuits accuse DOJ of exposing survivors** — veto · vetoed · holder: the Justice Department · formed 2026-12-19 · 3 outlets (peak 3) · `obj_thejusti_accuse-doj-epstein-exposing`
-- **Republican - led state becomes first to sue DOJ over Epstein after Trump veto override** — veto · vetoed · holder: the President · formed 2026-12-19 · 3 outlets (peak 3) · `obj_thepresi_becomes-doj-epstein-first`
+## Queued for drafting (0)
+- (nothing cleared the bar)
 
 ## Permanence breaks (went silent while unresolved)
 - **Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her** — appointment · personnel · holder: ? · formed 2026-12-14 · 23 outlets (peak 23) · `obj_x_council-escorted-gavel-georgia` · silent 5d after 5 scans
@@ -14,10 +12,10 @@ Register: 280 objects · this scan: 4 new, 1 seen again, 0 returned.
 - none today
 
 ## New objects (all)
-- **It life - changing : Congress passes sweeping veterans benefit package** — vote · voted · holder: Congress · formed 2026-12-19 · 3 outlets (peak 3) · `obj_congress_benefit-changing-congress-life`
-- **Hours after veto override , first Epstein lawsuits accuse DOJ of exposing survivors** — veto · vetoed · holder: the Justice Department · formed 2026-12-19 · 3 outlets (peak 3) · `obj_thejusti_accuse-doj-epstein-exposing`
-- **Republican - led state becomes first to sue DOJ over Epstein after Trump veto override** — veto · vetoed · holder: the President · formed 2026-12-19 · 3 outlets (peak 3) · `obj_thepresi_becomes-doj-epstein-first`
-- **Congress passes first farm bill in years , delaying new costs for states running SNAP** — vote · voted · holder: Congress · formed 2026-12-19 · 3 outlets (peak 3) · `obj_congress_bill-congress-costs-delaying`
+- **NCAA Seeks To Block Texas Tech QB From Playoff Game** — ruling · ruled · holder: ? · formed 2026-12-19 · 3 outlets (peak 3) · `obj_x_block-game-ncaa-playoff`
+- **What to know about Elizabeth Holmes and her fight to get her fraud conviction thrown out** — indictment · charged · holder: ? · formed 2026-12-19 · 3 outlets (peak 3) · `obj_x_about-conviction-elizabeth-fight`
+- **Luigi Mangione apologizes at his sentencing hearing to the family of his victim , UnitedHealthcare CEO Brian Thompson** — hearing · compelled · holder: ? · formed 2026-12-19 · 3 outlets (peak 3) · `obj_x_apologizes-brian-ceo-family`
+- **US soldier convicted of wire fraud in case involving Polymarket bets on Maduro ouster in Venezuela** — indictment · charged · holder: ? · formed 2026-12-19 · 3 outlets (peak 3) · `obj_x_bets-case-convicted-fraud`
 
 ## Watching (74)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`

@@ -1,0 +1,2202 @@
+{
+ "schema": "press/sweep/v1",
+ "date": "2026-12-19",
+ "index": "roster",
+ "objects": [
+  "blockade",
+  "bypass",
+  "chips",
+  "diesel",
+  "diesel-cargo",
+  "dollar",
+  "dyed-diesel",
+  "eu-stocks",
+  "exit-poll",
+  "farm-relief",
+  "fed",
+  "forever-war",
+  "gecf",
+  "ghost-fleet",
+  "gulf-pact",
+  "heating-oil",
+  "hormuz",
+  "housing",
+  "iran",
+  "iran-strikes",
+  "iran-terms",
+  "iran-war",
+  "iron-gate",
+  "june-mou",
+  "me-sen",
+  "midterms",
+  "refining-margin",
+  "russia-sanctions",
+  "shutdown",
+  "tariffs",
+  "tx-sen",
+  "venezuela",
+  "war-cost",
+  "war-funding",
+  "war-powers",
+  "wh-memo"
+ ],
+ "registerObjects": 33,
+ "route": "press-sweep.py on the GitHub Action (keyless; captions via yt-dlp, non-fatal)",
+ "publications": {
+  "daily-show": {
+   "station": "LI",
+   "items": 3,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCwWhs_6x42TyRM4Wstoq8HA"
+   ],
+   "note": null
+  },
+  "al-jazeera": {
+   "station": "LI",
+   "items": 25,
+   "hits": 4,
+   "feeds": [
+    "www.aljazeera.com/xml/rss/all.xml"
+   ],
+   "note": null
+  },
+  "ms-now": {
+   "station": "LI",
+   "items": 15,
+   "hits": 10,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCaXkIU1QidjPwiAYu6GcHjg"
+   ],
+   "note": null
+  },
+  "npr-pbs": {
+   "station": "LI",
+   "items": 34,
+   "hits": 12,
+   "feeds": [
+    "feeds.npr.org/1001/rss.xml",
+    "feeds.npr.org/1014/rss.xml",
+    "www.pbs.org/newshour/feeds/rss/headlines"
+   ],
+   "note": null
+  },
+  "atlantic": {
+   "station": "LI",
+   "items": 13,
+   "hits": 0,
+   "feeds": [
+    "www.theatlantic.com/feed/all/"
+   ],
+   "note": null
+  },
+  "the-close": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "odd-lots": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "surveillance": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "bloomberg-streams": {
+   "station": "RI",
+   "items": 1,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "breaking-points": {
+   "station": "LP+RP",
+   "items": 3,
+   "hits": 1,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCDRIjKy6eZOvKtOELtTdeUA"
+   ],
+   "note": null
+  },
+  "secular-talk": {
+   "station": "LP",
+   "items": 2,
+   "hits": 1,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCldfgbzNILYZA4dmDt4Cd6A"
+   ],
+   "note": null
+  },
+  "hasan": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCnI_h3e6b5jGLfly2SY57SA"
+   ],
+   "note": null
+  },
+  "chapo": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "note": "no feed on file — add `feeds` to the roster entry"
+  },
+  "tcn": {
+   "station": "RP",
+   "items": 4,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCjjBjVc0b1cIpNGEeZtS2lg"
+   ],
+   "note": null
+  },
+  "freepress": {
+   "station": "RP",
+   "items": 10,
+   "hits": 4,
+   "feeds": [
+    "www.thefp.com/feed"
+   ],
+   "note": null
+  },
+  "tim-dillon": {
+   "station": "RP",
+   "items": 0,
+   "hits": 0,
+   "note": "no feed on file — add `feeds` to the roster entry"
+  },
+  "nyt": {
+   "station": "LI",
+   "items": 71,
+   "hits": 20,
+   "feeds": [
+    "rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/World.xml",
+    "feeds.simplecast.com/54nAGcIl"
+   ],
+   "note": null
+  },
+  "fox": {
+   "station": "RI?",
+   "items": 42,
+   "hits": 32,
+   "feeds": [
+    "moxie.foxnews.com/google-publisher/latest.xml",
+    "moxie.foxnews.com/google-publisher/politics.xml",
+    "moxie.foxnews.com/google-publisher/world.xml",
+    "moxie.foxbusiness.com/google-publisher/latest.xml"
+   ],
+   "note": null
+  },
+  "grayzone": {
+   "station": "LP",
+   "items": 1,
+   "hits": 0,
+   "feeds": [
+    "thegrayzone.com/feed/"
+   ],
+   "note": null
+  },
+  "shapiro": {
+   "station": "RP",
+   "items": 4,
+   "hits": 3,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCxUQLGMbb2cI8CqiwZ0WhAQ"
+   ],
+   "note": null
+  },
+  "kirk": {
+   "station": "RP",
+   "items": 9,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCVrK_pMRp_q8IelpfUCTGLQ"
+   ],
+   "note": null
+  },
+  "bad-faith": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "badfaith.libsyn.com/rss"
+   ],
+   "note": null
+  }
+ },
+ "queue": [
+  {
+   "title": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
+   "dek": "Hashem Khudair&#039;s modest strawberry farm seeks to revive Gaza&#039;s agricultural spirit after years of destruction from war.",
+   "opening": "",
+   "published": "2026-12-19T08:11:10+00:00",
+   "link": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "farm",
+     "years"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "At Mangione’s Federal Sentencing, Two Families ‘Destroyed’ by a Killing",
+   "dek": "Several family members of Brian Thompson, the slain health care executive, all spoke publicly for the first time of their loss in the courtroom hearing.",
+   "opening": "",
+   "published": "2026-12-19T08:00:07+00:00",
+   "link": "https://www.nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_x_apologizes-brian-ceo-family": [
+     "mangione",
+     "sentencing",
+     "hearing",
+     "family"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Who is David Lisnard, the Cannes mayor shaking up French presidential race?",
+   "dek": "His pledges to slash public spending and tighten immigration rules are drawing voters from France’s traditional right.",
+   "opening": "",
+   "published": "2026-12-19T06:19:27+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/19/who-is-david-lisnard-the-cannes-mayor-shaking-up-french-presidential-race?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "obj_afederal_administration-again-enforcement-fema": [
+     "immigration",
+     "rules"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The Last Word with Lawrence O'Donnell - Dec. 18 | Audio Only",
+   "dek": "Listen to the audio version of The Last Word With Lawrence O’Donnell from the Dec. 18 broadcast. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/ #TrumpAdministration #IranWar #USNavy",
+   "opening": "",
+   "published": "2026-12-19T06:00:04+00:00",
+   "link": "https://www.youtube.com/watch?v=Ll14Uxvat_Q",
+   "videoId": "Ll14Uxvat_Q",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "New Epstein files act has INSTANT impact on Todd Blanche's defense of Trump",
+   "dek": "Jen Psaki talks with journalist and lawyer Katie Phang, who has led the charge against Donald Trump's attorney general and criminal defense attorney, Todd Blanche, for failing to properly adhere to rules of the first Epstein Files Transparency Act, about why the second act was necessary and how it has already opened the door to lawsuits. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-c",
+   "opening": "",
+   "published": "2026-12-19T05:54:19+00:00",
+   "link": "https://www.youtube.com/watch?v=coxHk5NxbWw",
+   "videoId": "coxHk5NxbWw",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files",
+     "news"
+    ],
+    "obj_bill_hr-119-185": [
+     "epstein",
+     "files",
+     "transparency"
+    ],
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "first",
+     "epstein",
+     "lawsuits"
+    ],
+    "obj_thepresi_becomes-doj-epstein-first": [
+     "first",
+     "epstein"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Judge Orders Trump Administration to Restore Billions in Grants to Blue States",
+   "dek": "The Energy Department said in court filings that the funding was cut because it was going to states that did not vote for President Trump. The grants were worth over $7 billion.",
+   "opening": "",
+   "published": "2026-12-19T05:26:16+00:00",
+   "link": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_afederal_administration-again-enforcement-fema": [
+     "judge",
+     "orders"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "'What is the objective of this war?': Trump’s Iran war pushes troops to the brink",
+   "dek": "Donald Trump and Defense Secretary have deployed 50,000 troops in a war Trump has repeatedly declared “over.” MS NOW Pentagon reporter Priya Sridhar joins MS NOW’s Jonathan Capehart to discuss the mounting strain on service members and a rise in Navy conscientious objector applications. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news c",
+   "opening": "",
+   "published": "2026-12-19T05:21:28+00:00",
+   "link": "https://www.youtube.com/watch?v=jl728Zc9JIA",
+   "videoId": "jl728Zc9JIA",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-war": [
+     "iran war"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Psaki: The OBVIOUS reason for Trump's Epstein Files veto seems most likely",
+   "dek": "Jen Psaki looks at the range of emotions from Donald Trump's political allies, from outrage to bewilderment, at Trump veto of the second Epstein Files Transparency Act, which he had to know would be wildly unpopular and overruled by Congress. Psaki points out that for all of the guessing about what's going on in Trump's head, the most obvious explanation is that he just doesn't want people to see what else is in the Epstein files. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow Become an MS NOW Member! Join us here http://ms.now/members",
+   "opening": "",
+   "published": "2026-12-19T05:11:06+00:00",
+   "link": "https://www.youtube.com/watch?v=2vFWayGn5ss",
+   "videoId": "2vFWayGn5ss",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files",
+     "news"
+    ],
+    "obj_bill_hr-119-185": [
+     "epstein",
+     "files",
+     "transparency"
+    ],
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "veto",
+     "epstein"
+    ],
+    "obj_thepresi_becomes-doj-epstein-first": [
+     "epstein",
+     "veto"
+    ],
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
+   "dek": "India’s long-divided Naga people spent years trying to get the skeletal remains of ancestors repatriated from Britain. Their burial was a bright display of unity.",
+   "opening": "",
+   "published": "2026-12-19T05:01:13+00:00",
+   "link": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "years"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+   "dek": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. The next test is on Saturday, with more protests planned.",
+   "opening": "",
+   "published": "2026-12-19T05:01:06+00:00",
+   "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_thehouse_avert-bill-budget-congress": [
+     "budget",
+     "next"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Rubio clears way to deport Somali refugees without permanent residence",
+   "dek": "US State Department deems Somali refugees who lack green cards a potential threat to national security.",
+   "opening": "",
+   "published": "2026-12-19T04:57:37+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "obj_bill_hr-119-11270": [
+     "national",
+     "security"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "US judge bars use of Guantanamo to hold immigrants awaiting deportation",
+   "dek": "Federal law does not permit Homeland Security to use overseas sites as immigration detention centres, judge rules.",
+   "opening": "",
+   "published": "2026-12-19T04:54:24+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "obj_afederal_administration-again-enforcement-fema": [
+     "judge",
+     "immigration",
+     "rules"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Another new war feared as Trump, Hegseth make military moves in Cuba",
+   "dek": "Jen Psaki shares reports that the Trump administration is engaged in high-level military planning for a potential operation in Cuba even as Pete Hegseth is unable to extract the U.S. from the war in Iran but has plenty of energy for jingoistic speeches at political gatherings. Former deputy national security adviser Ben Rhodes joins for analysis. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and ",
+   "opening": "",
+   "published": "2026-12-19T04:30:53+00:00",
+   "link": "https://www.youtube.com/watch?v=UbR3XTaoi6Y",
+   "videoId": "UbR3XTaoi6Y",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_thepenta_aid-government-halt-hegseth": [
+     "hegseth",
+     "potential"
+    ],
+    "obj_bill_hr-119-11270": [
+     "national",
+     "security"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "TRUMP’S TRULY TERRIBLE WEEK: GOP rebellion, bipartisan pushback, & Putin",
+   "dek": "In a stunning rebuke of Donald Trump, Republicans joined Democrats to override the president's veto in a historic break with his own party. Meanwhile, the Senate passed a bipartisan farm bill that delays new SNAP cuts Democrats fought hard to block. Former Democratic Sen. Jon Tester of Montana joins MS NOW's Jonathan Capehart to break down the political fallout, the farm bill's impact on American farmers and families, and the damage Trump's continued deference to Vladimir Putin is doing to America's alliances. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://w",
+   "opening": "",
+   "published": "2026-12-19T04:19:50+00:00",
+   "link": "https://www.youtube.com/watch?v=ndkMvX-3P6U",
+   "videoId": "ndkMvX-3P6U",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "veto",
+     "override"
+    ],
+    "obj_thepresi_becomes-doj-epstein-first": [
+     "veto",
+     "override"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "WATCH: Inside ICE’s hunt for criminal illegal aliens as agents bust child predator freed by DC suburb",
+   "dek": "ICE arrested Neri Elizio Gonzalez-Ordonez in Springfield, Virginia, after Fairfax County released the previously deported Guatemalan over an ICE detainer.",
+   "opening": "EXCLUSIVE: Immigration and Customs Enforcement (ICE) agents took Fox News Digital inside an operation to arrest a criminal illegal alien who was released from jail by officials in a blue Washington, D.C. suburb. While larger busts and round-ups splashed headlines in the year after President Donald Trump retook office, operations like the one on Friday continue to advance the White House's agenda to remove all those in the U.S. illegally — with a specific focus on those who have broken laws while on U.S. soil. Neri Elizio Gonzalez-Ordonez, a 38-year-old previously deported Guatemalan national, was released from Virginia's Fairfax County jail this week after pleading guilty to soliciting sex from a minor in 2025. He was released on probation ahead of a scheduled court appearance in March 2027. \"He is a special kind of guy,\" the ICE agent leading the operation on Friday told Fox News Digital of the frequently arrested illegal immigrant. Like many cases involving Democrat-led jurisdictions and so-called \"sanctuary cities\", officials refused to cooperate with federal immigration enforcement when they lodged a detainer request for Gonzalez-Ordonez. Instead, he was released into the community. DHS TORCHES SANCTUARY FAIRFAX AFTER ACCUSED CHILD PREDATOR RELEASED DESPITE IMMIGRATION DETAINER Gonzalez-Ordonez first entered the United States illegally in 2004 and was voluntarily returned to Mexico after claiming to be a Mexican citizen. Two years later, he allegedly re-entered the U.S. i",
+   "published": "2026-12-19T04:00:58-05:00",
+   "link": "https://www.foxnews.com/politics/watch-inside-ice-hunt-criminal-illegal-aliens-agents-bust-child-predator-freed-dc-suburb",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_afederal_administration-again-enforcement-fema": [
+     "remove",
+     "immigration",
+     "enforcement"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "years",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Luke slams Trump’s Epstein veto: 'What are you hiding?'",
+   "dek": "Lame duck Donald Trump is trying to defend the indefensible: his embarrassing attempt to veto the second Epstein Files Transparency Act. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/",
+   "opening": "",
+   "published": "2026-12-19T03:00:00+00:00",
+   "link": "https://www.youtube.com/shorts/pHrlB1PrXw0",
+   "videoId": "pHrlB1PrXw0",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files",
+     "news"
+    ],
+    "obj_bill_hr-119-185": [
+     "epstein",
+     "files",
+     "transparency"
+    ],
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "veto",
+     "epstein"
+    ],
+    "obj_thepresi_becomes-doj-epstein-first": [
+     "epstein",
+     "veto"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "'This is political suicide': Republicans TORCH Trump for Epstein veto",
+   "dek": "Jen Psaki breaks down the Republican backlash to Donald Trump’s veto of the Epstein Files Transparency Act II. GOP members are asking why Trump would veto a measure that already had enough votes to override him. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.m",
+   "opening": "",
+   "published": "2026-12-19T02:55:51+00:00",
+   "link": "https://www.youtube.com/shorts/SbXBYogncEI",
+   "videoId": "SbXBYogncEI",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files",
+     "news"
+    ],
+    "obj_bill_hr-119-185": [
+     "epstein",
+     "files",
+     "transparency"
+    ],
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "veto",
+     "override",
+     "epstein"
+    ],
+    "obj_thepresi_becomes-doj-epstein-first": [
+     "republican",
+     "epstein",
+     "veto",
+     "override"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "'All I’m doing is taking the heat': Trump DOWNPLAYS rebuke over Epstein veto",
+   "dek": "President Trump claims he “expected” Congress to override his veto of the Epstein Files Transparency Act II and that he’s “taking the heat for something that they would have liked to have done.” MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/ #Trump #Ep",
+   "opening": "",
+   "published": "2026-12-19T02:37:52+00:00",
+   "link": "https://www.youtube.com/shorts/-iE6c0u9eyI",
+   "videoId": "-iE6c0u9eyI",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files",
+     "news"
+    ],
+    "obj_bill_hr-119-185": [
+     "epstein",
+     "files",
+     "transparency"
+    ],
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "veto",
+     "override",
+     "epstein"
+    ],
+    "obj_thepresi_becomes-doj-epstein-first": [
+     "epstein",
+     "veto",
+     "override"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "‘Just BS’: Sen. Gallego unimpressed by Howard Lutnick’s defense of Nvidia scandal",
+   "dek": "The top Republican on the Senate Banking Committee is asking multiple government agencies to preserve their records related to Nvidia following Howard Lutnick’s testimony. Sen. Ruben Gallego, who also serves on that committee, joins The Weeknight to discuss. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important",
+   "opening": "",
+   "published": "2026-12-19T02:22:04+00:00",
+   "link": "https://www.youtube.com/watch?v=i3oS12s73eg",
+   "videoId": "i3oS12s73eg",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Luigi Mangione Sentenced to 35 Years in Killing of UnitedHealthcare CEO",
+   "dek": "Prosecutors had sought a life sentence after Mr. Mangione pleaded guilty to a federal stalking charge. He still faces a murder trial in state court in February.",
+   "opening": "",
+   "published": "2026-12-19T01:57:14+00:00",
+   "link": "https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_x_apologizes-brian-ceo-family": [
+     "luigi",
+     "mangione",
+     "unitedhealthcare"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Federal judge rebukes DOJ prosecutors over handling of Comey grand jury decision",
+   "dek": "Judge Zia Faruqui rebuked Justice Department prosecutors over &quot;irregularities&quot; after a Washington, D.C. grand jury declined to indict James Comey.",
+   "opening": "A federal judge on Friday rebuked Justice Department prosecutors over \"irregularities\" in their handling of a Washington, D.C., grand jury's decision last week not to indict former FBI Director James Comey , warning that future procedural violations could carry serious consequences. U.S. Magistrate Judge Zia Faruqui, who has repeatedly clashed with the Trump administration, admonished prosecutors for waiting days to report that the grand jury had returned a \"no-true bill\" in a case involving an alleged leak by Comey to The New York Times. Faruqui said in open court that prosecutors failed to notify the judge overseeing the case of the grand jury's Friday decision until the following Tuesday. \"I’m still baffled at why you thought it was okay when Judge McFadden was waiting… Friday, Saturday, Sunday, Monday,\" Faruqui said. JAMES COMEY FACES NEW DOJ CASE OVER ALLEGED NATIONAL DEFENSE DISCLOSURE The veteran D.C. magistrate also criticized the Trump administration's treatment of grand juries in the nation's capital. \"I take offense as [a] citizen of Washington, D.C., and as a judge,\" he said. \"The comments from the president. The grand jurors are working hard and should be lauded. The foreperson and the rest of the grand jurors have no blame here… the pressure from the highest officials in the U.S. is unfathomable.\" Faruqui's comments come after Justice Department lawyers told the grand jury foreperson in the Comey leak case that certain forms did not need to be submitted last Fri",
+   "published": "2026-12-19T01:36:04-05:00",
+   "link": "https://www.foxnews.com/us/federal-judge-rebukes-doj-prosecutors-handling-comey-grand-jury-decision",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_bets-case-convicted-fraud": [
+     "case",
+     "involving"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Democrats’ First 100-Hour To-Do List: Medicaid, Iran and Tariffs",
+   "dek": "Representative Hakeem Jeffries, the incoming speaker, said his party’s first three bills will roll back Medicaid cuts, repeal President Trump’s tariffs and direct him to end the war.",
+   "opening": "",
+   "published": "2026-12-19T00:01:43+00:00",
+   "link": "https://www.nytimes.com/2026/12/18/us/politics/democrats-congress-agenda.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "tariffs": [
+     "tariff"
+    ],
+    "obj_congress_changes-congress-law-medicaid": [
+     "repeal",
+     "medicaid"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump threatens to pull US troops from South Korea over trade and military costs",
+   "dek": "President Donald Trump threatened to pull U.S. troops from South Korea unless Seoul cuts its $90 billion trade deficit and pays more for defense.",
+   "opening": "President Donald Trump on Friday threatened to withdraw U.S. troops from South Korea unless Seoul takes steps to reduce its trade surplus with Washington and pays more for American military protection. During a meeting with South Korean President Lee Jae Myung at Mar-a-Lago, Trump said the U.S. would be forced to withdraw its troops from the Korean Peninsula if an agreement with Seoul could not be reached. \"So we can't allow them to have a $90 billion trade deficit. And in addition to that, we pay for their military and hopefully we can work something out. And if we can't, we'll have to leave,\" Trump said. The president said the two sides were working toward an agreement that would allow American troops to remain but later reiterated the seriousness of the ultimatum. SOUTH KOREAN PRESIDENT JUMPS TO INVEST IN MILITARY AFTER TRUMP CUTS JOINT EXERCISES \"We have no choice,\" he said. While Trump repeatedly put the number of American troops stationed in South Korea at 45,000, congressional summaries indicate the U.S. maintains roughly 28,500 troops in the country. Trump was initially asked by reporters whether he intended to maintain a long-term U.S. military presence in South Korea . He argued that Washington was shouldering a disproportionate share of the financial burden in its relationship with the key U.S. ally, an arrangement he said dates back to the end of the Korean War. \"But we're working on some deal where our military stays and everybody's happy,\" Trump said. \"You under",
+   "published": "2026-12-18T23:56:30-05:00",
+   "link": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_bill_sjres-119-221": [
+     "joint",
+     "congressional",
+     "agreement"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "BYU fans storm field after wild back-and-forth win over Indiana seals first CFP victory in program history",
+   "dek": "Kalani Sitake&apos;s BYU Cougars stunned Curt Cignetti&apos;s Indiana Hoosiers in frigid Provo, opening the College Football Playoff with a statement win.",
+   "opening": "The Indiana Hoosiers' hopes of repeating as national champions have been dashed by a strong performance from Kalani Sitake’s BYU Cougars , who earned the first College Football Playoff win in program history with a 31-21 victory in the opening game of the 2026 tournament. This was easily one of the most talked-about games of the first round of the College Football Playoff , due to the fact that the Big Ten champion Hoosiers had to open their slate on the road in Provo. ZERO BS. JUST DAKICH. TAKE THE DON'T @ ME PODCAST ON THE ROAD. DOWNLOAD NOW! Very, very cold, high-altitude Provo. Because of all this buildup, Indiana , and more specifically, head coach Curt Cignetti, didn't exactly get a warm welcome. The rankings can be argued for the rest of time, but on Friday night, it was all about whether or not Cignetti's fellas could handle a very strong BYU team that was at one point in the year ranked second in the nation. While the Cougars had to punt it away on their opening drive, the Hoosiers marched downfield, even converting on fourth-and-three in Cougar territory. It looked like they were gearing up to open the scoring with six, until Cougars safety Faletau Satuala pulled off a stunner. He picked off Indiana QB Josh Hoover on the goal line and took it all the way downfield for a pick-six. With 12 seconds left in the quarter, the Cougars made it a two-score game when Bear Bachmeier connected with wideout Kyler Kasper for a 13-yard touchdown. While there were cases to be made ",
+   "published": "2026-12-18T23:53:06-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/byu-fans-storm-field-wild-back-and-forth-win-indiana-seals-first-cfp-victory-program-history",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_block-game-ncaa-playoff": [
+     "playoff",
+     "game"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
+   "dek": "The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm involved in the Nvidia scandal.",
+   "opening": "",
+   "published": "2026-12-18T23:48:00+00:00",
+   "link": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_x_alleges-china-chips-facilitated": [
+     "megaspeed",
+     "nvidia"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump Isn’t the Only President That Jensen Huang Pushed on China",
+   "dek": "New accounts of the Nvidia chief’s campaign against export controls during the Biden administration show how aggressive he has been in pushing back on national security concerns about chip sales abroad.",
+   "opening": "",
+   "published": "2026-12-18T23:41:05+00:00",
+   "link": "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "export control",
+     "nvidia"
+    ],
+    "obj_thehouse_ceo-classified-hearing-house": [
+     "nvidia",
+     "jensen",
+     "huang"
+    ],
+    "obj_bill_hr-119-11270": [
+     "national",
+     "security"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Roberto Martínez poised to become US men's national team coach after Mauricio Pochettino's departure: reports",
+   "dek": "Sources say the United States Soccer Federation is finalizing a deal for Roberto Martínez to coach the USMNT, though the USSF board must still approve it.",
+   "opening": "The United States Soccer Federation appears to have found its next head coach. Sources told FOX Sports Friday that Roberto Martínez is set to take over as head coach of the U.S. men’s national team. Martínez previously managed Belgium and Portugal, coaching Portugal at this past summer’s World Cup, which was co-hosted by the United States. Martínez would succeed Mauricio Pochettino, who left his coaching job with the USMNT last month in favor of Manchester United's managerial job . THE CRAIG CARTON SHOW–UNFILTERED, UNAPOLOGETIC AND UNMISSABLE. DOWNLOAD HIS DAILY PODCAST NOW! Martínez’s representatives and U.S. Soccer officials are working toward an agreement, but the deal would still require approval from the USSF board of directors, a source with knowledge of the situation told The Associated Press. The 53-year-old Martinez has established himself as a top international coach, leading Belgium to No. 1 in the FIFA rankings during six years in charge of that country’s national team and winning the UEFA Nations League with Portugal. At the club level, Martinez is credited for overseeing one of the biggest FA Cup upsets in history when his Wigan team beat Manchester City in the 2013 final. He has experience in the U.S., working as a commentator for ESPN from 2010-16 during coverage of the World Cup, European Championship and Confederations Cup. \"There are a few aspects that I think USA Soccer are doing fantastically well now, looking forward to the future with the facilities, wi",
+   "published": "2026-12-18T22:38:04-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/roberto-martinez-poised-become-us-mens-national-team-coach-after-mauricio-pochettino-departure-reports",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "years",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Evening Wire: Luigi Mangione Sentenced & New York Gathers To Mourn Jacky Liang",
+   "dek": "Luigi Mangione gets sentenced for his federal case, New Yorkers gather to mourn the brutal killing of Jacky Liang, and Elizabeth Holmes tries to get her conviction vacated. Get the facts first with Evening Wire. - - - Ep. 3253 - - - Wake up with new Morning Wire merch: https://bit.ly/4lIubt3 - - - Today’s Sponsor: Shipstation - Keep holiday orders moving this December with ShipStation, and get 60 days free at https://ShipStation.com with code wire. Taxes and fees apply. - - - Privacy Policy: ⁠https://www.dailywire.com/privacy⁠ morning wire,morning wire podcast,the morning wire podcast,Georgia ",
+   "opening": "",
+   "published": "2026-12-18T22:30:05+00:00",
+   "link": "https://www.youtube.com/watch?v=xLL08zgI830",
+   "videoId": "xLL08zgI830",
+   "publication": "shapiro",
+   "source": "shapiro",
+   "station": "RP",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "elizabeth",
+     "holmes",
+     "conviction"
+    ],
+    "obj_x_apologizes-brian-ceo-family": [
+     "luigi",
+     "mangione"
+    ],
+    "obj_x_bets-case-convicted-fraud": [
+     "wire",
+     "case"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Fanatics Sportsbook Promo Code FOXNEWS: $1000 in FanCash When You Bet on Boise State vs Texas",
+   "dek": "Fanatics Sportsbook promo code FOXNEWS unlocks up to $1,000 in FanCash, a 100% bet match up to $100 a day for 10 days, when you bet on Boise State vs Texas.",
+   "opening": "Texas is a three-touchdown favorite over Boise State, the largest spread of the College Football Playoff first round. New users can enter Fanatics Sportsbook promo code FOXNEWS to earn up to $1,000 in FanCash. Bet $1 or more on Boise State vs Texas at odds of -200 or longer, and Fanatics matches your bet in FanCash, up to $100. Repeat that for 10 straight days to collect the full $1,000. Odds are subject to change The Pick: Texas -20.5 (-110) Texas beat Ohio State, Tennessee, Ole Miss, Missouri and LSU this season, with five wins over teams ranked in the CFP poll. Boise State is the top Group of Six team in the country, but it hasn't faced anything close to that schedule. The Broncos also went 5-8 against the spread this season. At home in Austin with a major talent advantage, Texas should be able to pull away by the fourth quarter. At -110, the Longhorns qualify for the daily FanCash match. The biggest favorite of the first round, with up to $1,000 in FanCash over your first 10 days. Sign up with Fanatics Sportsbook promo code FOXNEWS before kickoff.",
+   "published": "2026-12-18T21:36:05-05:00",
+   "link": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-1000-fancash-when-you-bet-boise-state-vs-texas",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_block-game-ncaa-playoff": [
+     "texas",
+     "playoff"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Senate Panel Demands Intelligence Reports on Chip Diversion to China",
+   "dek": "Senators Mark Warner and Tom Cotton are seeking seven years of records to figure out how advanced Nvidia chips ended up in the country.",
+   "opening": "",
+   "published": "2026-12-18T21:20:51+00:00",
+   "link": "https://www.nytimes.com/2026/12/18/us/politics/senate-intelligence-chips-china.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_x_alleges-china-chips-facilitated": [
+     "nvidia",
+     "chips"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "US soldier convicted of wire fraud after winning $400K on Polymarket bets on Maduro's ouster",
+   "dek": "Gannon Ken Van Dyke, the Special Forces soldier who helped capture Nicolás Maduro, was convicted of wire fraud for betting on classified information.",
+   "opening": "A U.S. Army Special Forces soldier who helped capture former Venezuelan President Nicolás Maduro was convicted Friday of wire fraud after making more than $400,000 on Polymarket bets tied to the Venezuelan leader's downfall. A federal jury in Manhattan found Master Sgt. Gannon Ken Van Dyke, 38, of Fayetteville, North Carolina, guilty of one count of wire fraud but acquitted him of four other charges, including commodities fraud and the unlawful use of confidential government information for personal gain. Van Dyke faces up to 20 years in prison and is scheduled to be sentenced June 25, 2027. US SPECIAL FORCES SOLDIER ADMITS WINNING $400K ON POLYMARKET ON MADURO, SAYS IT WAS A 'BET ON MY OWN LIFE' \"The defendant abused a position of trust, misappropriated sensitive government information, and used it to enrich himself on a prediction market while counterparties traded at a disadvantage,\" Deputy U.S. Attorney Sean S. Buckley said in a statement Friday. \"The integrity of our markets depends on a level playing field, and those who exploit classified government information for personal gain undermine that principle.\" Polymarket told Fox News Digital Friday that Van Dyke's conduct violated the company's terms of use. \"Polymarket is fully committed to protecting the integrity of our markets,\" a Polymarket spokesperson said. \"This conduct violated our terms of use, and we will continue to enforce our rules and refer suspicious trading to the Department of Justice (DOJ) where appropri",
+   "published": "2026-12-18T21:01:31-05:00",
+   "link": "https://www.foxnews.com/us/us-soldier-convicted-wire-fraud-winning-400k-polymarket-bets-maduros-ouster",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "venezuela": [
+     "venezuela",
+     "maduro"
+    ],
+    "obj_x_bets-case-convicted-fraud": [
+     "soldier",
+     "convicted",
+     "wire",
+     "fraud",
+     "polymarket",
+     "bets"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump administration ramps up pressure on Cuban regime with new round of sanctions",
+   "dek": "Secretary of State Marco Rubio sanctioned five individuals and 11 entities in Cuba&apos;s financial, manufacturing and energy sectors in a fresh Friday round.",
+   "opening": "Secretary of State Marco Rubio announced a fresh round of sanctions Friday targeting individuals and businesses accused of financially sustaining Cuba's communist regime as the Trump administration intensifies pressure on the island's leadership. The announcement comes as President Donald Trump predicted that something \"very dramatic and positive\" would happen in Cuba within two years, although he declined to discuss a potential operation to topple the regime. The sanctions target five individuals and 11 entities across Cuba's financial services, industrial manufacturing and energy sectors. \"The Cuban regime relies on a web of financial facilitators and state-owned enterprises to fund its repression while the Cuban people suffer,\" Rubio wrote in a post on X. RUBIO SANCTIONS CUBAN GROUPS WITH TIES TO US NONPROFIT NETWORK FUNDED BY COMMUNIST DONOR NEVILLE ROY SINGHAM Among those targeted are a U.K.-based bank majority-owned by Cuba's central bank, members of the bank's leadership, Cuban and foreign-based financial advisory firms and two state-owned industrial manufacturing entities. A Cuban entity that facilitates Russian investment in the island's energy sector was also sanctioned, along with an energy joint venture with a China-based company. \"The Trump administration will not tolerate an illegitimate rogue regime less than a hundred miles from the U.S. homeland that hosts hostile foreign military and intelligence sites , undermines democracy in our hemisphere and supports fo",
+   "published": "2026-12-18T20:41:23-05:00",
+   "link": "https://www.foxnews.com/world/trump-administration-ramps-pressure-cuban-regime-new-round-sanctions",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "russia-sanctions": [
+     "sanction"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Alabama holds off Cincinnati to cap College Football Playoff-less season with Gasparilla Bowl win",
+   "dek": "Keelon Russell threw four TDs and earned MVP honors as Alabama pulled away in the third quarter of the Gasparilla Bowl at Raymond James Stadium.",
+   "opening": "Alabama could have played in the Citrus Bowl on Jan. 2. Rather than wait until then, the Crimson Tide asked the SEC to approve an earlier bowl game so it could begin evaluating its 2027 roster and navigating the transfer portal. Once the game kicked off, the Crimson Tide withstood a late rally from the Cincinnati Bearcats before holding on for a 37-27 victory in Tampa, Florida. THE CRAIG CARTON SHOW–UNFILTERED, UNAPOLOGETIC AND UNMISSABLE. DOWNLOAD HIS DAILY PODCAST NOW! Alabama quarterback Keelon Russell threw for 263 yards and four touchdowns, while Trae’shawn Brown rushed for 112 yards as the Tide got past the Bearcats 37-27 at Raymond James Stadium. Alabama wide receiver Rico Scott added 112 yards. Friday’s win secured Alabama’s 10th victory of the season, but the year was still largely viewed as a disappointment by the lofty standards of one of college football’s blue-blood programs after the Crimson Tide missed the College Football Playoff. Kalen DeBoer, who became the first Tide coach since Mike Shula in 2003 to lose to Tennessee, Georgia and Auburn, fired offensive coordinator Ryan Grubb after the regular season. Alabama’s loss to in-state rival Auburn in last month’s Iron Bowl effectively ended the Crimson Tide's playoff hopes. For Cincinnati, running back Cole Tabb rushed for 146 yards and a touchdown Friday. The Bearcats lost seven of their final nine games after getting off to a 4-0 in the regular season. A two-touchdown favorite and playing without seven starters",
+   "published": "2026-12-18T20:40:09-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/alabama-holds-off-cincinnati-cap-college-football-playoff-less-season-gasparilla-bowl-win",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "running"
+    ],
+    "obj_x_block-game-ncaa-playoff": [
+     "playoff",
+     "game"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "What to Know About ‘Dunesday,’ the Parallel Releases of ‘Dune’ and ‘Avengers’",
+   "dek": "The simultaneous release of two megawatt films, “Avengers: Doomsday” and “Dune: Part Three,” has rivaled the fever of “Barbenheimer” — and will likely out-earn it.",
+   "opening": "",
+   "published": "2026-12-18T20:36:27+00:00",
+   "link": "https://www.nytimes.com/2026/12/18/movies/avengers-doomsday-dune-part-three-dunesday-release.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Ohio State may have opted out of bowl season, but some of their fans still showed up to the Gasparilla Bowl",
+   "dek": "Ohio State Buckeyes fans showed up at the Gasparilla Bowl in Tampa despite their team skipping bowl season, spotted in gear at the Alabama-Cincinnati game.",
+   "opening": "The Ohio State Buckeyes decided they wanted no part of bowl season this year after going 8-4 in their 2026 campaign, but it looks like some of their fans still showed up. The Buckeyes were looking to be on course for a Citrus Bowl meeting in Orlando with the Alabama Crimson Tide in what is the biggest non-College Football Playoff bowl. ZERO BS. JUST DAKICH. TAKE THE DON'T @ ME PODCAST ON THE ROAD. DOWNLOAD NOW! However, the Buckeyes said, \"Meh, we're good,\" while Alabama didn't want to play in a bigger bowl game. So, that meant that the Crimson Tide headed to Tampa for the Gasparilla Bowl against another Ohio team, the Cincinnati Bearcats . But if you thought the fact that their team wasn't playing was going to keep Ohio State fans away from Raymond James Stadium, it seems you are mistaken. SIGN UP FOR THE DAILY OUTKICK NEWSLETTER That's an Ohio State move — but I guess it could've been Bearcats fans who were proud of the state that their home city is in. Meh. I'm always fascinated by people who wear jerseys of a team not playing in the game they bought tickets for. Like, I get you went to Penn State, but you're at a South Carolina-Missouri game. But I do have an odd respect for the people that do this to troll one of the teams playing. I went to a UCF-Iowa State football game in Orlando this year, and the number of fans in Iowa Hawkeyes gear solely to trigger the Cyclones fans was wild. Were those Ohio State fans trolling the Crimson Tide, even though, if you think about it,",
+   "published": "2026-12-18T20:22:13-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/ohio-state-opted-out-bowl-season-fans-showed-up-gasparilla-bowl",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_block-game-ncaa-playoff": [
+     "playoff",
+     "game"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Fox News True Crime Newsletter: Luigi Mangione sentence, Natalee Holloway killing, Delphi murders",
+   "dek": "Stay up to date with the Fox News True Crime Newsletter, which brings you the latest cases ripped from the headlines, from crime to courts, legal and scandal.",
+   "opening": "JUDGMENT DAY: Luigi Mangione sentenced to more than 35 years in prison for CEO assassination NEVER TOO LATE: Natalee Holloway killer Joran van der Sloot faces new Dutch criminal investigation OVERTURNED: Court tosses Delphi murder convictions in girls' killings SIGN UP TO GET TRUE CRIME NEWSLETTER LISTEN: Husband charged with murder told 911 he fell asleep as socialite wife vanished HIDDEN MOTIVE: Ripped gifts, untouched cash in small-town official's killing may expose plot, retired FBI agent says OPEN QUESTIONS: Lindsay Clancy wants the phones of ex-husband, first responders and more LISTEN TO THE NEW 'CRIME &amp; JUSTICE WITH DONNA ROTUNNO' PODCAST DECADES OF TERROR: Suspected serial killer tied to buried bodies allegedly had history of deadly threats BAD MEDICINE: Death row killer Christa Pike survived execution – now she’s fighting state over secrecy FOLLOW THE FOX TRUE CRIME TEAM ON X MATTER OF TIME: State law gives 80-year-old convicted teen killer chance at parole in just 7 years SPEAK NO EVIL: Man allegedly confessed to Navy vet’s killing and walked free – until old recording caught up with him FACING MONSTERS: Elizabeth Smart’s blunt warning to women who bite their tongue to avoid a scene LIKE WHAT YOU'RE READING? FIND MORE ON THE TRUE CRIME HUB",
+   "published": "2026-12-18T19:55:07-05:00",
+   "link": "https://www.foxnews.com/us/fox-news-true-crime-newsletter-luigi-mangione-sentence-natalee-holloway-killing-delphi-murders",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "years"
+    ],
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "elizabeth"
+    ],
+    "obj_x_apologizes-brian-ceo-family": [
+     "luigi",
+     "mangione"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Mexican Journalist Gets Justice Against the Man Convicted of Ordering Her Torture",
+   "dek": "Lydia Cacho, who fought for her case for decades, finally saw a conviction and prison sentence for a former governor, a rare victory against impunity in Mexico.",
+   "opening": "",
+   "published": "2026-12-18T19:21:27+00:00",
+   "link": "https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_x_bets-case-convicted-fraud": [
+     "convicted",
+     "case"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Minnesota Legislature drops Easter from official calendar while keeping Eid, Passover breaks",
+   "dek": "Catholic Bishop Robert Barron questioned why the Minnesota legislature dropped Easter from its 2027 calendar while keeping Eid and Passover breaks.",
+   "opening": "Minnesota lawmakers have dropped Easter from the state's 2027 legislative calendar while retaining breaks explicitly named for Eid and Passover, drawing criticism from Republican leadership and Catholic Bishop Robert Barron. State House Republican Leader Harry Niska, R-Ramsey, told Fox News Digital Friday that Democrats ignored GOP objections to the omission before releasing the new schedule. \"House Republicans strongly oppose this change to the legislative calendar and are incredibly disappointed that Democrats would go out of their way to remove any mention of Easter, while specifically recognizing two other religious holidays,\" Niska said. \"We raised the omission with Democrats before they released the dates, and they ignored our concern.\" MINNESOTA DEMS UNITE TO BLOCK WALZ, ELLISON IMPEACHMENT PUSH, SPARKING ONLINE OUTRAGE: 'THEY'RE PANICKING' The new schedule, published Wednesday on the Minnesota House of Representatives' official website, identifies the recess encompassing Easter Sunday as the \"legislative break,\" running from March 19 through March 29. Easter falls on March 28. The calendar separately identifies an \" Eid break, \" from March 9-10, and a \"Passover break,\" from April 21-23. A Dec. 23, 2025, letter to legislative members and staff outlining the 2026 session schedule explicitly identified both an \"Eid break\" and an \" Easter/Passover break .\" The letter was signed by state Senate Majority Leader Erin Murphy, Senate Minority Leader Mark Johnson, then-House Sp",
+   "published": "2026-12-18T19:15:34-05:00",
+   "link": "https://www.foxnews.com/politics/minnesota-legislature-drops-easter-official-calendar-keeping-eid-passover-breaks",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "releasing",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "U.S. soldier convicted of wire fraud in case involving bets on Maduro's ouster in Venezuela",
+   "dek": "A Manhattan federal court jury returned the guilty verdict Friday against U.S. Special Forces soldier Gannon Ken Van Dyke. It acquitted him of four other charges, including allegations that he used military secrets for personal gain.",
+   "opening": "",
+   "published": "2026-12-18T19:13:48-05:00",
+   "link": "https://www.pbs.org/newshour/nation/u-s-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "venezuela": [
+     "venezuela",
+     "maduro"
+    ],
+    "obj_x_bets-case-convicted-fraud": [
+     "soldier",
+     "convicted",
+     "wire",
+     "fraud",
+     "case",
+     "involving",
+     "bets"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "News Wrap: Luigi Mangione sentenced to 35 years in health insurance CEO killing",
+   "dek": "In our news wrap Friday, a federal judge in New York sentenced Luigi Mangione to more than 35 years in prison for the killing of UnitedHealthcare CEO Brian Thompson, Elizabeth Holmes is seeking to have her fraud conviction vacated in a bid to secure her release from prison and the Centers for Disease Control and Prevention said the number of measles-related deaths in the U.S. this year is 22.",
+   "opening": "",
+   "published": "2026-12-18T18:55:20-05:00",
+   "link": "https://www.pbs.org/newshour/show/news-wrap-luigi-mangione-sentenced-to-35-years-in-health-insurance-ceo-killing",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "elizabeth",
+     "holmes",
+     "fraud",
+     "conviction"
+    ],
+    "obj_x_apologizes-brian-ceo-family": [
+     "luigi",
+     "mangione",
+     "unitedhealthcare"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Los Angeles Rams head coach Sean McVay shuts down retirement rumors amid disappointing season",
+   "dek": "Los Angeles Rams coach Sean McVay says &quot;I love coaching&quot; as retirement rumors swirl with the team third in the NFC West and just one game over .500.",
+   "opening": "It is not the season the Los Angeles Rams would've hoped for, but it hasn't been such a letdown that head coach Sean McVay is mulling over potential retirement. At least, not according to him. THE CRAIG CARTON SHOW–UNFILTERED, UNAPOLOGETIC AND UNMISSABLE. DOWNLOAD HIS DAILY PODCAST NOW! With the Rams coming off a 2025 season in which they looked like Super Bowl contenders, the expectations were sky-high. Add Myles Garrett to the roster and the stunning return of Aaron Donald , and they were looking like the team to beat. While injuries haven't helped, that hasn't been the case. With four games left ahead of their Week 15 clash with the Dallas Cowboys , the Rams are third in the NFC West and just one game over .500. That got the rumor mill churning about McVay's future, and now he's responding. \"I love coaching,\" McVay said, per The New York Post. \"That’s what I think is important for you guys to hear.\" McVay said he had nothing to report on this front, but he did discuss the offseason inventory of his life that goes into his decision-making process. \"Every year what you look at is you take the year, and you recommit to the different things that you have going on,\" he said. \"And that’s with my wife, Veronika, that’s with having kids now, and different things like that.\" McVay has long been thought to have an interest in someday moving into the broadcast booth, but the 40-year-old reiterated that he's focused on his coaching duties. \"There’s always been speculation because I’ve",
+   "published": "2026-12-18T18:50:22-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/los-angeles-rams-head-coach-sean-mcvay-shuts-down-retirement-rumors-amid-disappointing-season",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thepenta_aid-government-halt-hegseth": [
+     "potential",
+     "report"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Congress Defied Trump on Epstein Files Transparency Act Veto by a Historic Margin",
+   "dek": "The margins of the override votes in the House and the Senate surpassed those of any other veto in modern times, reflecting the breadth of Congress’s repudiation of his move.",
+   "opening": "",
+   "published": "2026-12-18T18:47:02+00:00",
+   "link": "https://www.nytimes.com/2026/12/18/us/politics/congress-trump-epstein-historic-veto-override.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files"
+    ],
+    "obj_bill_hr-119-185": [
+     "epstein",
+     "files",
+     "transparency"
+    ],
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "veto",
+     "override",
+     "epstein"
+    ],
+    "obj_thepresi_becomes-doj-epstein-first": [
+     "epstein",
+     "veto",
+     "override"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump's Epstein Veto BACKFIRES SPECTACULARLY!! Cuba Invasion IMMINENT??",
+   "dek": "Support The Show On Patreon!: https://www.patreon.com/seculartalk Subscribe to Krystal Kyle & Friends On Substack!: https://krystalkyleandfriends.substack.com Join our Discord!: https://discord.gg/teyN4ce Follow Kyle on Twitter: http://www.twitter.com/kylekulinski \"The first time I ever really listened to Kyle Kulinski’s show was in the back of a cab last summer. The driver had his phone hooked up through the stereo and was pumping out an episode through the car speakers — loudly, as if looking to convert a captive audience. “Do you like Kyle Kulinski?” The driver, Ahmed, was a recent immigran",
+   "opening": "",
+   "published": "2026-12-18T18:38:40+00:00",
+   "link": "https://www.youtube.com/watch?v=6-YF5lEhB9w",
+   "videoId": "6-YF5lEhB9w",
+   "publication": "secular-talk",
+   "source": "secular-talk",
+   "station": "LP",
+   "matched": {
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "veto",
+     "first",
+     "epstein"
+    ],
+    "obj_thepresi_becomes-doj-epstein-first": [
+     "first",
+     "epstein",
+     "veto"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Brooks and Capehart the political consequences of Trump's Epstein files veto",
+   "dek": "David Brooks of The Atlantic and Jonathan Capehart of MS NOW join Amna Nawaz to discuss the week in politics, including President Trump's veto of the second Epstein files bill, Commerce Secretary Howard Lutnick's testimony on Capitol Hill and the G20 summit.",
+   "opening": "",
+   "published": "2026-12-18T18:35:14-05:00",
+   "link": "https://www.pbs.org/newshour/show/brooks-and-capehart-the-political-consequences-of-trumps-epstein-files-veto",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files"
+    ],
+    "obj_bill_hr-119-185": [
+     "epstein",
+     "files"
+    ],
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "veto",
+     "epstein"
+    ],
+    "obj_thepresi_becomes-doj-epstein-first": [
+     "epstein",
+     "veto"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Thousands of Somalis accused of failing to ‘integrate into American society’ face removal under Rubio order",
+   "dek": "Thousands of Somali refugees in the United States face potential deportation after Marco Rubio invoked federal immigration law, citing terrorism concerns.",
+   "opening": "FIRST ON FOX: Thousands of Somali refugees living in the U.S. face potential deportation after Secretary of State Marco Rubio invoked federal immigration law over concerns about national security, terrorism and public benefits fraud, Fox News Digital has learned. Rubio has determined that Somali nationals admitted to the U.S. as refugees but who have not obtained lawful permanent resident status present \"serious adverse foreign policy consequences\" for the U.S., a State Department spokesman told Fox News Digital. The determination \"sets the stage for DHS to begin removal operations against thousands of Somali nationals who have not integrated into American society,\" the spokesman said. TRUMP SCORES MAJOR IMMIGRATION VICTORY AS JUDGE CLEARS WAY TO END TPS PROTECTIONS FOR THOUSANDS OF SOMALIS Approximately 4,400 Somali refugees have been in the U.S. for more than a year without obtaining green cards, according to the department. \"While the Biden administration overlooked screening and vetting concerns , the Trump administration is taking action to remove a category of aliens that threatens the public safety and national interests of the United States,\" Dylan Johnson, assistant secretary of state for global public affairs, told Fox News Digital. The move marks an escalation in the Trump administration's crackdown on Somali immigrants, who have become a particular focus of the president's immigration agenda following a series of public benefits fraud scandals in Minnesota. The ad",
+   "published": "2026-12-18T18:31:11-05:00",
+   "link": "https://www.foxnews.com/politics/thousands-somalis-accused-failing-integrate-american-society-face-removal-under-rubio-order",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_afederal_administration-again-enforcement-fema": [
+     "judge",
+     "remove",
+     "immigration"
+    ],
+    "obj_bill_hr-119-11270": [
+     "national",
+     "security"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Bucky Irving won't play in Week 15, Buccaneers cite running back's 'safety and well-being' as top priority",
+   "dek": "Bucky Irving will not play as the Tampa Bay Buccaneers face the New Orleans Saints, with the team citing his safety and well-being as the top priority.",
+   "opening": "After stepping away from the team earlier this week, the Tampa Bay Buccaneers announced Friday that running back Bucky Irving will not be in uniform on Sunday when the Week 15 matchup with the New Orleans Saints kicks off. In a statement , the Buccaneers said Irving’s \"safety and well-being remain our top priority. We have taken steps to ensure that he has been provided all available resources and will continue to provide our full support and assistance.\" THE CRAIG CARTON SHOW–UNFILTERED, UNAPOLOGETIC AND UNMISSABLE. DOWNLOAD HIS DAILY PODCAST NOW! He is now officially listed as out for this weekend’s NFC South matchup. Irving was excused from the Buccaneers’ facility Wednesday for what the team described as personal reasons. The 24-year-old running back’s departure came after he wrote on Instagram that he was \"closing a chapter.\" That was not the first time Irving had shared a message on social media that appeared to reference his NFL future. On Thursday, Irving also went live on Instagram, posting two separate videos. In the first, Irving said , \"Y’all gonna say CTE? Y’all gonna say all that s---. I know who I am and I’m not a football player anymore.\" Michael Jackson’s \"Beat It\" played in the background as Irving made the comments. It was unclear whether the song choice was intentional or carried any particular meaning. CLICK HERE FOR MORE OUTKICK SPORTS COVERAGE In the next video, Irving asked for respect for his privacy and the privacy of those closest to him, saying, \".",
+   "published": "2026-12-18T18:17:02-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/bucky-irving-wont-play-week-15-buccaneers-cite-running-back-safety-well-being-top-priority",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "running"
+    ],
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Two Years After Brian Thompson’s Killing, UnitedHealthcare Remains a Target of Consumer Outrage",
+   "dek": "Rising health care costs and delays in coverage for medical care have kept a spotlight on the insurance conglomerate.",
+   "opening": "",
+   "published": "2026-12-18T18:13:57+00:00",
+   "link": "https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "years",
+     "costs"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Alabama mom indicted for murder amid allegations she sought attention through toddler's illness",
+   "dek": "Kaitlynn Dominick faces a murder charge after a Baldwin County grand jury indicted her in the death of her 17-month-old son, the sheriff&apos;s office said.",
+   "opening": "Officials said a Baldwin County grand jury has indicted an Alabama mother on a murder charge in the May death of her 17-month-old son. Kaitlynn Dominick, of Daphne, Alabama, was arrested by the Baldwin County Sheriff's Office Street Crimes Unit Tuesday after the indictment, the agency said in a news release Wednesday. She was taken to the Robertsdale Police Department Jail to await transfer to the Baldwin County Sheriff's Office Corrections Center. The indictment upgrades the case from Dominick's initial May 26 arrest, when she was charged with manslaughter and aggravated child abuse involving a child under age 6, according to the sheriff's earlier release. ALABAMA MOM CHARGED WITH MURDER AFTER TODDLER BOUND, LEFT TO SUFFOCATE FOR 12 HOURS: COPS Investigators opened the case on May 5 after the Alabama Department of Human Resources contacted the sheriff's office regarding concerns reported by a physician at USA Health Children's &amp; Women's Hospital in Mobile. According to the May release, Dominick brought her son to the hospital on May 4, and the child — who was unconscious and unresponsive — died the next morning, leading staff to be alarmed by his lab results. During the initial investigation, detectives learned the toddler had a medical condition that required a surgically implanted gastric feeding tube for nourishment, the May release said. Investigators also reported that Dominick gave inconsistent statements before admitting in a follow-up interview to mixing a liquid",
+   "published": "2026-12-18T18:10:18-05:00",
+   "link": "https://www.foxnews.com/us/alabama-mom-indicted-murder-allegations-sought-attention-toddler-illness",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_afederal_billion-concerns-court-deal": [
+     "health",
+     "concerns"
+    ],
+    "obj_x_bets-case-convicted-fraud": [
+     "case",
+     "involving"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "An audience of one: How Lutnick's Senate testimony played with President Trump",
+   "dek": "Commerce Secretary Howard Lutnick said &quot;fake news&quot; eight times as senators grilled him on Nvidia chips reaching China&apos;s military and possible indictments.",
+   "opening": "Commerce Secretary Howard Lutnick faced 24 members of the Senate Banking Committee Thursday morning. But he truly had an audience of one. The president of the United States appeared pleased with Lutnick’s pugilism. Lutnick’s allies signaled to Fox that he rejected false narratives from senators. And his energy was good — in contrast to the bloodletting a few weeks ago with Nvidia CEO Jensen Huang before the same panel. TRUMP OFFICIALS TOLD 'NOT TO STAB EACH OTHER' AMID DEMANDS NVIDIA DISPUTE BE PUT UNDER OATH IN CONGRESS Lutnick’s approach to the Banking Committee mirrored others who verbally jousted with lawmakers, seemingly impressing the president. Consider Supreme Court Justice Brett Kavanaugh tangling with senators during his confirmation hearing. Maybe Pentagon chief Pete Hegseth verbally wrestling with Democrats over Iran and Venezuela. Lutnick used the term \"fake news\" eight times during the hearing even if that fossilized rhetoric seemed a little \"2017.\" \"You’re constantly referencing false news. I know your source of all news is Truth Social,\" Sen. Mark Warner, D-Va., charged. \"I do not believe you at all, sir.\" Sen. Jack Reed, D-R.I., the top Democrat on the Armed Services Committee, is known to be one of the most even-keeled members of either body. But he was fed up with the secretary. \"I think you're serving your own self-interest, frankly,\" Reed told Lutnick. \"That's not nice,\" said the secretary. \"Mr. Secretary, you're not nice,\" retorted Reed. \"That's not true",
+   "published": "2026-12-18T18:07:46-05:00",
+   "link": "https://www.foxnews.com/politics/audience-one-how-lutnicks-senate-testimony-played-president-trump",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "chips": [
+     "nvidia"
+    ],
+    "venezuela": [
+     "venezuela"
+    ],
+    "obj_x_alleges-china-chips-facilitated": [
+     "nvidia",
+     "chips"
+    ],
+    "obj_thehouse_ceo-classified-hearing-house": [
+     "nvidia",
+     "jensen",
+     "huang",
+     "hearing"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The Nvidia scandal is coming for the Trump administration",
+   "dek": "In the weeks since the Nvidia scandal broke, we've seen widening consequences in political, business and national security spheres.",
+   "opening": "In the weeks since the Nvidia scandal broke, we've seen widening consequences in political, business and national security spheres.",
+   "published": "2026-12-18T18:07:39-05:00",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6078571/the-nvidia-scandal-is-coming-for-the-trump-administration",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_bill_hr-119-11270": [
+     "national",
+     "security"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "EXCLUSIVE: Melania Trump earns rare New York Times praise as top advisor details how she’s redefining her role",
+   "dek": "First lady Melania Trump earns rare praise from The New York Times for brokering a Ukraine ceasefire, with Marc Beckman saying legacy media must &quot;tell the truth.&quot;",
+   "opening": "EXCLUSIVE: First lady Melania Trump 's humanitarian diplomacy has earned praise from an unexpected place: The New York Times. In a guest essay Thursday, \"The First Lady Has Done Something Remarkable,\" contributing Opinion writer Azadeh Moaveni credited Mrs. Trump with reshaping the traditional role of the first lady through her efforts to broker a humanitarian ceasefire in Ukraine. The recognition comes during a major week for Mrs. Trump, who secured Senate passage of the second piece of legislation she has championed and announced a new international nuclear education partnership, first reported by Fox News Digital . MELANIA TRUMP SETS SIGHTS ON WORLD'S MOST POWERFUL LEADERS AT G20 AS HER GLOBAL COALITION GAINS MOMENTUM Speaking with Fox News anchor Sandra Smith on \"America Reports\" Friday, Melania Trump's exclusive senior advisor, Marc Beckman, welcomed the recognition. \"And I think what we're seeing from legacy media here is that the truth is undeniable,\" Beckman said. \"They have to tell the truth, and all she's doing is helping people.\" In a separate, exclusive interview with Fox News Digital Friday, Beckman detailed the first lady's behind-the-scenes legislative efforts, discussed her plans for 2027 and ruled out a potential U.N. ambassador role floated by President Donald Trump. \"Integrity brings the truth, and when you report the truth, you get to see that Melania Trump has just been an incredible, incredible first lady for all Americans,\" Beckman told Fox News Digital",
+   "published": "2026-12-18T17:54:43-05:00",
+   "link": "https://www.foxnews.com/media/exclusive-melania-trump-earns-rare-new-york-times-praise-top-advisor-details-how-shes-redefining-her-role",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thepenta_aid-government-halt-hegseth": [
+     "ukraine",
+     "potential",
+     "report"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Who Should Have Stopped Nvidia Chips From Reaching China?",
+   "dek": "At a heated Senate hearing, Commerce Secretary Howard Lutnick blamed other Trump administration officials and Nvidia for how advanced chips ended up in China. Ana Swanson, our trade reporter, explains.",
+   "opening": "",
+   "published": "2026-12-18T17:42:05+00:00",
+   "link": "https://www.nytimes.com/video/business/100000011350267/who-should-have-stopped-nvidia-chips-from-reaching-china.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_x_alleges-china-chips-facilitated": [
+     "nvidia",
+     "chips"
+    ],
+    "obj_thehouse_ceo-classified-hearing-house": [
+     "nvidia",
+     "hearing"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "\"He's a Ped0phile!\" Trump Voter LOSES IT LIVE Over Epstein Veto",
+   "dek": "The Friday crew breaks down voters losing it on Trump after his veto of the Epstein Files Act. Sign up for a PREMIUM Breaking Points subscriptions for full early access to uncut shows and LIVE AMAs with the hosts every week: https://breakingpoints.supercast.com/ Merch Store: https://shop.breakingpoints.com/ To listen to Breaking Points as a podcast, check them out on Apple and Spotify Apple: https://podcasts.apple.com/us/podcast/breaking-points-with-krystal-and-saagar/id1570045623 Spotify: https://open.spotify.com/show/4Kbsy61zJSzPxNZZ3PKbXl Instagram: https://www.instagram.com/breakingpoints/",
+   "opening": "",
+   "published": "2026-12-18T17:41:29+00:00",
+   "link": "https://www.youtube.com/watch?v=HlsMBxSirPg",
+   "videoId": "HlsMBxSirPg",
+   "publication": "breaking-points",
+   "source": "breaking-points",
+   "station": "LP+RP",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files"
+    ],
+    "obj_bill_hr-119-185": [
+     "epstein",
+     "files"
+    ],
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "veto",
+     "epstein"
+    ],
+    "obj_thepresi_becomes-doj-epstein-first": [
+     "epstein",
+     "veto"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The Making of the Epstein-Mossad Conspiracy Theory. Plus . . .",
+   "dek": "In today&#8217;s Front Page, David Reaboi on the Epstein conspiracies and whether Congress&#8217;s bill will set the record straight. Ross Douthat on the AI futurists finding a middle ground between doom and accelerationism. Audrey Fahlberg on the rise and fall of a key Trump appointee. And much more.",
+   "opening": "It&#8217;s Friday, December 18. This is The Front Page , your daily window into the world of The Free Press &#8212;and our take on the world at large. Today: Ross Douthat on the AI futurists finding a middle ground between doom and accelerationism. Audrey Fahlberg on the rise and fall of a key Trump appointee. And much more. But first: how an Epstein conspiracy went mainstream. This week, Congress delivered President Donald Trump a humiliating lame-duck rebuke by voting to override his veto on a bill that would compel the Justice Department to release more documents from the investigation into Jeffrey Epstein. The clash is the latest demonstration of how the Epstein saga is the story that refuses to die. The fascination with the convicted sex offender with powerful friends is easy to understand. As is the desire for justice for his victims, and the desire to get to the bottom of the story. But one turn in the Epstein story this year is harder to come to grips with. For some of the most prominent media figures in the country, as well as some of the lawmakers pushing the latest legislation, the story of Jeffrey Epstein isn&#8217;t just a tale of a powerful predator, but possibly something else entirely. Epstein, they suggest, was an Israeli intelligence operative who filmed American elites having sex with underage girls and then blackmailed them into complying with Israeli interests. On the podcasts of Candace Owens, J.D. Vance, and others on the conspiratorial right, the idea ",
+   "published": "2026-12-18T17:08:41+00:00",
+   "link": "https://www.thefp.com/p/epstein-mossad-united-nations-ai-ross-douthat",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "veto",
+     "override",
+     "first",
+     "epstein"
+    ],
+    "obj_thepresi_becomes-doj-epstein-first": [
+     "first",
+     "epstein",
+     "veto",
+     "override"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "first"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The Making of the Epstein-Mossad Conspiracy Theory",
+   "dek": "David Reaboi on how one discredited former Israeli intelligence analyst turned an unsupported allegation about Jeffrey Epstein into a global conspiracy theory.",
+   "opening": "If you&#8217;ve been paying any sort of attention to American political life over the past several years, you&#8217;ll be familiar with the Epstein-Mossad conspiracy theory. The conspiracy theory is as follows: Jeffrey Epstein, the convicted child sex offender who died in prison in 2019, was an Israeli intelligence asset who ran a decades-long sexual-blackmail operation, videotaping American elites with underage girls to coerce their compliance with Israel&#8217;s interests. The conspiracy theory has consumed our political discourse for years, with each new tranche of &#8220;Epstein files&#8221; promising to reveal the true story , and finally substantiate claims of a sweeping cover-up. On Thursday, Congress overrode Donald Trump&#8217;s veto of the Epstein Files Transparency Act II, a bill designed to compel further disclosure of files. The story, in other words, isn&#8217;t going anywhere. Meanwhile, the claim that Epstein was an Israeli intelligence agent has reached the very highest levels of government. In a July 2026 interview with Joe Rogan , Vice President J.D. Vance said that while his own review of the Epstein files turned up nothing connecting Epstein to an intelligence agency, &#8220;I will go to my deathbed believing there&#8217;s a story there.&#8221; But, he continued, &#8220;I can&#8217;t prove it.&#8221; Read more",
+   "published": "2026-12-18T16:53:50+00:00",
+   "link": "https://www.thefp.com/p/epstein-mossad-antisemitism-israel-david-reaboi",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files"
+    ],
+    "obj_bill_hr-119-185": [
+     "epstein",
+     "files",
+     "transparency"
+    ],
+    "obj_congress_benefit-changing-congress-life": [
+     "life",
+     "congress",
+     "sweeping"
+    ],
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "veto",
+     "epstein"
+    ],
+    "obj_thepresi_becomes-doj-epstein-first": [
+     "epstein",
+     "veto"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "years"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Potential 2028 Dem compares ICE-involved shootings to Iran regime slaughter of protesters",
+   "dek": "Kentucky Gov. Andrew Beshear sparked backlash after comparing ICE shootings to Iran killing protesters on his podcast, fueling 2028 primary buzz.",
+   "opening": "Kentucky Gov. Andrew Beshear, considered a top potential contender in the 2028 Democratic presidential sweeps, went viral Friday for comments made on his podcast about immigration enforcement agent-involved shootings and Tehran's history of massacring its people. Beshear, whose state’s postsecondary education agency was sued by the DOJ, and reached a settlement now under appeal over illegal immigrants receiving in-state tuition in the Bluegrass State, has been increasingly vocal in his opposition to DHS’ current enforcement operations. \"Can I believe that Iran killed protesters? Yes, and it's wrong,\" Beshear said on his eponymous podcast. \"Just like it's wrong when ICE kills American citizens, or for that matter, anyone.\" DEMOCRATS RUNNING TO REPLACE PLATNER IN KEY SENATE RACE CALL FOR ICE TO BE 'ABOLISHED' \"Can't you see President Trump looking at a camera and saying, ‘In Iran, they shot them in the back,' just like they did in San Antonio.\" Beshear went on to say it is \"absolutely wrong\" for a government to kill protesters and then either cover-up the action or condone it — \"whether it’s in Iran or the United States of America.\" RO KHANNA SAYS DEMOCRATS NEED TO INVESTIGATE AND PROSECUTE ICE OFFICERS ONCE THEY TAKE POWER In February, Beshear appeared on ABC’s \"The View\" and called for then-Secretary Kristi Noem to be fired, and for \"every\" ICE agent to be pulled out of domestic operations in civilian areas. Five months later, he asked at a news conference , \"How long does th",
+   "published": "2026-12-18T16:49:39-05:00",
+   "link": "https://www.foxnews.com/politics/potential-2028-dem-compares-ice-involved-shootings-iran-regime-slaughter-protesters",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran",
+     "tehran"
+    ],
+    "me-sen": [
+     "platner"
+    ],
+    "midterms": [
+     "senate race"
+    ],
+    "obj_afederal_administration-again-enforcement-fema": [
+     "immigration",
+     "enforcement"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "states",
+     "running"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Narnia Trailer Sparking Brutal Backlash",
+   "dek": "A legendary lion’s new voice has sparked a brutal backlash. Fans are weighing a bizarre casting choice against the Narnian character they know and love. Start your morning with 15 minutes of what matters — and none of what doesn’t. Welcome to Morning Wire. 🔔 Subscribe and catch new episodes every day at 5:00 AM CT 🚨 Tired of the ads? Join DailyWire+ today and watch Morning Wire, along with all of our live news coverage, ad-free: https://bit.ly/3RzxiDM #MorningWire #DailyWire #JohnBickley #GeorgiaHowe #GlobalNews #News #Politics",
+   "opening": "",
+   "published": "2026-12-18T16:38:46+00:00",
+   "link": "https://www.youtube.com/shorts/6F_pjXzrouM",
+   "videoId": "6F_pjXzrouM",
+   "publication": "shapiro",
+   "source": "shapiro",
+   "station": "RP",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
+   "dek": "Luigi Mangione was sentenced to more than 35 years in prison on Friday for fatally stalking UnitedHealthcare CEO Brian Thompson, whose family tearfully told the court he wasn't a symbol of corporate greed and didn't deserve to be gunned down on a Manhattan sidewalk.",
+   "opening": "",
+   "published": "2026-12-18T16:34:54-05:00",
+   "link": "https://www.pbs.org/newshour/nation/luigi-mangione-sentenced-to-more-than-35-years-in-prison-in-killing-of-unitedhealthcare-ceo",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_x_apologizes-brian-ceo-family": [
+     "luigi",
+     "mangione",
+     "family",
+     "unitedhealthcare"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Rep Luna pushes for ballistics test on alleged second RFK assassination weapon: 'They got away with it'",
+   "dek": "Rep. Anna Paulina Luna says the House declassification task force faces shutdown as California refuses to release original RFK assassination bullets.",
+   "opening": "Rep. Anna Paulina Luna, R-Fla., said the House task force investigating declassified federal records is expected to be shut down in the next Congress, even as she clashes with California officials over what she has called obstruction of the panel’s probe into the 1968 assassination of Sen. Robert F. Kennedy. In an interview with Fox News Digital following Tuesday’s hearing of the \"Task Force on the Declassification of Federal Secrets,\" Luna revealed that the panel’s mandate appears to be nearing its end. \"Unfortunately, the task force, from what we’re hearing, is going to be shut down in the next Congress,\" Luna said. HOUSE TASK FORCE REPORT ACCUSES CIA OF DECADES-LONG COVER-UP SURROUNDING JFK ASSASSINATION Still, she vowed that lawmakers aligned with the effort, including Reps. Tim Burchett and Eric Burlison, will continue pressing for the records on their own. The disclosure comes as Luna escalates her criticism of California over what she described as a refusal to cooperate with the task force’s latest line of inquiry. At Tuesday’s hearing, the committee presented a firearm that researchers allege could be a second weapon used in the 1968 shooting of Kennedy, who was seeking the Democratic presidential nomination at the Ambassador Hotel in Los Angeles. \"The information and the truth is sitting behind closed doors in a vault. They open up cold case files all the time,\" Luna said. \"So why would you not want to allow there to be [the] ballistics run on what is saying is the s",
+   "published": "2026-12-18T16:29:42-05:00",
+   "link": "https://www.foxnews.com/politics/rep-luna-pushes-ballistics-test-alleged-second-rfk-assassination-weapon-they-got-away-with-it",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "shutdown": [
+     "shutdown"
+    ],
+    "obj_thepenta_aid-government-halt-hegseth": [
+     "shutdown",
+     "report"
+    ],
+    "obj_thehouse_avert-bill-budget-congress": [
+     "shutdown",
+     "next"
+    ],
+    "obj_thepresi_690-bill-epstein-files": [
+     "files",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "House Democratic Leader Jeffries unveils agenda for first 100 hours of the new Congress",
+   "dek": "It's an ambitious undertaking for the Democrats, who swept to power after the blowout midterm elections and won a 260-seat House majority, one of the biggest for either party in more than 30 years.",
+   "opening": "",
+   "published": "2026-12-18T16:17:51-05:00",
+   "link": "https://www.pbs.org/newshour/politics/house-democratic-leader-jeffries-unveils-agenda-for-first-100-hours-of-the-new-congress",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ],
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "hours",
+     "first"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "first",
+     "years"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Congress Clears First Long-Term Farm Bill in Nearly a Decade",
+   "dek": "Lawmakers struck a bipartisan deal that included increased price guarantees to farmers and a two-year pause on food stamp cuts stemming from President Trump’s tax legislation.",
+   "opening": "",
+   "published": "2026-12-18T16:16:42+00:00",
+   "link": "https://www.nytimes.com/2026/12/18/us/politics/senate-passes-farm-bill.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_bill_hr-119-11270": [
+     "farm",
+     "food"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "first",
+     "farm"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Nvidia Scandal Jolts a Dormant Congress Into a Muscular Stance",
+   "dek": "After two years of ceding power to President Trump, Republicans in the waning days of their power appear newly interested in aggressive oversight.",
+   "opening": "",
+   "published": "2026-12-18T15:46:02+00:00",
+   "link": "https://www.nytimes.com/2026/12/18/us/politics/nvidia-congress-power.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "years"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "How Carl Icahn’s $25 Billion Fortune Practically Vanished",
+   "dek": "His bets against the stock market and oil prices, as well as a tangle of personal loans, have depleted his investment empire.",
+   "opening": "",
+   "published": "2026-12-18T15:40:40+00:00",
+   "link": "https://www.nytimes.com/2026/12/18/business/carl-icahn-fortune.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "diesel": [
+     "oil price"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Chicago officials fast-track push to erase Andrew Jackson’s name from park, cut public comment time in half",
+   "dek": "The Chicago Park District is fast-tracking a vote to strip Andrew Jackson&apos;s name from the historic park after 145 years, halving public comment time.",
+   "opening": "After 145 years, Chicago officials are fast-tracking a push to strip former President Andrew Jackson’s name from the historic park named in his honor. Chicago Park District officials are cutting the usual public comment process in half to tee up a vote on replacing Jackson’s name with that of civil rights leader Jesse Jackson Sr. on the first anniversary of his death in February. Under the district’s standard procedures, removing an existing park name and approving a replacement require separate 45-day public comment periods. But General Superintendent Carlos Ramirez-Rosa has recommended combining them into one to meet that target date, cutting the minimum public comment time from 90 days to 45. The shortened comment period is one of four ways officials are speeding up the process. They're also making an exception to rules favoring the preservation of historic park names, moving ahead before the required one-year period following a person's death and introducing the proposal outside the two months normally reserved for park naming requests. CHICAGO MOVES TO CANCEL PRESIDENT ANDREW JACKSON, RENAME PARK FOR CIVIL RIGHTS LEADER Commissioners voted last week without objection to open the combined public comment period but have not yet approved the name change. The target date is on or after Feb. 17, 2027. The renaming push gained national attention in recent days, drawing criticism from President Donald Trump , who questioned whether the public wanted the name change while also p",
+   "published": "2026-12-18T15:12:53-05:00",
+   "link": "https://www.foxnews.com/politics/chicago-officials-fast-track-push-erase-andrew-jackson-name-park-cut-public-comment-time-half",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "years"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Cory Booker's 'through the night' Senate speech fizzles out after 2 hours, delaying farm bill he supports",
+   "dek": "Cory Booker vowed to speak all night against Trump&apos;s judicial nominees, but his Senate floor protest ended before midnight, delaying the farm bill vote.",
+   "opening": "Sen. Cory Booker’s promise to speak for hours in protest of Republican efforts to confirm President Donald Trump’s judicial nominees before Democrats take control of Congress in January fizzled out after about two hours Thursday night. The New Jersey Democrat stopped speaking before midnight, resulting in a delay of a final vote on a bipartisan farm bill he supports. \"I'm speaking through the night on the Senate floor, because we must use every tool and power we have to stop Senate Republicans' agenda of chaos, cruelty, and corruption,\" Booker wrote on X. \"In their final days in power, Republicans are trying to jam through unqualified judges for lifetime positions and administration officials who will push Trump's agenda at Americans' expense.\" CRUZ TURNS TABLES ON DEMOCRATS CRYING FOUL OVER GOP'S 11TH-HOUR JUDICIAL CONFIRMATION BLITZ \"It’s the Senate’s duty to put a check on this administration. American voters told us that this November, and that is what tonight is about,\" he added. Booker began his remarks shortly before 9 p.m. and concluded just before 11 p.m. He had been granted roughly seven hours of speaking time after Senate Minority Leader Chuck Schumer , D-N.Y., and Sen. Amy Klobuchar, D-Minn., yielded their time to him. SENATE REPUBLICANS PLAN 54-DAY BLITZ TO PUSH TRUMP'S AGENDA BEFORE DEMOCRATS SEIZE POWER His speech lasted long enough to push the vote on the farm bill's final passage to Friday morning. Ryan Wrasse, a spokesperson for Senate Majority Leader John T",
+   "published": "2026-12-18T14:39:19-05:00",
+   "link": "https://www.foxnews.com/politics/cory-booker-through-night-senate-speech-fizzles-2-hours-delaying-farm-bill-supports",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "farm",
+     "delaying"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Elizabeth Holmes seeks prison release by alleging the jury didn't see everything related to her case",
+   "dek": "Holmes's lawyers say recently accessed data includes more than 28 million files of patient data, test results and clinical-lab records. An early analysis of some data supports the argument that the company could produce accurate results, the filing said.",
+   "opening": "",
+   "published": "2026-12-18T14:11:59-05:00",
+   "link": "https://www.pbs.org/newshour/nation/elizabeth-holmes-seeks-prison-release-by-alleging-the-jury-didnt-see-everything-related-to-her-case",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "elizabeth",
+     "holmes"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Man arrested after allegedly kicking ICE officer then fleeing in attack caught on camera",
+   "dek": "A man has been arrested for allegedly kicking a U.S. Immigration and Customs Enforcement officer in the face and stealing a body camera.",
+   "opening": "A 21-year-old man was arrested on Thursday after allegedly kicking a U.S. Immigration and Customs Enforcement (ICE) officer in the face earlier this month and stealing a body camera. \"Ignasio Luna-Nava, 21, was charged with one felony count of assault on a federal officer resulting in bodily injury and one misdemeanor count of theft of government property,\" according to the U.S. Attorney's Office for the Central District of California. \"According to the indictment, on December 5, Luna-Nava intentionally assaulted an ICE officer while the officer was engaged in duties of enforcing immigration laws in South Los Angeles,\" the office's press release noted. \"Video of the attack showed Luna-Nava kicking the officer in the face. The victim was injured because of Luna-Nava’s attack. Luna-Nava also stole an ICE body-worn camera.\" PHOTOS: CALIFORNIA DEM ACCUSED OF BARGING INTO JAIL RESTROOM TO FILM ICE Erin Burke, special agent in charge of Homeland Security Investigations (HSI) Los Angeles , said that the body camera was recovered. \" Federal officers will continue to enforce the law and conduct operations wherever their duties take them,\" First Assistant United States Attorney Bill Essayli said, according to the DOJ's release. \"Violent mobs and individuals who attack federal officers will not deter or intimidate us from carrying out our mission. This defendant learned the hard way: If you kick one of our officers, we will hit you with federal charges.\" Video footage shows someone kick",
+   "published": "2026-12-18T13:18:41-05:00",
+   "link": "https://www.foxnews.com/politics/man-arrested-allegedly-kicking-ice-officer-fleeing-attack-caught-camera",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_afederal_administration-again-enforcement-fema": [
+     "immigration",
+     "enforcement"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump, Congress and Supreme Court justices forced to sell stocks under sweeping bipartisan proposal",
+   "dek": "The new Gillibrand-Moody bill would force Congress, Trump, the Supreme Court and Fed officials to divest stocks, crypto and memecoins in 90 days.",
+   "opening": "FIRST ON FOX: There's a renewed push to ban lawmakers and President Donald Trump from trading stocks, and this time, it's bipartisan. Sens. Kirsten Gillibrand, D-N.Y., and Ashley Moody, R-Fla., are pushing a sweeping ban that signals the effort won’t die with the new year. And it’s one of the rare bipartisan pushes on the issue after partisan efforts have started and stalled over the last two years. Gillibrand and Moody’s bill, first shared with Fox News Digital, would require lawmakers, Trump, the Supreme Court and more to halt trading and divest their portfolios. HAWLEY TO FORCE VOTE ON STOCK TRADING BAN AS HOUSE PASSES SIMILAR BILL \"Government officials should serve the public interest, not their own financial interests. The American people have lost faith that their government is working for them,\" Gillibrand told Fox News Digital in a statement. \"Fixing that starts with banning stock trading by the people who write, enforce, and rule on the laws that move financial markets.\" Their renewed effort signals that the appetite for banning government officials from trading stocks is still alive and well, even if the clock is running out on the year. But turning the desire into law has come with its own hurdles over the last two years, despite the concept being wildly popular among voters. Gillibrand has a pedigree in the matter — she passed the STOCK Act in 2012, which codified banning lawmakers and federal officials from using their insider knowledge for personal financial gai",
+   "published": "2026-12-18T12:27:44-05:00",
+   "link": "https://www.foxnews.com/politics/trump-congress-supreme-court-justices-forced-sell-stocks-under-sweeping-bipartisan-proposal",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_benefit-changing-congress-life": [
+     "congress",
+     "sweeping"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "first",
+     "years",
+     "running"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "DHS failed to review 740+ flagged Afghans from Biden program; one parolee had a terrorism record: IG",
+   "dek": "The Inspector General found DHS failed to consistently vet Afghan parolees under Operation Allies Welcome, flagging nearly 94,000 derogatory indicators.",
+   "opening": "The Department of Homeland Security failed to consistently vet thousands of Afghan nationals paroled into the U.S. during then-President Joe Biden’s chaotic 2021 Kabul withdrawal and took minimal enforcement action even when red flags emerged, including a parolee with a \"terrorism record,\" the agency’s Inspector General found, according to a report released this month . The Inspector General’s office said the importance of its review of Operation Allies Welcome and Operation Allies Refuge increased after one of those Afghan parolees — Rahmanullah Lakanwal — was accused of murdering National Guard Specialist Sarah Beckstrom of Webster Springs, W.Va., and gravely wounding West Virginia National Guard Staff Sgt. Andrew Wolfe of Martinsburg in November 2025 as they patrolled Washington’s Farragut Square area.3 Between October 2021 and May 2026, U.S. Customs and Border Protection flagged nearly 94,000 \"derogatory information indicators\" tied to the roughly 78,500 Afghan parolees, yet referred just 2,950 indicators between June 2023 and August 2025 to ICE and U.S. Citizenship and Immigration Services. A person may have more than one such \"indicator\" on their record. DC GUARD SHOOTING SUSPECT STARES DOWN DEATH PENALTY IN FIRST COURT APPEARANCE From fiscal years 2021 to 2025, ICE removed only 11 Afghan parolees from the country — even as nearly 46,000 obtained green cards and 413 became U.S. citizens as of June 2026. Fox News Digital reached out for comment from then-Secretary Alejan",
+   "published": "2026-12-18T12:17:26-05:00",
+   "link": "https://www.foxnews.com/politics/dhs-failed-review-740-flagged-afghans-biden-program-one-parolee-terrorism-record-ig",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_afederal_administration-again-enforcement-fema": [
+     "immigration",
+     "enforcement"
+    ],
+    "obj_bill_hr-119-11270": [
+     "national",
+     "security"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "years"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
+   "dek": "CoreWeave’s founders turned a “hobby,” as one put it, into an empire of data centers that feed Microsoft, OpenAI, Nvidia and others. It’s now teetering atop a mountain of debt.",
+   "opening": "",
+   "published": "2026-12-18T11:54:02+00:00",
+   "link": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Kevin McCarthy warns Democrat-led Congress that restricting AI development hands China the next century",
+   "dek": "Kevin McCarthy warns a Democrat-led Congress pushing AI regulation could hand China the win in the race to dominate the next century of technology.",
+   "opening": "As some newly elected Democratic and DSA members of Congress call for the slowing or halting of AI development and innovation, a former House Speaker and a top industry leader are concerned that lagged growth in the U.S. could determine whether China is \"going to win the next century.\" Data shows 49% of Americans are using AI as of February 2026, up from just 33% in 2024, according to the Pew Research Center, as chatbots and AI tools are being more and more integrated into everyday life and business. While skepticism and doomsday predictions have riddled arguments about how the U.S. should regulate AI, former House of Representatives Speaker Kevin McCarthy told Fox News Digital that if the incoming Democrat-led Congress chooses to restrain innovation in the AI space, China will dominate the industry. TO BEAT CHINA ON AI, WASHINGTON MUST FIRST EARN AMERICANS' TRUST \"I'm really concerned by this with the Democrats taking over,\" McCarthy explained. \"You want to make sure you have protections, but at the same time, you want to make sure you're able to leap ahead. Because if somebody gains ahead because it's self-learning, it's hard to ever catch him.\" \"Let's not bring partisanship into it because this is a much different battle than you thought before. Because China is really trying to win this,\" he added. Concerns about AI development are not just limited to Democrats, as members of the GOP have also taken issue with lack of regulation, oversight and the production of data cente",
+   "published": "2026-12-18T11:13:52-05:00",
+   "link": "https://www.foxnews.com/politics/kevin-mccarthy-warns-democrat-led-congress-restricting-ai-development-hands-china-next-century",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thehouse_avert-bill-budget-congress": [
+     "next",
+     "democrat"
+    ],
+    "obj_congress_benefit-changing-congress-life": [
+     "life",
+     "congress"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "first"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "TGIF: The Birds and the Buildings",
+   "dek": "This week in TGIF: Geneva fights crack with cocaine, AI exposes scientific fraud, Hamas&#8217;s extracurriculars, NPR&#8217;s Tiny Desk turf war, and so much more.",
+   "opening": "Welcome back to our very serious news review. It&#8217;s the dregs of 2026 but our national chaos never sleeps. First, some housekeeping: Today is Day Six of the 12 Days of The Free Press , where giving a Free Press subscription can win you prizes. Today&#8217;s prize: two tickets to every Free Press event in 2027&#8212;and we have a whole lot planned for the year ahead. You can also enter for the grand prize: dinner with me, Bar, and Suzy in New York City. To enter, give a yearly Free Press subscription to someone you love. If you want to double your chances, give a premium subscription. To the news! &#8594; U.S. Mint selling Trump coins: The U.S. Mint pressed 47 golden Trump coins, if you would like to remember our Great Leader in precious metal. There is an eagle. There is a dollar sign. There is a stern-looking (and, might I add, svelte-looking) Trump, with one eyebrow raised, his fists on a desk. I remember reading that Trump wanted his presidential image to be Churchillian, so he likes to scowl. And we can see that displayed here. They&#8217;ve sold well at auction, by the way, for between $130,000 and $440,000 a pop. Be honest, you&#8217;ll miss this level of trashy come 2028: &#8594; Animals are the only uncontroversial choice: Speaking of currency: Across the pond, the Europeans have been in knots over their banknotes . Who can possibly represent Europe on currency? What universally beloved figures belong in everyone&#8217;s wallets? There must be someone. No, sweet ",
+   "published": "2026-12-18T11:02:37+00:00",
+   "link": "https://www.thefp.com/p/tgif-the-birds-and-the-buildings",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ],
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "fraud"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "DeSantis flamed after weighing in on Trump’s Epstein files veto",
+   "dek": "Ron DeSantis backs Congress&apos; veto override of the Epstein Files Transparency Act II, saying Florida released the Epstein records from Palm Beach years ago.",
+   "opening": "Outgoing Florida Gov. Ron DeSantis, a Republican, faced swift pushback on social media after backing Congress' decision to override President Donald Trump's veto of the Epstein Files Transparency Act II. In a sharp rebuke of the president, the Senate voted 98-1 on Thursday to override his veto of the Epstein files measure after the House voted 415-5, as Fox News Digital previously reported. Both chambers of Congress obtained the two-thirds supermajority that the U.S. Constitution requires to enact the legislation into law. The new measure expands on the Epstein Files Transparency Act, which Trump signed into law in November 2025. It paves the way for lawmakers, state attorneys general, and other state officials and victims to sue the U.S. attorney general over alleged failures to comply with the original law. DeSantis called Congress' action \"appropriate\" in a statement posted to X on Thursday. SENATE OVERRIDES TRUMP'S EPSTEIN FILES VETO AS TUBERVILLE CASTS LONE 'NO' VOTE \"In Florida we released the Epstein records from Palm Beach years ago and the federal records should have been fully released by now,\" the Florida Republican said in the post. \"This action by Congress to override the President’s veto is appropriate.\" DeSantis' office did not immediately respond to Fox News Digital's request seeking additional comment on Friday. TRUMP ADVOCATES FOR AN EPSTEIN VICTIMS BILL OF RIGHTS AFTER CONTROVERSIAL VETO DeSantis' remarks about the veto override drew swift criticism on soci",
+   "published": "2026-12-18T10:58:56-05:00",
+   "link": "https://www.foxnews.com/politics/desantis-flamed-weighing-trumps-epstein-files-veto",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files",
+     "news"
+    ],
+    "obj_bill_hr-119-185": [
+     "epstein",
+     "files",
+     "transparency"
+    ],
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "veto",
+     "override",
+     "epstein"
+    ],
+    "obj_thepresi_becomes-doj-epstein-first": [
+     "republican",
+     "epstein",
+     "veto",
+     "override"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "years"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+   "dek": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.",
+   "opening": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits. (Image credit: Finn Gomez)",
+   "published": "2026-12-18T10:53:15-05:00",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_congress_changes-congress-law-medicaid": [
+     "congress",
+     "snap"
+    ],
+    "obj_bill_hr-119-11270": [
+     "farm",
+     "food"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "farm"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+   "dek": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.",
+   "opening": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector. (Image credit: Susan Montoya Bryan)",
+   "published": "2026-12-18T10:52:14-05:00",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "diesel": [
+     "gasoline"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "farm",
+     "costs"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+   "dek": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case.",
+   "opening": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case. (Image credit: Finn Gomez)",
+   "published": "2026-12-18T10:26:52-05:00",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files"
+    ],
+    "obj_bill_hr-119-185": [
+     "epstein",
+     "files"
+    ],
+    "obj_thepresi_becomes-doj-epstein-first": [
+     "republican",
+     "epstein"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The AI Movie Coming to Theaters, with Zack London",
+   "dek": "This week on Second Thought, filmmaker Zack London argues that AI just crossed a new Rubicon: It&#8217;s making movies we might actually want to see.",
+   "opening": "If AI makes a movie, is it still art? Zack London, better known as Gossip Goblin, is the filmmaker behind Gods Don&#8217;t Give Gifts , a massive sci-fi action spectacle that should have cost half a billion dollars to make but was produced for relative peanuts, thanks to the use of generative AI. The film opened in Los Angeles in early December and rolls out mor&#8230; Read more",
+   "published": "2026-12-18T10:01:57+00:00",
+   "link": "https://www.thefp.com/p/the-ai-movie-coming-to-theaters-with-zack-london-gossip-goblin",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Why Europe Struggles to Stop Russia’s Shadow War",
+   "dek": "Western officials predict “hybrid” attacks will escalate in 2027, especially as artificial intelligence grows in sophistication. Here’s what you need to know.",
+   "opening": "",
+   "published": "2026-12-18T09:41:58+00:00",
+   "link": "https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Powerful House committee refers GOP lawmaker to DOJ over alleged campaign finance violations",
+   "dek": "The Republican House Ethics Committee cited substantial evidence that Andy Ogles flouted campaign finance rules, referring him to the Justice Department.",
+   "opening": "The Republican-led House Ethics Committee on Friday referred Rep. Andy Ogles, R-Tenn., to the Justice Department for potential criminal prosecution, citing \"substantial evidence\" that he intentionally flouted campaign finance regulations to attract donors and party backing. According to a 31-page report released by the committee, Ogles asserted his Fifth Amendment rights and did not testify before the ethics panel. Fox News Digital reached out to his office for comment. The outgoing Tennessee Republican, who lost his GOP primary contest in August despite President Donald Trump's endorsement, said in text messages to Politico that he denied the report's findings, adding that these were \"old allegations\" and that he would \"work tirelessly to correct any potential mistakes made by me, my team, or a third-party vendor.\" Ogles reported making a $320,000 personal loan to his 2022 primary campaign in April of that year, an amount he couldn't have afforded based on his financial disclosures at the time, the committee's report claimed. GOP LAWMAKER UNDER HOUSE ETHICS REVIEW BLASTS 'BASELESS' INVESTIGATION The committee instead found that Ogles had actually transferred just $20,000 from his personal checking account to his campaign at that time. No other transfers that could have totaled to the $320,000 figure were discovered during the investigation, according to the report. News reports about this alleged misrepresentation date as far back as January 2023, when Ogles first took offic",
+   "published": "2026-12-18T09:41:41-05:00",
+   "link": "https://www.foxnews.com/politics/powerful-house-committee-refers-gop-lawmaker-doj-over-alleged-campaign-finance-violations",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thepenta_aid-government-halt-hegseth": [
+     "potential",
+     "report"
+    ],
+    "obj_thepresi_becomes-doj-epstein-first": [
+     "republican",
+     "first"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Could Mamdani’s Delivery Bill Add $5 to Your Amazon Order?",
+   "dek": "Congress sends a strong message forcing through an Epstein Transparency bill after a presidential veto, Mamdani battles Amazon just before the holidays with 5,000 jobs hanging in the balance, and is Dunesday the next Barbenheimer? We discuss why this weekend is poised to smash Hollywood records. Reporting from Drew Berkemeyer, Tim Pearce & Megan Basham. Get the facts first with Morning Wire. Start your morning with 15 minutes of what matters — and none of what doesn’t. Welcome to Morning Wire. 🔔 Subscribe and catch new episodes every day at 3:30 AM CT 🚨 Tired of the ads? Join DailyWire+ today ",
+   "opening": "",
+   "published": "2026-12-18T09:30:30+00:00",
+   "link": "https://www.youtube.com/watch?v=RgTqo7REha0",
+   "videoId": "RgTqo7REha0",
+   "publication": "shapiro",
+   "source": "shapiro",
+   "station": "RP",
+   "matched": {
+    "obj_bill_hr-119-185": [
+     "epstein",
+     "transparency"
+    ],
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "veto",
+     "first",
+     "epstein"
+    ],
+    "obj_thepresi_becomes-doj-epstein-first": [
+     "first",
+     "epstein",
+     "veto"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "first"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Biden-era Air Force college policy required DEI in faculty hiring: Pentagon report",
+   "dek": "A Pentagon task force report says Air University used DEI criteria in faculty hiring, calling the policy a critical deficiency against executive orders.",
+   "opening": "FIRST ON FOX: Under former President Joe Biden, an Air Force university policy required officials to use diversity, equity and inclusion (DEI) criteria in hiring and promoting civilian faculty at the college, according to a Pentagon task force report reviewed by Fox News Digital ahead of its planned public release. The report says the policy was included in an Air University supplement and that the Air University commander verbally rescinded it during the task force’s visit. It calls the policy \"a critical deficiency\" that conflicted with executive orders. Air University issued the policy in July 2023, during the Biden administration. The Pentagon task force says the university’s commander verbally rescinded it during a site visit in 2026. War Secretary Pete Hegseth’s effort to remake the Pentagon has reached the schools that educate its future senior leaders. Since taking charge, he has overseen the firing or forced retirement of more than two dozen senior officers, often without publicly explaining why, while moving to eliminate DEI programs and what he calls \"woke\" policies. EXCLUSIVE: HEGSETH TO DOUBLE CUTS TO GENERALS, ADMIRALS IN MAJOR PENTAGON SHAKEUP The personnel shake-ups have fueled friction with senior military leaders and lawmakers . The task force report also alleges that all confirmed political contributions by Naval War College personnel went to Democratic candidates. It does not identify how many people made donations or the period examined, leaving the scale",
+   "published": "2026-12-18T09:30:23-05:00",
+   "link": "https://www.foxnews.com/politics/biden-era-air-force-college-policy-required-dei-faculty-hiring-pentagon-report",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thepenta_aid-government-halt-hegseth": [
+     "hegseth",
+     "report"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "‘Torture is the norm:' Freed Ukrainian POWs reveal horrors endured behind Russian prison walls",
+   "dek": "Emaciated Ukrainian POWs freed in the largest exchange since 2022 reveal harsh captivity as Steve Witkoff and Jared Kushner witness the deal in Belarus.",
+   "opening": "Harrowing images of emaciated Ukrainian prisoners of war returning from Russian captivity are putting a spotlight on Moscow's treatment of prisoners as President Donald Trump's envoys Steve Witkoff and Jared Kushner push for an end to the nearly five-year war. The two envoys traveled to Belarus Wednesday to witness what has been billed as the largest prisoner exchange since Russia launched its full-scale invasion of Ukraine in February 2022, describing the operation as a diplomatic breakthrough and an emotional reminder of the human cost of the conflict. While some freed Ukrainian prisoners were seen embracing one another and calling their families, others appeared severely underweight, with sunken cheeks and hollow eyes. Some required wheelchairs, crutches or transportation by ambulance, according to Reuters. TRUMP ANNOUNCES SURPRISE THREE-DAY CEASEFIRE IN RUSSIA-UKRAINE WAR Ukraine brought home 502 prisoners Wednesday, following the return of 500 a day earlier. Among those released were soldiers who had been held since 2022. Many were seriously ill or severely wounded, according to Ukraine's Coordination Headquarters for the Treatment of Prisoners of War, as reported by the Kyiv Independent . The images come just a week after the U.N. published a report revealing that 115 of the 117 Ukrainian prisoners repatriated between June and November and interviewed by its human rights monitors reported experiencing torture or mistreatment in Russian captivity. Danielle Bell, head of ",
+   "published": "2026-12-18T09:28:07-05:00",
+   "link": "https://www.foxnews.com/world/torture-norm-freed-ukrainian-pows-expose-horrors-beyond-haunting-images-reveal",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thepenta_aid-government-halt-hegseth": [
+     "ukraine",
+     "report"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Christmas markets are a security ‘fortress,’ attendees can’t help fear for safety: European Parliament member",
+   "dek": "European Parliament member Cristian Terheș said after visiting Christmas markets that it&apos;s better for Europe &quot;to have stronger external borders.&quot;",
+   "opening": "A Romanian member of the European Parliament describes Christmas markets this year as looking like fortresses, saying that \"sadly, I don't think anybody can go\" to them \"without worrying what could happen.\" Cristian Terheș made the comments to Euronews this week as Europe’s beloved Christmas markets are under growing security pressure, with the United States and the United Kingdom warning they could become \" targets for terrorist attacks \" and potential violence. \"I just came from Strasbourg last night, I am back near Romania,\" Terheș told Euronews. \"And even in Strasbourg, if you go to the Christmas market there, you will see that it is a fortress. I have seen similar images all across Europe. And it's sad, especially an event like celebrating the birth of our lord Jesus Christ, has to be prepared in such a way that it is like the fight between different teams, soccer teams and stuff.\" Terheș, who is a member of the Romanian National Conservative Party and is part of the European Parliament's European Conservatives and Reformists Group, said that \"every time when we have debates on these issues, nobody is denying the problem. BELOVED CHRISTMAS MARKETS ON HIGH SECURITY ALERT AMID TERROR FEARS \"What we cannot agree on is the solution. Because when we, us on the right side of the aisle, on the conservative side of the aisle, requested and asked, for example, for more European funds to defend and to protect the external borders of the European Union, usually, the left is opposin",
+   "published": "2026-12-18T09:06:50-05:00",
+   "link": "https://www.foxnews.com/world/christmas-markets-security-fortress-attendees-cant-help-fear-safety-european-parliament-member",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_bill_hr-119-11270": [
+     "national",
+     "security"
+    ],
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "fight"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
+   "dek": "Congress voted to override a veto and pass a bill to compel the release of more Epstein documents. And, Luigi Mangione could face life in prison for the killing of Brian Thompson.",
+   "opening": "Congress voted to override a veto and pass a bill to compel the release of more Epstein documents. And, Luigi Mangione could face life in prison for the killing of Brian Thompson. (Image credit: Brendan Smialowski)",
+   "published": "2026-12-18T07:24:39-05:00",
+   "link": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_congress_benefit-changing-congress-life": [
+     "life",
+     "congress"
+    ],
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "veto",
+     "override",
+     "epstein"
+    ],
+    "obj_thepresi_becomes-doj-epstein-first": [
+     "epstein",
+     "veto",
+     "override"
+    ],
+    "obj_x_apologizes-brian-ceo-family": [
+     "luigi",
+     "mangione",
+     "sentencing"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "What to Know About the Air India Flight 171 Crash Investigation",
+   "dek": "More than a year since the deadly disaster, the authorities have offered little explanation. But the findings of a final investigation could come out soon.",
+   "opening": "",
+   "published": "2026-12-18T06:48:20+00:00",
+   "link": "https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Congress sends massive farm package to Trump without ban on Chinese farmland purchases",
+   "dek": "The new farm bill omits a federal China farmland ban, but Sen. John Thune says it gives the Trump administration regulatory teeth through CFIUS oversight.",
+   "opening": "It’s taken nearly a decade, but Congress has passed a sweeping update to agriculture policy loaded with Republican wins, Democratic compromises and a key omission that is roiling conservatives. The Senate passed the farm bill, the first since 2018, on a massive bipartisan vote on Friday, ticking off one more item on the GOP’s lengthy to-do list before they hand over the levers of power to Democrats in the New Year. The bill is loaded with provisions largely meant to aid reeling farmers who have borne the brunt of President Donald Trump’s trade wars, the war in Iran and who are still reeling from a tough economic environment. CHINA’S CROP-CONTROL CHOKEHOLD PUTS AMERICA’S DINNER TABLE IN DANGER But it's what it lacks that has set conservatives ablaze. There is no outright ban on China and other foreign adversaries from purchasing farmland in the U.S. Sen. Rick Scott, R-Fla., one of the few Senate Republicans to vote against the first procedural hurdle for the bill, told Fox News Digital that \"it doesn’t make sense\" to not have the ban in the legislation, given China’s aggressive posturing against the U.S. and its allies. \"They decided to be our enemy,\" Scott said. \"You’re going to let your enemy buy right next to your own military bases?\" The bill does set price floors for wheat, corn and soybeans and funds crop insurance that covers natural disasters and commodity price drops, and it reinstates country of origin labeling. It also allows for the year-round sale of E15, an ethan",
+   "published": "2026-12-18T05:00:07-05:00",
+   "link": "https://www.foxnews.com/politics/republicans-erupt-after-farm-bill-leaves-out-ban-chinese-farmland-purchases",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_congress_benefit-changing-congress-life": [
+     "congress",
+     "sweeping",
+     "package"
+    ],
+    "obj_thepresi_becomes-doj-epstein-first": [
+     "republican",
+     "first"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "first",
+     "farm"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Federal judge sentences Luigi Mangione to 35 years in prison",
+   "dek": "Mangione's lengthy sentencing hearing Friday was full of emotional statements from Thompson's family and Mangione himself.",
+   "opening": "Mangione's lengthy sentencing hearing Friday was full of emotional statements from Thompson's family and Mangione himself. (Image credit: Steven Hirsch)",
+   "published": "2026-12-18T05:00:00-05:00",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_x_apologizes-brian-ceo-family": [
+     "luigi",
+     "mangione",
+     "sentencing",
+     "hearing",
+     "family"
+    ]
+   },
+   "baseline": false
+  }
+ ],
+ "log": []
+}
