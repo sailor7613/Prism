@@ -12012,7 +12012,7 @@ const LEGISLATION_DATA = [
     "name": "National Defense Authorization Act for Fiscal Year 2027",
     "meta": "S. 4784 · Floor Action · Defense",
     "id": "s-119-4784",
-    "rc": 1,
+    "rc": 2,
     "mm": 0.042
   },
   {
@@ -21234,7 +21234,7 @@ const LEGISLATION_DATA = [
     "name": "Protect College Sports Act of 2026",
     "meta": "S. 4668 · Passed Senate · Other",
     "id": "s-119-4668",
-    "rc": 3,
-    "mm": 0.495
+    "rc": 5,
+    "mm": 0.449
   }
 ];

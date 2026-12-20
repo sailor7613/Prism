@@ -1,9 +1,9 @@
 # Newsroom digest — 2026-12-20
 
-Register: 284 objects · this scan: 0 new, 4 seen again, 0 returned.
+Register: 285 objects · this scan: 0 new, 4 seen again, 0 returned.
 
-## Queued for drafting (0)
-- (nothing cleared the bar)
+## Queued for drafting (1)
+- **National Defense Authorization Act for Fiscal Year 2027 — Senate cloture on the motion to proceed (Cloture on the Motion to Proceed Rejected)** — bill · voted · holder: the Senate · formed 2026-12-20 · 0 outlets (peak 0) · `obj_bill_s-119-4784`
 
 ## Permanence breaks (went silent while unresolved)
 - **Senate sends Melania Trump backed foster care bill to Trump** — vote · voted · holder: Congress · formed 2026-12-15 · 3 outlets (peak 3) · `obj_congress_backed-bill-care-foster` · silent 5d after 8 scans
@@ -23,7 +23,7 @@ Register: 284 objects · this scan: 0 new, 4 seen again, 0 returned.
 - **In one of their last votes before November , Senate GOP blocks effort to end Iran war** — ruling · ruled · holder: the Senate · formed 2026-09-24 · 11 outlets (peak 11) · `obj_thesenat_before-blocks-effort-end`
 - **US Senate rejects resolution curbing Trump Iran war powers | 100 . 7 MIX - FM | Today Hit Music** — vote · voted · holder: the Senate · formed 2026-09-24 · 3 outlets (peak 3) · `obj_thesenat_100-curbing-hit-iran`
 - **Digital Asset Market Clarity Act — Senate cloture on the motion to proceed (Cloture on the Motion to Proceed Rejected)** — bill · voted · holder: the Senate · formed 2026-09-15 · 0 outlets (peak 0) · `obj_bill_hr-119-3633`
-- **s-119-4668 — Senate the cloture motion (Cloture Motion Agreed to)** — bill · voted · holder: the Senate · formed 2026-09-24 · 0 outlets (peak 0) · `obj_bill_s-119-4668`
+- **Protect College Sports Act of 2026 — Senate the motion (Motion Agreed to)** — bill · voted · holder: the Senate · formed 2026-12-20 · 0 outlets (peak 0) · `obj_bill_s-119-4668`
 - **Local Communities & Bird Habitat Stewardship Act of 2026 — House motion to suspend the rules and pass, as amended (Passed)** — bill · voted · holder: the House · formed 2026-09-14 · 0 outlets (peak 0) · `obj_bill_hr-119-3276`
 - **Tax Relief for Fraud Victims Act — House motion to suspend the rules and pass, as amended (Passed)** — bill · voted · holder: the House · formed 2026-09-15 · 0 outlets (peak 0) · `obj_bill_hr-119-9500`
 - **s-119-2403 — House motion to suspend the rules and pass (Passed)** — bill · voted · holder: the House · formed 2026-09-16 · 0 outlets (peak 0) · `obj_bill_s-119-2403`
