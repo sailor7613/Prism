@@ -1,4 +1,4 @@
-# Newsroom digest — 2026-12-19
+# Newsroom digest — 2026-12-20
 
 Register: 284 objects · this scan: 0 new, 4 seen again, 0 returned.
 
@@ -6,7 +6,8 @@ Register: 284 objects · this scan: 0 new, 4 seen again, 0 returned.
 - (nothing cleared the bar)
 
 ## Permanence breaks (went silent while unresolved)
-- **Georgia Mayor Escorted Out Of Meeting After Refusing To Give Up Gavel As Council Moved To Oust Her** — appointment · personnel · holder: ? · formed 2026-12-14 · 23 outlets (peak 23) · `obj_x_council-escorted-gavel-georgia` · silent 5d after 5 scans
+- **Senate sends Melania Trump backed foster care bill to Trump** — vote · voted · holder: Congress · formed 2026-12-15 · 3 outlets (peak 3) · `obj_congress_backed-bill-care-foster` · silent 5d after 8 scans
+- **Judge again orders Trump administration to remove immigration enforcement rules from FEMA grants** — ruling · ruled · holder: a federal court · formed 2026-12-15 · 3 outlets (peak 3) · `obj_afederal_administration-again-enforcement-fema` · silent 5d after 6 scans
 
 ## Returned after a break
 - none today
