@@ -1,9 +1,9 @@
 # Newsroom digest — 2026-12-20
 
-Register: 286 objects · this scan: 1 new, 8 seen again, 0 returned.
+Register: 288 objects · this scan: 2 new, 9 seen again, 0 returned.
 
 ## Queued for drafting (1)
-- **New lawsuit seeks footage of Ilhan Omar home search as court records reveal special search** — suit · sued · holder: a federal court · formed 2026-12-19 · 3 outlets (peak 3) · `obj_afederal_court-footage-home-ilhan`
+- **US spy powers are set for a temporary extension as Congress gives final approval** — vote · voted · holder: Congress · formed 2026-12-20 · 4 outlets (peak 4) · `obj_congress_approval-congress-extension-final`
 
 ## Permanence breaks (went silent while unresolved)
 - **Senate sends Melania Trump backed foster care bill to Trump** — vote · voted · holder: Congress · formed 2026-12-15 · 3 outlets (peak 3) · `obj_congress_backed-bill-care-foster` · silent 5d after 8 scans
@@ -13,9 +13,10 @@ Register: 286 objects · this scan: 1 new, 8 seen again, 0 returned.
 - none today
 
 ## New objects (all)
-- **New lawsuit seeks footage of Ilhan Omar home search as court records reveal special search** — suit · sued · holder: a federal court · formed 2026-12-19 · 3 outlets (peak 3) · `obj_afederal_court-footage-home-ilhan`
+- **Upstate New York governments sue Trump over renaming Lake Ontario** — suit · sued · holder: the President · formed 2026-12-20 · 3 outlets (peak 3) · `obj_thepresi_governments-lake-ontario-renaming`
+- **US spy powers are set for a temporary extension as Congress gives final approval** — vote · voted · holder: Congress · formed 2026-12-20 · 4 outlets (peak 4) · `obj_congress_approval-congress-extension-final`
 
-## Watching (74)
+## Watching (75)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
 - **Former state senator sentenced to 16 months in child solicitation case** — indictment · charged · holder: the Senate · formed 2026-09-23 · 4 outlets (peak 4) · `obj_thesenat_case-child-former-months`
 - **CNN , MS NOW and Politico back at the White House after judge ordered Trump to lift ban** — ruling · ruled · holder: the House · formed 2026-09-24 · 18 outlets (peak 18) · `obj_thehouse_back-ban-cnn-house`
