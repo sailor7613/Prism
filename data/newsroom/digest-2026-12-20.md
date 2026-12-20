@@ -1,9 +1,9 @@
 # Newsroom digest — 2026-12-20
 
-Register: 285 objects · this scan: 0 new, 4 seen again, 0 returned.
+Register: 286 objects · this scan: 1 new, 8 seen again, 0 returned.
 
 ## Queued for drafting (1)
-- **National Defense Authorization Act for Fiscal Year 2027 — Senate cloture on the motion to proceed (Cloture on the Motion to Proceed Rejected)** — bill · voted · holder: the Senate · formed 2026-12-20 · 0 outlets (peak 0) · `obj_bill_s-119-4784`
+- **New lawsuit seeks footage of Ilhan Omar home search as court records reveal special search** — suit · sued · holder: a federal court · formed 2026-12-19 · 3 outlets (peak 3) · `obj_afederal_court-footage-home-ilhan`
 
 ## Permanence breaks (went silent while unresolved)
 - **Senate sends Melania Trump backed foster care bill to Trump** — vote · voted · holder: Congress · formed 2026-12-15 · 3 outlets (peak 3) · `obj_congress_backed-bill-care-foster` · silent 5d after 8 scans
@@ -13,7 +13,7 @@ Register: 285 objects · this scan: 0 new, 4 seen again, 0 returned.
 - none today
 
 ## New objects (all)
-- none
+- **New lawsuit seeks footage of Ilhan Omar home search as court records reveal special search** — suit · sued · holder: a federal court · formed 2026-12-19 · 3 outlets (peak 3) · `obj_afederal_court-footage-home-ilhan`
 
 ## Watching (74)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
