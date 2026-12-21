@@ -1,20 +1,19 @@
-# Newsroom digest — 2026-12-20
+# Newsroom digest — 2026-12-21
 
-Register: 288 objects · this scan: 2 new, 9 seen again, 0 returned.
+Register: 288 objects · this scan: 0 new, 9 seen again, 0 returned.
 
-## Queued for drafting (1)
-- **US spy powers are set for a temporary extension as Congress gives final approval** — vote · voted · holder: Congress · formed 2026-12-20 · 4 outlets (peak 4) · `obj_congress_approval-congress-extension-final`
+## Queued for drafting (0)
+- (nothing cleared the bar)
 
 ## Permanence breaks (went silent while unresolved)
-- **Senate sends Melania Trump backed foster care bill to Trump** — vote · voted · holder: Congress · formed 2026-12-15 · 3 outlets (peak 3) · `obj_congress_backed-bill-care-foster` · silent 5d after 8 scans
-- **Judge again orders Trump administration to remove immigration enforcement rules from FEMA grants** — ruling · ruled · holder: a federal court · formed 2026-12-15 · 3 outlets (peak 3) · `obj_afederal_administration-again-enforcement-fema` · silent 5d after 6 scans
+- **Supreme Court tosses lower court ruling , permits Alabama GOP congressional map** — ruling · ruled · holder: a federal court · formed 2026-12-16 · 5 outlets (peak 5) · `obj_afederal_alabama-congressional-court-gop` · silent 5d after 2 scans
+- **Supreme Court Overturns Ruling On Alabama Congressional Maps** — ruling · ruled · holder: a federal court · formed 2026-12-16 · 5 outlets (peak 5) · `obj_afederal_alabama-congressional-court-maps` · silent 5d after 2 scans
 
 ## Returned after a break
 - none today
 
 ## New objects (all)
-- **Upstate New York governments sue Trump over renaming Lake Ontario** — suit · sued · holder: the President · formed 2026-12-20 · 3 outlets (peak 3) · `obj_thepresi_governments-lake-ontario-renaming`
-- **US spy powers are set for a temporary extension as Congress gives final approval** — vote · voted · holder: Congress · formed 2026-12-20 · 4 outlets (peak 4) · `obj_congress_approval-congress-extension-final`
+- none
 
 ## Watching (75)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
