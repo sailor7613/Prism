@@ -1,20 +1,19 @@
 # Newsroom digest — 2026-12-22
 
-Register: 296 objects · this scan: 2 new, 6 seen again, 0 returned.
+Register: 297 objects · this scan: 1 new, 0 seen again, 0 returned.
 
 ## Queued for drafting (0)
 - (nothing cleared the bar)
 
 ## Permanence breaks (went silent while unresolved)
 - **Trump Vetoes Bill Releasing More Epstein Files | News Radio 690 KTSM** — veto · vetoed · holder: the President · formed 2026-12-17 · 4 outlets (peak 4) · `obj_thepresi_690-bill-epstein-files` · silent 5d after 9 scans
-- **Epstein Files Transparency Act II — Senate overriding the veto (Veto Overridden)** — bill · voted · holder: the Senate · formed 2026-12-17 · 0 outlets (peak 0) · `obj_bill_hr-119-185` · silent 0d after 20 scans
+- **Epstein Files Transparency Act II — Senate overriding the veto (Veto Overridden)** — bill · voted · holder: the Senate · formed 2026-12-17 · 0 outlets (peak 0) · `obj_bill_hr-119-185` · silent 0d after 21 scans
 
 ## Returned after a break
 - none today
 
 ## New objects (all)
-- **Parenting advice YouTuber Ruby Franke , convicted of child abuse in Utah , denied parole** — indictment · charged · holder: ? · formed 2026-12-22 · 8 outlets (peak 8) · `obj_x_abuse-advice-child-convicted`
-- **Colorado Rep . Lauren Boebert resigns from Congress** — appointment · personnel · holder: Congress · formed 2026-12-22 · 4 outlets (peak 4) · `obj_congress_boebert-colorado-congress-lauren`
+- **Senate Committee Summons Hegseth For Iran Hearing** — hearing · compelled · holder: the Pentagon · formed 2026-12-22 · 3 outlets (peak 3) · `obj_thepenta_committee-hearing-hegseth-iran`
 
 ## Watching (78)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
