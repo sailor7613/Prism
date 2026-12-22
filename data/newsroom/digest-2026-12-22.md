@@ -1,21 +1,22 @@
 # Newsroom digest — 2026-12-22
 
-Register: 294 objects · this scan: 0 new, 2 seen again, 0 returned.
+Register: 296 objects · this scan: 2 new, 6 seen again, 0 returned.
 
 ## Queued for drafting (0)
 - (nothing cleared the bar)
 
 ## Permanence breaks (went silent while unresolved)
 - **Trump Vetoes Bill Releasing More Epstein Files | News Radio 690 KTSM** — veto · vetoed · holder: the President · formed 2026-12-17 · 4 outlets (peak 4) · `obj_thepresi_690-bill-epstein-files` · silent 5d after 9 scans
-- **Epstein Files Transparency Act II — Senate overriding the veto (Veto Overridden)** — bill · voted · holder: the Senate · formed 2026-12-17 · 0 outlets (peak 0) · `obj_bill_hr-119-185` · silent 0d after 19 scans
+- **Epstein Files Transparency Act II — Senate overriding the veto (Veto Overridden)** — bill · voted · holder: the Senate · formed 2026-12-17 · 0 outlets (peak 0) · `obj_bill_hr-119-185` · silent 0d after 20 scans
 
 ## Returned after a break
 - none today
 
 ## New objects (all)
-- none
+- **Parenting advice YouTuber Ruby Franke , convicted of child abuse in Utah , denied parole** — indictment · charged · holder: ? · formed 2026-12-22 · 8 outlets (peak 8) · `obj_x_abuse-advice-child-convicted`
+- **Colorado Rep . Lauren Boebert resigns from Congress** — appointment · personnel · holder: Congress · formed 2026-12-22 · 4 outlets (peak 4) · `obj_congress_boebert-colorado-congress-lauren`
 
-## Watching (77)
+## Watching (78)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
 - **Former state senator sentenced to 16 months in child solicitation case** — indictment · charged · holder: the Senate · formed 2026-09-23 · 4 outlets (peak 4) · `obj_thesenat_case-child-former-months`
 - **CNN , MS NOW and Politico back at the White House after judge ordered Trump to lift ban** — ruling · ruled · holder: the House · formed 2026-09-24 · 18 outlets (peak 18) · `obj_thehouse_back-ban-cnn-house`

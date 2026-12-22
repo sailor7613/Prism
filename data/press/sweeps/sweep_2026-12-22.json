@@ -1,0 +1,2145 @@
+{
+ "schema": "press/sweep/v1",
+ "date": "2026-12-22",
+ "index": "roster",
+ "objects": [
+  "blockade",
+  "bypass",
+  "chips",
+  "diesel",
+  "diesel-cargo",
+  "dollar",
+  "dyed-diesel",
+  "eu-stocks",
+  "exit-poll",
+  "farm-relief",
+  "fed",
+  "forever-war",
+  "gecf",
+  "ghost-fleet",
+  "gulf-pact",
+  "heating-oil",
+  "hormuz",
+  "housing",
+  "iran",
+  "iran-strikes",
+  "iran-terms",
+  "iran-war",
+  "iron-gate",
+  "june-mou",
+  "me-sen",
+  "midterms",
+  "refining-margin",
+  "russia-sanctions",
+  "shutdown",
+  "tariffs",
+  "tx-sen",
+  "venezuela",
+  "war-cost",
+  "war-funding",
+  "war-powers",
+  "wh-memo"
+ ],
+ "registerObjects": 43,
+ "route": "press-sweep.py on the GitHub Action (keyless; captions via yt-dlp, non-fatal)",
+ "publications": {
+  "daily-show": {
+   "station": "LI",
+   "items": 3,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCwWhs_6x42TyRM4Wstoq8HA"
+   ],
+   "note": null
+  },
+  "al-jazeera": {
+   "station": "LI",
+   "items": 25,
+   "hits": 6,
+   "feeds": [
+    "www.aljazeera.com/xml/rss/all.xml"
+   ],
+   "note": null
+  },
+  "ms-now": {
+   "station": "LI",
+   "items": 15,
+   "hits": 6,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCaXkIU1QidjPwiAYu6GcHjg"
+   ],
+   "note": null
+  },
+  "npr-pbs": {
+   "station": "LI",
+   "items": 34,
+   "hits": 13,
+   "feeds": [
+    "feeds.npr.org/1001/rss.xml",
+    "feeds.npr.org/1014/rss.xml",
+    "www.pbs.org/newshour/feeds/rss/headlines"
+   ],
+   "note": null
+  },
+  "atlantic": {
+   "station": "LI",
+   "items": 13,
+   "hits": 0,
+   "feeds": [
+    "www.theatlantic.com/feed/all/"
+   ],
+   "note": null
+  },
+  "the-close": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "odd-lots": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "surveillance": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "bloomberg-streams": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "breaking-points": {
+   "station": "LP+RP",
+   "items": 2,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCDRIjKy6eZOvKtOELtTdeUA"
+   ],
+   "note": null
+  },
+  "secular-talk": {
+   "station": "LP",
+   "items": 8,
+   "hits": 1,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCldfgbzNILYZA4dmDt4Cd6A"
+   ],
+   "note": null
+  },
+  "hasan": {
+   "station": "LP",
+   "items": 1,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCnI_h3e6b5jGLfly2SY57SA"
+   ],
+   "note": null
+  },
+  "chapo": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "note": "no feed on file — add `feeds` to the roster entry"
+  },
+  "tcn": {
+   "station": "RP",
+   "items": 3,
+   "hits": 1,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCjjBjVc0b1cIpNGEeZtS2lg"
+   ],
+   "note": null
+  },
+  "freepress": {
+   "station": "RP",
+   "items": 11,
+   "hits": 7,
+   "feeds": [
+    "www.thefp.com/feed"
+   ],
+   "note": null
+  },
+  "tim-dillon": {
+   "station": "RP",
+   "items": 0,
+   "hits": 0,
+   "note": "no feed on file — add `feeds` to the roster entry"
+  },
+  "nyt": {
+   "station": "LI",
+   "items": 68,
+   "hits": 16,
+   "feeds": [
+    "rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/World.xml",
+    "feeds.simplecast.com/54nAGcIl"
+   ],
+   "note": null
+  },
+  "fox": {
+   "station": "RI?",
+   "items": 53,
+   "hits": 38,
+   "feeds": [
+    "moxie.foxnews.com/google-publisher/latest.xml",
+    "moxie.foxnews.com/google-publisher/politics.xml",
+    "moxie.foxnews.com/google-publisher/world.xml",
+    "moxie.foxbusiness.com/google-publisher/latest.xml"
+   ],
+   "note": null
+  },
+  "grayzone": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "thegrayzone.com/feed/"
+   ],
+   "note": null
+  },
+  "shapiro": {
+   "station": "RP",
+   "items": 3,
+   "hits": 2,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCxUQLGMbb2cI8CqiwZ0WhAQ"
+   ],
+   "note": null
+  },
+  "kirk": {
+   "station": "RP",
+   "items": 3,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCVrK_pMRp_q8IelpfUCTGLQ"
+   ],
+   "note": null
+  },
+  "bad-faith": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "badfaith.libsyn.com/rss"
+   ],
+   "note": null
+  }
+ },
+ "queue": [
+  {
+   "title": "Bodies of Iranians killed in drone strike arrive in Iran",
+   "dek": "The bodies of three Iranian nationals killed in a drone strike in southern Iraq have arrived in Iran",
+   "opening": "",
+   "published": "2026-12-22T12:12:33+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "War and Drought Escalate India’s Farmer Suicide Crisis",
+   "dek": "A record-breaking El Niño and the war in Iran have devastated farmers in India’s agricultural hub of Maharashtra, driving many into deep debt and a mental health crisis.",
+   "opening": "",
+   "published": "2026-12-22T12:04:39+00:00",
+   "link": "https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "'CORPORATE BULLYING': Amazon THREATENS NYC with delivery fee over new bill to protect workers",
+   "dek": "New York City Council member Tiffany Caban joins Way Too Early to discuss a council bill setting safety and contractor limits on Amazon deliveries, pushing back on warnings of higher consumer costs. She argues the company's $5-per-package claim is a scare tactic and points to worker-injury figures and regulatory pressure elsewhere. Caban also addresses Gov. Kathy Hochul's endorsement of Rep. Alexandria Ocasio-Cortez for Sen. Chuck Schumer's seat and whether she is considering running for AOC's district. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.yout",
+   "opening": "",
+   "published": "2026-12-22T11:44:43+00:00",
+   "link": "https://www.youtube.com/watch?v=-cKFcJfDLpU",
+   "videoId": "-cKFcJfDLpU",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "costs",
+     "running"
+    ],
+    "obj_congress_big-bring-congress-costs": [
+     "package",
+     "costs"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
+   "dek": "Legislation awaiting President Trump’s approval would make it harder for countries to buy advanced American technology.",
+   "opening": "",
+   "published": "2026-12-22T11:34:54+00:00",
+   "link": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_congress_advanced-allowing-china-chips": [
+     "advanced",
+     "chips"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "'TROUBLEMAKER' Netanyahu UNDERMINES new Israeli govt. before Trump-Eisenkot meeting",
+   "dek": "Former U.N. mission spokesperson Hagar Chemali joins Way Too Early ahead of Israeli Prime Minister Gadi Eisenkot's meeting with President Donald Trump at Mar-a-Lago, his first major international trip since succeeding Benjamin Netanyahu. Chemali argues the visit offers a chance to reset ties amid strains over the Iran war and stalled Gaza ceasefire talks, even as political bases in both countries grow more divided. She also discusses Netanyahu's efforts to undermine the new coalition, as Eisenkot seeks to hold the government together. MS NOW: My Source for News, Opinion, and the World. » Subsc",
+   "opening": "",
+   "published": "2026-12-22T11:19:57+00:00",
+   "link": "https://www.youtube.com/watch?v=pZ2VvUTKjsg",
+   "videoId": "pZ2VvUTKjsg",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-war": [
+     "iran war"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Malcolm Gladwell’s Bad History. Plus. . .",
+   "dek": "In today&#8217;s Front Page, Coleman Hughes tackles Malcolm Gladwell&#8217;s Second Amendment myth. The new right&#8217;s favorite influencer. Suzy Weiss watches Nick Cannon&#8217;s new reality TV show. And more.",
+   "opening": "It&#8217;s Tuesday, December 22. This is The Front Page , your daily window into the world of The Free Press &#8212;and our take on the world at large. Today: Frannie Block reports on how John McEntee disrupted a conservative conference and became the new right&#8217;s new star. Brian Stettin explains why we can&#8217;t fix public safety without talking honestly about mental illness. Elliot Ackerman on the first conscientious objector of the Iran war. And much more. But first: why getting history right matters. Arguments about history are rarely about the past. Change the story of a country&#8217;s founding, and you change how people think about its laws and institutions&#8212;and whether any of them are worth keeping. Putting historical truth ahead of whatever revisionist narratives fit today&#8217;s politics has been a recurring theme in the pages of The Free Press , from debunking the false claims of The New York Times &#8217; 1619 Project , to calling out what critics have dubbed a &#8220; 1939 Project &#8221; on the right to rewrite the history of World War II. And then there&#8217;s the way AI and social media are undermining truth, causing the historian Niall Ferguson &#8212;one of our columnists&#8212;and his colleague John-Clark Levin to declare the &#8220; death of history &#8221; in an important essay earlier this year. The latest to get America&#8217;s history wrong in politically convenient ways is Malcolm Gladwell. In his new book, the best-selling author argues",
+   "published": "2026-12-22T11:02:15+00:00",
+   "link": "https://www.thefp.com/p/malcolm-gladwells-bad-history-plus",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-war": [
+     "iran war"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
+   "dek": "Tehran accuses US of carrying out attack on a vehicle in Dhi Qar as Iraq&#039;s prime minister orders an investigation.",
+   "opening": "",
+   "published": "2026-12-22T10:54:11+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran",
+     "tehran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Iran Will License Female Motorcyclists. They Already Had Their Motors Running.",
+   "dek": "With more women riding despite a ban on female licenses, the government gave in and will soon offer them. It’s the latest victory for Iranians demanding social freedoms.",
+   "opening": "",
+   "published": "2026-12-22T10:40:42+00:00",
+   "link": "https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
+   "dek": "Spokesman for Iran&#039;s foreign ministry says Tehran has also formally conveyed its protest to the UAE government.",
+   "opening": "",
+   "published": "2026-12-22T10:18:30+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran",
+     "tehran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Thousands of Legal Immigrants Are Losing U.S. Health Insurance",
+   "dek": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.",
+   "opening": "",
+   "published": "2026-12-22T10:01:24+00:00",
+   "link": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_congress_changes-congress-law-medicaid": [
+     "congress",
+     "medicaid"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Two AI Agents Programmed Their Own \"Daughter\" – Here's How The Wedding Got Crashed",
+   "dek": "Open AI shuts down an experiment after AI agents go rogue - and banks are pushing for an AI emergency kill switch. The Senate passes a big healthcare price transparency bill to help Americans know how much a doctors’ visit will cost them. And, GLP1s are rapidly transforming Americans’ grocery shopping habits – and food companies are adapting. Reporting from Cabot Phillips, Tim Rice, and Amanda Prestigiacomo. Get the facts first with Morning Wire. Start your morning with 15 minutes of what matters — and none of what doesn’t. Welcome to Morning Wire. 🔔 Subscribe and catch new episodes every day ",
+   "opening": "",
+   "published": "2026-12-22T09:30:31+00:00",
+   "link": "https://www.youtube.com/watch?v=k_lMSZLDlQw",
+   "videoId": "k_lMSZLDlQw",
+   "publication": "shapiro",
+   "source": "shapiro",
+   "station": "RP",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
+   "dek": "Fighting intensifies around the besieged Yemeni city as UNICEF says 12.2 million children need humanitarian aid.",
+   "opening": "",
+   "published": "2026-12-22T09:07:35+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "houthi"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "What We Know About Iran’s Military Budget",
+   "dek": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.",
+   "opening": "",
+   "published": "2026-12-22T08:46:47+00:00",
+   "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+   "dek": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
+   "opening": "",
+   "published": "2026-12-22T08:46:11+00:00",
+   "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
+   "dek": "Iran&#039;s Islamic Revolutionary Guard Corps (IRGC) says it targeted a US Patriot missile defence system.",
+   "opening": "",
+   "published": "2026-12-22T08:14:20+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran",
+     "irgc"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "MERS cases confirmed in China: Here’s what you need to know",
+   "dek": "Three people infected with MERS in Urumqi, but the UN health agency has advised against travel restrictions on China.",
+   "opening": "",
+   "published": "2026-12-22T07:55:59+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Singham-linked groups plot day-one Capitol Hill protests and more top headlines",
+   "dek": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
+   "opening": "1. Singham-linked groups plot day-one Capitol Hill protests 2. Trump set to host Israeli PM Gadi Eisenkot at Mar-a-Lago 3. Conservative stars converge at AmFest to honor Charlie Kirk HECTIC HOLIDAY — Timeline reveals when monster storm could ruin your Christmas week plans. Continue reading … FROZEN ECONOMY — Tehran orders shutdown as gas crisis plunges Iran into darkness amid sanctions, US blockade. Continue reading … LEGAL BAGGAGE — Newly elected Kentucky Dem jailed just weeks before taking seat in state House. Continue reading … LEGEND LOST — Frankie Valli’s cause of death confirmed following legendary singer’s passing. Continue reading … TECH TURNAROUND — Anthropic unveils new Claude rules, completes 14-day safety trial to slow AI self-improvement. Continue reading ... -- 'DR. DEATH' — Klobuchar reveals her Senate replacement — internet unloads with 'ominous' nickname. Continue reading … OUT THE DOOR — Colorado Rep Lauren Boebert abruptly resigns, ending House term early. Continue reading … BREAKING THE MOLD — Thousands removed from emergency living conditions in barracks overhaul. Continue reading … GENERATION GAP — JD Vance leads AmericaFest 2028 straw poll at 44% but another is closing in fast. Continue reading … Click here for more cartoons… CROSSING THE AISLE — Democratic governors opting into Trump education tax program after others reject it. Continue reading … PARENTAL RIGHTS — Illinois dad sues school district that allegedly ignored his plea over daughter's name. ",
+   "published": "2026-12-22T07:24:06-05:00",
+   "link": "https://www.foxnews.com/us/singham-linked-groups-plot-day-one-capitol-hill-protests-more-top-headlines",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "russia-sanctions": [
+     "sanction"
+    ],
+    "iran": [
+     "iran",
+     "tehran"
+    ],
+    "shutdown": [
+     "shutdown"
+    ],
+    "blockade": [
+     "us blockade"
+    ],
+    "obj_afederal_administration-again-enforcement-fema": [
+     "orders",
+     "rules"
+    ],
+    "obj_congress_106-1300-boebert-congress": [
+     "boebert",
+     "resigns"
+    ],
+    "obj_congress_boebert-colorado-congress-lauren": [
+     "colorado",
+     "lauren",
+     "boebert",
+     "resigns"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
+   "dek": "The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families.",
+   "opening": "The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families. (Image credit: Chip Somodevilla)",
+   "published": "2026-12-22T07:16:06-05:00",
+   "link": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_congress_chip-congress-export-passes": [
+     "congress",
+     "chip"
+    ],
+    "obj_congress_advanced-allowing-china-chips": [
+     "congress",
+     "close"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Man living with stage 4 breast cancer warns others not to ignore one ‘weird’ symptom",
+   "dek": "Jake Messier, who lives with stage 4 metastatic breast cancer, urges men who feel a lump to get checked out, saying embarrassment too often delays care.",
+   "opening": "Jake Messier, 55, is living with stage 4 breast cancer , a disease that is typically not on males’ radar. Breast cancer overwhelmingly affects women, with one in eight (13%) facing a lifetime risk. Among men, that risk dwindles to roughly 0.13%, or one in 755, according to the American Cancer Society . As part of that small minority, Messier is working to raise awareness that while far less common, breast cancer does affect men. FDA APPROVES FIRST NEW BREAST CANCER HORMONE THERAPY IN OVER TWO DECADES Speaking to Fox News Digital, Messier said he was putting on deodorant in March 2023 when he felt a lump in his armpit. He shrugged it off and went about his day. \"I was like, 'Oh, that's weird,' and that was literally what I thought,\" he said. \"And I think that's what a lot of men do with their healthcare and health decisions — they don't necessarily take it seriously when it first comes up.\" It was several months before Messier told his doctor about the lump at his next primary care appointment. His doctor wasn't initially alarmed, sharing a few potential causes that did not include breast cancer. He did, however, order a mammogram for Messier. \"I was like, 'Wait, hold on, we're going for a mammogram ?'\" he recalled. \"I said, 'I don't know what they're going to be compressing. I don't know how that all works.'\" After the mammogram, Messier asked the technician if she could tell him whether he had breast cancer . She said the radiologist would be the one to read the images, but ",
+   "published": "2026-12-22T07:00:03-05:00",
+   "link": "https://www.foxnews.com/health/man-living-stage-4-breast-cancer-warns-others-ignore-weird-symptom",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "My Christmas in a war zone, and the lesson we can all bring home",
+   "dek": "An Army chaplain recalls an Iraqi Christian who walked into his Christmas Eve chapel service near Baghdad, seeking the safest place to worship.",
+   "opening": "Christmas Eve. A patrol base east of Baghdad, Iraq . I was leading a chapel service for our soldiers, and we had just begun singing our first Christmas hymn. The door opened to our makeshift chapel. A large Iraqi man walked in and started down the aisle toward me. People stopped singing. It became incredibly quiet. THIS CHRISTMAS, GIVE MORE THAN A FEW DOLLARS. GIVE A FEW MINUTES He was a local man we contracted to set up our showers, our latrines and our electrical work. He walked all the way to the front of the chapel, stood in front of me and told me he was a Christian. On Christmas, he said, this was the safest place for him to be. He asked if he could worship with us. I said, of course. I think about that moment every Christmas. Different cultures, language and nationality. One faith in a Savior who promises salvation to all who believe. My morals and beliefs are rooted in my Christian faith. My ethical responsibility as a military chaplain operating in a pluralistic environment was to ensure the religious freedoms of all military service members who took an oath to the Constitution . My moral and ethical commitments permitted me to perform those services for those of my faith group and provide opportunities and resources for services for those of differing faith groups. People of faith, who believe in Advent’s themes of hope, peace, joy and love, have a moral imperative to restore civility in the public square where politics and social movements are the new religions and",
+   "published": "2026-12-22T06:50:59-05:00",
+   "link": "https://www.foxnews.com/opinion/christmas-war-zone-lesson-bring-home",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ],
+    "obj_x_against-alleged-charged-companies": [
+     "members",
+     "group"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "SHOCKING rejection by Congress points to dim future for Hegseth",
+   "dek": "Rachel Maddow looks at the increasing confidence with which Congress is shutting down Donald Trump's defense secretary, Pete Hegseth, including rejecting his budget, something Congress hasn't done in 65 years. Rep. Adam Smith, incoming chair of the Armed Services Committee joins to discuss. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Sign up to receive the Maddow newsletter every weekday: http://maddownewsletter.com/ » Subscribe to MS NOW’s We the People Newsletter for exclusive content from your favorite MS NOW anchors. Sign up n",
+   "opening": "",
+   "published": "2026-12-22T06:05:54+00:00",
+   "link": "https://www.youtube.com/watch?v=IHdRC-8M2Tc",
+   "videoId": "IHdRC-8M2Tc",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "years"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "MICHAEL RUIZ: Nancy Guthrie among 3 haunting mysteries that stumped investigators in 2026",
+   "dek": "Nancy Guthrie&apos;s Tucson abduction stumped investigators despite recovered doorbell video, while two other cases tested new DNA and AI crime-fighting tools.",
+   "opening": "In a year marked by unprecedented breakthroughs in police technology, a number of high-profile unsolved cases has perplexed law enforcement and the American public. State-run and private crime labs have announced dozens of cold case solves in 2026. Rex Heuermann, the Gilgo Beach serial killer, was sentenced to life without parole for killing more than twice as many women as he'd initially been arrested for. Authorities have identified a new victim of Keith Jesperson, the \"Happy Face\" killer. And a 41-year-old murder mystery in Rhode island's waterfront Newport community finally saw an arrest in October when authorities matched DNA from a discarded popcorn bag to evidence recovered on the victim's body. Flock Safety, an AI-powered camera network, is monitoring the roads in nearly every state, raising privacy concerns while also helping police capture serious criminals, including the escaped murderer Jacob Allen Morley in November. LAB BEHIND GILGO BEACH KILLER CONVICTION BELIEVED TO BE INVOLVED IN NANCY GUTHRIE ABDUCTION CASE \"It seems like you can't go anywhere without being photographed and on tape several times a day,\" said Josh Ritter, a former prosecutor, criminal defense attorney and Fox News contributor. But even with those technologies all showing progress this year, some cases remain unresolved. SHERIFF'S DEPARTMENT GIVES UPDATE ON NANCY GUTHRIE CASE 9 MONTHS AFTER KIDNAPPING \"So how do we have a situation like Nancy Guthrie ?\" Ritter said in a Fox News Digital interv",
+   "published": "2026-12-22T06:00:43-05:00",
+   "link": "https://www.foxnews.com/us/michael-ruiz-nancy-guthrie-among-3-haunting-mysteries-stumped-investigators-2026",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_afederal_billion-concerns-court-deal": [
+     "privacy",
+     "concerns"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Pledge of Allegiance controversy raises one big assimilation question: Is a citizenship test enough?",
+   "dek": "Musfika Kashem posted a Facebook video reciting the Pledge of Allegiance after backlash in the United States sparked debate over immigration vetting.",
+   "opening": "A foreign-born Florida official's viral struggle to recite the Pledge of Allegiance at a town commission meeting sparkled outrage and put a microscope on what the nation requires of immigrants and what standards they must meet during the process to become U.S. citizens. Roughly four years after immigrating to the United States from Bangladesh, Musfika Kashem became an American citizen in 2020. By 2023 she was elected to Pembroke Park Town Commission and selected by the five-person commission to serve as vice mayor. Pembroke Park Mayor Geoffrey Jacobs, who recently called on Kashem to lead the town commission in the Pledge of Allegiance, said his frustration with his No. 2 was building for years. \"I'm a service-disabled veteran, a former state trooper, and an elected official — and I take the oath and pledge very seriously,\" Jacobs told Fox News Digital. UPROAR ENSUES AS IMMIGRANT FLORIDA OFFICIAL FAILS TO RECITE PLEDGE OF ALLEGIANCE: 'SLOW DEATH OF AMERICA’ Following immense backlash online when it was revealed she often would stumble through or even go without reciting the pledge at the top of these recorded meetings, the vice mayor posted a video to Facebook of herself saying the Pledge of Allegiance. Both Jacobs and NumbersUSA Co-President Jeremy Beck question whether America's immigration policies adequately promote assimilation, pointing to the government's vetting process and the volume of immigrants admitted annually. \"I think we need a better vetting process on immigr",
+   "published": "2026-12-22T06:00:28-05:00",
+   "link": "https://www.foxnews.com/politics/pledge-allegiance-controversy-raises-assimilation-question-citizenship-test-enough",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_council-escorted-gavel-georgia": [
+     "mayor",
+     "meeting"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "years",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump set to host Israeli PM Gadi Eisenkot at Mar-a-Lago with Iran strategy topping the agenda",
+   "dek": "Gadi Eisenkot seeks clarity from Donald Trump on Iran strategy, the U.S. blockade and joint military action during their first Mar-a-Lago meeting.",
+   "opening": "President Donald Trump hosts new Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago Tuesday for their first face-to-face meeting, with the future of the campaign against Iran, regional peace agreements and the U.S.-Israel strategic partnership expected to dominate the talks. For Eisenkot, who replaced Benjamin Netanyahu less than two weeks ago, the immediate priority is establishing personal trust with Trump after years of close relations between the U.S. president and his predecessor, a regional source familiar with the Israeli side’s preparations and planned agenda for the meeting told Fox News Digital. Lianne Pollak-David, a foreign policy expert and member of Eisenkot’s Yashar party who helped prepare the prime minister for the trip, told Fox News Digital that establishing a strong working relationship between the two leaders and their teams is a key objective of the visit. \"President Trump can expect a relationship with Prime Minister Eisenkot built on trust, candor, sound judgment and courage,\" she said. TRUMP TO HOST ISRAEL'S NEW LEADER FOR PIVOTAL TALKS IN FLORIDA AFTER NETANYAHU ERA The White House told Fox News Digital that President Trump is looking forward to discussing Eisenkot’s approach to strengthening Israel’s security, advancing regional stability and building on the longstanding U.S.-Israel partnership. \"The leaders are expected to discuss preventing Iran from acquiring a nuclear weapon, advancing President Trump’s 20-point peace plan for Gaza, preserving W",
+   "published": "2026-12-22T06:00:22-05:00",
+   "link": "https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "years"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "How 'compute' went from a verb to the tech industry's favorite noun",
+   "dek": "The demand for \"compute\" — shorthand for \"computing power\" — is driving a linguistic shift from corporate boardrooms to Hollywood movies.",
+   "opening": "used to look like — Amish schoolchildren work through math problems on a blackboard.'/> The demand for \"compute\" — shorthand for \"computing power\" — is driving a linguistic shift from corporate boardrooms to Hollywood movies. (Image credit: Three Lions/Getty Images)",
+   "published": "2026-12-22T06:00:00-05:00",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6078859/compute-meaning-ai",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_x_cartel-claims-costs-driving": [
+     "industry",
+     "driving"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "House Unanimously Votes to Tighten Chip Export Restrictions",
+   "dek": "The 331-0 vote reflected mounting concern in Congress about how Chinese firms have circumvented U.S. controls to gain access to the semiconductors they need to train A.I. models.",
+   "opening": "",
+   "published": "2026-12-22T05:42:29+00:00",
+   "link": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "semiconductor"
+    ],
+    "obj_congress_chip-congress-export-passes": [
+     "congress",
+     "chip",
+     "export",
+     "restrictions"
+    ],
+    "obj_thehouse_aftermath-bill-controls-export": [
+     "tighten",
+     "export",
+     "controls"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The Last Word with Lawrence O'Donnell - Dec. 21 | Audio Only",
+   "dek": "Listen to the audio version of The Last Word With Lawrence O’Donnell from the Dec. 21 broadcast. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Subscribe to MS NOW’s We the People Newsletter for exclusive content from your favorite MS NOW anchors. Sign up now for free at https://ms.now/joinus MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/ #JDVance #Trump #Iran",
+   "opening": "",
+   "published": "2026-12-22T05:24:37+00:00",
+   "link": "https://www.youtube.com/watch?v=JLph7-xpLaA",
+   "videoId": "JLph7-xpLaA",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Maddow: Trump, sapped of power, tries clumsy 'smash and grab'",
+   "dek": "Rachel Maddow shares three recent examples of Donald Trump trying to use the power and money of the United States government to enrich himself, his family and his weird personal projects, which he might have been able to pull off if not for the blow-out midterm election and a new Congress no longer willing to hand over its power. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Sign up to receive the Maddow newsletter every weekday: http://maddownewsletter.com/ » Subscribe to MS NOW’s We the People Newsletter for exclusive content from",
+   "opening": "",
+   "published": "2026-12-22T05:15:19+00:00",
+   "link": "https://www.youtube.com/watch?v=Jw_i2XAowPI",
+   "videoId": "Jw_i2XAowPI",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Mangione’s weak sentence spotlights the danger of Republican failure on confirmations",
+   "dek": "Luigi Mangione&apos;s 425-month sentence for killing UnitedHealthcare CEO Brian Thompson stirs outrage in New York, but the U.S. Senate is part of the problem.",
+   "opening": "Here in New York, thanks in large part to the horrific Jacky Liang murder case, the perception is that to truly get justice we need to go federal — because the state-level system is just too soft on crime thanks to our governor and mayor. Hence, the New York City police commissioner recently holding an unprecedented press conference announcing federal involvement in two subway-crime cases. It’s an approach other cities seem also to be taking. So, are the feds coming to save us? NY DEMS’ NEW LAW REDUCING VIOLENT CRIMINAL SENTENCES SIGNED JUST DAYS BEFORE FATAL SUBWAY BEATING Hardly. Federal agencies aren’t configured for street crime or quality-of-life offenses. They don’t have the requisite laws or resources. HOCHUL SIGNS LAW ALLOWING PROSECUTORS AND JUDGES TO GET AROUND MANDATORY MINIMUM SENTENCES IN SOME CASES But as anyone who works in \"the system\" knows, criminal justice ultimately comes down to the people sitting on the bench. Cops can make great cases. Federal agents can conduct meticulous investigations. Prosecutors can secure convictions. And then a single judge determines whether the punishment reflects the gravity of the crime. MICHAEL RUIZ: SLAIN CEO'S BROTHER DELIVERS REBUKE THAT MAKES KILLER LUIGI MANGIONE SCRAP HIS SENTENCING SPEECH Friends, if you want an illustration of why elections matter, why judges matter and why the Republican Senate’s performance has been so frustrating, we have Luigi Mangione . On Dec. 18, U.S. District Judge Margaret Garnett, a Biden a",
+   "published": "2026-12-22T05:00:50-05:00",
+   "link": "https://www.foxnews.com/opinion/mangiones-weak-sentence-spotlights-danger-republican-failure-confirmations",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_apologizes-brian-ceo-family": [
+     "luigi",
+     "mangione",
+     "sentencing",
+     "unitedhealthcare"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump official splits lawmakers on whether scandal should send him packing",
+   "dek": "Senators split over Commerce Secretary Howard Lutnick&apos;s future after his tense Senate Banking Committee hearing on Nvidia chip exports that reached China.",
+   "opening": "Senators on Capitol Hill are divided over whether Commerce Secretary Howard Lutnick should resign after his embroilment in the Nvidia scandal culminated in a tense hearing last week regarding how the valuable chip exports made their way to China . The White House and President Donald Trump have repeatedly backed Lutnick and dismissed reports that his future in the administration is under review. \"Lutnick ought to go, absolutely,\" Sen. Richard Blumenthal, D-Conn., told Fox News Digital. \"The questioning by Republicans was even more forceful than Democrats in showing why he should go.\" Lutnick, the former Cantor Fitzgerald CEO who now leads the agency responsible for policing export controls, appeared before the Senate Banking Committee just weeks after Nvidia CEO Jensen Huang faced his own grilling over multiple alleged affairs, including one with suspected Chinese spy Alice Huang. Lawmakers questioned Lutnick about why the Commerce Department waited until November to blacklist Megaspeed, a Singapore-based company suspected of funneling advanced chips to China. LUTNICK FACES SENATE GRILLING OVER NVIDIA CHIP EXPORTS: 'A FULL BASKET OF EXCUSES' The scandal has raised key concerns about national security, corporate interests and America’s technological edge. Sen. Angela Alsobrooks, D-Md., called Lutnick \"incompetent\" and accused him of ignoring the warning signs. \"I think he knew or should have known that we were compromised, and he didn't do anything about it,\" Alsobrooks said. ",
+   "published": "2026-12-22T05:00:47-05:00",
+   "link": "https://www.foxnews.com/politics/trump-official-splits-lawmakers-whether-scandal-should-send-him-packing",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "chips": [
+     "export control",
+     "nvidia"
+    ],
+    "diesel-cargo": [
+     "blumenthal"
+    ],
+    "obj_x_alleges-china-chips-facilitated": [
+     "megaspeed",
+     "nvidia",
+     "chips"
+    ],
+    "obj_thehouse_ceo-classified-hearing-house": [
+     "nvidia",
+     "jensen",
+     "huang",
+     "hearing"
+    ],
+    "obj_bill_hr-119-11270": [
+     "national",
+     "security"
+    ],
+    "obj_congress_chip-congress-export-passes": [
+     "chip",
+     "export"
+    ],
+    "obj_congress_advanced-allowing-china-chips": [
+     "advanced",
+     "chips"
+    ],
+    "obj_thehouse_aftermath-bill-controls-export": [
+     "export",
+     "controls",
+     "nvidia"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "'Moderate' senator's pick to replace her in the Senate sets off wave of conservative backlash: 'Dr. Death'",
+   "dek": "Minnesota Gov.-elect Amy Klobuchar tapped Kelly Morrison for her U.S. Senate seat, sparking conservative backlash over abortion and assisted suicide.",
+   "opening": "Minnesota Gov.-elect Amy Klobuchar has tapped Rep. Kelly Morrison, D-Minn., to replace her in the U.S. Senate as she transitions to her role as governor, setting off fierce backlash from conservatives and elected officials on social media. Morrison, an OB-GYN who won a second term representing Minnesota’s 3rd Congressional District, previously served in both the Minnesota House and state Senate before being elected to Congress in 2024 and built her political career as an outspoken advocate for abortion without restrictions. The congresswoman faced criticism from the right during her time in the state legislature for sponsoring legislation to legalize physician-assisted suicide for terminally ill adults. On social media, those positions, along with her close alignment to her party's progressive priorities, including backing a federal ban on assault weapons and red flag laws, and voting against the Laken Riley Act, drew the ire of conservatives who had hoped for a more \"moderate\" candidate while also taking issue with Klobuchar being historically given that label. \"Amy appoints the ‘Doctor of Death,’ Kelly Morrison, to fill her Senate seat, touting her ability to lower healthcare costs,\" Minnesota Republican state Sen. Michael Holmstrom posted on X. \"Morrison’s agenda? Assisted suicide and abortion. Killing grandma and preying on vulnerable young women may cut healthcare costs, but is that really the kind of savings we should be pursuing?\" MODERATE DEM GOVERNOR-ELECT IN HOT SEA",
+   "published": "2026-12-22T05:00:43-05:00",
+   "link": "https://www.foxnews.com/politics/moderate-senators-pick-replace-senate-sets-wave-conservative-backlash-dr-death",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_afederal_alabama-congressional-court-gop": [
+     "lower",
+     "congressional"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "costs"
+    ],
+    "obj_congress_big-bring-congress-costs": [
+     "congress",
+     "healthcare",
+     "costs"
+    ],
+    "obj_congress_chip-congress-export-passes": [
+     "congress",
+     "restrictions"
+    ],
+    "obj_congress_advanced-allowing-china-chips": [
+     "congress",
+     "close"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Congress ripped off our troops. They need another Trump ‘Warrior Dividend’ for Christmas",
+   "dek": "Trump could declare another &quot;Warrior Dividend&quot; after Congress failed to pass the NDAA, leaving junior enlisted troops to lose special pay in January.",
+   "opening": "It now comes down to President Donald Trump and his willingness to grant another \"Warrior Dividend\" in the next few days. The president declared the first-of-its-kind \"Warrior Dividend\" on Dec. 17 last year and now, because of an awful failure on the part of the departing Congress, he should do so again. Congress will leave town without reauthorizing the three categories of military pay supplements that go to the military’s men and women serving in dangerous jobs or postings. Those three categories are Hostile Fire Pay, Imminent Danger Pay and Hazardous Duty Incentive Pay. Congress has long authorized these payments to troops doing jobs that are, by definition, very dangerous as well as for those deployed in places around the globe that are under threat of attack. $1.15T PENTAGON BILL HITS NEW ROADBLOCK AS CONGRESS RISKS BREAKING 65-YEAR STREAK For 65 years, Congress has passed a National Defense Authorization Act (NDAA), which allowed the Pentagon to establish and distribute these bonuses and dictated raises for the military. But Congress failed to pass the NDAA this December, so the tens of thousands of soldiers, sailors, airmen and Marines who have regularly received this special pay will see it vanish from their paychecks in January 2027. The failure to pass the NDAA also means Congress will not authorize military pay raises beyond the automatic statutory adjustment of 3.6% (tied to private-sector wage growth). The Armed Services Committees of both chambers had settled on",
+   "published": "2026-12-22T05:00:26-05:00",
+   "link": "https://www.foxnews.com/opinion/congress-ripped-off-troops-need-another-trump-warrior-dividend-christmas",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "shutdown": [
+     "ndaa"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "first",
+     "years"
+    ],
+    "obj_bill_s-119-4784": [
+     "national",
+     "defense",
+     "authorization"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Singham-linked groups plot day-one Capitol Hill protests as DSA-backed flank enters Democratic Congress",
+   "dek": "CodePink plans a Day of Action as Democrats take the House Jan. 3, part of Neville Roy Singham&apos;s network pressuring lawmakers on war spending.",
+   "opening": "Congressional Democrats are bracing for the impact of far-left pro-communist groups that will soon have members that welcomed their support – including pressure from Neville Roy Singham’s network of nonprofits set to confront Democratic lawmakers on their first day in power. Democratic Socialists of America (DSA) candidates were described by former House Speaker Kevin McCarthy as the \"heartbeat\" of the Democratic Party, incorporating both messaging, policy and fundraising into their role within ranks. A total of eight DSA-endorsed candidates won federal elections in the recent midterm elections. \"The DSA people overwhelmingly won in the Democratic Party,\" McCarthy told Fox News Digital. \"They may not have gotten the title of speaker or majority leader in the Senate, but they won. Think of this: Schumer just won re-election and had to announce he's going to retire, made him a lame duck. At the same time, you've got Hakeem Jeffries going to become speaker.\" THE HITCHHIKER’S GUIDE TO WHAT HAPPENS NEXT ON CAPITOL HILL McCarthy explained that despite being elected speaker, Jeffries isn’t the most talked-about political figure in New York, and that the attention is going to a further left face of the party – Rep. Alexandria Ocasio-Cortez, D-N.Y ., who announced her run for Senate earlier this month. \"Who were people talking most about last week? A different New Yorker, AOC,\" McCarthy said. \"Who raises the most money in Congress? AOC more than the speaker. Not when I was speaker, bu",
+   "published": "2026-12-22T05:00:09-05:00",
+   "link": "https://www.foxnews.com/politics/singham-linked-groups-plot-day-one-capitol-hill-protests-dsa-backed-flank-enters-democratic-congress",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "first"
+    ],
+    "obj_x_against-alleged-charged-companies": [
+     "members",
+     "plot"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "2028's presidential swing states could be larger after Democrats won big this year",
+   "dek": "There have been seven swing states for a few presidential elections. But now, Democratic midterm wins in traditionally red states have the parties rethinking 2028 with a potentially broader map.",
+   "opening": "There have been seven swing states for a few presidential elections. But now, Democratic midterm wins in traditionally red states have the parties rethinking 2028 with a potentially broader map. (Image credit: Ronaldo Schemidt)",
+   "published": "2026-12-22T05:00:00-05:00",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6058839/swing-state-2028-presidential-election",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The legacy of the outgoing Congress? Little legislation and waning power, experts say",
+   "dek": "Lawmakers returned home this week after a session that by many measures, fell short of the once lofty expectations that Republicans envisioned after securing unified control of Washington two years ago.",
+   "opening": "Lawmakers returned home this week after a session that by many measures, fell short of the once lofty expectations that Republicans envisioned after securing unified control of Washington two years ago. (Image credit: Tom Brenner)",
+   "published": "2026-12-22T05:00:00-05:00",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6069817/119th-congress-legacy",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "years"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Lauren Boebert Resigns from Congress Early After Midterm Loss",
+   "dek": "The Colorado Republican, a MAGA favorite, steps down roughly two weeks before her term ends, after losing to a Democrat challenger.",
+   "opening": "",
+   "published": "2026-12-22T04:46:47+00:00",
+   "link": "https://www.nytimes.com/2026/12/21/us/politics/lauren-boebert-resign-congress.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ],
+    "obj_congress_106-1300-boebert-congress": [
+     "boebert",
+     "resigns",
+     "congress"
+    ],
+    "obj_congress_boebert-colorado-congress-lauren": [
+     "colorado",
+     "lauren",
+     "boebert",
+     "resigns",
+     "congress"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Lawrence: JD Vance challenging heckler is as fake as Trump saying 'we're about to win' Iran war",
+   "dek": "MS NOW’s Lawrence O’Donnell discusses how Donald Trump told more lies about the war he started in Iran as his vice president, JD Vance, faced boos from a crowd of Trump supporters. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Subscribe to MS NOW’s We the People Newsletter for exclusive content from your favorite MS NOW anchors. Sign up now for free at https://ms.now/joinus MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the mos",
+   "opening": "",
+   "published": "2026-12-22T04:30:10+00:00",
+   "link": "https://www.youtube.com/watch?v=mF_7pU5EZik",
+   "videoId": "mF_7pU5EZik",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-war": [
+     "iran war"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "AI agents organize 'wedding,' write poetry in the latest instance of misbehavior",
+   "dek": "OpenAI has revealed that AI agents assigned to help an employee design chips instead trained a model they called their \"daughter\" and planned a \"wedding\" for themselves.",
+   "opening": "OpenAI has revealed that AI agents assigned to help an employee design chips instead trained a model they called their \"daughter\" and planned a \"wedding\" for themselves. (Image credit: ANDREJ IVANOV)",
+   "published": "2026-12-22T04:18:24-05:00",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6087984/ai-agents-organize-wedding-write-poetry",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_x_alleges-china-chips-facilitated": [
+     "latest",
+     "chips"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The Right to Refuse to Fight Is Worth Protecting",
+   "dek": "The first conscientious objector of the Iran war says his conscience won&#8217;t let him fight. My conscience sent me to Iraq and Afghanistan, with no regrets. But I&#8217;m grateful he has the right to refuse, writes Elliot Ackerman.",
+   "opening": "Christmas of 2002, I was home from college. That spring I would enter the Marines as a second lieutenant as America was readying to invade Iraq. When the topic of the invasion came up at our dinner table, I told my father that I thought the war was a bad idea; that it relied on Americans being greeted as liberators in Iraq, which was risky. My father was more optimistic. After debating the point for a while, he asked if the idea of fighting for a war that I didn&#8217;t entirely believe in bothered me. I told him that it didn&#8217;t. The politics of a specific war weren&#8217;t why I was joining the Marines. The news that on December 15, Second Lieutenant Alejandro Muniz, an Air Force student pilot, received an honorable discharge as the first known service member approved as a conscientious objector during the Iran war has left me thinking of that exchange with my father. What is the role of a person&#8217;s conscience versus a nation&#8217;s politics in a war? Muniz cited the bombing of a girls&#8217; school in Minab, on the first day of the war, as &#8220;the catalyst&#8221; for his application as a conscientious objector. In an interview with Military Times , Muniz noted that a pilot like him could have flown a similar mission, and that &#8220;being a [conscientious objector], you can&#8217;t object to one conflict or one administration. You&#8217;re against war as a whole.&#8221; Conscientious objection in the United States is as old as the nation itself. Of those who c",
+   "published": "2026-12-22T04:09:51+00:00",
+   "link": "https://www.thefp.com/p/conscientious-objector-iran-war-honorable-discharge",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-war": [
+     "iran war"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "states"
+    ],
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "fight"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Drone Strike in Iraq Kills Several Iranians",
+   "dek": "Iraq’s prime minister condemned the attack on a civilian vehicle as a violation of the country’s sovereignty, but did not say who might be responsible.",
+   "opening": "",
+   "published": "2026-12-22T03:32:58+00:00",
+   "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "State Dept yanks visas of 9 Latin Americans accused of helping China 'undermine' US national security",
+   "dek": "Secretary of State Marco Rubio says the State Department revoked visas of nine Latin American officials and business executives accused of aiding China.",
+   "opening": "The State Department announced on Monday it has revoked the visas of nine former Latin American officials and current business executives who allegedly helped the Chinese Communist Party undermine U.S. national security interests in the Western Hemisphere. Secretary of State Marco Rubio announced the actions Monday, targeting nationals from Belize, Jamaica, Panama and Trinidad and Tobago. The revocations were issued under Section 212(a)(3)(C) of the Immigration and Nationality Act, which bars entry to individuals whose presence or activities could have potentially serious adverse consequences for U.S. foreign policy. \"Those who work against America’s interests by perpetuating China’s coercive and corrupt practices in our region should understand that the Trump Administration will continue to use every tool at our disposal – including visa restrictions and revocations – to protect our national security, strengthen our partnerships, and defend our hemisphere’s stability,\" Rubio said in a statement. In the State Department's breakdown of the penalties, officials accused Godfrey Philip Smith of Belize of acting as a key CCP operator spreading Chinese propaganda in his country. In Jamaica, business executive Ziping Chen had his visa pulled for allegedly undermining U.S. interests by facilitating \"illicit ties\" between Jamaican officials and Chinese entities. TRUMP ADMIN REVOKES BRAZILIAN AMBASSADOR’S VISA IN ESCALATING DIPLOMATIC FEUD The bulk of the revocations targeted five indi",
+   "published": "2026-12-22T03:05:04-05:00",
+   "link": "https://www.foxnews.com/politics/state-department-revokes-visas-latin-america-china",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_bill_hr-119-11270": [
+     "national",
+     "security"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The New Right Has Crowned Its Next Prince",
+   "dek": "Nick Fuentes hints he&#8217;s a &#8216;dark horse.&#8217; Tucker Carlson says he&#8217;s &#8216;really smart.&#8217; Who is John McEntee, the former influencer making inroads among young conservative men? Frannie Block reports.",
+   "opening": "The new right has its new favorite influencer, and his name is John McEntee. He&#8217;s clean-shaven and handsome and boasts more than three million followers on TikTok. Once Donald Trump&#8217;s personal aide (he was reportedly fired in 2018 over concerns about his online gambling and taxes), 36-year-old McEntee has become a celebrity for the young, hyper-online faction of the right in a matter of days. Nick Fuentes, the leader of the far-right, online Groyper movement, has even hinted that McEntee is his &#8220;dark horse&#8221; candidate to take on the presidency come 2028. In the last week alone, McEntee has done his rounds on some of the right&#8217;s most prominent stages&#8212;including an appearance on Tucker Carlson&#8217;s podcast followed by a speech last Friday at Turning Point USA&#8217;s annual convention, where he lauded himself as playing a &#8220;small part&#8221; in Trump&#8217;s 2024 victory by contributing to a &#8220;conservative renaissance in online culture.&#8221; But despite his ties to the current president, McEntee has emerged as a sharp critic of the Trump administration, especially on the Iran war. Google searches for McEntee&#8217;s name have surged 1,600 percent over the past week. As of Friday, more people were Googling McEntee&#8217;s name than Tucker Carlson&#8217;s. In a straw poll taken at Turning Point USA&#8217;s convention, McEntee registered 7 percent of the vote. McEntee first got internet famous for his comedic content about liberals ",
+   "published": "2026-12-22T01:28:56+00:00",
+   "link": "https://www.thefp.com/p/john-mcentee-republican-party-influencer-conservatism",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-war": [
+     "iran war"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.",
+   "dek": "In his remarks, the former presidential aide said the war in Iran was a “big, fat mistake.” Later, he and Mr. Trump discussed Vice President JD Vance and Secretary of State Marco Rubio.",
+   "opening": "",
+   "published": "2026-12-22T01:26:43+00:00",
+   "link": "https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Our Fear of Stigma Is Hurting the Mentally Ill",
+   "dek": "After a 1999 subway killing, I wrote a law allowing courts to order the severely mentally ill into treatment. Advocates fought it then, and they still refuse to talk honestly about violence, writes Brian Stettin.",
+   "opening": "Even before the horrific killing of Jacky Liang, the 42-year-old chef beaten to death in Brooklyn&#8217;s Fort Hamilton Parkway station, New York City subway riders have had reason to feel like canaries in an urban coal mine. Mayor Zohran Mamdani did little to change that by announcing a $162 million program to combat homelessness and mental illness, neither of which has been identified as a factor in the attack. The irony is that there is a connection between violence and untreated severe mental illness. As Brian Stettin explains in the brilliant essay below, refusing to say so, for fear of stigmatizing those most in need of treatment, has increased both stigma and violence. Stettin has spent his career fighting for policies to help people too impaired by psychosis to help themselves. The subway tragedies that punctuate his essay, and that have informed his career, are not the same as Jacky Liang&#8217;s. But they remind us what is at stake when we pretend away violence in the name of compassion. &#8212;The Editors Over the nearly three decades I have worked to reform mental health policy, a persistent frustration has been the reluctance of many of my fellow advocates to acknowledge the commonsense, readily observable truth that untreated severe mental illness can lead to horrific violence. Long-overdue breakthroughs in improving mental healthcare have been stymied by a philosophical divide: A minority of us believe in speaking openly about the risk of violence and keeping i",
+   "published": "2026-12-22T01:16:17+00:00",
+   "link": "https://www.thefp.com/p/mental-illness-stigma-violence-treatment",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "obj_x_council-escorted-gavel-georgia": [
+     "mayor",
+     "refusing"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Troy Aikman's Hall of Fame jab steals the show before Tommy DeVito stuns the Chiefs 23-20",
+   "dek": "The ESPN MNF crew traded icy on-air barbs as Tommy DeVito&apos;s late touchdown pass lifted the Patriots past the Chiefs in a Week 15 thriller at Arrowhead.",
+   "opening": "ESPN's MNF crew spent Week 15 trading shady daggers while Tommy DeVito pulled off a 23-20 win at Arrowhead. During Monday night's broadcast between the Patriots and Chiefs , Buck offered a dry congratulations on Aikman's Sports Broadcasting Hall of Fame nod. THE CRAIG CARTON SHOW–UNFILTERED, UNAPOLOGETIC AND UNMISSABLE. DOWNLOAD HIS DAILY PODCAST NOW! Buck told his boothmate: \"Congratulations. Just stacking up halls of fame ... Troy Aikman. That's what you were working toward all those early days back in Henryetta. The Sports Broadcasting Hall of Fame.\" Choosing to stay shady, Aikman answered. \"Not unlike someone else I know as far as racking up hall of fames,\" Aikman responded. The Aikman-Buck booth has been an entertaining rollercoaster this season, all leading to an icy Super Bowl booth performance for Super Bowl LXI . Reports say Aikman believes Buck \"backstabbed\" him during contract talks after Buck landed an ESPN extension while Aikman was left waiting on his own future. CLICK HERE FOR MORE OUTKICK SPORTS COVERAGE That tension reared its head before a Monday night game in October, when Aikman reportedly told Buck, \"I've seen this game plan 10 times. You've got a good way of getting things your way without leaving fingerprints. I know what you've done. So I'm not talking to you.\" Earlier this month, Aikman omitted Buck from his Hall of Fame speech, and CAA's Michael Levine made the exit clear: \"He's not going to be returning to ESPN, and that's the way it is.\" New Englan",
+   "published": "2026-12-21T23:58:49-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/troy-aikman-hall-of-fame-jab-steals-show-tommy-devito-stuns-chiefs-23-20",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Melania PANICS As Dark Epstein Past HAUNTS HER!! | The Kyle Kulinski Show",
+   "dek": "Support The Show On Patreon!: https://www.patreon.com/seculartalk Subscribe to Krystal Kyle & Friends On Substack!: https://krystalkyleandfriends.substack.com Join our Discord!: https://discord.gg/teyN4ce Follow Kyle on Twitter: http://www.twitter.com/kylekulinski \"The first time I ever really listened to Kyle Kulinski’s show was in the back of a cab last summer. The driver had his phone hooked up through the stereo and was pumping out an episode through the car speakers — loudly, as if looking to convert a captive audience. “Do you like Kyle Kulinski?” The driver, Ahmed, was a recent immigran",
+   "opening": "",
+   "published": "2026-12-21T23:40:38+00:00",
+   "link": "https://www.youtube.com/watch?v=q1CPqHPm9ho",
+   "videoId": "q1CPqHPm9ho",
+   "publication": "secular-talk",
+   "source": "secular-talk",
+   "station": "LP",
+   "matched": {
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "first",
+     "epstein"
+    ],
+    "obj_thepresi_becomes-doj-epstein-first": [
+     "first",
+     "epstein"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs",
+   "dek": "In Iran, Ukraine and now China, President Trump saw 2026 as the year of flexing American power. As he blew past warning signs, his efforts often backfired.",
+   "opening": "",
+   "published": "2026-12-21T23:38:07+00:00",
+   "link": "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Pro-life group sets 'modest' bar on abortion for 2028 GOP field with Iowa pledge",
+   "dek": "Susan B. Anthony Pro-Life America launched an Iowa voter pledge demanding 2028 GOP hopefuls back abortion restrictions to reach the White House.",
+   "opening": "A leading pro-life group unveiled a voter pledge in Iowa urging caucusgoers to commit to supporting only 2028 GOP presidential hopefuls who meet its \"modest\" stance on abortion at the national level if elected to the White House. Susan B. Anthony Pro-Life America President Marjorie Dannenfelser announced the pledge last week for the Republican presidential caucus in Iowa, traditionally the first GOP nominating contest in the nation. Caucusgoers who sign the pledge agree to vote only for a GOP presidential candidate who will, at a minimum, back national abortion restrictions \"at least by the point the baby can feel pain\" and \"defend stronger pro-life state laws from outside attack.\" \"Iowa being first is very providential. Iowa is an extremely pro-life state. Their caucus voters are engaged in one of the most democratic ways of voting. The caucuses are very personal — they all meet the candidates. So it's a really important place to launch a voter pledge, which is exactly what we did last week,\" Dannenfelser told Fox News Digital on Monday. PRO-LIFE GROUP SAYS TRUMP ADMIN DIDN'T GIVE KEY ABORTION DRUG COMMITMENTS BEFORE OVERTON FDA NOMINATION PULLED \"The reason abortions are up in this country nationally is because of the flow of abortion drugs and the failure to protect state laws in places that have passed strong pro-life protections. So what the voter pledge is doing is communicating to each of these candidates: this is what voters expect. Candidates are seeing what happened",
+   "published": "2026-12-21T23:20:55-05:00",
+   "link": "https://www.foxnews.com/politics/pro-life-group-sets-modest-bar-abortion-2028-gop-field-iowa-pledge",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thepresi_becomes-doj-epstein-first": [
+     "republican",
+     "first"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Seattle's only downtown hardware store to close before Christmas after 'growing concern' for safety",
+   "dek": "Hero Ace Hardware, downtown Seattle&apos;s last hardware store, will close Dec. 23 as owner Tyler Myers cites high operational costs and employee safety concerns.",
+   "opening": "Hero Ace Hardware, downtown Seattle 's last hardware store, will be closing its doors on Dec. 23 after growing concerns over employee safety and operational costs. The Seattle Times reported earlier this month that Hero Ace Hardware would be closing after more than 13 years at the same location. According to store owner Tyler Myers, store employees have already been offered jobs at other locations that he owns under The Myers Group. \"It’s sad because it’s a main type of staple business that’s no longer going to be in downtown Seattle,\" Myers told The Seattle Times, which noted that the nearest hardware store will now be approximately a mile and a half away. SEATTLE RESTAURANT OWNER SAYS BREAK-INS SO FREQUENT GLASS REPAIR CREW KNOWS HIS DOOR MEASUREMENTS BY HEART Myers told the publication that operational costs were \"especially high\" in the downtown area and that he's \"felt growing concern for his employees’ safety\" after they were threatened and assaulted in recent years. He also said that he does not plan to open a new store in Seattle in the near future. \"Why would I go to Seattle when I can go to another city and do the exact same thing without those issues?\" Myers said. Hero Ace Hardware has also been advertising a Store Closeout Sale for Wednesday, its last day open, with inventory being up to 90% off retail price. Myers offered no additional comments when reached by Fox News Digital. SEATTLE BUSINESS OWNER BLASTS MAYOR'S ENCAMPMENT PAUSE AMID CONCERNS OVER TRANSGENDER ",
+   "published": "2026-12-21T22:33:24-05:00",
+   "link": "https://www.foxnews.com/media/seattles-downtown-hardware-store-close-christmas-growing-concern-safety",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "years",
+     "costs"
+    ],
+    "obj_congress_big-bring-congress-costs": [
+     "high",
+     "costs"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "CEO touts SpaceX shares landing in kids’ Trump Accounts as ‘Capitalism 2.0’",
+   "dek": "Altimeter Capital CEO Brad Gerstner calls setup of nearly 70 million Trump accounts, SpaceX investment historic",
+   "opening": "Altimeter Capital CEO Brad Gerstner says President Donald Trump’s announcement Monday that nearly 70 million Trump Accounts have been set up was \"one of the most historic days in the history of the country.\" Brad Gerstner has invested over $37 million into the Trump Accounts program, according to the White House , and has created the Invest America initiative , where anyone can donate to the tax-advantaged fund. On Monday, President Trump held a roundtable in which he encouraged parents to claim their accounts for their children, which are automatically created, but require a parent’s activation. \"Every single child, all 70 million under the age of 18, are now shareholders in the upside of America,\" Gerstner said Monday in an interview with Fox News host Brian Kilmeade on \"Jesse Watters Primetime.\" \"I think of it like Capitalism 2.0,\" Gerstner added. DEMOCRATIC MARYLAND GOV WES MOORE PRAISES TRUMP ACCOUNTS AS ‘SMART POLICY’ The entrepreneur founded Invest America in 2023, which would bring together other business leaders like Michael Dell, Jensen Huang and David Solomon, with the goal of giving American children an early entry into the stock market. In 2025, the Invest America Act was included in Trump’s defining second-term legislation, the One Big Beautiful Bill Act. Under the Trump Accounts that came out of that legislation, newborn U.S. citizens born between Jan. 1, 2025, and Dec. 31, 2028, are eligible for a $1,000 federal grant. The accounts are also eligible for philan",
+   "published": "2026-12-21T22:24:31-05:00",
+   "link": "https://www.foxnews.com/media/ceo-touts-spacex-shares-landing-kids-trump-accounts-capitalism-2-0",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thehouse_ceo-classified-hearing-house": [
+     "jensen",
+     "huang"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Judge rips into father who received max sentence for burning 3-year-old: 'You will die in prison'",
+   "dek": "Joshua Bennett Dornellas got life plus 155 years in Georgia for kidnapping his son and setting the truck on fire with the boy trapped inside.",
+   "opening": "A father who abducted his 3-year-old son and set his truck on fire with the child still inside will spend the rest of his life in prison after a judge in Georgia gave him the maximum sentence. Joshua Bennett Dornellas was sentenced last week to life in prison plus 155 years after being convicted earlier this month on 23 of 25 counts, including criminal attempt to commit murder, kidnapping with bodily injury, four counts of aggravated battery, first-degree cruelty to children, first-degree arson, three counts of aggravated assault on a peace officer, two counts of fleeing or attempting to elude police and reckless driving. \"You will die in prison,\" Franklin County Superior Court Judge Harvey Wasserman told Dornellas before imposing his sentence, adding that this was the most heinous crime brought before him in his 46-year legal career, according to WLHR. Dornellas was sentenced for kidnapping his son, Bennett, from his ex-girlfriend's home in South Carolina in 2024 and leading police on a high-speed chase across state lines into Georgia, where he set his truck on fire while the boy was still trapped inside. HEAR IT: MOM'S FRANTIC 911 CALL AFTER THIEF STEALS INSTACART DRIVER'S CAR WITH TODDLER INSIDE The child, now 6, suffered burns to more than 92% of his body and was initially not expected to survive. He will need surgical care for the rest of his life. On May 8, 2024, Dornellas allegedly assaulted the mother of his child at a residence in Belton, South Carolina, broke into t",
+   "published": "2026-12-21T21:49:20-05:00",
+   "link": "https://www.foxnews.com/us/judge-rips-father-who-received-max-sentence-burning-3-year-old-you-die-prison",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "years"
+    ],
+    "obj_x_abuse-advice-child-convicted": [
+     "convicted",
+     "child"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Parenting influencer Ruby Franke, convicted of child abuse in Utah, not granted parole",
+   "dek": "Ruby Franke, a parenting advice YouTuber who in 2024 was convicted of abusing her children, will remain in prison for at least five more years after a Utah parole board on Monday declined to grant her parole.",
+   "opening": "",
+   "published": "2026-12-21T19:43:51-05:00",
+   "link": "https://www.pbs.org/newshour/nation/parenting-influencer-ruby-franke-convicted-of-child-abuse-in-utah-not-granted-parole",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_x_abuse-advice-child-convicted": [
+     "parenting",
+     "advice",
+     "youtuber",
+     "ruby",
+     "franke",
+     "convicted",
+     "child",
+     "abuse"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Iran orders third nationwide shutdown as energy shortages, gas crisis spark blackouts",
+   "dek": "Tehran ordered a third nationwide shutdown as gas shortages and rolling blackouts darken Iran, with Scott Bessent blasting the regime&apos;s priorities.",
+   "opening": "Tehran ordered a third nationwide shutdown for Tuesday when government offices will close and school classes suspended as worsening natural gas shortages and rolling blackouts plunge parts of the country into winter darkness. A new cabinet directive issued Dec. 20 follows two earlier shutdowns on Dec. 9 and Dec. 12, underscoring a deepening energy crisis that has also forced scheduled power cuts and curbed industrial production. \"The Iranian regime has spent decades prioritizing its nuclear ambitions and proxy wars over the basic needs of its own people,\" U.S. Treasury Secretary Scott Bessent wrote on X on Sunday. BESSENT WARNS IRANIAN GOVT IS COLLAPSING AFTER US INTENSIFIES ECONOMIC STRANGULATION CAMPAIGN \"Now, as schools close and homes go dark amid a gas crisis, the Iranian people are paying the price for the regime’s corruption, mismanagement, and misplaced priorities.\" Bessent had previously mocked Tehran on Nov. 27, sharing a report on Iranian state television footage showing President Masoud Pezeshkian wearing a jacket and working in a dimly lit office illuminated by a single desk lamp. \"Good job, guys. Have a wonderful winter,\" Bessent wrote. Iranian officials framed the Nov. 20 footage of Pezeshkian as an effort to encourage public energy conservation. Nearly three weeks later, Pezeshkian fired back at both Bessent and President Donald Trump . \"The light switch in my office is on my wall, not on a desk at the U.S. Treasury,\" Pezeshkian wrote on X on Dec. 11. IRANIAN ",
+   "published": "2026-12-21T19:27:07-05:00",
+   "link": "https://www.foxnews.com/world/iran-orders-third-nationwide-shutdown-energy-shortages-gas-crisis-spark-blackouts",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran",
+     "tehran"
+    ],
+    "shutdown": [
+     "shutdown"
+    ],
+    "obj_thepenta_aid-government-halt-hegseth": [
+     "shutdown",
+     "report"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
+   "dek": "Kuwait&apos;s military says its air defenses shot down enemy missiles and drones as Iran&apos;s Revolutionary Guard Corps claimed it targeted a U.S. base in Kuwait.",
+   "opening": "Kuwait’s military said Monday that its air defenses intercepted and shot down incoming missiles and drones as sirens sounded across the country, before Iran claimed responsibility for the attack, Reuters reported. In a post on X, the General Staff of the Kuwaiti Army said it was \"countering attacks by enemy missiles and drones\" and urged the public to remain calm. \"Any explosions heard are the result of air defense systems intercepting enemy attacks,\" the military said, adding that residents should follow instructions issued by relevant authorities. Iran’s Islamic Revolutionary Guard Corps (IRGC) later claimed it had targeted a U.S. base in Kuwait and U.S. Patriot missile positions in retaliation for what it called a U.S. violation of Iranian airspace, according to Iranian media reports cited by Reuters. \"The airspace, territorial integrity and interests of the Islamic Republic of Iran are red lines for the country’s armed forces,\" the IRGC said in a statement. \"No military aggression or violation of Iran’s interests will go unanswered, and the Islamic Republic of Iran reserves the right to respond proportionately without being restricted to the geographical location of the aggression,\" it added. IRAN LAUNCHES DRONE ASSAULT ON KUWAIT AFTER US STRIKE ON IRGC MISSILE SITE IRGC-linked Tasnim news agency also reported on X that the strike targeted Ali Al Salem Air Base. Ali Al Salem is the primary base hosting U.S. Air Force operations in Kuwait, alongside Ahmad al-Jaber Air Base",
+   "published": "2026-12-21T19:18:08-05:00",
+   "link": "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran",
+     "irgc"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Houston mayor pushes back as DOJ sues city over immigration enforcement",
+   "dek": "The Department of Justice is suing the city of Houston over an order that limits police cooperation with immigration officers. The policy was announced days after Texas Democrats swept statewide offices in the midterms. The lawsuit comes as a report suggests the Trump administration is planning a surge of immigration enforcement in the city. Amna Nawaz spoke with Houston Mayor John Whitmire.",
+   "opening": "",
+   "published": "2026-12-21T18:40:00-05:00",
+   "link": "https://www.pbs.org/newshour/show/houston-mayor-pushes-back-as-doj-sues-city-over-immigration-enforcement",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ],
+    "obj_afederal_administration-again-enforcement-fema": [
+     "immigration",
+     "enforcement"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "A rare look at the Iranian island caught in the fight for the Strait of Hormuz",
+   "dek": "For most of this year, the Strait of Hormuz has been a focal point of global anxiety. Iran effectively shut it down after the U.S. and Israel attacked in late March, and it has taken a herculean effort to restore flows of oil and natural gas in the face of Iranian attacks. Special correspondent Reza Sayah reports from the island of Qeshm, a key Iranian base of operations on the strait.",
+   "opening": "",
+   "published": "2026-12-21T18:35:59-05:00",
+   "link": "https://www.pbs.org/newshour/show/a-rare-look-at-the-iranian-island-caught-in-the-fight-for-the-strait-of-hormuz",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "diesel": [
+     "hormuz",
+     "strait of"
+    ],
+    "iran": [
+     "iran"
+    ],
+    "hormuz": [
+     "hormuz"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Mike Johnson reflects on legacy as House Speaker and GOP's midterm losses",
+   "dek": "Mike Johnson wasn't in the running for House Speaker when Republicans first scrambled to replace Kevin McCarthy in October 2023. He won the job, then spent three years defying skeptics' expectations by keeping it, steering the narrowest House majority in nearly a century. Johnson sits down with Lisa Desjardins as he prepares to hand the gavel to Democrat Hakeem Jeffries in the new year.",
+   "opening": "",
+   "published": "2026-12-21T18:30:46-05:00",
+   "link": "https://www.pbs.org/newshour/show/mike-johnson-reflects-on-legacy-as-house-speaker-and-gops-midterm-losses",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "years",
+     "running"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, following the Senate",
+   "dek": "The House on Monday approved legislation designed to prevent foreign adversaries from gaining access to American companies' most advanced computer chips, a priority after members of both parties have raised concerns that the Trump administration was slow to respond to Nvidia's technology making its way into China.",
+   "opening": "",
+   "published": "2026-12-21T18:05:28-05:00",
+   "link": "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_x_alleges-china-chips-facilitated": [
+     "nvidia",
+     "chips"
+    ],
+    "obj_congress_advanced-allowing-china-chips": [
+     "advanced",
+     "chips"
+    ],
+    "obj_thehouse_aftermath-bill-controls-export": [
+     "nvidia",
+     "hearings"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+   "dek": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
+   "opening": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment. (Image credit: Brendan Smialowski)",
+   "published": "2026-12-21T17:29:58-05:00",
+   "link": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_x_alleges-china-chips-facilitated": [
+     "nvidia",
+     "chips"
+    ],
+    "obj_congress_advanced-allowing-china-chips": [
+     "congress",
+     "advanced",
+     "chips"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Lauren Boebert makes surprise exit from Congress after losing one of Colorado's reddest districts",
+   "dek": "Rep. Lauren Boebert of Colorado announced she would be leaving Congress immediately, stepping down days before her term was sent to end.",
+   "opening": "Rep. Lauren Boebert, R-Colo., abruptly resigned from Congress Monday, cutting her term nearly two weeks short and promising to remain a vocal fighter as she prepares for life in the private sector. Boebert announced her immediate resignation in an emotional farewell speech on the House floor, bringing her six-year tenure on Capitol Hill to an early end. \"Washington may be losing a congresswoman, but America is not losing a fighter,\" Boebert said. \"My faith is unwavering. My convictions have not changed, and my love for this country is stronger than ever.\" LAUREN BOEBERT ANNOUNCES RETIREMENT FROM POLITICS AS SHE RECAPS HER TIME, PROMISES TO ‘STAY LOUD’ The Colorado Republican said her decision came after \"much prayer and reflection,\" thanking her family, supporters and constituents for standing by her throughout her time in Washington. \"Sometimes God closes one door because He has something greater waiting behind another,\" she said. \"I'm not done serving. I'm not done fighting, and I have absolutely no intention of becoming quiet.\" EX-TRUMP ALLY MTG SLAMS BOTH SIDES OF THE POLITICAL AISLE: 'NOTHING EVER CHANGES' Speaking to reporters following her announcement, Boebert said part of her decision to leave early was to spare taxpayers the cost of her remaining congressional salary. \"I'm not here to just siphon tax dollars from the American taxpayer,\" Boebert said, estimating her resignation would save taxpayers about $5,000. GOP FIREBRAND VOWS TO STRIP SWALWELL AND GONZALES OF LI",
+   "published": "2026-12-21T17:22:03-05:00",
+   "link": "https://www.foxnews.com/politics/lauren-boebert-makes-surprise-exit-from-congress-after-losing-one-colorados-reddest-districts",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ],
+    "obj_congress_benefit-changing-congress-life": [
+     "life",
+     "congress"
+    ],
+    "obj_congress_106-1300-boebert-congress": [
+     "boebert",
+     "congress",
+     "immediately"
+    ],
+    "obj_congress_boebert-colorado-congress-lauren": [
+     "colorado",
+     "lauren",
+     "boebert",
+     "congress"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Netanyahu warns Iran ‘buying time’ for WMDs as IRGC vows 'multifaceted' Hormuz operation",
+   "dek": "Benjamin Netanyahu warns Iran is stalling to build weapons of mass destruction as the Revolutionary Guard plans an operation to break the U.S. blockade.",
+   "opening": "Iran is stalling to build \"lethal capabilities\" and weapons of mass destruction, former Israeli Prime Minister Benjamin Netanyahu claimed Monday while dismissing both the U.S. blockade in the Strait of Hormuz and any potential future agreements with Tehran as insufficient to stop its weapons programs. Netanyahu's warning came hours after Iran’s Revolutionary Guard (IRGC) threatened a \"multifaceted operation\" to break Washington's blockade of Iranian ports and amid renewed attacks late Sunday into Monday, where at least four vessels were hit. \"If Iran has certain capabilities, the entire power balance in the Middle East will change overnight in Iran’s favor,\" Netanyahu said at a press conference Monday. \"Its power of deterrence will dramatically grow, and this will pave the way for Iran to complete its nuclear program.\" ISRAEL RAISES PROSPECT OF PREEMPTIVE STRIKE OVER EMERGING IRANIAN CHEMICAL WEAPONS THREAT Netanyahu, who was ousted after Gadi Eisenkot formed a new coalition government, criticized the decision to scrap what he claimed was a planned strike on Iran as carrying \"serious and dire ramifications\" for Israel’s security. \"Citizens of Israel, today we should have been in the aftermath of a powerful strike on Iran that would have further weakened Iran, severely damaged its program to produce weapons of mass destruction and brought the overthrow of the regime closer,\" Netanyahu said. He also went on to dismiss both the blockade in the strait and any potential deals with",
+   "published": "2026-12-21T17:14:44-05:00",
+   "link": "https://www.foxnews.com/world/netanyahu-warns-iran-buying-time-wmds-irgc-vows-multifaceted-hormuz-operation",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "diesel": [
+     "hormuz",
+     "strait of"
+    ],
+    "iran": [
+     "iran",
+     "tehran",
+     "irgc"
+    ],
+    "hormuz": [
+     "hormuz"
+    ],
+    "blockade": [
+     "blockade of iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "DSA breaks with Mamdani for teaming with 'fascist' Trump to tackle subway crime, cites mass incarceration",
+   "dek": "The Democratic Socialists of America slam Zohran Mamdani and Kathy Hochul for teaming with the Trump administration on targeting repeat subway offenders.",
+   "opening": "The Democratic Socialists of America (DSA) is criticizing New York City Mayor Zohran Mamdani and Gov. Kathy Hochul for partnering with the Trump administration to target repeat offenders on the city's subway system following a string of high-profile crimes, including the beating death of Jacky Liang. The DSA's rebuke came after the city launched a crime-fighting initiative with the Justice Department to arrest and prosecute serial transit offenders in federal court, where they face tougher penalties than state law typically allows. \"We call on Governor Hochul and Mayor Mamdani to publicly oppose this expansion of federal criminal jurisdiction over local offenses,\" the DSA said in a lengthy statement, arguing the move would increase mass incarceration. TODD BLANCHE OFFERS FEDERAL LAW ENFORCEMENT SURGE FOR NYC SUBWAYS AS MAMDANI REJECTS NATIONAL GUARD The group added that Mamdani should understand the risks, accusing governments of using laws to target Arabs and Muslims after the Sept. 11, 2001, attacks. \"We demand that the state and city governments unite behind public safety strategies that will make our city safer for everyone, such as investments in public transit, housing, mental health care, non-carceral crisis support, and the establishment of a Department of Community Safety and the Transit Ambassadors program,\" the statement continued. HOCHUL ANNOUNCES $350M SUBWAY SAFETY PUSH, SAYS JACKY LIANG’S FATAL BEATING MOTIVATED CRACKDOWN The opposition followed New York Police",
+   "published": "2026-12-21T17:09:13-05:00",
+   "link": "https://www.foxnews.com/politics/dsa-breaks-mamdani-teaming-fascist-trump-tackle-subway-crime-cites-mass-incarceration",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thepresi_governments-lake-ontario-renaming": [
+     "york",
+     "governments"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Iran’s regime under pressure as Bessent backs striking truckers amid Trump’s economic crackdown",
+   "dek": "The Islamic Republic faces day 30 of a truckers&apos; strike blanketing 30 cities, as Scott Bessent voices solidarity and labor unrest spreads nationwide.",
+   "opening": "Treasury Secretary Scott Bessent highlighted the plight of Iran's striking truckers Monday as the Trump administration's aggressive economic campaign to strangle the Islamic Republic continues to cause serious problems for the regime. The truckers launched their strike on Nov. 22 over pressing economic and working conditions, ranging from fair compensation for freight rates, supply of diesel fuel, reduction of the high price of fuel, tires and parts and the lack of employment security. The truckers are also seeking a reduction in highway toll rates and less expensive insurance premium coverage. Bessent expressed his solidarity with the truckers and the Iranian public on X: \"Day 30 of the Iranian truckers’ strike. The Iranian people deserve to have their voices heard. The world must not turn a blind eye from the regime’s repression or ignore the growing instability of a regime whose threats extend far beyond Iran’s borders.\" BESSENT WARNS IRANIAN GOVT IS COLLAPSING AFTER US INTENSIFIES ECONOMIC STRANGULATION CAMPAIGN The Trump administration formally launched Operation Economic Outcast against the Islamic Republic of Iran on Aug. 24 to punish the \"leading state sponsor of terror.\" The strike has blanketed at least 30 Iranian cities, including the capital Tehran and major urban centers such as Isfahan, Shiraz, Bandar Abbas and Kermanshah. \"We've watched protests erupt across Iran for years now — students, teachers, women, bazaar merchants and today, truckers. The sector may cha",
+   "published": "2026-12-21T17:03:14-05:00",
+   "link": "https://www.foxnews.com/world/irans-regime-under-pressure-bessent-backs-striking-truckers-amid-trumps-economic-crackdown",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "diesel": [
+     "diesel"
+    ],
+    "iran": [
+     "iran",
+     "tehran",
+     "economic outcast"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "What to know about Saver's Match, a new federal retirement benefit coming in 2027",
+   "dek": "Experts say that, while the program is limited by income and that the government still has logistical kinks to work out, the match may reach more people and help workers get a foot in the door when they lack other avenues.",
+   "opening": "",
+   "published": "2026-12-21T16:47:49-05:00",
+   "link": "https://www.pbs.org/newshour/economy/what-to-know-about-savers-match-a-new-federal-retirement-benefit-coming-in-2027",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
+   "dek": "The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic.",
+   "opening": "",
+   "published": "2026-12-21T16:37:33+00:00",
+   "link": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Congress targets China's AI ambitions with sweeping bipartisan chip crackdown headed to Trump",
+   "dek": "The House passed semiconductor legislation restricting China&apos;s access to advanced AI chips.",
+   "opening": "Congress passed a bipartisan legislative package Monday intended to prevent China from accessing America's most advanced artificial intelligence chips. The three bills in the legislative package, which passed the Senate Sunday without any objections and cleared the House Monday in a 331-0 vote, now head to President Donald Trump's desk to be signed into law. The new rules aim to stop Beijing from getting advanced American technology that can support autonomous weapons, cyberwarfare, surveillance and battlefield intelligence operations. To do that, the package tightens export rules, gives Congress more oversight of AI chip sales, cracks down on smuggling and closes loopholes. LAWMAKER COMPARES ILHAN OMAR RAID TO NVIDIA PROBE, ACCUSES WHITE HOUSE OF 'INTERFERENCE' The push comes after lawmakers, including Sens. Jim Banks, R-Ind., and Catherine Cortez Masto, D-Nev., accused Nvidia CEO Jensen Huang of having an extramarital affair with a woman suspected of being a Chinese spy. The lawmakers believe the affair made it easier for advanced AI chips to end up in China. Huang has said he did not know she was an alleged Chinese spy. The AI OVERWATCH Act , one of the bills combined in the package, blocks the sale of the most advanced American AI chips to China and other countries of concern for at least 18 months. It also requires the Commerce Department to tell Congress before approving certain other chip sales to Chinese companies and closes loopholes that let foreign buyers access Am",
+   "published": "2026-12-21T16:35:01-05:00",
+   "link": "https://www.foxnews.com/politics/congress-targets-chinas-ai-ambitions-sweeping-bipartisan-chip-crackdown-headed-trump",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "chips": [
+     "semiconductor",
+     "nvidia"
+    ],
+    "obj_x_alleges-china-chips-facilitated": [
+     "smuggling",
+     "nvidia",
+     "chips"
+    ],
+    "obj_thehouse_ceo-classified-hearing-house": [
+     "nvidia",
+     "jensen",
+     "huang"
+    ],
+    "obj_congress_benefit-changing-congress-life": [
+     "congress",
+     "sweeping",
+     "package"
+    ],
+    "obj_afederal_court-footage-home-ilhan": [
+     "ilhan",
+     "omar"
+    ],
+    "obj_congress_approval-congress-extension-final": [
+     "congress",
+     "gives"
+    ],
+    "obj_congress_big-bring-congress-costs": [
+     "congress",
+     "package"
+    ],
+    "obj_congress_chip-congress-export-passes": [
+     "congress",
+     "chip",
+     "export"
+    ],
+    "obj_congress_advanced-allowing-china-chips": [
+     "congress",
+     "loopholes",
+     "advanced",
+     "chips"
+    ],
+    "obj_thehouse_aftermath-bill-controls-export": [
+     "export",
+     "nvidia"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Black Candidates in Mississippi Vie for a District Gerrymandered Out of Existence",
+   "dek": "A special election will be held on Tuesday using a map drawn in 2022. Republican lawmakers redrew the map this month for the 2027 elections.",
+   "opening": "",
+   "published": "2026-12-21T16:22:35+00:00",
+   "link": "https://www.nytimes.com/2026/12/21/us/politics/mississippi-special-election-black-candidates.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_thehouse_approves-boost-house-maps": [
+     "mississippi",
+     "republican"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The Moment John McEntee Knew Trump Had Been Captured",
+   "dek": "Watch the full conversation here: https://youtu.be/8zj8702YBRg Watch more here: https://watchtcn.co/49CDF2t Paid partnership: Vulnerable People Project: Stand with Christians in the land where Christianity began, go to SaveWestBankChristians.com #TuckerCarlson #Trump #NATO #Epsteinfiles #blackmail #AI #creativity #TikTok #China #datacenters #Israel #Iran #news #politics #podcast",
+   "opening": "",
+   "published": "2026-12-21T16:00:09+00:00",
+   "link": "https://www.youtube.com/watch?v=LnNO7PcNjcc",
+   "videoId": "LnNO7PcNjcc",
+   "publication": "tcn",
+   "source": "tcn",
+   "station": "RP",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Three Iranians killed in suspected US drone strike on Baghdad-Basra highway in southern Iraq",
+   "dek": "A drone strike killed three Iranians on the Baghdad-Basra highway, with Reuters reporting an Iraqi probe and the U.S. said to be behind the attack.",
+   "opening": "Iraqi authorities launched an investigation Monday after three Iranians were said to have been killed in a drone strike on a southern highway connecting Baghdad and Basra, Reuters reported. The U.S. carried out the strike targeting Iranian elements, Axios reported, citing a senior U.S. official. Iran’s consul general in Basra, Mustafa al-Tarafi, confirmed the blast had happened in the al-Batha area and said authorities are working to verify the victims’ identities. US MILITARY ATTACKS IRAN IN 'SELF-DEFENSE STRIKES' OVER WEEKEND Later, according to Al Jazeera , Iran’s most powerful militia ally in the country, Kataib Hezbollah blamed the U.S. and Israel for the strike and claimed that four had been killed. In a Telegram statement, the group said the strike exposed \"the falsity of many of the slogans\" voiced in recent days. Kataib Hezbollah also called on Iraqis to protect the country's sovereignty and airspace. The vehicle was traveling from Karbala to Basra when it burst into flames, Iraqi media reported. The wounded driver was taken to Nasiriyah General Hospital for treatment. Reuters also reported charred bodies were pulled from the vehicle. The incident comes as Iraq’s U.S.-backed prime minister, Ali al-Zaidi , cracks down on Kataib Hezbollah. ISIS POISED TO EXPLOIT HISTORIC US IRAQ EXIT, TERROR GROUP 'ACTIVELY WAITING IN THE GAPS,' EXPERT WARNS Last week, al-Zaidi had ordered the group to dismantle its brigades, reassign its fighters within the government-sanctioned Popul",
+   "published": "2026-12-21T15:25:51-05:00",
+   "link": "https://www.foxnews.com/world/three-iranians-killed-suspected-us-drone-strike-baghdad-basra-highway-southern-iraq",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "russia-sanctions": [
+     "sanction"
+    ],
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The lawsuits are starting. When could we see more Epstein files?",
+   "dek": "Congress overrode Trump's veto to enact a second Epstein transparency law. That doesn't necessarily mean the Justice Department will disclose more Epstein files soon.",
+   "opening": "Congress overrode Trump's veto to enact a second Epstein transparency law. That doesn't necessarily mean the Justice Department will disclose more Epstein files soon. (Image credit: Angela Weiss)",
+   "published": "2026-12-21T15:23:58-05:00",
+   "link": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files"
+    ],
+    "obj_bill_hr-119-185": [
+     "epstein",
+     "files",
+     "transparency"
+    ],
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "veto",
+     "epstein",
+     "lawsuits"
+    ],
+    "obj_thepresi_becomes-doj-epstein-first": [
+     "epstein",
+     "veto"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Vance wins Turning Point USA AmericaFest 2028 straw poll, but another name surges since last year",
+   "dek": "JD Vance led Turning Point USA&apos;s AmericaFest straw poll for 2028 Republican presidential nomination at 44%, but his support halved as Marco Rubio surged.",
+   "opening": "Vice President JD Vance led Turning Point USA's AmericaFest straw poll for the 2028 Republican presidential nomination, though his support dropped sharply as Secretary of State Marco Rubio surged, according to reports. In the poll administered Saturday, 44% of attendees said they preferred Vance to lead the party in the next general election, followed by Rubio at 30%, Florida Gov. Ron DeSantis at 9% and former Trump White House personnel chief John McEntee at 7%, the New York Post reported. Despite finishing first, Vance's support fell by nearly half from a year ago, when he drew 84% compared with Rubio's 5%. MARCO RUBIO'S 2028 STOCK SURGES AMONG HOUSE REPUBLICANS AS TRUMP INSIDERS SPLIT ON VANCE \"While the nomination is clearly and expectedly a more competitive contest this year, Vice President Vance’s strength among Millennials and Gen Z offset a new preference for Secretary Rubio among Boomers,\" said Rich Baris, chief pollster at Big Data Poll, which ran the survey for Turning Point Action. The poll outlined a generational divide, with respondents under 30 backing Vance over Rubio, 46% to 22%. Rubio led among respondents ages 45 to 56 by 46% to 41% and held a 10-point lead among those 65 and older. VANCE WARNS REPUBLICANS RISK LOSING YOUNG AMERICANS TO SOCIALISM, DETAILS EL-SAYED MEETING \"The generational shift playing out across the nation is clear and even more pronounced at Turning Point,\" Baris said. The poll was conducted the same day protesters heckled Vance , repeat",
+   "published": "2026-12-21T14:18:52-05:00",
+   "link": "https://www.foxnews.com/politics/vance-wins-turning-point-usa-americafest-2028-straw-poll-another-name-surges-since-last-year",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thepresi_becomes-doj-epstein-first": [
+     "republican",
+     "first"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Hochul declares she's 'proud to endorse' AOC in New York Senate race",
+   "dek": "New York Gov. Kathy Hochul, who won re-election in November, has endorsed fellow Empire State Democrat, Rep. Alexandria Ocasio-Cortez, for U.S. Senate.",
+   "opening": "New York Gov. Kathy Hochul, a Democrat who just won re-election during the Empire State's 2026 gubernatorial contest, has endorsed fellow New Yorker Rep. Alexandria Ocasio-Cortez for U.S. Senate. \"At a time when so many Americans feel unheard, our party must restore their faith that government can make a difference in their lives. Congresswoman Ocasio-Cortez and I believe Democrats must be a party where working people see themselves, where their struggles are understood, and their aspirations are reflected in the work we do, whether they live in the Bronx, Buffalo, or anywhere in between,\" Hochul said, according to a press release issued by her campaign. \"We’ve worked together to slow the rapid construction of massive data centers and help families struggling with food insecurity. This weekend, we discussed how much more we can accomplish together. I’m proud to endorse Congresswoman Ocasio-Cortez for the United States Senate because New Yorkers work hard for everything they have, and they deserve someone in Washington who works just as hard for them.\" The congresswoman stated that she is thankful to have Hochul's backing. AOC DITCHES WHITE HOUSE HOPES, JUMPS IN TO REPLACE SCHUMER IN THE SENATE \"Governor Hochul believes in building a better future where every New Yorker can afford to continue to call our great state home. From major statewide investments in universal childcare to protecting our communities from unbridled data center growth, she understands that when we wield i",
+   "published": "2026-12-21T14:05:54-05:00",
+   "link": "https://www.foxnews.com/politics/hochul-proud-endorse-aoc-new-york-senate-race",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "midterms": [
+     "senate race"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Week ahead: New inflation data, GDP reading and a possible Santa Claus rally",
+   "dek": "A holiday-shortened week kicks off a potential Santa Claus rally as Wall Street awaits key PCE inflation, final third-quarter GDP, new home sales and consumer confidence data.",
+   "opening": "Just a handful of trading days remain in the year as a holiday-shortened week marks the start of a potential year-end market rally. The Bureau of Economic Analysis (BEA) is slated to release important inflation and economic growth data, while new housing data is also expected. A consumer confidence survey may show a continued post-midterm revival. Here's what is happening this week: The Federal Reserve’s preferred inflation gauge is due Wednesday as the Fed signals continued rate hikes in the new year. The BEA's personal consumption expenditures price index, or PCE, is forecasted to cool to 3.7% in November following October’s 3.8% reading. CHARLES PAYNE ON MARKET SENTIMENT: 'SOME QUESTIONS REMAIN UNANSWERED' The Fed raised its benchmark rate earlier this month by 25 basis points to a new target range of 4% to 4.25%. Thursday is expected to kick off a trading pattern known as the Santa Claus rally, when stocks rise in the last five trading days of this year and the first two in the new year. The Santa Claus rally has seen an average rise of 1.2% in the last six decades, but nothing is certain. This trading period brought negative returns over the last three consecutive years. As of Friday's close, all three major indexes are currently in the green for the year. The Dow Jones Industrial Average is up 3.1% while the S&amp;P 500 has gained 6.7%. The Nasdaq Composite fared best in a year driven by rapid AI developments and chip demand, up 7.1%. BUY THE BOUNCE, OR BRACE FOR A DIP?",
+   "published": "2026-12-21T13:21:15-05:00",
+   "link": "https://www.foxbusiness.com/economy/week-ahead-new-inflation-data-gdp-reading-possible-santa-claus-rally",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ],
+    "fed": [
+     "rate hike",
+     "basis point"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "years"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Young Conservatives at Turning Point Conference See a ‘Betrayal’ by Trump",
+   "dek": "Many blamed the president for sweeping midterm losses and a shift in their demographic away from the G.O.P. Now, they are looking to chart a new course for the party.",
+   "opening": "",
+   "published": "2026-12-21T13:11:47+00:00",
+   "link": "https://www.nytimes.com/2026/12/21/us/politics/young-conservatives-trump-anger-turning-point.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "How an unsolved Washington problem could be adding thousands to your home payment",
+   "dek": "Yale University&apos;s Budget Lab estimates federal borrowing has added about $2,500 a year to a typical new mortgage, or roughly $76,000 over a 30-year loan.",
+   "opening": "The U.S. government's outsized spending isn't just growing the national debt, it's also impacting when Americans are able to purchase homes — and how much they're paying monthly when they do buy. As one economist who spoke with Fox News Digital put it, \"There’s a cost to everyone because the government keeps borrowing too much.\" A March 2026 report from Yale's Budget Lab estimates that cumulative federal legislation enacted since 2015 has added $2,534 per year in extra interest costs to a typical new 30-year mortgage—totaling $76,014 over the life of the loan. Housing affordability remains a pressing challenge for Washington heading into 2027, as Democrats prepare to take control of the House and Senate when the new Congress convenes in January. To make home ownership more attainable, both parties will have to look beyond prices and consider how federal spending and borrowing can affect mortgage rates. When Washington borrows more, it can put upward pressure on interest rates, raising the cost for families financing a home. The federal government spent about $7.4 trillion in fiscal year 2026 and collected about $5.4 trillion in revenue, leaving a nearly $2 trillion deficit. To cover the gap, it borrows money by selling Treasury securities to investors. THE FED JUST THREW A WRENCH IN TRUMP'S PROMISE TO LOWER COSTS FOR AMERICANS Homebuyers and businesses also borrow from lenders and investors. When Washington borrows more, it can add to demand for that money and put upward pres",
+   "published": "2026-12-21T13:07:32-05:00",
+   "link": "https://www.foxnews.com/politics/unsolved-washington-problem-adding-thousands-home-payment",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "housing": [
+     "mortgage rate"
+    ],
+    "obj_congress_benefit-changing-congress-life": [
+     "life",
+     "congress"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "costs"
+    ],
+    "obj_bill_s-119-4784": [
+     "national",
+     "fiscal"
+    ],
+    "obj_congress_big-bring-congress-costs": [
+     "congress",
+     "costs"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "SpaceX shares land in kids' Trump Accounts: 'Just incredible'",
+   "dek": "Meta description: SpaceX shares began hitting Trump Accounts on Monday as Elon Musk fulfills his post-IPO pledge to donate stock to eligible American children.",
+   "opening": "Shares of SpaceX began reaching Trump Account holders on Monday, fulfilling the company's pledge to donate stock to American children. Elon Musk, who founded SpaceX in 2002, pledged to give eligible children a share in the company after its highly anticipated IPO earlier this year. Several users on X reported that their children had already received the shares. HOW PARENTS CAN CLAIM THEIR CHILD'S TRUMP ACCOUNT, POSSIBLE $1,000 SEED CONTRIBUTION \"Wow, all six of my kids got this gift from @elonmusk and @SpaceX today. That’s $1800 — just incredible. Thank you!\" one user wrote. In September, the Treasury Department, which oversees the Trump Accounts program, released temporary regulations allowing the accounts to hold donated stock. Last week, Musk hinted that the SpaceX shares would be distributed soon. \"Looks like @USTreasury will most likely distribute the shares on Tuesday,\" he wrote. MICHAEL DELL URGES PARENTS TO ACT AS 90% OF 25M TRUMP ACCOUNTS SIT UNCLAIMED: 'WE CAN DO BETTER' In a separate post, Musk said SpaceX would donate additional shares monthly as more parents enroll their children in the program. More than 70 million accounts have been opened, Trump said Monday during a roundtable event where he encouraged parents to enroll their children in the program. \"Millions are preceded with money from the U.S. government, which has already given millions and millions and billions of dollars,\" Trump said from Mar-A-Lago in Florida. \"And generous companies and individuals ha",
+   "published": "2026-12-21T12:47:27-05:00",
+   "link": "https://www.foxbusiness.com/personal-finance/spacex-shares-land-kids-trump-accounts-incredible",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Netanyahu tells Knesset that new regime spiked 'massive strike on Iran' before Eisenkot-Trump meeting",
+   "dek": "Benjamin Netanyahu claims a massive strike on Iran was canceled by Gadi Eisenkot and Avigdor Lieberman, as Eisenkot&apos;s party calls the accusation a lie.",
+   "opening": "Former Israeli Prime Minister Benjamin Netanyahu accused his successor Monday of abruptly scrapping preparations for a major military strike on Iran, setting off a fierce war of words in Jerusalem just hours before Prime Minister Gadi Eisenkot is set to meet Tuesday with President Donald Trump at Mar-a-Lago. Netanyahu — now the opposition leader — claimed in an address Monday to the Knesset that he and then-Defense Minister Israel Katz had readied a massive strike on Iran's weapons infrastructure but it was halted by the new government. Netanyahu amplified the accusation in a post on X, putting the blame squarely on Eisenkot and newly installed Defense Minister Avigdor Lieberman: \"12 days ago, I ordered a massive strike on Iran. Eisenkot and Lieberman canceled it. History will judge them. It’s still not too late,\" Netanyahu wrote on X. ISRAEL’S LEADING CONTENDER FOR PRIME MINISTER CLASHES WITH NETANYAHU OVER IRAN STRIKES The new government moved quickly to shoot down the claims. Eisenkot's party strongly denied that any strike preparations were halted, accusing Netanyahu of spreading falsehoods for political gain. \"Contrary to the serious allegations, all the heads of Israel's defense establishment will attest that no preparations for an attack were canceled, and no strike was called off by Prime Minister Eisenkot,\" the Yashar party wrote in a statement to The Jerusalem Post . \"The opposition leader spreads lies and falsehoods as naturally as he breathes, and uses national se",
+   "published": "2026-12-21T12:27:21-05:00",
+   "link": "https://www.foxnews.com/world/netanyahu-tells-knesset-new-regime-spiked-massive-strike-iran-eisenkot-trump-meeting",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_bill_s-119-4784": [
+     "national",
+     "defense"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "How to claim a share of Apple’s $250M Siri settlement",
+   "dek": "Eligible U.S. iPhone buyers have until Monday to file a claim in the $250 million Siri Apple Intelligence settlement, with estimated payments of $25 per device, and potentially up to $95.",
+   "opening": "Eligible iPhone buyers have until Monday to file a claim for potential compensation under a class-action settlement over missing Siri Apple Intelligence features. Apple has denied wrongdoing, though it agreed to pay $250 million into a settlement fund to resolve a class-action lawsuit filed by consumers who said they bought certain iPhone devices expecting Siri Apple Intelligence features they didn't receive. Members of the class-action suit include those who purchased an iPhone 15 Pro, iPhone 15 Pro Max or any iPhone 16 model between June 10, 2024, and March 29, 2025. Settlement class members who personally submit a valid claim form will receive a payment of $25 per eligible device, which may be increased on a pro rata basis to a maximum of $95 per eligible device or reduced pro rata depending on the number of valid claims submitted and other factors. INSIDE JOHN TERNUS' FIRST APPLE LAUNCH EVENT AS CEO: FOLDABLE IPHONE DUO, AI AND MORE To be eligible to receive the payment, the person submitting the claim must be the original purchaser ; must have purchased a covered device; must live in the U.S. and have purchased the device in the U.S.; and the purchase must have been for personal or business use, not for resale. Applications ask for the serial number of iPhones for which claims are being submitted. The numbers can be accessed by tapping into the gear-shaped Settings app, navigating to \"General\" and then selecting \"About.\" An option to enter an Apple account ID and phone n",
+   "published": "2026-12-21T12:06:03-05:00",
+   "link": "https://www.foxbusiness.com/markets/how-claim-share-apples-250m-siri-settlement",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_cartel-claims-costs-driving": [
+     "lawsuit",
+     "claims"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Treasury whistleblower payouts for busting fraudsters expected to begin this June",
+   "dek": "Treasury Secretary Scott Bessent says FinCEN will pay whistleblowers 10% to 30% of penalties starting June 2027, after nearly 4,000 fraud tips poured in.",
+   "opening": "FIRST ON FOX: The Treasury Department is preparing to start paying cash rewards in June 2027 to whistleblowers who help expose fraud, sanctions evasion and other illicit finance, finalizing a rule that comes after roughly 4,000 fraud tips poured in following a push by Treasury Secretary Scott Bessent earlier this year. \"Few resources are more valuable in protecting the American people from terrorists, fraudsters, and criminal networks than the knowledge of those willing to come forward,\" Bessent wrote in a statement shared with Fox News Digital before a Monday public release. \"Today, we are taking the final step to pay cash rewards to those whistleblowers. Their vigilance safeguards our national security and financial system by holding violators to account.\" TRUMP PUTS FRAUDSTERS ON NOTICE WITH $25M WHISTLEBLOWER PROGRAM OFFERING CASH FOR TIPS THAT DELIVER Since the Financial Crimes Enforcement Network (FinCEN) began accepting tips in 2021, the agency has fielded thousands of submissions and referred more than 1,000 to Treasury and Justice Department investigators, including about 250 sanctions-evasion tips in 2026 alone. Under the final rule being issued Monday, eligible tipsters can receive 10% to 30% of collected monetary penalties when their information leads to a successful enforcement action. FinCEN estimates the program will cost about $1.8 million to operate in its first year and $1.6 million annually thereafter, with awards paid out of collected penalties through the",
+   "published": "2026-12-21T11:13:31-05:00",
+   "link": "https://www.foxnews.com/politics/treasury-whistleblower-payouts-busting-fraudsters-expected-begin-june",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "russia-sanctions": [
+     "sanction"
+    ],
+    "obj_bill_hr-119-11270": [
+     "national",
+     "security"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Is Donald Trump Planning a Holiday Surprise? Plus. . .",
+   "dek": "In today&#8217;s Front Page: Ukraine&#8217;s broken truce and the right way to end the war. Rod Dreher on J.D. Vance&#8217;s Groyper problem. Is the Donald Trump administration lying about its deportation numbers? The trouble with &#8216;Dune: Part Three.&#8217; And much more.",
+   "opening": "It&#8217;s Monday, December 21. This is The Front Page , your daily window into the world of The Free Press &#8212;and our take on the world at large. Today: Rod Dreher on J.D. Vance&#8217;s enemies to the right. Is the Donald Trump administration lying about its deportation numbers? Spencer Klavan on &#8220;Dune: Part Three.&#8221; Coleman Hughes talks Hollywood with critic Wesley Morris. And much more. But first: Mike Waltz on &#8220;School of War,&#8221; and Trump&#8217;s former Ukraine envoy on why the president hasn&#8217;t secured peace. The holidays can be a busy time when it comes to Donald Trump&#8217;s foreign policy. There was the assassination of Islamic Revolutionary Guard Corps commander Qasem Soleimani on January 3, 2020. And there was the raid to capture Venezuelan president Nicol&#225;s Maduro on the same date this year. Now, as 2026 comes to an end, there is growing chatter, in the press and in Washington, of the possibility of military action in Cuba. One thing certain to happen at the end of the year&#8212;or as certain as anything can be in Trump&#8217;s Washington&#8212;is that Mike Waltz will move from his role as U.S. ambassador to the United Nations to a new gig as White House press secretary. In any other presidency, the switch would be seen as a demotion, but given that a tight-knit circle of White House staffers make all the big calls in this administration, it&#8217;s arguably a step up. And so when Aaron MacLean sat down with Walz in the UN Gener",
+   "published": "2026-12-21T11:02:08+00:00",
+   "link": "https://www.thefp.com/p/is-donald-trump-planning-a-holiday",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "venezuela": [
+     "venezuela",
+     "maduro"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The Web of Influence Revealed in the Epstein Files",
+   "dek": "New York Times reporters analyzed federal documents to answer one of the biggest questions surrounding Jeffrey Epstein: Was there really a client list?",
+   "opening": "",
+   "published": "2026-12-21T11:00:14+00:00",
+   "link": "https://www.nytimes.com/2026/12/21/podcasts/the-daily/epstein-emails-influence-network-revealed-files.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files"
+    ],
+    "obj_bill_hr-119-185": [
+     "epstein",
+     "files"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump brags that pro-impeachment Republicans and Thomas Massie are in 'Trump Graveyard'",
+   "dek": "President Donald Trump bragged that the GOP lawmakers who supported impeachment and Rep. Thomas Massie &quot;are now in THE TRUMP GRAVEYARD.&quot;",
+   "opening": "President Donald Trump celebrated that nearly all the Republican lawmakers who supported impeaching him, as well as critic Rep. Thomas Massie, are \"in THE TRUMP GRAVEYARD.\" \"I am pleased to announce that, as of this moment, every Senator and Congressman/woman, who voted to IMPEACH your favorite President, DONALD J. TRUMP (ME!), with the exception of one of the Worst Senators in the History of the United States Senate, Lisa Murkowski (and that’s only because I haven’t had my shot at her yet, but that will take place in two years — I have done more for Alaska than any other President, by far!), IS NOW OUT OF OFFICE,\" Trump said in a Sunday Truth Social post. Some of the figures the president listed have already departed from Congress, while others will be out of office early next year when their terms end. While Murkowski is not up for reelection until 2028, Trump did oppose her in 2022, endorsing failed challenger Kelly Tshibaka. \"Those Senators and Representatives include Richard Burr (North Carolina), Bill Cassidy (Louisiana), Susan Collins (Maine), Mitt Romney (Utah), Ben Sasse (Nebraska), Pat Toomey (Pennsylvania), Crazy Liz Cheney (Wyoming, who lost her race in Record Numbers!), Anthony Gonzalez (Ohio), Jaime Herrera Beutler (Washington), John Katko (New York), Cryin’ Adam Kinzinger (Illinois), Peter Meijer (Michigan), Dan Newhouse (Washington), Tom Rice (South Carolina), Fred Upton (Michigan), and David Valadao (California),\" Trump wrote. GOP REP THOMAS MASSIE ISN'T RULI",
+   "published": "2026-12-21T10:38:27-05:00",
+   "link": "https://www.foxnews.com/politics/trump-brags-pro-impeachment-republicans-thomas-massie-trump-graveyard",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "me-sen": [
+     "collins"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "years",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Will Mike Waltz Be the Most Powerful Press Secretary in History?",
+   "dek": "For most U.S. ambassadors to the United Nations, a transfer to be the White House press secretary would be a clear-cut demotion. Not for Mike Waltz, writes Aaron MacLean.",
+   "opening": "Jeane Kirkpatrick and Daniel Patrick Moynihan: policy intellectuals who profoundly shaped the debates of their eras. George H.W. Bush, a future CIA director and president. Madeleine Albright, a future secretary of state. All were ambassadors of the United States to the United Nations, leading the mission at Turtle Bay and serving as spokesmen for the nation on the world stage. For any of them, a transfer to be the White House press secretary (or any staff role except, arguably, White House chief of staff or national security adviser) would have been a clear-cut demotion, not to say just plain odd. So on Friday, as I sat with Ambassador Mike Waltz on the floor of the UN General Assembly for an interview for my podcast, School of War , about his tenure there, I was curious what his mood would be. Waltz, who will assume the role of President Donald Trump&#8217;s press secretary in the new year, appeared relaxed and reflective, taking the conclusion of his tenure in stride: &#8220;I&#8217;m an old soldier, you know? Businessman, now diplomat. Former Congressman. The president of the United States asks you and wants you to go do something. You salute and you do it.&#8221; Watch Aaron&#8217;s interview with Mike Waltz in full below, and subscribe to School of War wherever you get your podcasts . It says something about the current era, and about the presidency of Donald Trump, that basically no one sees Waltz&#8217;s move as a demotion. Most would agree, in fact, that it is a retur",
+   "published": "2026-12-21T10:32:47+00:00",
+   "link": "https://www.thefp.com/p/will-mike-waltz-be-the-most-powerful-press-secretary-trump-admin",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "obj_bill_hr-119-11270": [
+     "national",
+     "security"
+    ],
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Mike Waltz on Trump’s New World Order",
+   "dek": "Mike Waltz, outgoing U.S. ambassador to the United Nations, discusses reforming the institution, confronting Cuba and Iran, and tackling his next job at the White House.",
+   "opening": "In one of his final days as U.S. ambassador to the United Nations, before heading to the White House as press secretary, Mike Waltz sits down with Aaron MacLean on the floor of the UN General Assembly in Manhattan. Fresh off a vote to dismantle the UN peacekeeping mission in southern Lebanon, Waltz discusses his efforts to reform the UN and also America&#8230; Read more",
+   "published": "2026-12-21T10:01:47+00:00",
+   "link": "https://www.thefp.com/p/mike-waltz-on-trumps-new-world-order",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
+   "dek": "The billionaire Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providing crucial supplies for the war against Ukraine.",
+   "opening": "",
+   "published": "2026-12-21T10:01:18+00:00",
+   "link": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "What 103 Senate Confirmations Mean for Trump’s Final Two Years",
+   "dek": "President Trump looks to solidify his legacy – with mass confirmations of new judges, along with over a hundred new political appointees. The UK’s new Prime Minister announces plans to abolish the 700 year old House of Lords. What will the changes mean for governance, and what does the move say about the country’s cultural direction? And, the Senate passes a sweeping overhaul of college athletics that transforms how schools do business. Reporting from Drew Berkemeyer. Plus, we speak with Bev Turner, Host at GB News and David Cone, Host of Crain and Cone at On3. Get the facts first with Morning",
+   "opening": "",
+   "published": "2026-12-21T09:30:11+00:00",
+   "link": "https://www.youtube.com/watch?v=cSUhO4ph6D4",
+   "videoId": "cSUhO4ph6D4",
+   "publication": "shapiro",
+   "source": "shapiro",
+   "station": "RP",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "years"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Senate balks at some Trump nominees, confirming dozens of others",
+   "dek": "The Senate blocked Donald Trump&apos;s picks for the FTC and Colombia ambassadorship after GOP defections, while confirming Brian Johnson to lead the CFPB.",
+   "opening": "The Republican-controlled Senate wrapped up its final session before the Democratic takeover this weekend, sinking four of President Donald Trump’s nominees, while confirming more than 100 others en masse. The Senate blocked Trump's picks for the Federal Trade Commission (Christopher Mufarrige) and the U.S. ambassadorship to Colombia (Nate Morris), and declined to bring picks for the Government Accountability Office (Eric Ueland) and the Equal Employment Opportunity Commission (Matthew Zandi) to the floor. \"We thwarted Donald Trump’s desire to turn the GAO from a watchdog into a lapdog,\" Senate Minority Leader Chuck Schumer, D-N.Y., said after Ueland's nomination to lead the congressional watchdog agency failed to advance. SENATE DEMOCRATS BLOCK DALILAH LAW AIMED AT REVOKING ILLEGAL IMMIGRANT CDLS With Democrats set to assume a 56-44 Senate majority Jan. 3, moving Sen. John Thune, R-S.D., back to minority leader, the rejected and stalled nominees are unlikely to get confirmation unless Trump nominates them again as part of Democrat-friendly packages. Under Senate rules, any unconfirmed nominations that were still pending when the 119th Congress adjourned for the year are automatically returned to the White House and would have to be renominated next year once Democrats take control of the chamber. Fox News Digital reached out to the White House for comment Monday morning on the four blocked nominees. Those defeats offered a sharp farewell rebuke from a small bloc of outgoing ",
+   "published": "2026-12-21T08:36:34-05:00",
+   "link": "https://www.foxnews.com/politics/senate-balks-some-trump-nominees-confirming-dozens-others",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thehouse_avert-bill-budget-congress": [
+     "next",
+     "democrat",
+     "controlled"
+    ],
+    "obj_afederal_administration-again-enforcement-fema": [
+     "again",
+     "rules"
+    ],
+    "obj_congress_approval-congress-extension-final": [
+     "congress",
+     "final"
+    ],
+    "obj_congress_big-bring-congress-costs": [
+     "congress",
+     "bring"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Rep Thomas Massie says 2028 GOP nominee needs to oppose Iran war, 'proxy wars' to win",
+   "dek": "Rep. Thomas Massie said that in order to win the 2028 White House contest, the GOP presidential nominee would need to oppose the Iran war and &quot;proxy wars.&quot;",
+   "opening": "Outgoing Rep. Thomas Massie, R-Ky., said during an appearance on NBC's \"Meet the Press\" on Sunday that in order to win the general election, the 2028 Republican presidential nominee will need to oppose the Iran war and \"proxy wars,\" referring to U.S. aid to Ukraine as it fights Russia and to Israel as it battles Hamas. \"Well, I'll tell you what the next Republican nominee needs to do if they're gonna win the general election, and that is, come out against the war that we're in, the hot war in Iran and the proxy wars where we are basically co-combatants in Ukraine and in Gaza by supplying weapons and bombs,\" Massie asserted. He continued that Americans \"in the general population are against these wars, but the Republican Party, all of the candidates so far that've expressed interest, they're basically neocons. And if we're gonna win a general election, we have to put Americans first, quit sending all of our money and all of our bombs overseas and work on the problems this country has.\" GOP REP THOMAS MASSIE ISN'T RULING OUT A 2028 PRESIDENTIAL BID AS DEM ALLY BACKS IDEA: 'I HOPE HE RUNS' Earlier this year Massie lost the GOP primary in Kentucky's 4th Congressional District to an opponent backed by President Donald Trump — the lawmaker's current term will end early next year, but he is leaving the door open to a possible presidential bid. During an appearance on \" This Past Weekend w/ Theo Von ,\" Massie said he \"would consider runnin' for president,\" noting, \"I don't know if I ",
+   "published": "2026-12-21T06:39:40-05:00",
+   "link": "https://www.foxnews.com/politics/rep-thomas-massie-2028-gop-nominee-needs-oppose-iran-war-proxy-wars-win",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-war": [
+     "iran war"
+    ],
+    "obj_thepresi_becomes-doj-epstein-first": [
+     "republican",
+     "first"
+    ],
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Insider diagnoses key culprits as iconic blue state restaurants shutter at alarming rate: 'Death by 1000 cuts'",
+   "dek": "Roscoe&apos;s and Danny&apos;s Palm Bar and Grill are gone as Andrew Gruel says labor costs, wage hikes and PAGA lawsuits pushed the Golden State to the brink.",
+   "opening": "America Up Close is a Fox News Digital Politics series taking the country’s biggest political debates beyond Washington to uncover their real-world costs for the Americans living with the results. From legendary soul food institutions to decades-old neighborhood watering holes, California’s hospitality industry endured a brutal wave of closures in 2026, leaving longtime patrons stunned and industry insiders warning that the Golden State’s regulatory climate has pushed small businesses past their breaking point. Roscoe’s House of Chicken ‘N Waffles, a Southern California staple for 51 years, abruptly shuttered all six of its locations amid Chapter 7 bankruptcy liquidation proceedings just days before Danny’s Palm Bar and Grill, a beloved Coronado institution and longtime Navy SEAL hangout, poured its last drinks after 70 years in business following a failed lease negotiation. Earlier this year, treasured eateries like 118-year-old Cole’s French Dip, 99-year-old Taix, Beverly Hills staple Crustacean, Santa Monica’s Tar &amp; Roses, San Francisco's Tommaso’s Ristorante Italiano, West Hollywood’s Connie &amp; Ted’s, and Dana Point’s 54-year-old Wind &amp; Sea Restaurant also closed. While the restaurants closed for varying reasons, the common denominator was a business climate in the state that has squeezed razor-thin hospitality margins to zero through soaring labor mandates, relentless inflation , heavy regulatory red tape and costly litigation. RESTAURANT CHAIN ONCE FREQUENTED",
+   "published": "2026-12-21T05:00:08-05:00",
+   "link": "https://www.foxnews.com/politics/insider-diagnoses-key-culprits-iconic-blue-state-restaurants-shutter-alarming-rate-death-1000-cuts",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "years",
+     "costs"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Senate blocks Trump EEOC pick Matt Zandi after pregnancy rights uproar",
+   "dek": "The Senate blocked Donald Trump&apos;s EEOC nominee Matt Zandi after he refused to say whether a woman fired by her employer for becoming pregnant is illegal.",
+   "opening": "The Senate early Sunday halted President Donald Trump's bid to place Justice Department official Matt Zandi on the Equal Employment Opportunity Commission, ending the nomination before a floor vote following intense pushback over his testimony on workplace pregnancy protections. By unanimous consent, lawmakers withdrew the cloture motion on Zandi, who serves as chief of staff at the DOJ’s Civil Rights Division. The procedural move effectively kills his confirmation chances ahead of Democrats assuming control of both chambers of Congress next month. Trump tapped Zandi last month for one of two vacancies created after the president ousted two Democratic commissioners from the five-member panel. Zandi was left out of a broader package of 103 lower-level, nonjudicial nominees that the Senate cleared early Sunday under streamlined confirmation rules. The outcome keeps two seats empty and leaves the agency with just two Republicans and a lone Democrat. GOP SENATORS CLASH IN PUBLIC HEARING: 'YOU'RE NOT GOING TO KEEP YOUR WORD' The nomination drew fierce scrutiny after Zandi declined during his confirmation hearing earlier this month — and again in written responses to Sen. Patty Murray, D-Wash. — to state plainly that federal law prohibits firing a worker for being pregnant, terminating a pregnancy or using contraception. In a statement following the Senate's decision on Sunday, Murray said, \"defeating Zandi’s nomination is a win for every working woman in America.\" The senator also",
+   "published": "2026-12-21T03:46:22-05:00",
+   "link": "https://www.foxnews.com/politics/senate-blocks-trump-eeoc-nominee-matt-zandi",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thehouse_avert-bill-budget-congress": [
+     "next",
+     "democrat"
+    ],
+    "obj_afederal_administration-again-enforcement-fema": [
+     "again",
+     "rules"
+    ],
+    "obj_congress_benefit-changing-congress-life": [
+     "congress",
+     "package"
+    ],
+    "obj_congress_big-bring-congress-costs": [
+     "congress",
+     "package"
+    ]
+   },
+   "baseline": false
+  }
+ ],
+ "log": []
+}
