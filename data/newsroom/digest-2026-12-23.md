@@ -1,12 +1,12 @@
 # Newsroom digest — 2026-12-23
 
-Register: 297 objects · this scan: 0 new, 5 seen again, 0 returned.
+Register: 297 objects · this scan: 0 new, 6 seen again, 0 returned.
 
 ## Queued for drafting (0)
 - (nothing cleared the bar)
 
 ## Permanence breaks (went silent while unresolved)
-- **Farm, Food, and National Security Act of 2026 — Senate passage of the bill (Bill Passed)** — bill · voted · holder: the Senate · formed 2026-12-18 · 0 outlets (peak 0) · `obj_bill_hr-119-11270` · silent 0d after 37 scans
+- **Farm, Food, and National Security Act of 2026 — Senate passage of the bill (Bill Passed)** — bill · voted · holder: the Senate · formed 2026-12-18 · 0 outlets (peak 0) · `obj_bill_hr-119-11270` · silent 0d after 38 scans
 
 ## Returned after a break
 - none today
