@@ -1,9 +1,9 @@
 # Newsroom digest — 2026-12-24
 
-Register: 299 objects · this scan: 2 new, 2 seen again, 0 returned.
+Register: 300 objects · this scan: 1 new, 3 seen again, 0 returned.
 
 ## Queued for drafting (1)
-- **Pres Trump Signs Farm Bill Into Law** — law · signed · holder: the President · formed 2026-12-24 · 12 outlets (peak 12) · `obj_thepresi_bill-farm-into-law`
+- **Judge halts Trump plan to deport thousands of Somali refugees** — ruling · ruled · holder: the President · formed 2026-12-23 · 4 outlets (peak 4) · `obj_thepresi_deport-halts-judge-plan`
 
 ## Permanence breaks (went silent while unresolved)
 - **It life - changing : Congress passes sweeping veterans benefit package** — vote · voted · holder: Congress · formed 2026-12-19 · 3 outlets (peak 3) · `obj_congress_benefit-changing-congress-life` · silent 5d after 5 scans
@@ -20,8 +20,7 @@ Register: 299 objects · this scan: 2 new, 2 seen again, 0 returned.
 - none today
 
 ## New objects (all)
-- **Report : FBS Schools Owe Fired Coaches Over $148 Million** — appointment · personnel · holder: ? · formed 2026-12-24 · 15 outlets (peak 15) · `obj_x_148-coaches-fbs-fired`
-- **Pres Trump Signs Farm Bill Into Law** — law · signed · holder: the President · formed 2026-12-24 · 12 outlets (peak 12) · `obj_thepresi_bill-farm-into-law`
+- **Judge halts Trump plan to deport thousands of Somali refugees** — ruling · ruled · holder: the President · formed 2026-12-23 · 4 outlets (peak 4) · `obj_thepresi_deport-halts-judge-plan`
 
 ## Watching (78)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
