@@ -1,18 +1,27 @@
-# Newsroom digest — 2026-12-23
+# Newsroom digest — 2026-12-24
 
-Register: 297 objects · this scan: 0 new, 6 seen again, 0 returned.
+Register: 299 objects · this scan: 2 new, 2 seen again, 0 returned.
 
-## Queued for drafting (0)
-- (nothing cleared the bar)
+## Queued for drafting (1)
+- **Pres Trump Signs Farm Bill Into Law** — law · signed · holder: the President · formed 2026-12-24 · 12 outlets (peak 12) · `obj_thepresi_bill-farm-into-law`
 
 ## Permanence breaks (went silent while unresolved)
-- **Farm, Food, and National Security Act of 2026 — Senate passage of the bill (Bill Passed)** — bill · voted · holder: the Senate · formed 2026-12-18 · 0 outlets (peak 0) · `obj_bill_hr-119-11270` · silent 0d after 39 scans
+- **It life - changing : Congress passes sweeping veterans benefit package** — vote · voted · holder: Congress · formed 2026-12-19 · 3 outlets (peak 3) · `obj_congress_benefit-changing-congress-life` · silent 5d after 5 scans
+- **Hours after veto override , first Epstein lawsuits accuse DOJ of exposing survivors** — veto · vetoed · holder: the Justice Department · formed 2026-12-19 · 3 outlets (peak 3) · `obj_thejusti_accuse-doj-epstein-exposing` · silent 5d after 5 scans
+- **Republican - led state becomes first to sue DOJ over Epstein after Trump veto override** — veto · vetoed · holder: the President · formed 2026-12-19 · 3 outlets (peak 3) · `obj_thepresi_becomes-doj-epstein-first` · silent 5d after 5 scans
+- **Congress passes first farm bill in years , delaying new costs for states running SNAP** — vote · voted · holder: Congress · formed 2026-12-19 · 3 outlets (peak 3) · `obj_congress_bill-congress-costs-delaying` · silent 5d after 5 scans
+- **NCAA Seeks To Block Texas Tech QB From Playoff Game** — ruling · ruled · holder: ? · formed 2026-12-19 · 3 outlets (peak 3) · `obj_x_block-game-ncaa-playoff` · silent 5d after 8 scans
+- **What to know about Elizabeth Holmes and her fight to get her fraud conviction thrown out** — indictment · charged · holder: ? · formed 2026-12-19 · 3 outlets (peak 3) · `obj_x_about-conviction-elizabeth-fight` · silent 5d after 8 scans
+- **Luigi Mangione apologizes at his sentencing hearing to the family of his victim , UnitedHealthcare CEO Brian Thompson** — hearing · compelled · holder: ? · formed 2026-12-19 · 3 outlets (peak 3) · `obj_x_apologizes-brian-ceo-family` · silent 5d after 8 scans
+- **US soldier convicted of wire fraud in case involving Polymarket bets on Maduro ouster in Venezuela** — indictment · charged · holder: ? · formed 2026-12-19 · 3 outlets (peak 7) · `obj_x_bets-case-convicted-fraud` · silent 5d after 8 scans
+- **New lawsuit seeks footage of Ilhan Omar home search as court records reveal special search** — suit · sued · holder: a federal court · formed 2026-12-19 · 3 outlets (peak 3) · `obj_afederal_court-footage-home-ilhan` · silent 5d after 2 scans
 
 ## Returned after a break
 - none today
 
 ## New objects (all)
-- none
+- **Report : FBS Schools Owe Fired Coaches Over $148 Million** — appointment · personnel · holder: ? · formed 2026-12-24 · 15 outlets (peak 15) · `obj_x_148-coaches-fbs-fired`
+- **Pres Trump Signs Farm Bill Into Law** — law · signed · holder: the President · formed 2026-12-24 · 12 outlets (peak 12) · `obj_thepresi_bill-farm-into-law`
 
 ## Watching (78)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
