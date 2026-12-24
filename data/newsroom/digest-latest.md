@@ -1,9 +1,9 @@
 # Newsroom digest — 2026-12-24
 
-Register: 300 objects · this scan: 1 new, 3 seen again, 0 returned.
+Register: 300 objects · this scan: 0 new, 2 seen again, 0 returned.
 
-## Queued for drafting (1)
-- **Judge halts Trump plan to deport thousands of Somali refugees** — ruling · ruled · holder: the President · formed 2026-12-23 · 4 outlets (peak 4) · `obj_thepresi_deport-halts-judge-plan`
+## Queued for drafting (0)
+- (nothing cleared the bar)
 
 ## Permanence breaks (went silent while unresolved)
 - **It life - changing : Congress passes sweeping veterans benefit package** — vote · voted · holder: Congress · formed 2026-12-19 · 3 outlets (peak 3) · `obj_congress_benefit-changing-congress-life` · silent 5d after 5 scans
@@ -20,7 +20,7 @@ Register: 300 objects · this scan: 1 new, 3 seen again, 0 returned.
 - none today
 
 ## New objects (all)
-- **Judge halts Trump plan to deport thousands of Somali refugees** — ruling · ruled · holder: the President · formed 2026-12-23 · 4 outlets (peak 4) · `obj_thepresi_deport-halts-judge-plan`
+- none
 
 ## Watching (78)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
