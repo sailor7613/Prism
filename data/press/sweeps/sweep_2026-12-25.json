@@ -1,0 +1,1665 @@
+{
+ "schema": "press/sweep/v1",
+ "date": "2026-12-25",
+ "index": "roster",
+ "objects": [
+  "blockade",
+  "bypass",
+  "chips",
+  "diesel",
+  "diesel-cargo",
+  "dollar",
+  "dyed-diesel",
+  "eu-stocks",
+  "exit-poll",
+  "farm-relief",
+  "fed",
+  "forever-war",
+  "gecf",
+  "ghost-fleet",
+  "gulf-pact",
+  "heating-oil",
+  "hormuz",
+  "housing",
+  "iran",
+  "iran-strikes",
+  "iran-terms",
+  "iran-war",
+  "iron-gate",
+  "june-mou",
+  "me-sen",
+  "midterms",
+  "refining-margin",
+  "russia-sanctions",
+  "shutdown",
+  "tariffs",
+  "tx-sen",
+  "venezuela",
+  "war-cost",
+  "war-funding",
+  "war-powers",
+  "wh-memo"
+ ],
+ "registerObjects": 35,
+ "route": "press-sweep.py on the GitHub Action (keyless; captions via yt-dlp, non-fatal)",
+ "publications": {
+  "daily-show": {
+   "station": "LI",
+   "items": 2,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCwWhs_6x42TyRM4Wstoq8HA"
+   ],
+   "note": null
+  },
+  "al-jazeera": {
+   "station": "LI",
+   "items": 25,
+   "hits": 4,
+   "feeds": [
+    "www.aljazeera.com/xml/rss/all.xml"
+   ],
+   "note": null
+  },
+  "ms-now": {
+   "station": "LI",
+   "items": 15,
+   "hits": 6,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCaXkIU1QidjPwiAYu6GcHjg"
+   ],
+   "note": null
+  },
+  "npr-pbs": {
+   "station": "LI",
+   "items": 28,
+   "hits": 12,
+   "feeds": [
+    "feeds.npr.org/1001/rss.xml",
+    "feeds.npr.org/1014/rss.xml",
+    "www.pbs.org/newshour/feeds/rss/headlines"
+   ],
+   "note": null
+  },
+  "atlantic": {
+   "station": "LI",
+   "items": 16,
+   "hits": 0,
+   "feeds": [
+    "www.theatlantic.com/feed/all/"
+   ],
+   "note": null
+  },
+  "the-close": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "odd-lots": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "surveillance": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "bloomberg-streams": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "breaking-points": {
+   "station": "LP+RP",
+   "items": 3,
+   "hits": 1,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCDRIjKy6eZOvKtOELtTdeUA"
+   ],
+   "note": null
+  },
+  "secular-talk": {
+   "station": "LP",
+   "items": 9,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCldfgbzNILYZA4dmDt4Cd6A"
+   ],
+   "note": null
+  },
+  "hasan": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCnI_h3e6b5jGLfly2SY57SA"
+   ],
+   "note": null
+  },
+  "chapo": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "note": "no feed on file — add `feeds` to the roster entry"
+  },
+  "tcn": {
+   "station": "RP",
+   "items": 2,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCjjBjVc0b1cIpNGEeZtS2lg"
+   ],
+   "note": null
+  },
+  "freepress": {
+   "station": "RP",
+   "items": 3,
+   "hits": 1,
+   "feeds": [
+    "www.thefp.com/feed"
+   ],
+   "note": null
+  },
+  "tim-dillon": {
+   "station": "RP",
+   "items": 0,
+   "hits": 0,
+   "note": "no feed on file — add `feeds` to the roster entry"
+  },
+  "nyt": {
+   "station": "LI",
+   "items": 57,
+   "hits": 8,
+   "feeds": [
+    "rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/World.xml",
+    "feeds.simplecast.com/54nAGcIl"
+   ],
+   "note": null
+  },
+  "fox": {
+   "station": "RI?",
+   "items": 53,
+   "hits": 37,
+   "feeds": [
+    "moxie.foxnews.com/google-publisher/latest.xml",
+    "moxie.foxnews.com/google-publisher/politics.xml",
+    "moxie.foxnews.com/google-publisher/world.xml",
+    "moxie.foxbusiness.com/google-publisher/latest.xml"
+   ],
+   "note": null
+  },
+  "grayzone": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "thegrayzone.com/feed/"
+   ],
+   "note": null
+  },
+  "shapiro": {
+   "station": "RP",
+   "items": 2,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCxUQLGMbb2cI8CqiwZ0WhAQ"
+   ],
+   "note": null
+  },
+  "kirk": {
+   "station": "RP",
+   "items": 4,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCVrK_pMRp_q8IelpfUCTGLQ"
+   ],
+   "note": null
+  },
+  "bad-faith": {
+   "station": "LP",
+   "items": 1,
+   "hits": 0,
+   "feeds": [
+    "badfaith.libsyn.com/rss"
+   ],
+   "note": null
+  }
+ },
+ "queue": [
+  {
+   "title": "‘Somali refugees can seek other relief options against deportation,’ says U",
+   "dek": "US immigration lawyer Afia Yunus told Al Jazeera that Somali refugees can still pursue other forms of legal relief.",
+   "opening": "",
+   "published": "2026-12-25T12:20:19+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_deport-halts-judge-plan": [
+     "somali",
+     "refugees"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
+   "dek": "Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.",
+   "opening": "",
+   "published": "2026-12-25T10:00:50+00:00",
+   "link": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "diesel": [
+     "hormuz",
+     "strait of"
+    ],
+    "hormuz": [
+     "hormuz"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+   "dek": "The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.",
+   "opening": "",
+   "published": "2026-12-25T08:54:51+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "export control",
+     "nvidia"
+    ],
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ],
+    "obj_congress_chip-congress-export-passes": [
+     "chip",
+     "export"
+    ],
+    "obj_thehouse_aftermath-bill-controls-export": [
+     "export",
+     "controls",
+     "nvidia"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "A Christmas of grief for Venezuela families six months after earthquake",
+   "dek": "Six months after deadly earthquakes, Venezuelan families returned to the ruins on Christmas Eve to remember loved ones.",
+   "opening": "",
+   "published": "2026-12-25T08:46:24+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "venezuela": [
+     "venezuela"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Android phones can now share photos with a simple tap",
+   "dek": "Google&apos;s Android Tap to Share lets you send photos in Google Photos by tapping two phones together, but an unlocked phone could trigger a request.",
+   "opening": "Google just made it easier to get those holiday photos before everyone heads home. With Android Tap to Share, you can now open a picture in Google Photos and touch two compatible phones together to start sharing it. You know how it goes. Someone takes a family photo you actually like and promises to send it to you. A week later, you're still waiting. Meanwhile, the one with your eyes closed made it into the family group chat before dessert. I'd happily take a shortcut to get the picture I want. But what if I have a private photo open when someone else's phone touches mine? NEW! Free live CyberGuy class: Is Your New Tech Spying on You? 5 Ways to Fight Back Did you unwrap a new gadget over the holidays? Whether it’s a new phone, smart TV or fitness tracker, your favorite tech could be watching, listening and tracking more than you think. Join Kurt \"CyberGuy\" Knutsson Saturday, January 16, at 11 AM ET / 8 AM PT as he walks you through five easy ways to take back your privacy. No tech skills required! You’ll also get a free printable privacy checklist and access to the class recording. Reserve your free spot today at CyberGuyLive.com. BEFORE YOU CONNECT ANOTHER SMART TV, TABLET OR PHONE, LOCK IT DOWN As part of its December Android update , Google added a shortcut to Google Photos. Instead of searching for the other person's phone in a list, you can bring the two phones together. Quick Share handles the transfer once the other person accepts. You can also send a video or share a ",
+   "published": "2026-12-25T07:28:33-05:00",
+   "link": "https://www.foxnews.com/tech/android-phones-share-photos-simple-tap",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know",
+     "fight"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "4 unexpected blue zones reveal simple daily habits for living longer, healthier lives",
+   "dek": "National Geographic explorer Dan Buettner reveals four new blue zones, from Kyoto&apos;s tight-knit neighborhoods to Kauai&apos;s purpose-driven community values.",
+   "opening": "National Geographic researchers have identified several new \"blue zones\" scattered across the world. The term describes a geographic region where the residents have unusually high rates of longevity . National Geographic explorer Dan Buettner — founder of Blue Zones, a company that helps cities and workplaces build healthier communities — has uncovered four new hotspots where people are reportedly living longer lives. PEOPLE LIVING PAST 100 IN ONE TINY VILLAGE SHARE 3 DAILY HABITS After traveling to each location himself, Buettner shared with Fox News Digital what makes these four destinations so unique in their ability to offer healthier years . Kyoto, a historic city in Japan , is best known for its religious temples and shrines, traditional arts, culture and Zen gardens. But the large city is also home to some of the healthiest and longest-lived people in the world. According to Buettner, Kyoto lifestyle teaches us that our neighborhood is \"perhaps the most important driver of longevity.\" During World War II, more than 400 neighborhoods in Kyoto were reportedly saved from nuclear warfare and still survive vibrantly today. TROUBLE SLEEPING? YOUR NEIGHBORHOOD COULD BE PARTLY TO BLAME, EXPERTS SAY \"The neighbors are connected. They have a micro farmers market. They have a day where they bring all the old people out and celebrate them,\" he listed. \"Another day for young people. Another day for safety. Another day for screenings.\" \"What I really love best is they have a paper n",
+   "published": "2026-12-25T07:00:59-05:00",
+   "link": "https://www.foxnews.com/health/4-unexpected-blue-zones-reveal-simple-daily-habits-living-longer-healthier-lives",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_big-bring-congress-costs": [
+     "bring",
+     "high"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Caleb Williams and the Bears at home make Chicago the smart NFL Christmas Day pick over Green Bay",
+   "dek": "Merry Christmas! Jordan Love has 3,877 passing yards and 29 touchdowns this season, but the 8-6 Green Bay Packers visit a Chicago Bears team 6-1 at home.",
+   "opening": "Merry Christmas, everyone! Normally, the NBA takes center stage on Christmas, but it certainly feels like the NFL is giving the league a big middle finger with the games they scheduled for today and tonight. I am always a basketball-first guy, but I know the vast majority of folks out there are more into the NFL, so I want to give one of my favorite looks for the day on this game between the Packers and the Bears. The Green Bay Packers are 8-6 for the season, and their playoff hopes are still technically alive. How do they keep them alive? Well, just like everyone else, they need to win, and some other teams losing would go a long way. The Packers have been surprisingly good considering they’ve dealt with a lot of injuries and availability issues this year. They started the season with a loss to the Vikings, and it is certainly one that hurts a lot. They were winning the game with ease and then blew it in the second half of the game. THE CRAIG CARTON SHOW–UNFILTERED, UNAPOLOGETIC AND UNMISSABLE. DOWNLOAD HIS DAILY PODCAST NOW! Jordan Love has seemingly taken another step forward this season and looks to be one of the best quarterbacks in the league. There are legitimately only maybe seven or eight guys I’d choose over him moving forward (Josh Allen, Patrick Mahomes, probably Lamar Jackson, Joe Burrow, Caleb Williams, Dak Prescott and maybe a couple others). Love hasn’t had much help this year, but he does have 3,877 passing yards and 29 touchdowns. The Packers have struggled ",
+   "published": "2026-12-25T07:00:59-05:00",
+   "link": "https://www.foxnews.com/outkick-betting/caleb-williams-bears-home-make-chicago-smart-nfl-christmas-day-pick-over-green-bay",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_block-game-ncaa-playoff": [
+     "playoff",
+     "game"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Pentagon's biggest 2026 UFO file releases: From silent black triangles to glowing orbs",
+   "dek": "The Pentagon&apos;s 2026 UAP files show FBI agents tracking a silent black triangle and orange orbs near a sensitive U.S. security site, yet mysteries remain.",
+   "opening": "From a silent black triangle that hovered above a mountain ridge before rocketing into a canyon to glowing orange \"mother orbs\" near a sensitive U.S. security site, the Pentagon's 2026 UFO file dumps cracked open nearly eight decades of unexplained encounters across land, sea and space. Released through the Department of War’s Presidential Unsealing and Reporting System for UAP Encounters (PURSUE), the rolling tranches blended fresh FBI and military reports with Cold War archives, astronaut debriefs and contractor blueprints. The drop followed President Donald Trump’s February directive ordering federal agencies to unseal long-buried UAP records, alongside a push to waive nondisclosure agreements for former officials and contractors. LONG-HIDDEN UFO INFORMATION AT CENTER OF TRUMP PUSH TO FREE FORMER OFFICIALS Officials say the files contain no proof of crashed alien ships or recovered bodies – just real mysteries the government still can't explain. \"What’s being surfaced isn’t crashed ships or alien bodies, but real unexplained phenomena,\" NASA Administrator Jared Isaacman told Fox News Digital. NASA CHIEF PULLS BACK CURTAIN ON TRUMP UFO FILES AFTER BIZARRE FINDS SURFACE IN BURIED FED RECORDS \"Government agencies really didn't take this quite as seriously in the past until President Trump put out the tweet, basically giving an order to government agencies and going out and saying, look, this time you better go through the files,\" he added. Here are the 10 biggest finds from t",
+   "published": "2026-12-25T07:00:18-05:00",
+   "link": "https://www.foxnews.com/us/pentagons-biggest-2026-ufo-file-releases-silent-black-triangles-glowing-orbs",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "files",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+   "dek": "Nvidia chips have found their way into Iran despite a US ban on semiconductor sales to Tehran, the NY Times reports.",
+   "opening": "",
+   "published": "2026-12-25T06:47:54+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran",
+     "tehran"
+    ],
+    "chips": [
+     "semiconductor",
+     "nvidia"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump’s weed push dealt blow in legal fight led by his former impeachment lawyer",
+   "dek": "President Donald Trump&apos;s marijuana rescheduling push suffered a setback as a DEA judge found the government failed its case, lawyer Patrick Philbin says.",
+   "opening": "A lawyer who helped defend President Donald Trump during his first impeachment trial is now fighting against one of his administration's initiatives — and has secured a significant legal victory in the battle over changes in marijuana policy. Patrick Philbin, Trump's former deputy White House counsel, told Fox News Digital that the administration faces a difficult path forward after a federal drug agency judge concluded Friday that the government had failed to make its case for loosening restrictions on recreational cannabis. While the Trump administration retains the authority to proceed with rescheduling marijuana, Philbin said such a move would invite another legal challenge. \"That decision really goes through in a lot of detail the failures in the government's case where they didn't present the evidence that they needed to, and that's going to be very difficult for the government to overcome,\" Philbin said. FORMER NBA PLAYER AL HARRINGTON CREDITS TRUMP AS BEST PRESIDENT FOR CANNABIS MOVEMENT; CALLS FOR MORE PROGRESS Drug Enforcement Administration (DEA) Chief Administrative Law Judge Derek Julius recommended that marijuana not covered by an earlier medical marijuana reclassification remain classified as a Schedule I drug, which is the same scheduling for drugs like heroin and LSD. The push to reclassify marijuana originated under former President Joe Biden's administration, but Trump embraced the effort when he got back into office for his second term. Trump signed an exe",
+   "published": "2026-12-25T06:00:16-05:00",
+   "link": "https://www.foxnews.com/politics/trumps-weed-push-dealt-blow-legal-fight-led-his-former-impeachment-lawyer",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_afederal_administration-again-enforcement-fema": [
+     "judge",
+     "enforcement"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+   "dek": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+   "opening": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell. (Image credit: Jacquelyn Martin)",
+   "published": "2026-12-25T05:56:42-05:00",
+   "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_congress_advanced-allowing-china-chips": [
+     "advanced",
+     "chips"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The true spirit of Christmas shouldn’t just guide us during holiday season",
+   "dek": "The Christmas spirit doesn&apos;t have to end when the tree comes down. Daily Bible reading and morning prayer help one writer carry God&apos;s grace all year.",
+   "opening": "I have loved the Christmas season — the whole month of December, really — for as long as I can remember. You know the drill: Bright, cheerful lights adorn every street. Upbeat holiday music plays everywhere. Feel-good movies, featuring characters with contagious joy, love and energy, play on channel after channel. We share laughs, hugs, gifts and meals with the people closest to us. Everyone is just a little bit happier; a little bit friendlier. We have more grace in our hearts and appreciation for the goodness that’s all around us. Even those who aren’t religious feel the emotional power of the Christmas season through all the love and positivity that it exudes, and it changes how we think and behave. A SECOND-GRADER’S MANGER OF STRAW TAUGHT ME THE TRUE JOY OF ADVENT It’s how we’re supposed to live all year round. But few of us do. Once the Christmas trees come down, we get back into our usual routines — the usual chaos of daily life. Work picks up again. We’re slowly reminded of our stressors and troubles. The little things that irritate us start taking up more and more of our mental energy. We’re supposed to celebrate God's goodness all year round, not just on Christmas. But we don’t — or at least not fully. WENDELL VINSON: WHAT ‘GOD WITH US’ MEANS WHEN THE WORLD FEELS LIKE IT’S FALLING APART Speaking for myself, the further the calendar gets from Christmas, the more I find myself getting caught up in the minutiae of life. I sometimes find myself taking certain comments fr",
+   "published": "2026-12-25T05:00:42-05:00",
+   "link": "https://www.foxnews.com/opinion/true-spirit-christmas-shouldnt-just-guide-us-during-holiday-season",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The blue tsunami was no accident: Key state flippers talk strategy going forward",
+   "dek": "Jen Psaki talks with the chair of the Texas Democratic Party, Kendall Scudder, and Anderson Clayton, the chair of the North Carolina Democratic Party, about the elements of their state-wide strategies, from civic education to voter turnout, that delivered historic Democratic wins in the 2026 midterms, as well as why Republican tactics like gerrymandering and massive spending didn't stop them. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for",
+   "opening": "",
+   "published": "2026-12-25T04:00:19+00:00",
+   "link": "https://www.youtube.com/watch?v=zQBDtnZG_NM",
+   "videoId": "zQBDtnZG_NM",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump plans to sign sweeping AI chip export bill as China threatens countermeasures",
+   "dek": "President Donald Trump will sign a bill tightening U.S. AI chip export controls as Beijing vows &quot;resolute countermeasures&quot; and weighs rare earth curbs.",
+   "opening": "President Donald Trump announced on Thursday that he plans to sign a bill restricting China's access to U.S. artificial intelligence chips, prompting Beijing to warn of potential retaliatory measures that could disrupt key manufacturing supply chains. The legislation seeks to strengthen U.S. export controls on advanced semiconductors and chip-making equipment. Following Trump's announcement, Chinese officials vowed to respond with \"resolute countermeasures.\" \"China once again calls on the U.S. to stop politicizing and weaponizing trade and tech issues and halt the legislation process,\" the Chinese Embassy in Washington said in a statement to Reuters. \"Otherwise, China will respond with resolute countermeasures,\" the embassy added. China had been considering new restrictions on its rare earth exports, including a potential ban, if Trump signed the measure, according to Reuters. Such a move could create additional challenges for American manufacturers, which rely on China’s rare earth magnets and other materials. TRUMP EXTENDS CHINA TRADE TRUCE BY 6 MONTHS AS HE WEIGHS CHIP EXPORT CURBS Trump brushed off China's threat when asked about potential risks, telling reporters, \"I think we're going to be in good shape. China and I have a good relationship.\" The decision marks a shift from earlier this week, when Trump appeared reluctant to impose broader AI chip restrictions, citing concerns in an interview with The Wall Street Journal that such measures could hurt the U.S. chip indus",
+   "published": "2026-12-25T03:51:15-05:00",
+   "link": "https://www.foxbusiness.com/politics/trump-ai-chip-export-bill-china-retaliation",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "chips": [
+     "semiconductor",
+     "export control"
+    ],
+    "obj_x_block-game-ncaa-playoff": [
+     "seeks",
+     "tech"
+    ],
+    "obj_congress_chip-congress-export-passes": [
+     "chip",
+     "export",
+     "restrictions"
+    ],
+    "obj_congress_advanced-allowing-china-chips": [
+     "advanced",
+     "chips"
+    ],
+    "obj_thehouse_aftermath-bill-controls-export": [
+     "export",
+     "controls"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "U.S., China extend trade truce amid Nvidia scandal",
+   "dek": "The White House has announced it will be extending its trade deal with China into July. Richard Stengel, Jason Johnson and Marc Polymeropoulos join MS NOW’s Ali Vitali to discuss. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/ #whitehouse #china #tradede",
+   "opening": "",
+   "published": "2026-12-25T03:00:19+00:00",
+   "link": "https://www.youtube.com/watch?v=ZjHIThJeYro",
+   "videoId": "ZjHIThJeYro",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "tariffs": [
+     "trade deal"
+    ],
+    "chips": [
+     "nvidia"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump signs sweeping farm bill with SNAP cuts delayed",
+   "dek": "President Donald Trump signed the bipartisan farm bill, with delays to SNAP cuts for two years. He has not yet signed the bill to tighten control over chip exports. MS NOW’s Mychael Schnell and Kevin Frey join Erielle Reshef to break it down. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our ",
+   "opening": "",
+   "published": "2026-12-25T02:11:22+00:00",
+   "link": "https://www.youtube.com/watch?v=qoJysTVHwGI",
+   "videoId": "qoJysTVHwGI",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "farm",
+     "years"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "United co-pilot becomes 'incapacitated' mid-flight; flight attendant assists in Denver landing",
+   "dek": "A United Airlines co-pilot was &quot;incapacitated&quot; mid-flight from Boston to Denver, forcing a flight attendant to join the flight deck for landing.",
+   "opening": "A United Airlines co-pilot became \"incapacitated\" mid-flight on a trip from Boston to Denver ahead of Christmas, forcing a flight attendant to step into the cockpit and assist the captain during the approach and landing. United Airlines Flight 800 was traveling from Boston Logan International Airport to Denver International Airport on Wednesday when the captain alerted air traffic controllers to the in-flight medical emergency. \"My first officer is incapacitated right now,\" the pilot told air traffic controllers, according to audio obtained by WCVB. \"I am in the cockpit by myself.\" UNITED CEO WARNS MONEY ALONE WON'T FIX AMERICA'S 'OUTDATED' AIR TRAFFIC CONTROL SYSTEM With no other pilots immediately available, the crew checked with passengers to see if any off-duty aviators were on board to help fly the plane. When none were found, a flight attendant entered the flight deck to help the captain during landing. \"I did check — there are no other pilots on board. I have a flight attendant up on the flight deck for landing,\" the pilot told air traffic controllers. FAA CONTRACTOR CONFIRMS CAUSE OF NATIONWIDE GROUND STOP Later in the flight, however, the first officer's condition appeared to improve, and the co-pilot returned to the flight deck before the aircraft touched down. \"First officer is back in the flight deck; he is somewhat back to normal right now,\" the pilot said. The flight landed safely in Denver following the scare, airport officials confirmed to FOX Business. United",
+   "published": "2026-12-25T00:32:54-05:00",
+   "link": "https://www.foxbusiness.com/fox-news-travel/united-co-pilot-incapacitated-mid-flight-denver-landing",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thepresi_becomes-doj-epstein-first": [
+     "becomes",
+     "first"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "California encourages Colorado River states to follow its lead",
+   "dek": "California says it can cover a huge water deficit for the seven states squabbling over the Colorado River – at least for a couple of years. Can its long-term strategy work upstream?",
+   "opening": "California says it can cover a huge water deficit for the seven states squabbling over the Colorado River – at least for a couple of years. Can its long-term strategy work upstream? (Image credit: John Locher)",
+   "published": "2026-12-25T00:01:00-05:00",
+   "link": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "years",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Texans top injury-depleted Eagles as CJ Stroud throws two touchdowns on Christmas Eve",
+   "dek": "The Philadelphia Eagles fell 17-13 to the Houston Texans as Tanner McKee threw 119 yards with no touchdowns and Saquon Barkley&apos;s season ended on IR.",
+   "opening": "The Philadelphia Eagles ’ regular-season home finale is typically a cause for celebration, with fans eagerly anticipating another trip to the playoffs. Thursday’s Christmas Eve matchup at Lincoln Financial Field was a far more subdued affair, with both the Eagles and the Houston Texans already eliminated from playoff contention. The Eagles couldn't deliver an early Christmas gift to the fans who turned out for the last game of the 2026 campaign at the Linc, falling 17-13 to the Texans. THE CRAIG CARTON SHOW–UNFILTERED, UNAPOLOGETIC AND UNMISSABLE. DOWNLOAD HIS DAILY PODCAST NOW! Tanner McKee, who filled in for the injured Joe Milton III, threw for just 119 yards without a touchdown in Thursday night’s loss. Milton was sidelined with an ankle injury suffered in last week’s loss to Seattle and has since been placed on injured reserve. Three-time Pro Bowl running back Saquon Barkley was placed on injured reserve and is out for the season with a neck injury. Philadelphia’s injury woes go beyond the offense, with Jonathan Greenard, Zack Baun and Jalyx Hunt also sidelined for the rest of the season. As for Houston, quarterback C.J. Stroud completed 16 of 28 passes for just 114 yards but threw a pair of touchdowns. Texans running back Woody Marks carried the ball 17 times for 68 rushing yards. Tank Bigsby led the Eagles' rushing attack, finishing the night with 69 yards on the ground. Both coaches entered Thursday night’s matchup facing questions about their job security. CLICK HERE",
+   "published": "2026-12-24T23:46:18-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/texans-top-injury-depleted-eagles-cj-stroud-throws-two-touchdowns-christmas-eve",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_block-game-ncaa-playoff": [
+     "playoff",
+     "game"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Most bowl games are expected to be canceled thanks to 24-team College Football Playoff, new report says",
+   "dek": "The College Football Playoff expansion to 24 teams in 2027 will almost certainly lead to most non-College Football Playoff bowl games being canceled.",
+   "opening": "There’s an old phrase, \"the more things change, the more they stay the same.\" Whoever coined it clearly was not familiar with modern college football. The transformation of the sport, and in particular the rapidity with which it’s happened, has been remarkable. It’s hard to remember now, but it was just a few short years ago that players getting paid for their name, image, and likeness was a pipe dream. Transfers between major schools were rare, as the one-year penalty served as an effective prevention tool against such movement. Traditions were everywhere. Rivalry games were viewed as sacred. The Rose Bowl was the Big Ten against the Pac-12, not whatever seeds happened to fall on New Year's Day. Conferences were generally constructed based on reasonable geographic proximity. National championships came down to poll voters, or were awarded after winning a game or two, not four rounds . ZERO BS. JUST DAKICH. TAKE THE DON'T @ ME PODCAST ON THE ROAD. DOWNLOAD NOW! All of that has changed. And things have not remained the same. A new report this week points to even more change as a result of College Football Playoff expansion. Starting in 2027, the playoff will move from a 12-team format to a whopping 24 teams . This new expanded era will create any number of changes, from more home playoff games to even more money flowing into the power conferences, to the end of the traditional conference championship games . That's not all, though. Brett McMurphy reported Wednesday that most B",
+   "published": "2026-12-24T22:42:44-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/most-bowl-games-expected-canceled-thanks-24-team-college-football-playoff-new-report-says",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_block-game-ncaa-playoff": [
+     "playoff",
+     "game"
+    ],
+    "obj_x_148-coaches-fbs-fired": [
+     "report",
+     "schools"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Molly Jong-Fast: Lily Collins just proved JD Vance’s popularity issue",
+   "dek": "Vanity Fair reports “Emily in Paris” star Lily Collins dropped out of an event at the French embassy after learning Vice President JD Vance would be crashing the party. MS NOW’s Molly Jong-Fast breaks down what this says about Vance’s growing popularity problem. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most imp",
+   "opening": "",
+   "published": "2026-12-24T22:19:46+00:00",
+   "link": "https://www.youtube.com/shorts/4ImVGWMgfbY",
+   "videoId": "4ImVGWMgfbY",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "me-sen": [
+     "collins"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "UAE investors exit Trump family crypto venture as congressional scrutiny looms",
+   "dek": "The investors reportedly relinquished stakes in two companies connected to World Liberty Financial as congressional Democrats prepare to examine the deal.",
+   "opening": "Emirati investors backed by UAE national security adviser Sheikh Tahnoon bin Zayed Al Nahyan have fully exited the Trump family's crypto venture, relinquishing two separate 49% stakes in its main crypto company and separate holding company, according to reports. The divestments from World Liberty Financial were reportedly encouraged by the UAE to protect its relationship with the U.S. ahead of congressional Democrats gaining subpoena power in early 2027, when they are expected to investigate the deal. World Liberty Financial, which is led by Eric Trump and Donald Trump Jr. alongside the Witkoff family, was given until Jan. 4 to turn over records related to its business dealings. The inquiry was initiated by Sen. Richard Blumenthal, D-Conn., the incoming chairman of the Senate's top investigative watchdog, the Permanent Subcommittee on Investigations. HOUSE DEMS TARGET TRUMP FAMILY, JD VANCE IN SWEEPING NEW INVESTIGATION PUSH According to the Wall Street Journal, the UAE investors bought into the Trump family's crypto ventures just months before the Trump administration eased export restrictions on advanced U.S. AI chips to the UAE, a deal that also benefited companies tied to Sheikh Tahnoon. AMERICA AND CHINA ARE FIGHTING FOR THE FUTURE OF AI — CHIPS ARE THE BATTLEFIELD In July 2026, the Commerce Department also issued a final rule upgrading the UAE's export control status and allowing two approved UAE-based companies controlled by the sheikh to receive advanced AI chips with",
+   "published": "2026-12-24T22:10:26-05:00",
+   "link": "https://www.foxnews.com/world/uae-investors-exit-trump-family-crypto-venture-congressional-scrutiny-looms",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "chips": [
+     "export control"
+    ],
+    "diesel-cargo": [
+     "blumenthal"
+    ],
+    "obj_bill_hr-119-11270": [
+     "national",
+     "security"
+    ],
+    "obj_congress_chip-congress-export-passes": [
+     "export",
+     "restrictions"
+    ],
+    "obj_congress_advanced-allowing-china-chips": [
+     "allowing",
+     "advanced",
+     "chips"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump won't commit to signing Congress's unanimously passed strict chip exports bill",
+   "dek": "Megaspeed wasn’t an outlier. A new report suggests that Howard Lutnick’s Commerce Department failed to blacklist dozens of companies suspected of skirting export control laws. And yet President Trump still won’t commit to a new chip export bill that passed unanimously in both chambers of Congress. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more conte",
+   "opening": "",
+   "published": "2026-12-24T22:06:19+00:00",
+   "link": "https://www.youtube.com/shorts/BU6BeROprkM",
+   "videoId": "BU6BeROprkM",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "export control"
+    ],
+    "obj_congress_chip-congress-export-passes": [
+     "congress",
+     "chip",
+     "export"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Best Sportsbook Promos for Christmas Day NFL: $2000+ up for Grabs for Bears-Packers, Broncos-Bills, Seahawks-R",
+   "dek": "The best sportsbook promos for Christmas Day NFL, with more than $2,000 in bonuses for Bears-Packers, Bills-Broncos and Rams-Seahawks from BetMGM, Fanatics, FanDuel, bet365 and Betr.",
+   "opening": "The NFL's Christmas tripleheader runs from 1 p.m. ET until close to midnight. It includes a rivalry game, a matchup that could decide the AFC's No. 1 seed, and an NFC West game with playoff spots on the line. New users can claim more than $2,000 in bonuses across five apps before kickoff. Here's what each one offers, and you can find the full list of the best sportsbook promos on our evergreen page. Odds are subject to change BetMGM: First Bet Cover up to $1,500 (Bonus Code FOXNEWS) Sign up with BetMGM bonus code FOXNEWS and place a first bet of up to $1,500 on any Christmas Day game. If it loses, BetMGM refunds your stake in bonus bets within 24 hours. In Michigan, New Jersey, Pennsylvania and West Virginia, new users can bet $10 and get $150 in bonus bets if their first bet wins. Fanatics Sportsbook: Up to $1,000 in FanCash (Promo Code FOXNEWS) Fanatics matches your bet in FanCash, up to $100 a day, for your first 10 days. Bet $1 or more at -200 or longer each day to collect up to $1,000. Three NFL games and five NBA games on Christmas Day give you plenty of options. FanDuel Sportsbook: Bet $5 Once, Get $20 a Day for 10 Days New FanDuel users who bet $5 once get $20 in bonus bets every day for 10 days, up to $200 total. No promo code is needed. bet365: Bet $10, Get $200 in Bonus Bets Bet $10 at odds of -500 or longer and bet365 gives you $200 in bonus bets, win or lose. No code is needed. Betr: 50% Deposit Match up to $100 Plus a Mystery Free Entry (Promo Code FOXNEWS) Betr",
+   "published": "2026-12-24T21:51:21-05:00",
+   "link": "https://www.foxnews.com/outkick-betting/best-sportsbook-promos-christmas-day-nfl-2000-up-grabs-bears-packers-broncos-bills-seahawks-r",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "tariffs": [
+     "refund"
+    ],
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "hours",
+     "first"
+    ],
+    "obj_x_block-game-ncaa-playoff": [
+     "playoff",
+     "game"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Eagles and Texans, both eliminated from NFL playoffs, facing brutal Christmas Eve game forecast",
+   "dek": "Heavy rain and wind gusts to 45 mph threaten the Philadelphia Eagles&apos; Christmas Eve game vs. the Houston Texans, with both teams eliminated from playoffs.",
+   "opening": "The prospect of watching two NFL teams without playoff hopes on Christmas Eve was bad enough for fans, but the weather in Philadelphia on Thursday night is expected to make it much worse. The Philadelphia Eagles and Houston Texans were both eliminated from playoff contention in Week 15, thus rendering these final three regular-season games for both franchises as strictly business trips. Play the game, put good film on tape, and create momentum heading into the new year – if you believe that’s what happens, of course. THE CRAIG CARTON SHOW–UNFILTERED, UNAPOLOGETIC AND UNMISSABLE. DOWNLOAD HIS DAILY PODCAST NOW! There is a concern, however, about the conditions in Philadelphia and surrounding area that aren't going to bring a white Christmas, but rather a downpour of heavy rain with wind gusts that could reach between 35-45 mph inland and 40-50 mph closer to the coast. For this game specifically, Fox Weather’s ROWI metric, or risk of weather impact, is a 5.2, sitting in the medium range. There is expected to be a steady, moderate rain that should be falling throughout the entire game, and it will occasionally be a heavy downpour. Holding onto the ball in the rain is tough enough, but the wind gusts will also make it tough for quarterbacks to be effective through the air. For the Eagles, that will be Tanner McKee’s problem to deal with. He is back under center for Philadelphia after Joe Milton suffered an injury in last week’s loss to the Seattle Seahawks . McKee has thrown for ",
+   "published": "2026-12-24T21:38:53-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/eagles-texans-eliminated-nfl-playoffs-facing-brutal-christmas-eve-game-forecast",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_block-game-ncaa-playoff": [
+     "playoff",
+     "game"
+    ],
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "thrown"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Super Bowl champion calls college football a 's--- show,' says it should follow NFL model amid NIL chaos",
+   "dek": "Antonio Pierce said college football is a mess and the National Football League should take over, as NIL contracts and the transfer portal has spiraled out of control.",
+   "opening": "The Protect College Sports Act was passed this weekend, but what if the NFL, not the government, stepped in to try to fix college football? Super Bowl champion Antonio Pierce, who spent four seasons coaching at Arizona State before joining the Las Vegas Raiders in 2022 and eventually becoming the team's head coach, said that college football is a s--- show. Pierce, who was interviewed by OutKick before the Protect College Sports Act was passed, said that college football should follow the NFL's model. THE CRAIG CARTON SHOW–UNFILTERED, UNAPOLOGETIC AND UNMISSABLE. DOWNLOAD HIS DAILY PODCAST NOW! \"Just follow the NFL, follow the greatest league in sports in the National Football League , and look how we do things and look how it's operated. From the cap to the rules to the union. You know, these guys now need a union. They're getting paid, right?\" Pierce told OutKick in a recent interview. \"I think if they follow the model and really the boards and the rules and regulation of the National Football League, and the league can take over that, because that's our farm system. That's the only place where we get our players from. I think they'll be in a better place.\" Pierce coached at Arizona State in 2021 before joining the Raiders in 2022. He thought the landscape was crazy then, when the transfer portal was just picking up steam. It's only gotten crazier since. \"Now you got teams and players, boosters, board members suing college football, college football going back, states invol",
+   "published": "2026-12-24T21:11:48-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/super-bowl-champion-calls-college-football-s-show-says-should-follow-nfl-model-amid-nil-chaos",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_bill_hr-119-11270": [
+     "farm",
+     "national"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "farm",
+     "states"
+    ],
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Former Miami Dolphins, Chargers coach Mike McDaniel set to join Netflix's Christmas Day NFL broadcast",
+   "dek": "Mike McDaniel pivots to broadcasting after the Los Angeles Chargers fired him, joining Netflix&apos;s desk for the Chicago Bears&apos; Christmas Day matchup.",
+   "opening": "Mike McDaniel might be out of the NFL right now, but he's made a quick turn to a much less pressure-packed environment: talking about football on television. McDaniel was the face of the Los Angeles Chargers' attempted rebuild after a second consecutive disappointing postseason exit. After losing to the New England Patriots 16-3 in the wild card round, LA and head coach Jim Harbaugh fired then-coordinator Greg Roman. Around the same time, the Miami Dolphins fired him as head coach after four seasons on the sideline and two playoff berths, though Miami lost to the Buffalo Bills in the Wild Card round in 2022 and the Kansas City Chiefs in the wild card round in 2023. THE CRAIG CARTON SHOW–UNFILTERED, UNAPOLOGETIC AND UNMISSABLE. DOWNLOAD HIS DAILY PODCAST NOW! A few weeks later, McDaniel was in high demand, interviewing with the Tampa Bay Buccaneers and Philadelphia Eagles, among others. The Chargers though, won the recruiting battle thanks to their location and the opportunity to work with Justin Herbert . To say it didn't go according to plan is a masterpiece of understatement. The Chargers and the 43-year-old coach parted ways on Dec. 7, after just 12 games – 12 games in which they went 1-11 and had some of the worst offensive statistics in the NFL. They rank 31st in average points per game, 29th in yards per game and 28th in yards per play, while LA's typically porous offensive line has allowed the worst sack rate in the league. CLICK HERE FOR MORE OUTKICK SPORTS COVERAGE H",
+   "published": "2026-12-24T20:38:54-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/former-miami-dolphins-chargers-coach-mike-mcdaniel-join-netflix-christmas-day-nfl-broadcast",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_block-game-ncaa-playoff": [
+     "playoff",
+     "game"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Savannah Guthrie marks Christmas with 'Bring her home' plea as Nancy Guthrie remains missing",
+   "dek": "Savannah Guthrie shared a Christmas Eve tribute to missing mother Nancy Guthrie, writing &quot;Bring her home,&quot; as the Arizona abduction case nears 11 months.",
+   "opening": "Savannah Guthrie posted a Christmas Eve tribute to her missing mother, Nancy Guthrie , as the Arizona abduction case nears 11 months with no suspect named. The \"Today\" co-anchor, 54, shared a photo of a stocking and a \"Nonie\" ornament on Dec. 24 alongside a picture of the 84-year-old. The post also featured a Scripture passage: \"Let your hope keep you joyful, be patient in your troubles and pray at all times.\" MICHAEL RUIZ: NANCY GUTHRIE AMONG 3 HAUNTING MYSTERIES THAT STUMPED INVESTIGATORS IN 2026 Guthrie captioned the tribute, \"A hole in our hearts that will never be filled - this day and every day. Bring her home.\" Nancy Guthrie was last seen the evening of Jan. 31, 2026, and taken from her Tucson, Arizona, home in the early morning hours of Feb. 1, according to the Pima County Sheriff's Department. The department continues to treat the disappearance as an active abduction investigation with no arrests made and no suspects publicly identified. SAVANNAH GUTHRIE MAKES HEARTBREAKING PLEA IN MOM'S DISAPPEARANCE AFTER FINDING OLD DRAWING Investigators recovered dark Nest doorbell camera footage after the FBI released images recovered from Google Nest backend systems showing a masked individual on the property. Authorities have previously cited combined rewards exceeding $1.2 million , including a $1 million family reward. In its last public update on Oct. 30, the sheriff's department said its Nancy Guthrie Task Force was continuing DNA analysis work with labs after traveling to",
+   "published": "2026-12-24T19:48:18-05:00",
+   "link": "https://www.foxnews.com/us/savannah-guthrie-marks-christmas-bring-her-home-plea-nancy-guthrie-remains-missing",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_afederal_court-footage-home-ilhan": [
+     "footage",
+     "home"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Diesel Prices Dip Below $5 for First Time in Months",
+   "dek": "Warmer than usual weather and increased refinery production are suppressing the price, but it is still 33 percent higher than at the start of the Iran war.",
+   "opening": "",
+   "published": "2026-12-24T19:15:21+00:00",
+   "link": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "diesel": [
+     "diesel",
+     "refiner"
+    ],
+    "iran": [
+     "iran"
+    ],
+    "iran-war": [
+     "iran war"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Ticket prices continue to plunge just before Eagles, Texans kick off on Christmas Eve",
+   "dek": "Philadelphia Eagles Christmas Eve tickets vs. the Houston Texans are selling for just $19, the cheapest ever on TickPick for a regular-season game.",
+   "opening": "The NFL is kicking off its December holiday slate on Christmas Eve, but one matchup appears to be generating little excitement among fans. The Houston Texans visit the Philadelphia Eagles on Thursday night ahead of the NFL’s Christmas Day triple header. But the normally raucous Lincoln Financial Field could be in for another unusually quiet night, with more empty seats than Eagles fans have been accustomed to in past years. The Texans arrived in Philadelphia already eliminated from playoff contention, a fate shared by the four-win Eagles. Houston had reached the playoffs in each of quarterback C.J. Stroud’s first three NFL seasons. Philadelphia, meanwhile, saw its five-year postseason streak come to an end after a run that included a Super Bowl LIX title. THE CRAIG CARTON SHOW–UNFILTERED, UNAPOLOGETIC AND UNMISSABLE. DOWNLOAD HIS DAILY PODCAST NOW! Both teams' disappointing seasons, the holiday season and the absence of two of Philadelphia's biggest stars have likely contributed to the continued drop in ticket prices. Eagles quarterback Jalen Hurts has missed most of the season, while running back Saquon Barkley was recently shut down for the remainder of the year. By late Thursday afternoon, tickets were available for less than $20. With fewer than two hours until kickoff, Ticketmaster listed individual tickets for as little as $10 before taxes and fees. \"Tickets for tomorrow night’s Texans-Eagles game are currently selling for just $19. That’s cheaper than most preseason ga",
+   "published": "2026-12-24T19:15:01-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/ticket-prices-continue-plunge-eagles-texans-kick-off-christmas-eve",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "hours",
+     "first"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "years",
+     "running"
+    ],
+    "obj_x_block-game-ncaa-playoff": [
+     "playoff",
+     "game"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The Supreme Court’s Mixed Record on Respecting Precedent",
+   "dek": "The current court overturns relatively few rulings. When it does, though, it veers right.",
+   "opening": "",
+   "published": "2026-12-24T19:13:04+00:00",
+   "link": "https://www.nytimes.com/2026/12/24/us/politics/the-docket-precedents.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_afederal_alabama-congressional-court-maps": [
+     "supreme",
+     "overturns"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump 'trying to draw' Democrats into impeaching him early, House Democrat warns",
+   "dek": "Florida Democratic Rep. Jared Moskowitz said President Donald Trump is trying to bait Democrats into impeaching him, urging his party to focus on affordability.",
+   "opening": "Florida Democratic Rep. Jared Moskowitz said Wednesday he believes President Donald Trump is trying to bait the Democratic Party into impeaching him as a political strategy. Ahead of the Democratic Party retaking the House and the Senate in 2027, Moskowitz warned his colleagues not to get wrapped up in targeting Trump, suggesting that could be part of the president's plan. \"I think what he‘s trying to do is he‘s trying to draw us into impeaching him early,\" Moskowitz told MeidasTouch . \"I think he wants us to impeach him early. I think he‘s going to try to do everything he can to invite impeachment. KAMALA HARRIS BREAKS WITH LEFT FLANK, WARNS DEMS THAT IMPEACHING TRUMP IS 'NOT A GOOD IDEA' \"I know that that seems weird because, for a guy who was impeached twice , who‘s angry about this impeachment, why would he want to invite a third impeachment? Because he knows that his Republican Party right now is absolutely in tatters. Everyone‘s fighting with each other. \"But if they impeach the president, he can unite all these factions again, and he can bog the House and the Senate down from getting anything accomplished because it will be mired in impeachment.\" Moskowitz encouraged congressional members to focus their energy in other ways. REPORTER'S NOTEBOOK: DEMOCRATS FACE AN IMPEACHMENT TRACTOR BEAM THAT COULD DERAIL THEIR AFFORDABILITY MESSAGE \"We can impeach Cabinet members, right? We can go for [Department of War Secretary Pete] Hegseth. We can go for [Commerce Secretary Howard",
+   "published": "2026-12-24T19:00:56-05:00",
+   "link": "https://www.foxnews.com/media/trump-trying-draw-democrats-impeaching-him-early-house-democrat-warns",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "CRASH COURSE for new members of Congress entering 'high school ecosystem'",
+   "dek": "Following the generational turn of the tide midterm elections, Congress is about to look a whole lot different. Not only is a big cluster of new faces entering the fray, a mob of D.C. veterans are also retiring. Watch the full latest episode of \"Why is This Happening?\" The Chris Hayes Podcast with documentarian Alexandra Pelosi here: https://youtu.be/EJJu8UbubyM MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international b",
+   "opening": "",
+   "published": "2026-12-24T19:00:03+00:00",
+   "link": "https://www.youtube.com/watch?v=72WIXp8_4oI",
+   "videoId": "72WIXp8_4oI",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ],
+    "obj_congress_benefit-changing-congress-life": [
+     "congress",
+     "veterans"
+    ],
+    "obj_congress_big-bring-congress-costs": [
+     "congress",
+     "high"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
+   "dek": "Donald Trump called Cuba a &quot;failed nation&quot; as the number of U.S. troops grows at Guantanamo Bay, saying Marco Rubio has been speaking with Havana about military threats.",
+   "opening": "President Donald Trump weighed in on Iran, Cuba, Venezuela and the Ukraine-Russia war during a Christmas Eve exchange with reporters Thursday after his annual NORAD Santa tracking calls with children. Asked about potential regime change in Cuba amid reports of an expansion of U.S. troop numbers at Guantánamo Bay, Trump called Cuba a \"failed nation\" and said \"we'll see what happens.\" \"Cuba has been talked about for 60 years by other presidents. Other presidents never did anything,\" Trump said. \"And we have Cuba in a very weakened state, and we've taken over Venezuela. Venezuela used to support Cuba. They don't support them anymore.\" PENTAGON POISED TO SEND HUNDREDS OF US TROOPS TO GUANTÁNAMO BAY AMID RISING CUBA PRESSURE Trump said Secretary of State Marco Rubio has been speaking with Cuba \"a lot,\" adding the U.S. does not want Havana to possess weapons or military capabilities that pose \"even a small threat to the United States.\" Turning to Venezuela, he said major oil companies, including Chevron and ExxonMobil, are moving into the country and claimed the U.S. is making \"billions and billions of dollars every week.\" Trump also brushed off a New York Times report that some Iranian drones contain Nvidia chips, saying Tehran's military has been severely degraded. \"Well, then the chips aren't very good because they're not doing much damage,\" Trump said. \"Iran is being decimated. ... Their navy is gone. Their air force is gone. So, when you tell me they're using a certain chip, i",
+   "published": "2026-12-24T18:59:05-05:00",
+   "link": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran",
+     "tehran"
+    ],
+    "dollar": [
+     "dollar"
+    ],
+    "chips": [
+     "nvidia"
+    ],
+    "venezuela": [
+     "venezuela"
+    ],
+    "iran-strikes": [
+     "regime change"
+    ],
+    "refining-margin": [
+     "exxon",
+     "chevron"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "years",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "News Wrap: Suicide bomber kills 27 at funeral in Pakistan",
+   "dek": "In our news wrap Thursday, a suicide bombing at a funeral in northwestern Pakistan killed at least 27 people, a massive winter storm brought rainy conditions across the eastern United States and prosecutors in Singapore will bring criminal charges against Megaspeed, the company suspected of smuggling Nvidia chips into China.",
+   "opening": "",
+   "published": "2026-12-24T18:55:22-05:00",
+   "link": "https://www.pbs.org/newshour/show/news-wrap-suicide-bomber-kills-27-at-funeral-in-pakistan",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
+   "dek": "Officials in Kyiv and Moscow say a two-day Christmas ceasefire is largely holding. But Russian President Putin and Ukrainian President Zelenskyy have also accused each other of violating the truce. To discuss the fragile ceasefire, William Brangham spoke with retired Rear Adm. Mark Montgomery. He had a 32-year career in the Navy and then went on to work on the National Security Council staff.",
+   "opening": "",
+   "published": "2026-12-24T18:50:41-05:00",
+   "link": "https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_bill_hr-119-11270": [
+     "national",
+     "security"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
+   "dek": "President Trump’s attempt to deport thousands of Somali refugees reflects how he has sought to wall off entire communities from the United States as part of his aggressive immigration overhaul.",
+   "opening": "",
+   "published": "2026-12-24T18:49:25+00:00",
+   "link": "https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_deport-halts-judge-plan": [
+     "deport",
+     "thousands",
+     "somali",
+     "refugees"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Federal hemp THC ban puts popular products and businesses at risk",
+   "dek": "A new federal ban on hemp products took effect this month, making many THC-infused drinks, gummies, vapes and certain CBD oils and lotions illegal. Stephanie Sy reports on the policy's repercussions, which could lead to shutdowns for many businesses in that space.",
+   "opening": "",
+   "published": "2026-12-24T18:40:51-05:00",
+   "link": "https://www.pbs.org/newshour/show/hemp-banfederal-hemp-thc-ban-puts-popular-products-and-businesses-at-risk",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "shutdown": [
+     "shutdown"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The Hitchhiker’s Guide to the stalled defense bill and why Congress can’t be recalled to pass it",
+   "dek": "Congress fails to pass the annual defense bill for the first time in 65 years as the war in Iran divides lawmakers, leaving troops with a 3% pay raise.",
+   "opening": "There’s always someone or something left off the gift list at Christmas. Someone you forgot to buy for. Something you wanted that you didn’t get. It’s a glaring omission. And for members of Congress, this year’s conspicuous absence is the failure of lawmakers to approve the annual defense policy bill for the first time in 65 years. Congress finished its work with a mixed track record. HOUSE APPROVES SHORT-TERM EXTENSION OF FEDERAL GOVERNMENT'S SPECIAL SPY POWERS DESPITE BIPARTISAN PUSHBACK The Senate approved a temporary renewal of FISA Section 702, the controversial spy program. The intelligence community argues FISA Section 702 is crucial to prevent potential terrorist attacks. And the Senate aligned with the House, passing a bill to regulate money in college sports, cover some insurance costs for athletic-related injuries and tame the growth of conferences. But left undone is the annual defense policy bill. GOP HOLDOUTS COULD BLOCK $1.15T DEFENSE BILL AS HOUSE PREPARES TO SKIP TOWN FOR CHRISTMAS Disputes over the war in Iran sidetracked the legislation. Democrats insisted the legislation include language to terminate the war. Bipartisan lawmakers worked feverishly to forge an agreement to salvage the bill over the weekend. The House GOP leadership brought the House back Monday to sync up with the Senate on several bills. But the big hope was for the Senate to pass the defense measure, so the House could try to align on Monday. REPORTER’S NOTEBOOK: CONGRESS FACES YEAR-END S",
+   "published": "2026-12-24T18:39:27-05:00",
+   "link": "https://www.foxnews.com/politics/hitchhikers-guide-stalled-defense-bill-why-congress-cant-be-recalled-pass-it",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "first",
+     "years",
+     "costs"
+    ],
+    "obj_congress_approval-congress-extension-final": [
+     "powers",
+     "temporary",
+     "extension",
+     "congress"
+    ],
+    "obj_congress_big-bring-congress-costs": [
+     "congress",
+     "costs"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Beirut replaces burned Christmas tree as Hezbollah pauses protests over disarmament standoff",
+   "dek": "A new Christmas tree rises in Beirut&apos;s Martyrs&apos; Square as Hezbollah pauses protests for Christmas and Lebanon&apos;s government orders a tougher crackdown.",
+   "opening": "A replacement Christmas tree rose in central Beirut’s Martyrs’ Square Thursday as municipal crews worked to restore the holiday centerpiece just one day after its predecessor was torched amid anti-government demonstrations by Hezbollah supporters. The move came as Hezbollah announced a two-day halt to street protests and roadblocks for Christmas, even as the Iran-backed militant group and Lebanon’s government traded blame over Wednesday's early fire. Speaking after a meeting Wednesday with security and judicial officials, Prime Minister Nawaf Salam ordered a tougher crackdown on rioters, warning that the unrest \"sows and nourishes the seeds of strife we have long warned against.\" INSIDE THE CHRISTIAN BORDER TOWN IN LEBANON THAT SAYS IT SURVIVED BY DEFYING HEZBOLLAH \"Closing Beirut’s roads, burning its olive and palm trees and the Christmas tree in its center, will not bring back an inch of occupied land, nor rebuild a school or a destroyed home,\" Salam said in a statement. He inspected reconstruction efforts in Martyrs’ Square on Thursday ahead of an evening lighting ceremony. The destruction of the tree struck a sensitive chord in Lebanon, where Christians make up roughly a third of the population and many Muslim families also join in annual tree lightings. Christian Free Patriotic Movement leader Gebran Bassil condemned the incident on X Wednesday morning, writing, \"We woke up to a Christmas tree burned in the heart of the capital, and whoever was responsible, they cannot b",
+   "published": "2026-12-24T17:04:48-05:00",
+   "link": "https://www.foxnews.com/world/beirut-replaces-burned-christmas-tree-hezbollah-pauses-protests-disarmament-standoff",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Judge orders ICE to restore detainee locations after immigrants vanished from online tracker",
+   "dek": "The judge ordered the government to halt the policy change while the lawsuit proceeds.",
+   "opening": "",
+   "published": "2026-12-24T17:00:47-05:00",
+   "link": "https://www.pbs.org/newshour/nation/judge-orders-ice-to-restore-detainee-locations-after-immigrants-vanished-from-online-tracker",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_afederal_administration-again-enforcement-fema": [
+     "judge",
+     "orders"
+    ],
+    "obj_afederal_dismisses-florida-judge-lawsuit": [
+     "judge",
+     "lawsuit"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Singapore to Bring Criminal Charges Against Megaspeed",
+   "dek": "The data center company at the heart of a scandal involving Nvidia is also under investigation by American authorities over suspected chip smuggling.",
+   "opening": "",
+   "published": "2026-12-24T16:45:13+00:00",
+   "link": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The CIA was making FAKE porno films",
+   "dek": "The CIA had a secret plot to discredit Indonesian President Sukarno with a fake sex tape Investigative journalist Jefferson Morley shares one of the more 'absurd' stories of CIA involvement abroad, the details of which were kept classified for more than 50 years in the name of 'national security.'",
+   "opening": "",
+   "published": "2026-12-24T16:35:00+00:00",
+   "link": "https://www.youtube.com/shorts/2L9WBzxrgWA",
+   "videoId": "2L9WBzxrgWA",
+   "publication": "breaking-points",
+   "source": "breaking-points",
+   "station": "LP+RP",
+   "matched": {
+    "obj_bill_hr-119-11270": [
+     "national",
+     "security"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "U.S. military will support immigration enforcement with planes and National Guard troops, AP reports",
+   "dek": "The agreement follows a deal made in September in which the Pentagon approved the use of up to 5,000 National Guard troops to provide administrative and processing support at Immigration and Customs Enforcement facilities.",
+   "opening": "",
+   "published": "2026-12-24T16:14:30-05:00",
+   "link": "https://www.pbs.org/newshour/nation/u-s-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-ap-reports",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_afederal_administration-again-enforcement-fema": [
+     "immigration",
+     "enforcement"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated",
+   "dek": "The judge stated that the government violated Mendoza's rights by not providing notice and a hearing before detaining him.",
+   "opening": "",
+   "published": "2026-12-24T16:04:50-05:00",
+   "link": "https://www.pbs.org/newshour/nation/judge-rules-man-arrested-by-ice-at-seattle-tacoma-airport-had-rights-violated",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_afederal_administration-again-enforcement-fema": [
+     "judge",
+     "rules"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Why investors are suddenly obsessed with 2 century-old analog brands",
+   "dek": "Retail investors pile into Xerox and Eastman Kodak Company shares as cyberattack fears fuel bets on paper records and microfilm backups.",
+   "opening": "Retail investors are rushing into shares of century-old staples Xerox and Eastman Kodak Company on bets that AI-driven cyber threats will drive up demand for microfilm and physical paper records. The push comes as companies worldwide face ransomware and AI cyber threats and consumers are showing greater interest in items like wired headphones, CDs and vinyl records, according to Reuters. Shares of 120-year-old Xerox began surging Dec. 17 and gained momentum a day later after a Wall Street Journal report said executives at some global companies were asking employees to print vital information in case of a cyberattack. MICROSOFT CEO WARNS AI COULD IMPOSE 'PERMANENT TAX' ON CYBER DEFENSE Retail traders purchased a net $1 million of Xerox shares on Dec. 22, according to Vanda Research. Stocktwits' sentiment for the company was \"extremely bullish\" on Wednesday. Eastman Kodak Company, which has used that name since 1892, has climbed roughly 43% over the past two weeks after unveiling plans to bring back microfilm after a 15-year pause. AI BOOM AND CONSUMER SPENDING TO DRIVE STEADY US GROWTH THROUGH 2029, CBO SAYS In its announcement, the company said the move comes \"as organizations adopt hybrid strategies that pair analog and digital storage to further protect their digital archives against cyberattacks and data loss.\" The rallies underscore how retail traders are trying to capitalize on a surge in AI-driven cyberattacks by buying companies better known for older technologies. NAS",
+   "published": "2026-12-24T15:31:47-05:00",
+   "link": "https://www.foxbusiness.com/technology/why-investors-suddenly-obsessed-2-century-old-analog-brands",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_bets-case-convicted-fraud": [
+     "case",
+     "bets"
+    ],
+    "obj_x_148-coaches-fbs-fired": [
+     "report",
+     "million"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
+   "dek": "Trump told NBC News he planned to sign a bipartisan bill passed by Congress that curbs the export of advanced computer chips to countries such as China.",
+   "opening": "",
+   "published": "2026-12-24T14:51:30-05:00",
+   "link": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_congress_approval-congress-extension-final": [
+     "extension",
+     "congress"
+    ],
+    "obj_congress_chip-congress-export-passes": [
+     "congress",
+     "export"
+    ],
+    "obj_congress_advanced-allowing-china-chips": [
+     "congress",
+     "advanced",
+     "chips"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Entrepreneur pledges $1M match for first Trump Account deposits on Christmas Day",
+   "dek": "SpaceX stock gifts sparked a wave of Trump Account sign-ups, and Altimeter Capital CEO Brad Gerstner also pledged a $1 million Christmas Day match.",
+   "opening": "Christmas morning may be a little richer for some Americans with Trump Accounts, with one entrepreneur matching the day’s first deposits out of his own pocket. FOX Business has learned that Brad Gerstner, the Altimeter Capital CEO who originally pitched the idea of Trump Accounts in 2021, will personally put up to $1 million toward the match. Gerstner has invested over $37 million into the Trump Accounts program, according to the White House, and has created the Invest America initiative, and anyone can donate to the tax-advantaged fund. SPACEX SHARES LAND IN KIDS' TRUMP ACCOUNTS: 'JUST INCREDIBLE' The news comes after Gerstner said more than 2 million Trump Accounts were claimed in just 48 hours as families across the country rushed to secure SpaceX stock for their children. \"A record 2.3 M accounts claimed in the last 48 hours! Parents &amp; kids are loving seeing their shares of [SpaceX]! Every state. Every rural street &amp; city block,\" Gerstner wrote. \"EVERY child a shareholder in the upside of America forevermore. When America wins — we will all win together.\" Elon Musk , who founded SpaceX in 2002, promised eligible children a share in the company after its highly anticipated IPO earlier this year. Children born by Dec. 31, 2026, can receive the stock gift if their accounts are claimed by December 2028, provided the shares are deposited before the year the child turns 18. MUSK GIVES UPDATE ON SPACEX SHARES FOR TRUMP ACCOUNTS Created under the 2025 One Big Beautiful Bi",
+   "published": "2026-12-24T14:14:22-05:00",
+   "link": "https://www.foxbusiness.com/lifestyle/entrepreneur-pledges-1m-match-first-trump-account-deposits-christmas-day",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "hours",
+     "first"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Radical city council goes too far for progressive mayor, guts police budget proposal days after chief’s murder",
+   "dek": "The Minneapolis City Council overrode Jacob Frey&apos;s veto to slash $10 million from police, putting roughly a third of MPD civilian staff at risk.",
+   "opening": "The left-wing Minneapolis City Council overrode Democratic Mayor Jacob Frey’s veto to force through a 2027 budget slashing $10 million from the police department just weeks after the murder of a local police chief within city limits — igniting an unusual clash between the liberal mayor and a council even further to his left. The 11-2 vote puts Frey, better known for attacking federal immigration enforcement and Trump administration policies, in the rare position of defending law enforcement and rebuking his own party’s defund-the-police wing. \"A lot of these so-called cuts aren't real cuts. Expenses don't go away simply because the Council removes them from this year's budget,\" Frey wrote in a statement shared with Fox News Digital. It is an unlikely role reversal for Frey, who has built a reputation as a reliable progressive foil to Republicans and ICE. By warning against the fallout of gutting police staffing, the mayor suddenly sounds like a moderate standing against a city council pulling even harder to his left. MINNESOTA DEMS TOLD ICE TO ‘GET THE F--- OUT’ — NOW THEY’RE SILENT AS ILLEGAL IMMIGRANT HELD IN POLICE SLAYING The council's override puts roughly one-third of the department’s civilian workforce at risk — as a state court-enforceable consent decree largely blocks the city from reducing the size of its sworn officers. Frey warned during a press conference that the more than $10 million reduction could force sweeping layoffs across MPD's civilian ranks—including 2",
+   "published": "2026-12-24T13:30:18-05:00",
+   "link": "https://www.foxnews.com/politics/radical-city-council-goes-too-far-progressive-mayor-forcing-10m-police-cuts-days-after-chiefs-murder",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_council-escorted-gavel-georgia": [
+     "mayor",
+     "council"
+    ],
+    "obj_afederal_administration-again-enforcement-fema": [
+     "immigration",
+     "enforcement"
+    ],
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "veto",
+     "override"
+    ],
+    "obj_thepresi_becomes-doj-epstein-first": [
+     "veto",
+     "override"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "UK school's Christmas lunch sparks wider debate over Britain's cultural identity",
+   "dek": "Prominent educator Katharine Birbalsingh discusses Britain&apos;s changing culture after parents learned only halal turkey was served at a school Christmas lunch.",
+   "opening": "A high school in England sparked controversy earlier this month after some parents discovered their children had been given halal turkey for holiday meals — meat prepared according to Islamic religious requirements. The school reportedly also offered gluten-free and vegan options. While the school’s dietary choice made national headlines, the use of halal in schools touches on larger tensions between the country’s growing immigrant population and British traditions, according to a leading British educator. FLORIDA HALAL BUTCHER SHOP OWNER ARRESTED UPON RETURN TO US AMID ANIMAL CRUELTY INVESTIGATION Katharine Birbalsingh, the head teacher of London's acclaimed Michaela Community School, said the issue needs to be discussed. \"The West is very accommodating to other cultures. But it's problematic when the host culture is constantly the one doing the sacrificing and the immigrant cultures are the ones always doing the demanding. And it should be the other way around,\" she told Fox News Digital. Birbalsingh, whose family immigrated from the Caribbean, has become a champion for national identity in recent years, calling for the preservation of the country’s heritage. \"In my book, 'Diversity is Not Our Strength,' I put forward a principle which is called 'multicultural patriotism' and the principle of the multicultural patriot is to recognize that we are multicultural. And that’s great… But the country must come first.\" In the context of the Weydon school controversy, Birbalsingh sa",
+   "published": "2026-12-24T13:28:26-05:00",
+   "link": "https://www.foxnews.com/world/uk-schools-christmas-lunch-sparks-wider-debate-over-britains-cultural-identity",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "years"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Ro Khanna pushes ‘America’s next New Deal’ with $25 minimum wage as he weighs presidential bid: report",
+   "dek": "Ro Khanna says it&apos;s time for &quot;America&apos;s next New Deal,&quot; pitching a $25 minimum wage, Medicare for All and a billionaire tax as he weighs a 2028 run.",
+   "opening": "Rep. Ro Khanna, D-Calif., is pushing an economic platform with a $25 minimum hourly wage, universal healthcare and taxes on billionaires' fortunes as he weighs running for the 2028 Democratic presidential nomination, a report said. Khanna said earlier this month that he plans to use the current holiday season to decide whether to launch a 2028 presidential campaign and enter what is expected to be a crowded Democratic primary field. He indicated he is leaning toward a run and making a personal decision before the 120th Congress convenes on Jan. 3. \"It’s time for America’s next New Deal,\" Khanna told The Associated Press. \"We need a fair economy that delivers for every American in every community.\" Khanna's office did not immediately respond to Fox News Digital's request for further comment. KHANNA TEASES PRESIDENTIAL RUN, 'OPEN' TO AMENDING PRESIDENTIAL BIRTH REQUIREMENT The AP reported that Khanna is crafting his economic plan with a range of progressive leaders. Khanna’s specific proposals reflect progressives' long-standing wish list: a \"national industrial bank\" to fuel new factory development, a Medicare for All national health insurance system, tuition grants for certain community college certifications and expansion of at least 1,000 trade schools nationally — with a focus on non-degree training for jobs related to artificial intelligence, according to the AP. Khanna also wants a $25 minimum hourly wage, up from the current $7.25 and reflecting pending legislation he’s",
+   "published": "2026-12-24T12:55:54-05:00",
+   "link": "https://www.foxnews.com/politics/ro-khanna-pushes-americas-next-new-deal-25-minimum-wage-weighs-presidential-bid-report",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "running"
+    ],
+    "obj_congress_big-bring-congress-costs": [
+     "congress",
+     "healthcare"
+    ],
+    "obj_congress_106-1300-boebert-congress": [
+     "congress",
+     "immediately"
+    ],
+    "obj_x_148-coaches-fbs-fired": [
+     "report",
+     "schools"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "AI boom and consumer spending to drive steady US growth through 2029, CBO says",
+   "dek": "The Congressional Budget Office projects PCE inflation easing from 3.7% at the end of 2026 to 2.1% in late 2029, nearing the Federal Reserve&apos;s 2% target.",
+   "opening": "A new economic forecast by the nonpartisan Congressional Budget Office (CBO) sees steady growth amid strong consumer spending and AI investment, as well as a stable labor market and inflation falling from its recent highs. The CBO recently released an update on its view of the economy from 2027 to 2029, which reflected stronger growth than projected in its February 2026 forecast along with slower employment growth. It now sees year-over-year growth in real gross domestic product (GDP) – the nation's output adjusted to remove the effects of changes in prices – as reflecting 2.6% growth in 2026. CBO also forecasts growth will ease slightly to annual rates of 2.2% in 2027 and 2028, followed by 2% growth in 2029. CBO noted that AI-related investment \"remains strong over this period even as its growth moderates,\" saying that such investment covers construction of data centers, purchases of computers and related equipment for data centers, building electric power infrastructure, software purchases along with research and development. FED CHAIR KEVIN WARSH SAYS RATE HIKE AIMS TO PROTECT AMERICANS' BUYING POWER The CBO's forecast added that consumer spending is expected to grow at a solid pace from 2027 to 2029 despite the boost to spending from past wealth gains being diminished. The labor market is expected to remain relatively stable the next few years. CBO projected the unemployment rate will be at 4% in the fourth quarter of 2026 and will gradually rise to 4.1% by the end of 202",
+   "published": "2026-12-24T12:28:39-05:00",
+   "link": "https://www.foxbusiness.com/economy/ai-boom-consumer-spending-drive-steady-us-growth-through-2029-cbo-says",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "fed": [
+     "rate hike",
+     "warsh"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+   "dek": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
+   "opening": "",
+   "published": "2026-12-24T12:27:24+00:00",
+   "link": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "GRINCH’D: Trump official blocked by judge from sending Christmas wishes to federal workers",
+   "dek": "An appellate judge said a lower court &quot;stole the true meaning of Christmas&quot; as the 9th Circuit blocked Brooke Rollins&apos; Merry Christmas message to staff.",
+   "opening": "An appellate judge claimed that a lower court \"stole the true meaning of Christmas\" after his fellow judges refused to grant relief to one of President Donald Trump's Cabinet secretaries looking to send a religiously toned Merry Christmas message to her employees. Secretary Brooke Rollins requested \"to mark the federal holiday on December 25 with a sincere message to employees of the Department of Agriculture in a manner she considers important to her leadership of the agency\" that would include religious themes. The 9th U.S. Circuit Court of Appeals on Wednesday rejected the push. Her desire to push out the well wishes to employees comes after Rollins sent a similar religiously toned Easter message in April, which triggered a federal lawsuit and a district court injunction against further holiday emails. EXCLUSIVE: TRUMP HUD CHIEF TAKES AIM AT FEDERAL FUNDING RESTRICTIONS ON FAITH-BASED CHARITIES The court decided against providing Rollins with relief by a margin of 2-1, leaving the district court's stay in place, with Judges Michelle Friedland and Danielle Forrest voting to maintain the injunction and Judge Lawrence VanDyke arguing it should be lifted. Rollins’ request to send a message was not rejected on its First Amendment merits but on procedural grounds. The majority acknowledged Christmas was imminent but ruled that restricting Rollins' holiday emails did not interfere with the department's statutory work or prevent her from sharing her faith personally, thus failing ",
+   "published": "2026-12-24T12:11:07-05:00",
+   "link": "https://www.foxnews.com/politics/grinchd-trump-official-blocked-judge-sending-christmas-wishes-federal-workers",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_afederal_dismisses-florida-judge-lawsuit": [
+     "judge",
+     "lawsuit"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire",
+   "dek": "It is the first of three 48-hour pauses planned over the holidays, with others set for New Year's and Orthodox Christmas.",
+   "opening": "",
+   "published": "2026-12-24T11:45:08-05:00",
+   "link": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "first",
+     "accuse"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Matt Taibbi on J.D. Vance vs. the Groypers. Why Christmas Is the Most American Holiday. Plus. . .",
+   "dek": "Today in The Free Press: J.D. Vance vs. the Groypers. Sebastian Junger knows what it&#8217;s like to die. Haviv Rettig Gur enters the God debate. And more.",
+   "opening": "It&#8217;s Thursday, December 24. This is The Front Page , your daily window into the world of The Free Press &#8212;and our take on the world at large. Today: Haviv Rettig Gur on finding God. Sebastian Junger on escaping death. Carole Hooven on the great early-puberty panic. Christopher Caldwell on a red, white, and blue Christmas. And much more. But first: Matt Taibbi reports from inside the new right. If last month&#8217;s midterms marked the unofficial start of the 2028 presidential race, then last weekend brought its most dramatic moment so far: J.D. Vance&#8217;s speech at Turning Point USA&#8217;s AmericaFest conference in Phoenix, the most important annual conservative get-together in the country. As you have doubtless read by now, Vance was booed by a small but loud group of men in blue &#8220;America First&#8221; hats. But what did it mean for the sitting vice president and bookies&#8217; favorite for the 2028 Republican nomination to be heckled and jeered by a bunch of &#8220;Groypers,&#8221; supporters of far-right provocateur Nick Fuentes? That depends on where you get your news. For most mainstream outlets, the embarrassing incident was a sign Vance has a problem with his base. The spin from Team Vance was that Saturday&#8217;s drama was nothing more than an attention-seeking stunt from an irrelevant fringe. According to another view, the incident is best understood as the latest battle in a messy, multisided conservative civil war that broke out into the open a",
+   "published": "2026-12-24T11:02:06+00:00",
+   "link": "https://www.thefp.com/p/matt-taibbi-on-jd-vance-vs-the-groypers",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ],
+    "obj_thepresi_becomes-doj-epstein-first": [
+     "republican",
+     "first"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "GOP push to keep Sharia law out of government programs moves to statehouses",
+   "dek": "Minnesota and Indiana Republicans are working with the congressional Sharia Free America Caucus on bills targeting Sharia-compliant taxpayer programs.",
+   "opening": "Minnesota and Indiana Republicans are joining forces with members of Congress to keep Sharia law out of government policy and taxpayer-funded programs, citing constitutional concerns, Fox News Digital has learned. Sharia is a system of Islamic religious principles governing personal conduct, marriage, finance and, in some countries, criminal law. Its enforcement by governments has drawn criticism over restrictions on women's rights, religious freedom and free speech, while critics warn that incorporating certain interpretations into U.S. law could conflict with constitutional protections. \"I've been working with Congressman Keith Self, the co-founder of Washington's Sharia caucus, on this. His input is very welcome,\" Minnesota state Sen. Michael Holmstrom told Fox News Digital. \"We discussed it. He provided me with materials.\" EL-SAYED'S DEFENSE OF SHARIA LAW STANCE SPARKS ONLINE ERUPTION FROM CHRISTIANS, CONSERVATIVES: 'HE'S DONE' Holmstrom, who launched a state-level caucus modeled after the congressional group, said proposed legislation seeks to address potential conflicts between Sharia-compliant government programs and constitutional protections . Among the initiatives Holmstrom is targeting is a Minneapolis business financing program that he likened to Jim Crow-era policies, alleging it discriminates against non-Muslims. He also called for greater scrutiny of taxpayer-funded financing arrangements involving mosques and community centers that incorporate public services.",
+   "published": "2026-12-24T11:00:58-05:00",
+   "link": "https://www.foxnews.com/politics/gop-push-keep-sharia-law-out-government-programs-moves-statehouses",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_chip-congress-export-passes": [
+     "congress",
+     "restrictions"
+    ],
+    "obj_congress_advanced-allowing-china-chips": [
+     "congress",
+     "moves"
+    ],
+    "obj_x_against-alleged-charged-companies": [
+     "members",
+     "group"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "A Start-Up Brought Prehistoric Wolves Back to Life. Or Did It?",
+   "dek": "Over a year ago, a company called Colossal Biosciences claimed that it had achieved a first: genetically engineering the dire wolf — or at least something close to the prehistoric wolves that roamed the Earth about 13,000 years ago. It was a landmark moment in de-extinction, the effort to revive extinct species. Now, a New York Times investigation reveals that the revived wolves weren’t all that the company claimed that they were. Carl Zimmer, a freelance contributor covering science news for The Times, discusses what the company actually did and what it says about the quest to reverse extinct",
+   "opening": "Over a year ago, a company called Colossal Biosciences claimed that it had achieved a first: genetically engineering the dire wolf — or at least something close to the prehistoric wolves that roamed the Earth about 13,000 years ago. It was a landmark moment in de-extinction, the effort to revive extinct species. Now, a New York Times investigation reveals that the revived wolves weren’t all that the company claimed that they were. Carl Zimmer, a freelance contributor covering science news for The Times, discusses what the company actually did and what it says about the quest to reverse extinction. Guest: Carl Zimmer covers news about science as a freelance contributor to The New York Times. Background reading:&nbsp; A genetics firm said that it had recreated extinct dire wolves. Here’s what really happened . Here are some takeaways from The Times’s investigation of Colossal Biosciences . Photo: Colossal Biosciences, via Cover Images, via Associated Press For more information on today’s episode, visit nytimes.com/thedaily . Transcripts of each episode will be made available by the next workday.&nbsp; For more information on today’s episode, visit nytimes.com/thedaily . Transcripts of each episode will be made available by the next workday. Subscribe today at nytimes.com/podcasts or on Apple Podcasts, Spotify and Amazon Music. You can also subscribe via your favorite podcast app here https://www.nytimes.com/activate-access/audio?source=podcatcher . For more podcasts and narrate",
+   "published": "2026-12-24T10:45:00+00:00",
+   "link": "https://www.nytimes.com/the-daily",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "years"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "‘Harry Potter’ TV Series: What to Know",
+   "dek": "With fresh faces, deeper book lore and upgraded animatronics, here’s how a new HBO adaptation sets itself apart in a crowded world of wizardry.",
+   "opening": "",
+   "published": "2026-12-24T10:00:08+00:00",
+   "link": "https://www.nytimes.com/2026/12/24/arts/television/harry-potter-tv-show.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+   "dek": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
+   "opening": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas. (Image credit: Evgeniy Maloletka)",
+   "published": "2026-12-24T09:40:34-05:00",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "first",
+     "accuse"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Was the fatal subway beating of Jacky Liang a hate crime? Dems weigh in",
+   "dek": "Three teens are accused of killing Brooklyn chef Jacky Liang in a New York City subway, and Democratic lawmakers are split on whether it was a hate crime.",
+   "opening": "Jacky Liang's fatal beating in a New York City subway has split Democratic lawmakers on whether it was a hate crime. Following that beating of Liang on Thanksgiving Eve, New York Gov. Kathy Hochul announced last week a $350 million push to expand modern subway fare gates in 200 stations, and promised to continue funding police overtime. \"I mean, I don't know,\" Rep. LaMonica McIver, D-N.J., told Fox News Digital when asked if the attack on Liang by three teenage suspects was a hate crime. \"I haven't followed in detail about if it was a hate crime or not. I haven't seen the full video,\" she continued. \"I think it's a horrible situation and truly praying for the gentleman's family for what happens to him. It's just honestly awful.\" HOCHUL ANNOUNCES $350M SUBWAY SAFETY PUSH, SAYS JACKY LIANG’S FATAL BEATING MOTIVATED CRACKDOWN Three teenagers — ages 17, 15 and 13 — are accused of killing Liang as he took the subway home on Nov. 25, 2026. The Brooklyn-based chef from China had just finished an 11-hour shift when prosecutors say the teens surrounded and harassed Liang aboard a subway train before two chased him onto the platform and allegedly fatally beat him. When asked if she supports sending in more federal assistance to police rising crime in the subway system, McIver did not directly respond and instead called out the Trump administration for inconsistencies. \"I think with this administration, it's really tricky to talk about getting federal assistance, especially when they're",
+   "published": "2026-12-24T09:36:58-05:00",
+   "link": "https://www.foxnews.com/politics/fatal-subway-beating-jacky-liang-hate-crime-dems-weigh",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Historic Nevada mining town booms again after billion-dollar Obama-era solar project's collapse",
+   "dek": "Tonopah, Nevada, is booming again as gold and silver exploration returns, filling hotels and RV parks while developers weigh new housing for miners.",
+   "opening": "This article is Part 4 of a Fox News Digital exclusive series investigating the Crescent Dunes solar power plant in Nevada. You can read Part 1 here, Part 2 here and Part 3 here . TONOPAH, Nev. — More than a century after silver prospectors struck it rich in the Nevada desert, a historic mining town that has repeatedly boomed and busted is betting on another resurgence — this time fueled by gold, silver and a growing appetite for critical minerals. Located roughly halfway between Las Vegas and Reno, Tonopah, a remote desert town of about 3,200 residents, experienced another major boom during construction of the enormous Crescent Dunes solar power plant, only to see economic activity fade as workers packed up and left after it was built. Now, mining crews are returning, hotels and RV parks are filling up, and developers are scrambling for new housing as the town prepares for another wave of growth. \"We are in a boom session. That there is no doubt about that,\" Tonopah Town Manager Joe Westerlund told Fox News Digital, estimating that 10 to 15 drilling rigs are operating within roughly 50 miles of town. \"You can feel it in the town,\" he added. PART 1: HOW A $1B OBAMA-ERA SOLAR PLANT WENT BANKRUPT TWICE, LEAVING TAXPAYERS WITH THE TAB Tonopah first struck it rich in 1900, when prospector Jim Butler discovered silver in the surrounding hills, sparking a mining rush that transformed the remote desert settlement into a bustling boom town. Other prospectors, miners and investors pou",
+   "published": "2026-12-24T08:50:04-05:00",
+   "link": "https://www.foxbusiness.com/economy/historic-nevada-mining-town-booms-again-after-billion-dollar-obama-era-solar-projects-collapse",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "'Even my many enemies': Trump's most memorable holiday greetings through the years",
+   "dek": "Donald Trump&apos;s holiday messages have ranged from a viral Cinco de Mayo taco bowl post to a Thanksgiving note saying he loves his enemies, sometimes.",
+   "opening": "President Donald Trump has never been one for a run-of-the-mill holiday greeting. Whether he's celebrating Cinco de Mayo with a Trump Tower taco bowl, wishing even his \"many enemies\" a happy Thanksgiving or extending a Christmas greeting to some of his biggest political critics, Trump has developed a knack for delivering holiday messages that are anything but ordinary. Some have gone viral, others have raised eyebrows, and many have featured the president's signature brand of humor. \"President Trump is the most transparent and accessible President in American history, and the American people appreciate hearing his first-hand insights on topics of importance to our country,\" White House spokesman Davis Ingle told Fox News Digital on Dec. 11. Trump celebrated Cinco de Mayo in 2016 with a taco bowl and a declaration of his love for Hispanics in a social media post that went viral. \"Happy #CincoDeMayo ! The best taco bowls are made in Trump Tower Grill. I love Hispanics!\" Trump wrote in the post, alongside a photo of himself with a taco bowl. Cinco de Mayo marks Mexico’s 1862 victory over Napoleon III’s French forces at the Battle of Puebla, and is celebrated in parts of Mexico and the U.S., according to Britannica. TRUMP TAKES ON SOMALI WELFARE DEPENDENCY IN THANKSGIVING MESSAGE, LAYS OUT WHO SHOULD STAY IN US In a Nov. 21, 2012, post on X wishing his followers a happy Thanksgiving, Trump wrote: \"HAPPY THANKSGIVING to everyone--I love you all, even my many enemies (sometimes!).\"",
+   "published": "2026-12-24T08:00:27-05:00",
+   "link": "https://www.foxnews.com/politics/even-my-many-enemies-trumps-most-memorable-holiday-greetings-through-years",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "years"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "House Dem says Trump luring his party into impeachment battle for ulterior motive",
+   "dek": "Florida Rep. Jared Moskowitz says Trump is trying to bait Democrats into an impeachment to reunite a Republican Party he calls &quot;absolutely in tatters.&quot;",
+   "opening": "Florida Rep. Jared Moskowitz said he believes President Donald Trump is trying to lure the Democrats into another impeachment battle in order to unite divided factions within the Republican Party following losses in the midterm elections. \"What I think he's trying to do is he's trying to draw us into impeaching him early. I think he wants us to impeach him early,\" Moskowitz said in an interview with MeidasTouch as Democrats are set to take control of both chambers of Congress in January. \"I think he's going to try to do everything he can to invite an impeachment. \"I know that that seems weird, because for a guy who was impeached twice , who's angry about those impeachments, why would he want to invite a third impeachment?\" Moskowitz continued. \"Because he knows that his Republican Party right now is absolutely in tatters. \"Everyone's fighting with each other, but if they impeach the president, he can unite all these factions again, and he can bog the House and the Senate down from getting anything accomplished because it'll be mired in impeachment,\" he added. \"That's what I think he's trying to do, and I think that's what him and [White House chief of staff Stephen] Miller have planned is to try to draw us into impeachment.\" TRUMP BRAGS THAT PRO-IMPEACHMENT REPUBLICANS AND THOMAS MASSIE ARE IN 'TRUMP GRAVEYARD' Trump was impeached twice by the House of Representatives, in 2019 and 2021, during his first term, but both times he was acquitted by the Senate. \"But look, we don't ",
+   "published": "2026-12-24T07:51:59-05:00",
+   "link": "https://www.foxnews.com/politics/house-dem-says-trump-luring-party-impeachment-battle-ulterior-motive",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ],
+    "obj_thepresi_becomes-doj-epstein-first": [
+     "republican",
+     "first"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "first"
+    ],
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "House Dems show their hand, tap lawyer with history battling Trump — from impeachment to sanctuary cities",
+   "dek": "House Democrats tap litigator David O&apos;Neil to lead their legal team, setting up investigations, subpoenas and litigation against the Trump White House.",
+   "opening": "House Democrats are signaling they mean business once Congress returns to Washington, D.C., in the new year, tapping a veteran litigator with a history of notching wins against the Trump administration to serve as the House’s top lawyer. Following a historic wave victory in November, Democrats have promised to use their majorities to hold the federal government to account once the 120th Congress is seated. By tapping David O’Neil to serve as House general counsel and pledging to beef up the office’s legal resources, House Minority Leader Hakeem Jeffries, D-N.Y., is taking a step to make good on those promises. O’Neil has a history of sparring with the Trump administration and, at times, coming out on top. ‘LAWYER UP’: DEMS IMMEDIATELY PUT TRUMP ON NOTICE AMID REPUBLICANS' MIDTERM BLOODBATH In July, for instance, O’Neil represented New York Times journalists as they pushed back against Department of Justice efforts to obtain phone records and grand jury testimony tied to reporting on security concerns surrounding Trump’s new Air Force One jet, according to his law firm’s announcement. He also represented former acting Attorney General Sally Yates, pushing back against potential Trump administration restrictions on her congressional testimony regarding Russian election interference and her conversations with White House officials about then-national security advisor Michael Flynn. SUPREME COURT URGED TO DEFANG ‘CRIMINAL TRAP’ THAT HAS SENT TRUMP OFFICIALS TO PRISON Additionally",
+   "published": "2026-12-24T06:00:00-05:00",
+   "link": "https://www.foxnews.com/politics/house-dems-show-hand-tap-lawyer-history-battling-trump-from-impeachment-sanctuary-cities",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ],
+    "obj_bill_hr-119-11270": [
+     "national",
+     "security"
+    ],
+    "obj_afederal_alabama-congressional-court-gop": [
+     "supreme",
+     "congressional"
+    ],
+    "obj_afederal_alabama-congressional-court-maps": [
+     "supreme",
+     "congressional"
+    ],
+    "obj_congress_chip-congress-export-passes": [
+     "congress",
+     "restrictions"
+    ],
+    "obj_congress_106-1300-boebert-congress": [
+     "congress",
+     "immediately"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Retiring GOP senator reveals the one phone call he'd take after leaving Washington",
+   "dek": "Sen. Steve Daines told Fox News Digital he&apos;d take a 2028 call from a President-elect Marco Rubio as Republicans float him to lead Commerce.",
+   "opening": "FIRST ON FOX: Montana Sen. Steve Daines is leaving Washington, D.C., behind for his beloved Montana, exiting a grinding career at the peak of his political powers. But even in retirement from political life after 14 years in Congress, Daines, ever the shrewd operator, has his eyes set on the future. As the mounted bucks that once adorned his office walls and other congressional mementos were packed away for the long trip back to Montana, Daines told Fox News Digital in an exclusive interview that there's one phone call he'd still take. RUBIO, WHEN ASKED IF HE WILL STAY AT STATE DEPARTMENT AS 2028 PRESIDENTIAL RACE LOOMS, SAYS 'I LOVE THIS JOB' \"In ‘28, if Marco Rubio or somebody is elected president of the United States,and the phone rang, you got to take the phone call about the possibility of serving in a new administration if you have something to offer there,\" Daines told Fox News Digital. Precisely which job Daines would want remains an open question. Republicans on the Hill have reportedly floated him as an ideal fit atop the Commerce Department to replace current Secretary Howard Lutnick, who is embroiled in the still-unfurling Nvidia scandal. Daines is not thumbing the scale of which job he’d pick up the phone for, either, but noted that in the end, a \"yes\" to that hypothetical call would ultimately be determined by the deep roots in the Treasure State and one voice that’s been with him for four decades. LUTNICK FACES SENATE GRILLING OVER NVIDIA CHIP EXPORTS: 'A FULL ",
+   "published": "2026-12-24T05:00:36-05:00",
+   "link": "https://www.foxnews.com/politics/retiring-gop-senator-reveals-one-phone-call-hed-take-after-leaving-washington",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_congress_benefit-changing-congress-life": [
+     "life",
+     "congress"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "first",
+     "years",
+     "states"
+    ],
+    "obj_congress_approval-congress-extension-final": [
+     "powers",
+     "congress"
+    ],
+    "obj_congress_chip-congress-export-passes": [
+     "congress",
+     "chip"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "After Democrats won big in the midterms, there could be more swing states in 2028",
+   "dek": "With the presidential election kick-off looming and a significant midterm election shift toward Democrats in the rearview mirror, the map of swing states may be evolving.",
+   "opening": "With the presidential election kick-off looming and a significant midterm election shift toward Democrats in the rearview mirror, the map of swing states may be evolving.",
+   "published": "2026-12-24T04:48:04-05:00",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6078525/after-democrats-won-big-in-the-midterms-there-could-be-more-swing-states-in-2028",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Rechargeable hand warmers recalled over risk of injury, death from fire",
+   "dek": "Thousands of CLAM rechargeable hand warmers were recalled over lithium-ion battery overheating that can ignite, posing fire and burn hazards.",
+   "opening": "CLAM Outdoors is recalling thousands of rechargeable hand warmers over the potential for serious injury or death from fire and burn hazards, according to federal regulators. About 3,000 CLAM-branded Rechargeable Hand Warmers were recalled in the U.S., the Consumer Product Safety Commission said in its recall notice. The devices were sold on the CLAM website, as well as at retail stores nationwide — including Scheels, Cabela’s and Dick’s Sporting Goods — from September 2023 through March 2024 for about $50. MORE THAN 100,000 PORTABLE POWER BANKS RECALLED OVER FIRE, BURN RISK \"The lithium-ion battery and electrical components in the recalled hand warmers can overheat and ignite, posing a risk of serious injury or death from fire and burn hazards,\" the recall notice reads. No injuries have been reported thus far in connection with the recalled products. Consumers are urged to stop using the recalled hand warmers immediately and contact CLAM Outdoors for a full refund or $50 in store credit. The hand warmers are gray with blue and were sold in packs of two that can be magnetically joined together with a charging cable. The items have a USB-C port to charge the built-in lithium-ion batteries, adjustable-heat settings, LED indicator lights on the hard plastic shell and a silicone lanyard. MORE THAN 1.8 MILLION CASES OF WAFFLE HOUSE, WENDY'S BISCUITS RECALLED OVER LISTERIA CONTAMINATION The white \"CLAM\" logo is printed on the top of the hand warmers and on the product packaging. Mod",
+   "published": "2026-12-24T03:13:48-05:00",
+   "link": "https://www.foxbusiness.com/lifestyle/clam-rechargeable-hand-warmers-recalled-fire-risk",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "tariffs": [
+     "refund"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Federal judge tosses lawsuit seeking to block Trump's Miami presidential library",
+   "dek": "U.S. District Judge Rodolfo Ruiz tossed a challenge to Trump&apos;s proposed downtown Miami presidential library, noting plans remain in preliminary stages.",
+   "opening": "A federal judge on Wednesday tossed a lawsuit seeking to block President Donald Trump ’s proposed presidential library in Miami, finding that the plaintiffs failed to prove the project would directly harm them. The lawsuit, filed in May by a Miami-based nonprofit, a college student and two nearby residents, argued that transferring public land to Trump's presidential library foundation would unconstitutionally benefit the president and his family while hurting views, traffic and nearby property values. In an order dismissing the case, U.S. District Judge Rodolfo Ruiz wrote that the challengers failed to show how the proposed 47-story tower would cause them \"actual and imminent harm.\" \"Just because you dislike something doesn't mean you can sue to stop it from happening,\" Ruiz wrote. TRUMP’S WHITE HOUSE BALLROOM FOES FACE ‘VERY TOUGH ARGUMENT’ AT SUPREME COURT, LEGAL EXPERTS SAY Ruiz also noted that the project remains in its preliminary stages, adding that social media renderings shared by Trump and his family do not amount to actual architectural plans. \"Plaintiffs have not shown that construction of the presidential library has advanced beyond preliminary planning stages,\" Ruiz wrote. \"Whether it ends up as a 47-story tower with a full-size Air Force One in the lobby remains to be seen,\" he added. In March, Trump shared an animated video on Truth Social showing renderings of the proposed library, slated for a roughly 2.6-acre waterfront site in downtown Miami and near Trump",
+   "published": "2026-12-24T03:04:08-05:00",
+   "link": "https://www.foxnews.com/politics/trump-miami-presidential-library-lawsuit-dismissed",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_afederal_alabama-congressional-court-gop": [
+     "supreme",
+     "tosses"
+    ],
+    "obj_afederal_dismisses-florida-judge-lawsuit": [
+     "judge",
+     "lawsuit",
+     "library"
+    ]
+   },
+   "baseline": false
+  }
+ ],
+ "log": []
+}
