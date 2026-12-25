@@ -1,13 +1,13 @@
 # Newsroom digest — 2026-12-25
 
-Register: 301 objects · this scan: 0 new, 2 seen again, 0 returned.
+Register: 301 objects · this scan: 0 new, 3 seen again, 0 returned.
 
 ## Queued for drafting (0)
 - (nothing cleared the bar)
 
 ## Permanence breaks (went silent while unresolved)
-- **Protect College Sports Act of 2026 — Senate the motion (Motion Agreed to)** — bill · voted · holder: the Senate · formed 2026-12-20 · 0 outlets (peak 0) · `obj_bill_s-119-4668` · silent 0d after 67 scans
-- **National Defense Authorization Act for Fiscal Year 2027 — Senate cloture on the motion to proceed (Cloture on the Motion to Proceed Rejected)** — bill · voted · holder: the Senate · formed 2026-12-20 · 0 outlets (peak 0) · `obj_bill_s-119-4784` · silent 0d after 20 scans
+- **Protect College Sports Act of 2026 — Senate the motion (Motion Agreed to)** — bill · voted · holder: the Senate · formed 2026-12-20 · 0 outlets (peak 0) · `obj_bill_s-119-4668` · silent 0d after 68 scans
+- **National Defense Authorization Act for Fiscal Year 2027 — Senate cloture on the motion to proceed (Cloture on the Motion to Proceed Rejected)** — bill · voted · holder: the Senate · formed 2026-12-20 · 0 outlets (peak 0) · `obj_bill_s-119-4784` · silent 0d after 21 scans
 - **US spy powers are set for a temporary extension as Congress gives final approval** — vote · voted · holder: Congress · formed 2026-12-20 · 4 outlets (peak 4) · `obj_congress_approval-congress-extension-final` · silent 5d after 5 scans
 
 ## Returned after a break

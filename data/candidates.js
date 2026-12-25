@@ -1,15 +1,15 @@
 // Auto-generated — legislative: scripts/fetch-activity.js · news: scripts/fetch-news.js
-// 2026-12-25T01:29:07.969Z · 14 legislative + 7 news (GDELT, 3d)
+// 2026-12-25T10:50:56.732Z · 14 legislative + 5 news (GDELT, 3d)
 // Consumed by the admin-surface 📡 newsroom → PrismDB.importCandidates
 window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-221",
     "source": "legislative",
-    "ts": 1798162117493,
+    "ts": 1798195838764,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-221",
-      "salience": 0.81,
+      "salience": 0.809,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/221",
       "votes": [
         {
@@ -262,11 +262,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_s-119-4784",
     "source": "legislative",
-    "ts": 1798162117493,
+    "ts": 1798195838764,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "s-119-4784",
-      "salience": 0.801,
+      "salience": 0.8,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4784",
       "votes": [
         {
@@ -535,11 +535,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-2913",
     "source": "legislative",
-    "ts": 1798162117493,
+    "ts": 1798195838764,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-2913",
-      "salience": 0.796,
+      "salience": 0.794,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2913",
       "votes": [
         {
@@ -807,11 +807,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hjres-119-210",
     "source": "legislative",
-    "ts": 1798162117493,
+    "ts": 1798195838764,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hjres-119-210",
-      "salience": 0.768,
+      "salience": 0.766,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/210",
       "votes": [
         {
@@ -1062,11 +1062,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-213",
     "source": "legislative",
-    "ts": 1798162117493,
+    "ts": 1798195838764,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-213",
-      "salience": 0.76,
+      "salience": 0.758,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/213",
       "votes": [
         {
@@ -1318,11 +1318,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hjres-119-213",
     "source": "legislative",
-    "ts": 1798162117493,
+    "ts": 1798195838764,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hjres-119-213",
-      "salience": 0.737,
+      "salience": 0.735,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/213",
       "votes": [
         {
@@ -1565,11 +1565,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-204",
     "source": "legislative",
-    "ts": 1798162117493,
+    "ts": 1798195838764,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-204",
-      "salience": 0.715,
+      "salience": 0.714,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/204",
       "votes": [
         {
@@ -1810,11 +1810,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_s-119-4668",
     "source": "legislative",
-    "ts": 1798162117493,
+    "ts": 1798195838764,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "s-119-4668",
-      "salience": 0.701,
+      "salience": 0.699,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
       "votes": [
         {
@@ -2198,11 +2198,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-2347",
     "source": "legislative",
-    "ts": 1798162117493,
+    "ts": 1798195838764,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-2347",
-      "salience": 0.667,
+      "salience": 0.665,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
       "votes": [
         {
@@ -2725,11 +2725,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-11270",
     "source": "legislative",
-    "ts": 1798162117493,
+    "ts": 1798195838764,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-11270",
-      "salience": 0.567,
+      "salience": 0.565,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
       "votes": [
         {
@@ -3250,11 +3250,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-197",
     "source": "legislative",
-    "ts": 1798162117492,
+    "ts": 1798195838763,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-197",
-      "salience": 0.49,
+      "salience": 0.488,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/197",
       "votes": [
         {
@@ -3507,11 +3507,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-7008",
     "source": "legislative",
-    "ts": 1798162117493,
+    "ts": 1798195838764,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-7008",
-      "salience": 0.48,
+      "salience": 0.478,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/7008",
       "votes": [
         {
@@ -3764,11 +3764,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-9340",
     "source": "legislative",
-    "ts": 1798162117493,
+    "ts": 1798195838763,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-9340",
-      "salience": 0.444,
+      "salience": 0.443,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9340",
       "votes": [
         {
@@ -4021,11 +4021,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-185",
     "source": "legislative",
-    "ts": 1798162117493,
+    "ts": 1798195838764,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-185",
-      "salience": 0.413,
+      "salience": 0.411,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/185",
       "votes": [
         {
@@ -4276,12 +4276,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_blanche-deadline-epstein",
     "source": "news",
-    "ts": 1798162147967,
+    "ts": 1798195856730,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.849,
+      "salience": 0.79,
       "articles": [
         {
           "title": "Blanche Faces Epstein File Deadline Thursday",
@@ -4375,12 +4375,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_becomes-bill-changes",
     "source": "news",
-    "ts": 1798162147967,
+    "ts": 1798195856729,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.519,
+      "salience": 0.46,
       "articles": [
         {
           "title": "A 5 - year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law",
@@ -4425,12 +4425,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_congress-enforcement-existing",
     "source": "news",
-    "ts": 1798162147967,
+    "ts": 1798195856729,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.464,
+      "salience": 0.405,
       "articles": [
         {
           "title": "White House stresses enforcement of existing laws as Congress seeks AI safeguards",
@@ -4468,12 +4468,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_committee-hearing-hegseth",
     "source": "news",
-    "ts": 1798162147967,
+    "ts": 1798195856729,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.38,
+      "salience": 0.321,
       "articles": [
         {
           "title": "Senate Committee Summons Hegseth For Iran Hearing",
@@ -4525,12 +4525,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_elect-historic-michigan",
     "source": "news",
-    "ts": 1798162147968,
+    "ts": 1798195856730,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.38,
+      "salience": 0.321,
       "articles": [
         {
           "title": "Michigan Senator - Elect To Swear In On Historic Quran",
@@ -4571,106 +4571,6 @@ window.PRISM_CANDIDATES = [
     },
     "title": "Michigan Senator - Elect To Swear In On Historic Quran",
     "summary": "2026-12-22 kwhn.iheart.com: Michigan Senator - Elect To Swear In On Historic Quran\n2026-12-22 wjno.iheart.com: Michigan Senator - Elect To Swear In On Historic Quran\n2026-12-22 650keni.iheart.com: Michigan Senator - Elect To Swear In On Historic Quran\n2026-12-22 wsyr.iheart.com: Michigan Senator - Elect To Swear In On Historic Quran\n2026-12-22 wgiram.iheart.com: Michigan Senator - Elect To Swear In On Historic Quran",
-    "framingDraft": null,
-    "suggestedAxes": null,
-    "prevalentAxisGuess": null,
-    "members": [],
-    "bills": [],
-    "fitness": null,
-    "status": "new"
-  },
-  {
-    "cid": "cand_news_bill-congress-defense",
-    "source": "news",
-    "ts": 1798162147967,
-    "raw": {
-      "method": "gdelt_docapi_v1",
-      "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
-      "timespan": "3d",
-      "salience": 0.251,
-      "articles": [
-        {
-          "title": "What at stake for military pay as defense policy bill stalls in Congress",
-          "url": "https://www.wmtw.com/article/whats-at-stake-for-military-pay-as-defense-policy-bill-stalls-in-congress/74763810",
-          "domain": "wmtw.com",
-          "seendate": "2026-12-22T06:30:00Z",
-          "image": "https://kubrick.htvapps.com/vidthumb/83403757-d71a-4f47-acf8-1cfb9a5a81ec/f290a1b5-a236-438a-a86d-ee5fdf30a59b.jpg?crop=1xw%3A0.84375xh%3Bcenter%2Ctop"
-        },
-        {
-          "title": "What at stake for military pay as defense policy bill stalls in Congress",
-          "url": "https://www.wapt.com/article/whats-at-stake-for-military-pay-as-defense-policy-bill-stalls-in-congress/74763810",
-          "domain": "wapt.com",
-          "seendate": "2026-12-22T06:30:00Z",
-          "image": "https://kubrick.htvapps.com/vidthumb/83403757-d71a-4f47-acf8-1cfb9a5a81ec/f290a1b5-a236-438a-a86d-ee5fdf30a59b.jpg?crop=1xw%3A0.84375xh%3Bcenter%2Ctop"
-        },
-        {
-          "title": "What at stake for military pay as defense policy bill stalls in Congress",
-          "url": "https://www.ksbw.com/article/whats-at-stake-for-military-pay-as-defense-policy-bill-stalls-in-congress/74763810",
-          "domain": "ksbw.com",
-          "seendate": "2026-12-22T04:00:00Z",
-          "image": "https://kubrick.htvapps.com/vidthumb/83403757-d71a-4f47-acf8-1cfb9a5a81ec/f290a1b5-a236-438a-a86d-ee5fdf30a59b.jpg?crop=1xw%3A0.84375xh%3Bcenter%2Ctop"
-        },
-        {
-          "title": "What at stake for military pay as defense policy bill stalls in Congress",
-          "url": "https://www.mynbc5.com/article/whats-at-stake-for-military-pay-as-defense-policy-bill-stalls-in-congress/74763810",
-          "domain": "mynbc5.com",
-          "seendate": "2026-12-22T04:00:00Z",
-          "image": "https://kubrick.htvapps.com/vidthumb/83403757-d71a-4f47-acf8-1cfb9a5a81ec/f290a1b5-a236-438a-a86d-ee5fdf30a59b.jpg?crop=1xw%3A0.84375xh%3Bcenter%2Ctop"
-        }
-      ]
-    },
-    "title": "What at stake for military pay as defense policy bill stalls in Congress",
-    "summary": "2026-12-22 wmtw.com: What at stake for military pay as defense policy bill stalls in Congress\n2026-12-22 wapt.com: What at stake for military pay as defense policy bill stalls in Congress\n2026-12-22 ksbw.com: What at stake for military pay as defense policy bill stalls in Congress\n2026-12-22 mynbc5.com: What at stake for military pay as defense policy bill stalls in Congress",
-    "framingDraft": null,
-    "suggestedAxes": null,
-    "prevalentAxisGuess": null,
-    "members": [],
-    "bills": [],
-    "fitness": null,
-    "status": "new"
-  },
-  {
-    "cid": "cand_news_alaska-appeals-court",
-    "source": "news",
-    "ts": 1798162147967,
-    "raw": {
-      "method": "gdelt_docapi_v1",
-      "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
-      "timespan": "3d",
-      "salience": 0.251,
-      "articles": [
-        {
-          "title": "Alaska appeals court dismisses Trump lawsuit over Peltola win",
-          "url": "https://www.wmtw.com/article/appeals-court-dismisses-trump-administration-lawsuit-to-block-peltola-win-alaska-senate-race/74765424",
-          "domain": "wmtw.com",
-          "seendate": "2026-12-22T06:30:00Z",
-          "image": "https://kubrick.htvapps.com/htv-prod/images/e846e1c5-0f90-4d91-b97a-b568a30b2ca5.jpg?crop=1.00xw%3A0.846xh%3B0%2C0.0601xh"
-        },
-        {
-          "title": "Alaska appeals court dismisses Trump lawsuit over Peltola win",
-          "url": "https://www.wapt.com/article/appeals-court-dismisses-trump-administration-lawsuit-to-block-peltola-win-alaska-senate-race/74765424",
-          "domain": "wapt.com",
-          "seendate": "2026-12-22T06:30:00Z",
-          "image": "https://kubrick.htvapps.com/htv-prod/images/e846e1c5-0f90-4d91-b97a-b568a30b2ca5.jpg?crop=1.00xw%3A0.846xh%3B0%2C0.0601xh"
-        },
-        {
-          "title": "Appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race",
-          "url": "https://www.winchesterstar.com/associated_press/washington/appeals-court-dismisses-trump-administration-lawsuit-to-block-peltola-win-in-alaska-senate-race/article_bf98f4ab-5258-5f8d-aabe-aaa90ce10ba1.html",
-          "domain": "winchesterstar.com",
-          "seendate": "2026-12-22T06:30:00Z",
-          "image": "https://bloximages.newyork1.vip.townnews.com/winchesterstar.com/content/tncms/assets/v3/editorial/3/a1/3a122f8d-8f25-52f3-87a3-dcc1709d6f99/6b29d3b230489.image.jpg?crop=1763%2C926%2C0%2C124"
-        },
-        {
-          "title": "Appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race",
-          "url": "https://www.dailygazette.com/leader_herald/ap/national/appeals-court-dismisses-trump-administration-lawsuit-to-block-peltola-win-in-alaska-senate-race/article_45b0fac6-8f2b-553c-b482-0a84bd2a6c7e.html",
-          "domain": "dailygazette.com",
-          "seendate": "2026-12-22T04:00:00Z",
-          "image": "https://bloximages.chicago2.vip.townnews.com/dailygazette.com/content/tncms/assets/v3/editorial/b/7b/b7b532ba-c4eb-5281-bbfa-7651bf118e40/6b29d3258e159.image.jpg?crop=1763%2C926%2C0%2C124"
-        }
-      ]
-    },
-    "title": "Alaska appeals court dismisses Trump lawsuit over Peltola win",
-    "summary": "2026-12-22 wmtw.com: Alaska appeals court dismisses Trump lawsuit over Peltola win\n2026-12-22 wapt.com: Alaska appeals court dismisses Trump lawsuit over Peltola win\n2026-12-22 winchesterstar.com: Appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race\n2026-12-22 dailygazette.com: Appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race",
     "framingDraft": null,
     "suggestedAxes": null,
     "prevalentAxisGuess": null,
