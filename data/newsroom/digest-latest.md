@@ -1,20 +1,20 @@
-# Newsroom digest — 2026-12-25
+# Newsroom digest — 2026-12-26
 
-Register: 301 objects · this scan: 0 new, 1 seen again, 0 returned.
+Register: 302 objects · this scan: 1 new, 0 seen again, 0 returned.
 
 ## Queued for drafting (0)
 - (nothing cleared the bar)
 
 ## Permanence breaks (went silent while unresolved)
-- **Protect College Sports Act of 2026 — Senate the motion (Motion Agreed to)** — bill · voted · holder: the Senate · formed 2026-12-20 · 0 outlets (peak 0) · `obj_bill_s-119-4668` · silent 0d after 70 scans
-- **National Defense Authorization Act for Fiscal Year 2027 — Senate cloture on the motion to proceed (Cloture on the Motion to Proceed Rejected)** — bill · voted · holder: the Senate · formed 2026-12-20 · 0 outlets (peak 0) · `obj_bill_s-119-4784` · silent 0d after 23 scans
-- **US spy powers are set for a temporary extension as Congress gives final approval** — vote · voted · holder: Congress · formed 2026-12-20 · 4 outlets (peak 4) · `obj_congress_approval-congress-extension-final` · silent 5d after 5 scans
+- **Upstate New York governments sue Trump over renaming Lake Ontario** — suit · sued · holder: the President · formed 2026-12-20 · 4 outlets (peak 4) · `obj_thepresi_governments-lake-ontario-renaming` · silent 5d after 3 scans
+- **Congress moves to close loopholes allowing advanced US chips to reach China** — vote · voted · holder: Congress · formed 2026-12-21 · 4 outlets (peak 5) · `obj_congress_advanced-allowing-china-chips` · silent 5d after 2 scans
+- **2 alleged members of ShinyHunters hacking group charged with ransom plot against companies** — indictment · charged · holder: ? · formed 2026-12-21 · 3 outlets (peak 3) · `obj_x_against-alleged-charged-companies` · silent 5d after 6 scans
 
 ## Returned after a break
 - none today
 
 ## New objects (all)
-- none
+- **Singapore to Sue Megaspeed Over Chip Smuggling** — suit · sued · holder: ? · formed 2026-12-24 · 10 outlets (peak 10) · `obj_x_chip-megaspeed-singapore-smuggling`
 
 ## Watching (78)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`

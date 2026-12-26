@@ -1,15 +1,15 @@
 // Auto-generated — legislative: scripts/fetch-activity.js · news: scripts/fetch-news.js
-// 2026-12-25T10:50:56.732Z · 14 legislative + 5 news (GDELT, 3d)
+// 2026-12-26T01:24:26.088Z · 14 legislative + 5 news (GDELT, 3d)
 // Consumed by the admin-surface 📡 newsroom → PrismDB.importCandidates
 window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-221",
     "source": "legislative",
-    "ts": 1798195838764,
+    "ts": 1798248232750,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-221",
-      "salience": 0.809,
+      "salience": 0.806,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/221",
       "votes": [
         {
@@ -262,11 +262,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_s-119-4784",
     "source": "legislative",
-    "ts": 1798195838764,
+    "ts": 1798248232750,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "s-119-4784",
-      "salience": 0.8,
+      "salience": 0.797,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4784",
       "votes": [
         {
@@ -535,11 +535,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-2913",
     "source": "legislative",
-    "ts": 1798195838764,
+    "ts": 1798248232750,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-2913",
-      "salience": 0.794,
+      "salience": 0.791,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2913",
       "votes": [
         {
@@ -807,11 +807,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hjres-119-210",
     "source": "legislative",
-    "ts": 1798195838764,
+    "ts": 1798248232750,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hjres-119-210",
-      "salience": 0.766,
+      "salience": 0.764,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/210",
       "votes": [
         {
@@ -1062,11 +1062,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-213",
     "source": "legislative",
-    "ts": 1798195838764,
+    "ts": 1798248232750,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-213",
-      "salience": 0.758,
+      "salience": 0.756,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/213",
       "votes": [
         {
@@ -1318,11 +1318,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hjres-119-213",
     "source": "legislative",
-    "ts": 1798195838764,
+    "ts": 1798248232750,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hjres-119-213",
-      "salience": 0.735,
+      "salience": 0.732,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/213",
       "votes": [
         {
@@ -1565,11 +1565,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-204",
     "source": "legislative",
-    "ts": 1798195838764,
+    "ts": 1798248232750,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-204",
-      "salience": 0.714,
+      "salience": 0.711,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/204",
       "votes": [
         {
@@ -1810,11 +1810,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_s-119-4668",
     "source": "legislative",
-    "ts": 1798195838764,
+    "ts": 1798248232750,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "s-119-4668",
-      "salience": 0.699,
+      "salience": 0.696,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
       "votes": [
         {
@@ -2198,11 +2198,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-2347",
     "source": "legislative",
-    "ts": 1798195838764,
+    "ts": 1798248232750,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-2347",
-      "salience": 0.665,
+      "salience": 0.662,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
       "votes": [
         {
@@ -2725,11 +2725,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-11270",
     "source": "legislative",
-    "ts": 1798195838764,
+    "ts": 1798248232750,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-11270",
-      "salience": 0.565,
+      "salience": 0.562,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
       "votes": [
         {
@@ -3250,11 +3250,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-197",
     "source": "legislative",
-    "ts": 1798195838763,
+    "ts": 1798248232749,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-197",
-      "salience": 0.488,
+      "salience": 0.485,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/197",
       "votes": [
         {
@@ -3507,11 +3507,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-7008",
     "source": "legislative",
-    "ts": 1798195838764,
+    "ts": 1798248232750,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-7008",
-      "salience": 0.478,
+      "salience": 0.476,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/7008",
       "votes": [
         {
@@ -3764,11 +3764,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-9340",
     "source": "legislative",
-    "ts": 1798195838763,
+    "ts": 1798248232749,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-9340",
-      "salience": 0.443,
+      "salience": 0.44,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9340",
       "votes": [
         {
@@ -4021,11 +4021,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-185",
     "source": "legislative",
-    "ts": 1798195838764,
+    "ts": 1798248232750,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-185",
-      "salience": 0.411,
+      "salience": 0.409,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/185",
       "votes": [
         {
@@ -4274,14 +4274,120 @@ window.PRISM_CANDIDATES = [
     "status": "new"
   },
   {
-    "cid": "cand_news_blanche-deadline-epstein",
+    "cid": "cand_news_claims-financial-lockout",
     "source": "news",
-    "ts": 1798195856730,
+    "ts": 1798248266086,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.79,
+      "salience": 0.796,
+      "articles": [
+        {
+          "title": "MLB Claims Seven Years Of Financial Losses Amid Lockout",
+          "url": "https://wlap.iheart.com/content/2026-12-24-mlb-claims-seven-years-of-financial-losses-amid-lockout/",
+          "domain": "wlap.iheart.com",
+          "seendate": "2026-12-24T16:45:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b2d18210f5cb21a5b0280d9?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        },
+        {
+          "title": "MLB Claims Seven Years Of Financial Losses Amid Lockout",
+          "url": "https://newsradio710.iheart.com/content/2026-12-24-mlb-claims-seven-years-of-financial-losses-amid-lockout/",
+          "domain": "newsradio710.iheart.com",
+          "seendate": "2026-12-24T16:45:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b2d18210f5cb21a5b0280d9?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        },
+        {
+          "title": "MLB Claims Seven Years Of Financial Losses Amid Lockout",
+          "url": "https://realradio.iheart.com/content/2026-12-24-mlb-claims-seven-years-of-financial-losses-amid-lockout/",
+          "domain": "realradio.iheart.com",
+          "seendate": "2026-12-24T16:45:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b2d18210f5cb21a5b0280d9?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        },
+        {
+          "title": "MLB Claims Seven Years Of Financial Losses Amid Lockout",
+          "url": "https://powertalk967.iheart.com/content/2026-12-24-mlb-claims-seven-years-of-financial-losses-amid-lockout/",
+          "domain": "powertalk967.iheart.com",
+          "seendate": "2026-12-24T16:45:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b2d18210f5cb21a5b0280d9?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        },
+        {
+          "title": "MLB Claims Seven Years Of Financial Losses Amid Lockout",
+          "url": "https://kxic.iheart.com/content/2026-12-24-mlb-claims-seven-years-of-financial-losses-amid-lockout/",
+          "domain": "kxic.iheart.com",
+          "seendate": "2026-12-24T16:45:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b2d18210f5cb21a5b0280d9?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        },
+        {
+          "title": "MLB Claims Seven Years Of Financial Losses Amid Lockout",
+          "url": "https://wtam.iheart.com/content/2026-12-24-mlb-claims-seven-years-of-financial-losses-amid-lockout/",
+          "domain": "wtam.iheart.com",
+          "seendate": "2026-12-24T16:45:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b2d18210f5cb21a5b0280d9?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        },
+        {
+          "title": "MLB Claims Seven Years Of Financial Losses Amid Lockout",
+          "url": "https://790louisville.iheart.com/content/2026-12-24-mlb-claims-seven-years-of-financial-losses-amid-lockout/",
+          "domain": "790louisville.iheart.com",
+          "seendate": "2026-12-24T16:45:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b2d18210f5cb21a5b0280d9?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        },
+        {
+          "title": "MLB Claims Seven Years Of Financial Losses Amid Lockout",
+          "url": "https://foxsports1070.iheart.com/content/2026-12-24-mlb-claims-seven-years-of-financial-losses-amid-lockout/",
+          "domain": "foxsports1070.iheart.com",
+          "seendate": "2026-12-24T16:45:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b2d18210f5cb21a5b0280d9?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        },
+        {
+          "title": "MLB Claims Seven Years Of Financial Losses Amid Lockout",
+          "url": "https://am1300thezone.iheart.com/content/2026-12-24-mlb-claims-seven-years-of-financial-losses-amid-lockout/",
+          "domain": "am1300thezone.iheart.com",
+          "seendate": "2026-12-24T16:45:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b2d18210f5cb21a5b0280d9?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        },
+        {
+          "title": "MLB Claims Seven Years Of Financial Losses Amid Lockout",
+          "url": "https://991wqik.iheart.com/content/2026-12-24-mlb-claims-seven-years-of-financial-losses-amid-lockout/",
+          "domain": "991wqik.iheart.com",
+          "seendate": "2026-12-24T16:45:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b2d18210f5cb21a5b0280d9?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        },
+        {
+          "title": "MLB Claims Seven Years Of Financial Losses Amid Lockout",
+          "url": "https://wmrn.iheart.com/content/2026-12-24-mlb-claims-seven-years-of-financial-losses-amid-lockout/",
+          "domain": "wmrn.iheart.com",
+          "seendate": "2026-12-24T16:45:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b2d18210f5cb21a5b0280d9?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        },
+        {
+          "title": "MLB Claims Seven Years Of Financial Losses Amid Lockout",
+          "url": "https://twincitiesnewstalk.iheart.com/content/2026-12-24-mlb-claims-seven-years-of-financial-losses-amid-lockout/",
+          "domain": "twincitiesnewstalk.iheart.com",
+          "seendate": "2026-12-24T16:00:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b2d18210f5cb21a5b0280d9?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        }
+      ]
+    },
+    "title": "MLB Claims Seven Years Of Financial Losses Amid Lockout",
+    "summary": "2026-12-24 wlap.iheart.com: MLB Claims Seven Years Of Financial Losses Amid Lockout\n2026-12-24 newsradio710.iheart.com: MLB Claims Seven Years Of Financial Losses Amid Lockout\n2026-12-24 realradio.iheart.com: MLB Claims Seven Years Of Financial Losses Amid Lockout\n2026-12-24 powertalk967.iheart.com: MLB Claims Seven Years Of Financial Losses Amid Lockout\n2026-12-24 kxic.iheart.com: MLB Claims Seven Years Of Financial Losses Amid Lockout\n2026-12-24 wtam.iheart.com: MLB Claims Seven Years Of Financial Losses Amid Lockout",
+    "framingDraft": null,
+    "suggestedAxes": null,
+    "prevalentAxisGuess": null,
+    "members": [],
+    "bills": [],
+    "fitness": null,
+    "status": "new"
+  },
+  {
+    "cid": "cand_news_blanche-deadline-epstein",
+    "source": "news",
+    "ts": 1798248266086,
+    "raw": {
+      "method": "gdelt_docapi_v1",
+      "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
+      "timespan": "3d",
+      "salience": 0.699,
       "articles": [
         {
           "title": "Blanche Faces Epstein File Deadline Thursday",
@@ -4373,14 +4479,57 @@ window.PRISM_CANDIDATES = [
     "status": "new"
   },
   {
-    "cid": "cand_news_becomes-bill-changes",
+    "cid": "cand_news_death-facing-good",
     "source": "news",
-    "ts": 1798195856729,
+    "ts": 1798248266086,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.46,
+      "salience": 0.531,
+      "articles": [
+        {
+          "title": "ICE Officer Facing Lawsuit Over Renee Good Death",
+          "url": "https://1150wima.iheart.com/content/2026-12-25-ice-officer-facing-lawsuit-over-renee-goods-death/",
+          "domain": "1150wima.iheart.com",
+          "seendate": "2026-12-25T12:00:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b2e4b344d600261356451f0?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        },
+        {
+          "title": "ICE Officer Facing Lawsuit Over Renee Good Death",
+          "url": "https://khow.iheart.com/content/2026-12-25-ice-officer-facing-lawsuit-over-renee-goods-death/",
+          "domain": "khow.iheart.com",
+          "seendate": "2026-12-25T12:00:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b2e4b344d600261356451f0?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        },
+        {
+          "title": "ICE Officer Facing Lawsuit Over Renee Good Death",
+          "url": "https://wbhpam.iheart.com/content/2026-12-25-ice-officer-facing-lawsuit-over-renee-goods-death/",
+          "domain": "wbhpam.iheart.com",
+          "seendate": "2026-12-25T12:00:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b2e4b344d600261356451f0?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        }
+      ]
+    },
+    "title": "ICE Officer Facing Lawsuit Over Renee Good Death",
+    "summary": "2026-12-25 1150wima.iheart.com: ICE Officer Facing Lawsuit Over Renee Good Death\n2026-12-25 khow.iheart.com: ICE Officer Facing Lawsuit Over Renee Good Death\n2026-12-25 wbhpam.iheart.com: ICE Officer Facing Lawsuit Over Renee Good Death",
+    "framingDraft": null,
+    "suggestedAxes": null,
+    "prevalentAxisGuess": null,
+    "members": [],
+    "bills": [],
+    "fitness": null,
+    "status": "new"
+  },
+  {
+    "cid": "cand_news_becomes-bill-changes",
+    "source": "news",
+    "ts": 1798248266086,
+    "raw": {
+      "method": "gdelt_docapi_v1",
+      "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
+      "timespan": "3d",
+      "salience": 0.369,
       "articles": [
         {
           "title": "A 5 - year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law",
@@ -4425,12 +4574,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_congress-enforcement-existing",
     "source": "news",
-    "ts": 1798195856729,
+    "ts": 1798248266086,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.405,
+      "salience": 0.314,
       "articles": [
         {
           "title": "White House stresses enforcement of existing laws as Congress seeks AI safeguards",
@@ -4457,120 +4606,6 @@ window.PRISM_CANDIDATES = [
     },
     "title": "White House stresses enforcement of existing laws as Congress seeks AI safeguards",
     "summary": "2026-12-24 wpde.com: White House stresses enforcement of existing laws as Congress seeks AI safeguards\n2026-12-24 wwmt.com: White House stresses enforcement of existing laws as Congress seeks AI safeguards\n2026-12-23 nbcmontana.com: White House stresses enforcement of existing laws as Congress seeks AI safeguards",
-    "framingDraft": null,
-    "suggestedAxes": null,
-    "prevalentAxisGuess": null,
-    "members": [],
-    "bills": [],
-    "fitness": null,
-    "status": "new"
-  },
-  {
-    "cid": "cand_news_committee-hearing-hegseth",
-    "source": "news",
-    "ts": 1798195856729,
-    "raw": {
-      "method": "gdelt_docapi_v1",
-      "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
-      "timespan": "3d",
-      "salience": 0.321,
-      "articles": [
-        {
-          "title": "Senate Committee Summons Hegseth For Iran Hearing",
-          "url": "https://wjno.iheart.com/content/2026-12-22-senate-committee-summons-hegseth-for-iran-hearing/",
-          "domain": "wjno.iheart.com",
-          "seendate": "2026-12-22T18:15:00Z",
-          "image": "https://i.iheart.com/v3/re/assets.getty/6b2aa2d17e5f222210464b6e?ops=gravity(%22north%22),fit(1200,675),quality(65)"
-        },
-        {
-          "title": "Senate Committee Summons Hegseth For Iran Hearing",
-          "url": "https://650keni.iheart.com/content/2026-12-22-senate-committee-summons-hegseth-for-iran-hearing/",
-          "domain": "650keni.iheart.com",
-          "seendate": "2026-12-22T18:15:00Z",
-          "image": "https://i.iheart.com/v3/re/assets.getty/6b2aa2d17e5f222210464b6e?ops=gravity(%22north%22),fit(1200,675),quality(65)"
-        },
-        {
-          "title": "Senate Committee Summons Hegseth For Iran Hearing",
-          "url": "https://kwhn.iheart.com/content/2026-12-22-senate-committee-summons-hegseth-for-iran-hearing/",
-          "domain": "kwhn.iheart.com",
-          "seendate": "2026-12-22T18:15:00Z",
-          "image": "https://i.iheart.com/v3/re/assets.getty/6b2aa2d17e5f222210464b6e?ops=gravity(%22north%22),fit(1200,675),quality(65)"
-        },
-        {
-          "title": "Senate Committee Summons Hegseth For Iran Hearing",
-          "url": "https://wgiram.iheart.com/content/2026-12-22-senate-committee-summons-hegseth-for-iran-hearing/",
-          "domain": "wgiram.iheart.com",
-          "seendate": "2026-12-22T18:15:00Z",
-          "image": "https://i.iheart.com/v3/re/assets.getty/6b2aa2d17e5f222210464b6e?ops=gravity(%22north%22),fit(1200,675),quality(65)"
-        },
-        {
-          "title": "Senate Committee Summons Hegseth For Iran Hearing",
-          "url": "https://wsyr.iheart.com/content/2026-12-22-senate-committee-summons-hegseth-for-iran-hearing/",
-          "domain": "wsyr.iheart.com",
-          "seendate": "2026-12-22T18:15:00Z",
-          "image": "https://i.iheart.com/v3/re/assets.getty/6b2aa2d17e5f222210464b6e?ops=gravity(%22north%22),fit(1200,675),quality(65)"
-        }
-      ]
-    },
-    "title": "Senate Committee Summons Hegseth For Iran Hearing",
-    "summary": "2026-12-22 wjno.iheart.com: Senate Committee Summons Hegseth For Iran Hearing\n2026-12-22 650keni.iheart.com: Senate Committee Summons Hegseth For Iran Hearing\n2026-12-22 kwhn.iheart.com: Senate Committee Summons Hegseth For Iran Hearing\n2026-12-22 wgiram.iheart.com: Senate Committee Summons Hegseth For Iran Hearing\n2026-12-22 wsyr.iheart.com: Senate Committee Summons Hegseth For Iran Hearing",
-    "framingDraft": null,
-    "suggestedAxes": null,
-    "prevalentAxisGuess": null,
-    "members": [],
-    "bills": [],
-    "fitness": null,
-    "status": "new"
-  },
-  {
-    "cid": "cand_news_elect-historic-michigan",
-    "source": "news",
-    "ts": 1798195856730,
-    "raw": {
-      "method": "gdelt_docapi_v1",
-      "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
-      "timespan": "3d",
-      "salience": 0.321,
-      "articles": [
-        {
-          "title": "Michigan Senator - Elect To Swear In On Historic Quran",
-          "url": "https://kwhn.iheart.com/content/2026-12-22-michigan-senator-elect-to-swear-in-on-historic-quran/",
-          "domain": "kwhn.iheart.com",
-          "seendate": "2026-12-22T18:15:00Z",
-          "image": "https://i.iheart.com/v3/re/assets.getty/6b2aaa54b394303debd54c12?ops=gravity(%22north%22),fit(1200,675),quality(65)"
-        },
-        {
-          "title": "Michigan Senator - Elect To Swear In On Historic Quran",
-          "url": "https://wjno.iheart.com/content/2026-12-22-michigan-senator-elect-to-swear-in-on-historic-quran/",
-          "domain": "wjno.iheart.com",
-          "seendate": "2026-12-22T18:15:00Z",
-          "image": "https://i.iheart.com/v3/re/assets.getty/6b2aaa54b394303debd54c12?ops=gravity(%22north%22),fit(1200,675),quality(65)"
-        },
-        {
-          "title": "Michigan Senator - Elect To Swear In On Historic Quran",
-          "url": "https://650keni.iheart.com/content/2026-12-22-michigan-senator-elect-to-swear-in-on-historic-quran/",
-          "domain": "650keni.iheart.com",
-          "seendate": "2026-12-22T18:15:00Z",
-          "image": "https://i.iheart.com/v3/re/assets.getty/6b2aaa54b394303debd54c12?ops=gravity(%22north%22),fit(1200,675),quality(65)"
-        },
-        {
-          "title": "Michigan Senator - Elect To Swear In On Historic Quran",
-          "url": "https://wsyr.iheart.com/content/2026-12-22-michigan-senator-elect-to-swear-in-on-historic-quran/",
-          "domain": "wsyr.iheart.com",
-          "seendate": "2026-12-22T18:15:00Z",
-          "image": "https://i.iheart.com/v3/re/assets.getty/6b2aaa54b394303debd54c12?ops=gravity(%22north%22),fit(1200,675),quality(65)"
-        },
-        {
-          "title": "Michigan Senator - Elect To Swear In On Historic Quran",
-          "url": "https://wgiram.iheart.com/content/2026-12-22-michigan-senator-elect-to-swear-in-on-historic-quran/",
-          "domain": "wgiram.iheart.com",
-          "seendate": "2026-12-22T18:15:00Z",
-          "image": "https://i.iheart.com/v3/re/assets.getty/6b2aaa54b394303debd54c12?ops=gravity(%22north%22),fit(1200,675),quality(65)"
-        }
-      ]
-    },
-    "title": "Michigan Senator - Elect To Swear In On Historic Quran",
-    "summary": "2026-12-22 kwhn.iheart.com: Michigan Senator - Elect To Swear In On Historic Quran\n2026-12-22 wjno.iheart.com: Michigan Senator - Elect To Swear In On Historic Quran\n2026-12-22 650keni.iheart.com: Michigan Senator - Elect To Swear In On Historic Quran\n2026-12-22 wsyr.iheart.com: Michigan Senator - Elect To Swear In On Historic Quran\n2026-12-22 wgiram.iheart.com: Michigan Senator - Elect To Swear In On Historic Quran",
     "framingDraft": null,
     "suggestedAxes": null,
     "prevalentAxisGuess": null,
