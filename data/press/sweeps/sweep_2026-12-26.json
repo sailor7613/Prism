@@ -1,0 +1,1138 @@
+{
+ "schema": "press/sweep/v1",
+ "date": "2026-12-26",
+ "index": "roster",
+ "objects": [
+  "blockade",
+  "bypass",
+  "chips",
+  "diesel",
+  "diesel-cargo",
+  "dollar",
+  "dyed-diesel",
+  "eu-stocks",
+  "exit-poll",
+  "farm-relief",
+  "fed",
+  "forever-war",
+  "gecf",
+  "ghost-fleet",
+  "gulf-pact",
+  "heating-oil",
+  "hormuz",
+  "housing",
+  "iran",
+  "iran-strikes",
+  "iran-terms",
+  "iran-war",
+  "iron-gate",
+  "june-mou",
+  "me-sen",
+  "midterms",
+  "refining-margin",
+  "russia-sanctions",
+  "shutdown",
+  "tariffs",
+  "tx-sen",
+  "venezuela",
+  "war-cost",
+  "war-funding",
+  "war-powers",
+  "wh-memo"
+ ],
+ "registerObjects": 35,
+ "route": "press-sweep.py on the GitHub Action (keyless; captions via yt-dlp, non-fatal)",
+ "publications": {
+  "daily-show": {
+   "station": "LI",
+   "items": 2,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCwWhs_6x42TyRM4Wstoq8HA"
+   ],
+   "note": null
+  },
+  "al-jazeera": {
+   "station": "LI",
+   "items": 25,
+   "hits": 3,
+   "feeds": [
+    "www.aljazeera.com/xml/rss/all.xml"
+   ],
+   "note": null
+  },
+  "ms-now": {
+   "station": "LI",
+   "items": 15,
+   "hits": 7,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCaXkIU1QidjPwiAYu6GcHjg"
+   ],
+   "note": null
+  },
+  "npr-pbs": {
+   "station": "LI",
+   "items": 30,
+   "hits": 2,
+   "feeds": [
+    "feeds.npr.org/1001/rss.xml",
+    "feeds.npr.org/1014/rss.xml",
+    "www.pbs.org/newshour/feeds/rss/headlines"
+   ],
+   "note": null
+  },
+  "atlantic": {
+   "station": "LI",
+   "items": 7,
+   "hits": 0,
+   "feeds": [
+    "www.theatlantic.com/feed/all/"
+   ],
+   "note": null
+  },
+  "the-close": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "odd-lots": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "surveillance": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "bloomberg-streams": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "breaking-points": {
+   "station": "LP+RP",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCDRIjKy6eZOvKtOELtTdeUA"
+   ],
+   "note": null
+  },
+  "secular-talk": {
+   "station": "LP",
+   "items": 1,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCldfgbzNILYZA4dmDt4Cd6A"
+   ],
+   "note": null
+  },
+  "hasan": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCnI_h3e6b5jGLfly2SY57SA"
+   ],
+   "note": null
+  },
+  "chapo": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "note": "no feed on file — add `feeds` to the roster entry"
+  },
+  "tcn": {
+   "station": "RP",
+   "items": 2,
+   "hits": 1,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCjjBjVc0b1cIpNGEeZtS2lg"
+   ],
+   "note": null
+  },
+  "freepress": {
+   "station": "RP",
+   "items": 3,
+   "hits": 1,
+   "feeds": [
+    "www.thefp.com/feed"
+   ],
+   "note": null
+  },
+  "tim-dillon": {
+   "station": "RP",
+   "items": 0,
+   "hits": 0,
+   "note": "no feed on file — add `feeds` to the roster entry"
+  },
+  "nyt": {
+   "station": "LI",
+   "items": 42,
+   "hits": 5,
+   "feeds": [
+    "rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/World.xml",
+    "feeds.simplecast.com/54nAGcIl"
+   ],
+   "note": null
+  },
+  "fox": {
+   "station": "RI?",
+   "items": 34,
+   "hits": 24,
+   "feeds": [
+    "moxie.foxnews.com/google-publisher/latest.xml",
+    "moxie.foxnews.com/google-publisher/politics.xml",
+    "moxie.foxnews.com/google-publisher/world.xml",
+    "moxie.foxbusiness.com/google-publisher/latest.xml"
+   ],
+   "note": null
+  },
+  "grayzone": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "thegrayzone.com/feed/"
+   ],
+   "note": null
+  },
+  "shapiro": {
+   "station": "RP",
+   "items": 2,
+   "hits": 1,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCxUQLGMbb2cI8CqiwZ0WhAQ"
+   ],
+   "note": null
+  },
+  "kirk": {
+   "station": "RP",
+   "items": 2,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCVrK_pMRp_q8IelpfUCTGLQ"
+   ],
+   "note": null
+  },
+  "bad-faith": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "badfaith.libsyn.com/rss"
+   ],
+   "note": null
+  }
+ },
+ "queue": [
+  {
+   "title": "They Became Symbols This Year",
+   "dek": "Senior editor Freya Sanders looks back at Free Press stories about individuals who represent something so much bigger than themselves.",
+   "opening": "When does the story of an individual become the story of our times? You&#8217;ll have found a hundred answers to that question in our pages this year: when they do something so brutal that it shocks the nation; when they make us really think about what we&#8217;re teaching our daughters; when they ignite a trend that worms its way into the eyes and ears and minds of young men. Between now and the new year, instead of your morning Front Page, you will receive a roundup from a different Free Press editor of the stories we&#8217;ve published this year that have most moved them, or made them think. (You&#8217;ll also get a great brand-new story every afternoon.) I&#8217;m kicking it off, with a series of stories about people who became symbols, for better or worse. They sparked cultural conversations we needed to have, or heralded a political shift we didn&#8217;t know was coming. If you missed any of these stories, print them out and settle in. They&#8217;ve become only more relevant as the year&#8217;s gone on. I suppose every Jane Doe whose case captures the public&#8217;s attention is an everywoman, but it felt especially true in the debate over the Cornell 7. The personal essay Larissa Phillips contributed to the conversation is about so much more than the decision of one 20-year-old woman to walk into a frat house and have sex with two guys, only for the drug-filled situation to escalate into what the men might describe as an orgy, and what Jane Doe described, in a lawsuit ",
+   "published": "2026-12-26T11:01:52+00:00",
+   "link": "https://www.thefp.com/p/they-became-symbols-this-year",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+   "dek": "USS Hershel &#039;Woody&#039; Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.",
+   "opening": "",
+   "published": "2026-12-26T09:35:41+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "fed": [
+     "warsh"
+    ],
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Matthew West on the Growing Backlash Against Christian Artists",
+   "dek": "Christian music is finding a new audience, but artists who openly express their faith can still face cultural backlash. On this holiday episode of Morning Wire, Christian singer-songwriter Matthew West discusses his new album, \"Jesus Is King,\" the growing popularity of Christian entertainment among younger listeners, and the pressure to stay quiet about controversial beliefs. He also shares how a humorous song about modesty nearly got him canceled, why Christian music should confront life's struggles without losing its message of hope, and the advice Billy Graham gave him about sharing his fai",
+   "opening": "",
+   "published": "2026-12-26T09:30:07+00:00",
+   "link": "https://www.youtube.com/watch?v=75QXyt9VjOg",
+   "videoId": "75QXyt9VjOg",
+   "publication": "shapiro",
+   "source": "shapiro",
+   "station": "RP",
+   "matched": {
+    "obj_x_anxiety-doechii-gotye-sample": [
+     "singer",
+     "song"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "ICE Expanded a Detention Center. Is It New York’s ‘Alligator Alcatraz’?",
+   "dek": "The temporary structure near Buffalo has been compared to a tent and has 100 beds for women. Immigration and Customs Enforcement has defended its push for more space.",
+   "opening": "",
+   "published": "2026-12-26T08:00:11+00:00",
+   "link": "https://www.nytimes.com/2026/12/26/nyregion/ice-tents-immigration-buffalo.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_afederal_administration-again-enforcement-fema": [
+     "immigration",
+     "enforcement"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The identity thief may be after your 401(k), not your credit card",
+   "dek": "An unfamiliar bank account linked to your 401(k) could be the first red flag of retirement fraud. Kurt &quot;CyberGuy&quot; Knutsson shares warning signs to check.",
+   "opening": "When was the last time you checked the bank account linked to your 401(k)? If you're like most people, you probably pay a lot more attention to how your investments are performing. However, one of the earliest warning signs of 401(k) fraud could have nothing to do with your investment returns. Let's say you receive an email from your retirement plan provider saying someone added a new bank account. You haven't switched banks or requested a withdrawal. In fact, your retirement balance looks about the same as it did yesterday. Should you be concerned? Absolutely. Someone could be trying to change where your retirement money goes before requesting a withdrawal. Catching that change early could give you a chance to stop the transaction before your money leaves the account. Here's what I'd check the next time you sign in to your 401(k) and how you can better protect the money you've spent years working for. NEW! Free live CyberGuy class: Is Your New Tech Spying on You? 5 Ways to Fight Back Did you unwrap a new gadget over the holidays? Whether it’s a new phone, smart TV or fitness tracker, your favorite tech could be watching, listening and tracking more than you think. Join Kurt \"CyberGuy\" Knutsson Saturday, January 16, at 11 AM ET / 8 AM PT as he walks you through five easy ways to take back your privacy. No tech skills required! You’ll also get a free printable privacy checklist and access to the class recording. Reserve your free spot today at CyberGuyLive.com.' YOUR CREDIT CA",
+   "published": "2026-12-26T06:34:29-05:00",
+   "link": "https://www.foxnews.com/tech/identity-thief-may-after-your-401k-not-your-credit-card",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "years"
+    ],
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "fight",
+     "fraud"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "War and inflation define uncertain future prospects for Iranians",
+   "dek": "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.",
+   "opening": "",
+   "published": "2026-12-26T06:26:45+00:00",
+   "link": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "MICHAEL RUIZ: Inside the seven hours that turned JonBenet Ramsey's disappearance into a mystery",
+   "dek": "John Ramsey found JonBenet Ramsey in the basement more than seven hours after Patsy Ramsey&apos;s 911 call reporting a kidnapping at their Boulder home.",
+   "opening": "Six-year-old pageant star JonBenet Ramsey was discovered dead in her family's Boulder, Colorado, home 30 years ago Saturday — more than seven hours after her mother called 911 to report a kidnapping in one of America's most famous unsolved cases. One of the first police officers on the scene had stood outside the very room where her father would eventually discover her body. But he never opened the door. As new leadership in the city police department and county district attorney's office say they're confident the cold case can be solved, here's a timeline of the JonBenet Ramsey case from 30 years ago: MICHAEL RUIZ: JONBENÉT RAMSEY'S FATHER CHALLENGES DA AFTER REPORT SAYS FAMILY SHOULDN'T HAVE BEEN CLEARED The Ramseys host a Christmas party. During the party, someone placed a 911 call and hung up before speaking with the operator. Police later said they believed this had been a misdial by a guest attempting to make a long-distance call. Bill McReynolds, a neighbor with a long white beard, dressed up as Santa Claus. His wife, Janet, accompanied him as Mrs. Claus. Although police ruled \"Santa Bill\" out as a suspect, the couple's own Christmastime tragedy had eerie parallels that prompted speculation about their involvement. Their 9-year-old daughter had been abducted alongside a friend exactly 22 years to the day before JonBenet would be found dead. In the morning, JonBenet and her 9-year-old brother Burke open presents at the family's home. They play with their toys, spend tim",
+   "published": "2026-12-26T06:00:32-05:00",
+   "link": "https://www.foxnews.com/us/michael-ruiz-inside-seven-hours-turned-jonbenet-ramsey-disappearance-mystery",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "hours",
+     "first"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "years"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Snake bites, DJ gigs and toddler trouble: The Trump administration's wildest viral moments of 2026",
+   "dek": "Marco Rubio memes show him in the Oval Office in doctored photos, capping a year of viral Trump administration moments that hijacked the internet.",
+   "opening": "Snake wrangling, wedding DJ gigs and impromptu babysitting aren't exactly in the job descriptions of Washington's most powerful officials. But in 2026, members of the Trump administration found themselves going viral for reasons that had little to do with their day jobs. Here's a look back at some of the year's wildest, funniest and most unexpected political moments. Ahead of a January midterm kickoff speech near Des Moines, Trump paused his visit to the Machine Shed restaurant in Urbandale, Iowa, when a diner asked, \"Can I pray for you real quick?\" Trump immediately replied, \"Absolutely! Come on. Let’s go,\" bowing his head as the man prayed for his wisdom and protection to a chorus of \"Amens\" and applause from the packed dining room. HOW MARCO RUBIO IS RIDING LAUGHTER AND MEMES TO SOCIAL MEDIA DOMINANCE Rubio went viral in May for stepping behind a DJ booth at a family wedding and hyping up the crowd. The video, posted by White House Deputy Chief of Staff Dan Scavino on X, shows Rubio wearing headphones and standing behind a DJ setup, leaning over the controls as music plays and guests dance nearby. At several points, he pumps his fist, nods along to the beat and appears to cue up the next track, drawing cheers from people gathered around the booth. Trump briefly turned on his Grandpa skills when a toddler wandered toward the edge of the platform at a August 5 tax-policy event at the Red Rock Casino Resort and Spa in Las Vegas. WHO WANTS THEIR CHILD TO BE A MILLIONAIRE? TRUM",
+   "published": "2026-12-26T06:00:07-05:00",
+   "link": "https://www.foxnews.com/politics/snake-bites-dj-gigs-toddler-trouble-trump-administrations-wildest-viral-moments-2026",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "US warship spotted near Cuba as military tensions escalate",
+   "dek": "US Navy warship Hershel &quot;Woody&quot; Williams was spotted off the Cuban coast as tensions rise amid fears of a US strike.",
+   "opening": "",
+   "published": "2026-12-26T05:16:38+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "fed": [
+     "warsh"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Santa missed a few things? Save up to 76% on what you really wanted",
+   "dek": "Put your Christmas gift cards to good use with gifts for yourself, from tech and kitchen upgrades to fitness gear, winter fashion and more.",
+   "opening": "You spent the season finding just the right gift for everyone on your list: the neighbors, the relatives, the friend who has everything. Now it's your turn. Maybe there's a gift card tucked in a Christmas card. Or maybe nobody guessed the one thing you really wanted. Either way, the after-Christmas sales are the time to buy it. Tech, home goods, kitchen upgrades and fitness gear are all marked down. Pick something that makes your day a little easier, gives you a new hobby to enjoy or just makes you smile. You've earned it. Apple AirTag 4-pack: $79 (20% off) Amazon Echo Dot: $50 (50% off) Beats Solo 4: $100 (50% off) Belkin portable power bank with USB-C cable: $47 (15% off) Original price: $100 Want to know how much you're actually moving each day? The Fitbit Inspire 3 makes it easy to keep tabs, without having to think about it. Just slip it on your wrist— it tracks your heart rate around the clock and recognizes 40 kinds of exercise, including walking, golf, swimming and yoga. It also keeps an eye on your sleep, so you can get a better sense of what's helping you sleep well, and what's keeping you up. Original price: $70 Tired of hunting for something to watch? The newest Amazon Fire TV Stick plugs into your TV and brings all of your favorite movies and TV shows together. With Alexa+, just say what you're in the mood for, like a Western or last night's game, and it pulls up. You can even play popular games on your TV with no console needed. Original price: $249 Apple's AirP",
+   "published": "2026-12-26T05:00:00-05:00",
+   "link": "https://www.foxnews.com/deals/best-christmas-gifts-give-yourself",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_block-game-ncaa-playoff": [
+     "tech",
+     "game"
+    ],
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Body of missing 5-year-old boy recovered in water near Staten Island home, police say",
+   "dek": "Shawnelliott Caldwell, 5, was found dead in the water off Navy Pier Court hours after vanishing from his Staten Island home on Christmas Day, police said.",
+   "opening": "A 5-year-old boy who went missing from his Staten Island home on Christmas Day has been found dead, authorities confirmed. The New York Police Department told Fox News Digital that the boy, identified as Shawnelliott Caldwell, was found Friday evening, hours after he was reported missing. The NYPD issued an alert earlier Friday saying Caldwell was last seen just after noon walking eastbound on Prospect Street on Staten Island. THREE MISSING TEENS LOCATED AFTER VANISHING FROM NEW JERSEY TRAIN STATION Authorities said no criminality is suspected at this time in connection with Caldwell's death. Caldwell's body was recovered in the water off Navy Pier Court, down the block from his Prospect Street home, at about 7:25 p.m. Friday, sources told the New York Post. The outlet reported that Caldwell was autistic and nonverbal , and that his disappearance set off a massive search. GEORGIA FIREFIGHTER GOES OVERBOARD FROM CRUISE SHIP BALCONY ON FAMILY TRIP, LEAVING WIFE SEEKING ANSWERS A family friend told the Post that Caldwell was captured on a Ring camera \"walking down the block, but we didn't know to where.\" Caldwell's father, Shawn, pleaded for the community's help finding his son in an interview with PIX11. \"He might be screeching or making noises or whatever,\" he told the station. \"He sings 'Wheels on the Bus' and he doesn't talk a lot. He's asking for milk and juice and lollipops. That's what he's asking for right now.\" The NYPD said additional information would be released when",
+   "published": "2026-12-26T04:09:54-05:00",
+   "link": "https://www.foxnews.com/us/body-missing-5-year-old-boy-recovered-water-near-staten-island-home-police-say",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ],
+    "obj_afederal_court-footage-home-ilhan": [
+     "home",
+     "search"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Previously deported illegal migrant wanted in fatal hit-and-run that killed father of four in Texas",
+   "dek": "A deported migrant faces a warrant in the fatal Spring, Texas hit-and-run that killed a father of four, and his wife and daughter face charges.",
+   "opening": "A previously deported illegal migrant is wanted in a fatal hit-and-run that killed a 32-year-old father of four in Spring, Texas. Authorities have also arrested his wife and daughter for allegedly helping hide the vehicle. David Vazquez Solis, who was deported from the United States in 2018, faces a felony warrant for failure to stop and render aid causing death in the Dec. 7 crash that killed Braeden Jacob, according to Harris County Constable Mark Herman. Jacob leaves behind four children, including a 1-month-old baby, Herman said during a news conference Thursday. According to authorities, Jacob was riding a motorcycle when a white Toyota Corolla pulled in front of him, forcing him to lay his bike down before the vehicle ran him over. He was transported to a local hospital, where he was pronounced dead. ICE URGES NORTH CAROLINA TO KEEP ILLEGAL IMMIGRANT CHARGED IN TRIPLE-FATAL HIT-AND-RUN BEHIND BARS The driver fled the scene, police said. Investigators identified a person of interest within 48 hours and used Flock cameras and other surveillance video to track down the vehicle and identify Solis as the alleged driver. Solis' wife, Rosalinda Vazquez, and daughter, Josephine Popoca, were both charged with tampering with evidence after deputies found them hiding at a family member's residence. Herman said surveillance video showed Vazquez following Solis and the vehicle believed to be involved in the crash. Both women were initially unforthcoming before admitting they helped ",
+   "published": "2026-12-26T02:30:24-05:00",
+   "link": "https://www.foxnews.com/us/previously-deported-illegal-migrant-wanted-fatal-hit-and-run-killed-father-four-texas",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_against-alleged-charged-companies": [
+     "alleged",
+     "charged"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "‘World bribery financial’: WATCH Trump family's $500M crypto deal UNFOLD",
+   "dek": "In early 2026, a Wall Street Journal report revealed an Abu Dhabi royal and government official’s secret purchase of a $500 million stake in World Liberty Financial, the Trump family’s crypto venture, four days before President Trump’s second inauguration. New reporting from ProPublica finds that Trump and his sons made hundreds of millions of dollars when investors in Trump’s crypto firm, World Liberty Financial, reached digital accounts that acted as ‘a Venmo account’ for the president and his sons. World Liberty Financial denies that any influence or access were peddled for money. MS NOW lo",
+   "opening": "",
+   "published": "2026-12-26T00:30:18+00:00",
+   "link": "https://www.youtube.com/watch?v=7iFhG-MgpVQ",
+   "videoId": "7iFhG-MgpVQ",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ],
+    "obj_x_148-coaches-fbs-fired": [
+     "report",
+     "million"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "BREAKING: People Had Fun at Our Christmas Party. Tucker Responds.",
+   "dek": "Watch the full conversation here: https://www.youtube.com/watch?v=DGy0dUwb_V0 Watch more here: https://watchtcn.co/49CDF2t #TuckerCarlson #Epstein #Trump #government #news #breaking #politics #podcast #veto",
+   "opening": "",
+   "published": "2026-12-26T00:00:21+00:00",
+   "link": "https://www.youtube.com/watch?v=jeeP7rSzs14",
+   "videoId": "jeeP7rSzs14",
+   "publication": "tcn",
+   "source": "tcn",
+   "station": "RP",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "news"
+    ],
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "veto",
+     "epstein"
+    ],
+    "obj_thepresi_becomes-doj-epstein-first": [
+     "epstein",
+     "veto"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Kim Jong Un touts 'civilized life' at new ski resort opening near Chinese border",
+   "dek": "Kim Jong Un marked the opening of the Samjiyon ski resort with his wife and daughter Kim Ju Ae, as state media touted a &quot;level of civilized life.&quot;",
+   "opening": "North Korean leader Kim Jong Un celebrated the opening of a new North Korean ski resort on Thursday using state media to showcase the \"level of civilized life\" he promises for the country. During the Christmas Eve visit to the Bukpo Taesan District Ski and Cultural Resort in Samjiyon near the border with China , Kim hailed the opening as an accomplishment of \"a high level of qualification,\" according to the Korean Central News Agency, or KCNA. Kim also cast the project as proof of the ruling Workers' Party's revolutionary construction push. KIM JONG UN OVERSEES CRUISE MISSILE LAUNCHES FROM PRIZED NEW NORTH KOREAN WARSHIP \"He hoped that the area will be renowned as an attractive ski resort conducive to the promotion of the physical training of the DPRK people and their civilized life,\" KCNA said, referring to the Democratic People's Republic of Korea. Kim was photographed at the resort alongside his wife and teenage daughter, believed to be Kim Ju Ae, who has increasingly appeared beside her father at high-profile events and is reportedly being primed as his successor. Images released Saturday by state media also showed Ju Ae carving down the slope in a long leather coat, pulling up before her parents and cheering military brass. The launch extends a building blitz of resorts, water parks and apartment complexes Kim has pursued since taking power in 2011. KIM JONG UN CALLS FOR NORTH KOREA TO BUILD 2 LARGE WARSHIPS PER YEAR IN MAJOR NAVAL EXPANSION PUSH: REPORT The projects are",
+   "published": "2026-12-25T23:11:58-05:00",
+   "link": "https://www.foxnews.com/world/kim-jong-un-touts-civilized-life-new-ski-resort-opening-near-chinese-border",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "fed": [
+     "warsh"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Maddow: Hegseth’s future is ‘looking REALLY DIM’",
+   "dek": "After Congress failed to pass a defense spending bill for the first time in 65 years, MS NOW’s Rachel Maddow breaks down what that says about Defense Secretary Pete Hegseth’s future. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/",
+   "opening": "",
+   "published": "2026-12-25T23:00:29+00:00",
+   "link": "https://www.youtube.com/shorts/fSeYZ2CKKqA",
+   "videoId": "fSeYZ2CKKqA",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "first",
+     "years"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
+   "dek": "Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.",
+   "opening": "",
+   "published": "2026-12-25T22:56:26+00:00",
+   "link": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "diesel": [
+     "hormuz",
+     "strait of"
+    ],
+    "hormuz": [
+     "hormuz"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Bills quarterback Josh Allen does something out of character and reveals his NFL coach of the year endorsement",
+   "dek": "Josh Allen says Joe Brady needs to be in the coach of the year conversation after the Bills&apos; 24-20 comeback win over the Broncos in Denver on Friday.",
+   "opening": "Buffalo Bills quarterback Josh Allen is living the dream. And he is obviously glad his coach Joe Brady is in it. Allen delivered a stunning come-from-behind victory for the Bills over the Denver Broncos on Friday, when he threw a game-winning 46-yard touchdown pass to D.J. Moore with only 20 seconds remaining in the game. The Bills thus escaped Denver with a 24-20 victory that served as a not insignificant retribution for last January's franchise-altering playoff loss to the Broncos at the same venue. CLICK HERE FOR MORE OUTKICK SPORTS COVERAGE And afterward the plaudits were mostly centered around Allen's near-perfect 291-yard and 3-TD performance that was in sharp and dramatic contrast to that fateful playoff loss in which he threw 3 TDs but also threw 2 interceptions and lost 2 fumbles. \"That's why you play this game to have these moments,\" Allen said. \"To be in the fourth quarter on Christmas Day, down a score, and throw a bomb for a touchdown. That's literally what dreams are made of.\" That is quite a drastic difference to Allen's nightmare last January when he finished that loss and was seen at his locker stall and even at his news conference wiping away tears. So, what was the difference for the Bills in general and the Buffalo offense in particular this game and perhaps this season so far? ZERO BS. JUST DAKICH. TAKE THE DON'T @ ME PODCAST ON THE ROAD. DOWNLOAD NOW! Allen thinks it's Brady. \"I don't like advocating for awards,\" Allen said, \"but, I mean, Joe Brady needs",
+   "published": "2026-12-25T22:10:07-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/bills-quarterback-josh-allen-reveals-nfl-coach-year-endorsement",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_block-game-ncaa-playoff": [
+     "playoff",
+     "game"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Virginia doctor shot, beaten with hammer allegedly by ex-patient who left behind chilling manifesto: police",
+   "dek": "Police say a Virginia doctor was shot and beaten with a small sledgehammer outside Reston Hospital before fighting back and tackling his alleged attacker.",
+   "opening": "A Virginia doctor was shot in the back and beaten with a small sledgehammer Wednesday after a man who claimed to be a former patient allegedly waited nearly five hours for him in a hospital parking lot, according to officials. The suspect was identified as Jonathan John Heiser, 58, of Ashburn, who was later found with an extensive cache of weapons at the scene, including multiple firearms, handheld weapons and magazines, the Fairfax County Police Department (FCPD) said. Officials said police also found a several-page manifesto detailing grievances over a 2020 back treatment and blaming the 42-year-old physician for complications during his recovery. \"This was a premeditated murder plan,\" Assistant Chief Rachel Levy said Thursday during a press conference. UNITEDHEALTHCARE CEO BRIAN THOMPSON'S 'PREMEDITATED' ATTACK AND SUSPECT LUIGI MANGIONE'S GETAWAY: TIMELINE The incident happened outside Reston Hospital at approximately 3:46 p.m., when Heiser allegedly opened fire from his vehicle before exiting and continuing the attack by beating the doctor with a small sledgehammer, according to FCPD. Despite his injuries, \"the victim fought back and tackled the suspect to the ground,\" police said. Heiser was eventually subdued after two hospital security guards and a nearby bystander witnessed the altercation and immediately helped detain him until police arrived, officials said. The bystander, who helped tackle Heiser and secure both of his handguns, was identified as Mark Dively, a Go",
+   "published": "2026-12-25T21:59:16-05:00",
+   "link": "https://www.foxnews.com/us/virginia-doctor-shot-beaten-hammer-allegedly-ex-patient-chilling-manifesto-police",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_apologizes-brian-ceo-family": [
+     "luigi",
+     "mangione",
+     "victim",
+     "unitedhealthcare"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "DOJ exposes Rep. Robert Garcia's Epstein files claim, says Democrat looked at records twice in 11 months",
+   "dek": "The Department of Justice says Rep. Robert Garcia visited its Epstein files room twice, calling his records push &quot;performative political theatre.&quot;",
+   "opening": "The Department of Justice rebuked Rep. Robert Garcia, D-Calif., on Christmas Eve over his demand for additional Jeffrey Epstein records, telling the incoming House Oversight Committee chairman he has visited the department’s unredacted reading room only twice in the past 11 months. In a Dec. 24 letter, Associate Attorney General Stanley E. Woodward Jr. pushed back against Garcia’s assertion that the administration is withholding documents in violation of federal law. Woodward argued Garcia’s claim that Oversight Democrats have \"used every tool at our disposal to uncover the truth about Jeffrey Epstein’s crimes\" rings hollow given his limited review of the records. \"You came to view the documents twice, and your latest visit was ten months ago,\" Woodward wrote. \"You have thus made use of fewer than one percent of the more than 200 business days during which the files have been available for viewing.\" HOUSE VOTES TO OVERRIDE TRUMP VETO OF EPSTEIN FILES BILL, SENDS MEASURE TO SENATE Woodward added in a footnote that only 59 House members and two senators have inspected the files during that span, characterizing Garcia’s criticism as \"much more like performative political theatre than serious truth seeking.\" The exchange follows Garcia’s Dec. 17 letter to Attorney General Todd Blanche demanding FBI interview reports, charging memos and records referencing President Donald Trump. The request came after Congress voted 415-5 in the House and 98-1 in the Senate to override Trump’s ve",
+   "published": "2026-12-25T21:42:18-05:00",
+   "link": "https://www.foxnews.com/politics/doj-exposes-rep-robert-garcia-epstein-files-claim-democrat-looked-records-twice-11-months",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files"
+    ],
+    "obj_bill_hr-119-185": [
+     "epstein",
+     "files"
+    ],
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "veto",
+     "override",
+     "epstein"
+    ],
+    "obj_thepresi_becomes-doj-epstein-first": [
+     "epstein",
+     "veto",
+     "override"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "WHAT WE KNOW about potential U.S. intervention in Cuba",
+   "dek": "American forces based in Cuba are conducting military exercises, prompting questions as to whether the Trump administration is planning military intervention in the country. MS NOW’s David Rohde has the latest on what we know. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here",
+   "opening": "",
+   "published": "2026-12-25T21:15:31+00:00",
+   "link": "https://www.youtube.com/shorts/M7fnqRhpNZg",
+   "videoId": "M7fnqRhpNZg",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Social media celebrates Christmas by watching ex-Big Leaguers Jose Canseco and John Rocker beefing on X",
+   "dek": "John Rocker and Jose Canseco traded barbs on X Christmas Day, and the AI bot Grok didn&apos;t hesitate to pick a winner in their cage fight question.",
+   "opening": "While most people spent Christmas Day with family, opening presents, eating, and watching football, at least a few kept one eye on the unfolding social media show between ex-Big Leaguers John Rocker and Jose Canseco . It all started when Rocker, a player not known to shy away from controversy or confrontation, wished everyone a Merry Christmas ... THE CRAIG CARTON SHOW–UNFILTERED, UNAPOLOGETIC AND UNMISSABLE. DOWNLOAD HIS DAILY PODCAST NOW! ...So long as they speak English. Well, at least one person was not happy about the former Braves pitcher's Christmas message — I think we can all go out on a limb and assume it was the last part — and that person was Jose Canseco. Canseco offered his rebuttal in the replies. Oh. It's on. Anyone hiding from their family and perusing X was eating it up after just those two salvos. This continued to escalate, and if that surprises you, then you must be unfamiliar with these two. But, boy, this went from 0 to \"Hey Grok, which of us would win in a cage fight?\" faster than even I was expecting. Alright, this might be one of the funniest uses for AI I've ever seen. Grok gave us the tale of the tape, and it didn't even hesitate to take Rocker in this hypothetical cage bout. SIGN UP FOR THE DAILY OUTKICK NEWSLETTER I do think Grok might have its own beef with Jose Canseco. What a weird dig to throw in previous experiences with combat sports. Yeah, we all know it was a rough showing, but usually AI is a bit more tactful with its answers. Maybe Cans",
+   "published": "2026-12-25T21:07:32-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/social-media-celebrates-christmas-watching-ex-big-leaguers-jose-canseco-john-rocker-beefing-x",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know",
+     "fight"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "High Housing Costs Are Giving Rise to Multigenerational Living",
+   "dek": "Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.",
+   "opening": "",
+   "published": "2026-12-25T21:05:57+00:00",
+   "link": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_congress_big-bring-congress-costs": [
+     "high",
+     "costs"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Scotland's proposed school guidance could push Christmas carols out of assemblies, Christian group warns",
+   "dek": "Christian Concern warns &quot;Silent Night&quot; and &quot;O Come All Ye Faithful&quot; may vanish from Scottish school assemblies under new guidance on religious observance.",
+   "opening": "Traditional Christmas carols, including centuries-old hymns like \"Silent Night\" and \"O Come All Ye Faithful,\" could soon be pushed out of school assemblies in Scotland under new rules proposed by the government, a Christian advocacy group warned. The Scottish government sparked controversy after opening a public consultation earlier this year, running through Jan. 19, on draft statutory guidance for religious observance in non-denominational state schools, which critics argue restricts Christian worship and communal singing. Government officials, however, insist the proposal does not ban Christmas carols and still respects Scotland's Christian traditions . Under the proposed guidance, more than 2,000 non-denominational schools would be required to exclude worship from religious observance, including Bible readings and the singing of Christian hymns, potentially affecting numerous traditional Christmas carols. PARENTS CHALLENGE MASSACHUSETTS SCHOOL DISTRICT OVER 'HOLIDAY-FREE' DECORATION RULE IN CLASSROOMS \"It is not appropriate for religious observance in non-denominational schools to include worship, whereas in denominational schools worship is an integral part of religious observance,\" the draft guidance states. \"Schools should ensure that pupils are not asked to express or affirm a particular religious belief through these readings or songs.\" The guidance would replace non-statutory advice from 2017 and is tied to the Children (Withdrawal from Religious Education and Amend",
+   "published": "2026-12-25T20:43:40-05:00",
+   "link": "https://www.foxnews.com/world/scotland-proposed-school-guidance-push-christmas-carols-assemblies-christian-group-warns",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "states",
+     "running"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump 'THUMPED everywhere' and America 250th co-opt | WATCH Nicolle's Best Takes of 2026: Part 2",
+   "dek": "MS NOW’s Deadline: White House looks back at 2026. From Trump taking center stage at the America 250th kickoff and Jack Smith’s warning to White House press access and the fallout from the midterm elections, watch the best moments from Deadline: White House with Nicolle Wallace. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Subscribe to MS NOW’s We the People Newsletter for exclusive content from your favorite MS NOW anchors. Sign up now for free at https://ms.now/joinus MS NOW is the go-to destination for domestic and international",
+   "opening": "",
+   "published": "2026-12-25T20:30:11+00:00",
+   "link": "https://www.youtube.com/watch?v=BxqRzQaGfew",
+   "videoId": "BxqRzQaGfew",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Bills comeback to beat Broncos in Christmas thriller as Josh Allen shines, take control of AFC's top seed",
+   "dek": "Josh Allen&apos;s 46-yard TD to DJ Moore capped a Christmas Day comeback as the Buffalo Bills beat the Denver Broncos 24-20, boosting their AFC playoff hopes.",
+   "opening": "The rematch from last year's thrilling AFC Divisional playoffs between the Denver Broncos and the Buffalo Bills lived up to the hype. The only difference? The outcome was different. The Bills won 24-20 over the Broncos on Friday at Empower Field at Mile High, getting redemption for their heartbreaking playoff loss last year. In addition to getting some revenge and providing some more late-game drama, the Bills improved to 13-2 and are now in the drivers' seat for the No. 1 seed in the AFC. THE CRAIG CARTON SHOW–UNFILTERED, UNAPOLOGETIC AND UNMISSABLE. DOWNLOAD HIS DAILY PODCAST NOW! Getting the No. 1 seed in your respective conference greatly improves the chances of reaching the Super Bowl, as six of the 12 teams who have received the top seed since the playoffs expanded to 14 teams have made the big game. Josh Allen connected with DJ Moore late in the fourth quarter on a 46-yard touchdown to put the dagger in the Broncos late, completing their thrilling Christmas Day comeback. The Broncos dropped to 11-4 with the loss but are still up on the 9-5 Kansas City Chiefs in the AFC West. Both Allen and Bo Nix had strong games. Allen completed 26 of 39 passes for 291 yards and three touchdowns, while rushing for 25 yards. Nix completed 28 of 36 passes for 311 yards and one touchdown. Khalil Shakir hauled in seven passes for 103 yards and one touchdown while Moore caught three passes for 70 yards and a touchdown. The first quarter was fairly simple: Each team had a possession, and ea",
+   "published": "2026-12-25T20:27:59-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/bills-comeback-beat-broncos-christmas-thriller-josh-allen-shines-take-control-afc-top-seed",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_block-game-ncaa-playoff": [
+     "playoff",
+     "game"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
+   "dek": "After the Nvidia scandal, new export controls and a check on smuggling should extend the U.S. lead by nearly two months, according to experts and a New York Times analysis.",
+   "opening": "",
+   "published": "2026-12-25T20:18:50+00:00",
+   "link": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "export control",
+     "nvidia"
+    ],
+    "obj_congress_chip-congress-export-passes": [
+     "chip",
+     "export"
+    ],
+    "obj_thehouse_aftermath-bill-controls-export": [
+     "export",
+     "controls",
+     "nvidia"
+    ],
+    "obj_x_chip-megaspeed-singapore-smuggling": [
+     "chip",
+     "smuggling"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "911 caller detained after woman found shot dead on Texas highway on Christmas morning",
+   "dek": "Darian Ozan faces a murder charge after a woman was fatally shot on Christmas morning on Grand Parkway East, the Montgomery County Sheriff&apos;s Office says.",
+   "opening": "A 29-year-old man was in custody on a first-degree felony murder charge after deputies in Texas found a woman fatally shot on Christmas morning, according to the Montgomery County Sheriff's Office. The sheriff's office said a man called 911 around 7 a.m. Christmas morning to report a shooting in the 6700 block of Grand Parkway East, also known as SH 99. Responding deputies discovered a woman with multiple gunshot wounds outside a vehicle, where Montgomery County Hospital District medics pronounced her dead. Investigators detained the caller, Darian Ozan, 29, and booked him into the Montgomery County Jail on a murder charge, listed as a first-degree felony, the agency said. The sheriff's office told Fox News Digital Ozan is scheduled to appear before a magistrate for a formal bond hearing Saturday morning with bond set at $500,000. Officials added that a booking photo will be released on social media once it is completed. TEXAS MAN ACCUSED OF SHOOTING EX TO DEATH IN FRONT OF THEIR KIDS AS SHE WAS MAKING FOOD FOR THANKSGIVING Detectives and crime scene investigators are leading the inquiry, and officials have not disclosed a motive, the relationship between Ozan and the victim or the victim's identity pending next-of-kin notification. Sheriff Wesley Doolittle announced the investigation on Facebook and asked for prayers for the victim's family and responding personnel. \"Our Christmas morning began with the tragic news of a homicide near SH 99 and US 59,\" Doolittle wrote. TEXAS ",
+   "published": "2026-12-25T19:37:26-05:00",
+   "link": "https://www.foxnews.com/us/911-caller-detained-woman-found-shot-dead-texas-highway-christmas-morning",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_block-game-ncaa-playoff": [
+     "block",
+     "texas"
+    ],
+    "obj_x_apologizes-brian-ceo-family": [
+     "hearing",
+     "family",
+     "victim"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
+   "dek": "Vladimir Putin ordered 286,000 citizens conscripted in 2027, a 10% jump from 2026, according to The Moscow Times, as a U.S.-brokered truce in Ukraine frays.",
+   "opening": "Russian President Vladimir Putin signed a decree Friday ordering 286,000 citizens conscripted for mandatory military service in 2027, a 10% jump, or 25,000 more conscripts than in 2026, according to The Moscow Times. The order instructs Russian authorities, regional executive bodies and draft commissions to hit targets under the year-round conscription system introduced in 2026. It arrived on Christmas Day as a U.S.-brokered holiday truce in Ukraine showed signs of fraying. At 286,000, the call-up would be Russia’s second-largest in a decade, trailing only 2025’s 295,000 recruits, a total that included 160,000 during the spring draft and 135,000 in the autumn. Conscription climbed from roughly 260,000 a year before the February 2022 invasion to 277,000 in 2023 and 283,000 in 2024, backed by electronic summons penalties including foreign travel bans and frozen bank accounts. PUTIN'S WAR DEATH TOLL REPORTEDLY TOPS 700,000 AS RUSSIA SCRAMBLES FOR RECRUITS Officials have tied the expansion to wider security pressure rather than a single front. State Duma Defense Committee Chairman Col. Gen. Andrey Kartapolov previously pointed to new units facing Finland in the Leningrad Military District, and Putin warned in December of continued military infrastructure growth near NATO’s newest members. Manpower strain is also showing up on the contract side. Defense Minister Andrey Belousov said Dec. 17 that more than 400,000 people signed contracts in 2026, though reporting on those figures e",
+   "published": "2026-12-25T18:22:46-05:00",
+   "link": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thepenta_committee-hearing-hegseth-iran": [
+     "committee",
+     "summons"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount",
+   "dek": "The Caribbean nation is withdrawing its diplomats from Havana and downgrading more than 50 years of ties with Cuba amid mounting U.S. military tensions.",
+   "opening": "Trinidad and Tobago is withdrawing its diplomatic personnel from Cuba and immediately downgrading relations with Havana as tensions mount over the prospect of a U.S. military intervention on the island. The Ministry of Foreign and CARICOM Affairs announced the decision Thursday, emphasizing that the move does not signal a breakdown in consular relations and that the Caribbean nation \"reaffirms its friendship with the Cuban people.\" \"The measure being adopted today relates exclusively to diplomatic relations between the two States and will be implemented in accordance with international law . This decision does not imply the breakdown of consular relations,\" the ministry said. COLOMBIA EXPELS CUBAN, NICARAGUAN DIPLOMATS ON DEADLINE AS TRUMP WARNS OF ‘FAILED NATION’ The ministry added that it would continue to safeguard Trinidad and Tobago citizens and students living in Cuba. Similarly, Cuban nationals legally living, working or studying in Trinidad and Tobago will retain rights and protections guaranteed by the Constitution, officials said. The move marks a dramatic departure from more than 50 years of diplomatic ties established in 1972. It also signals Trinidad and Tobago’s growing alignment with U.S. policy over its traditional united stance of solidarity and non-intervention with the Caribbean Community (CARICOM). In October, Trinidad and Tobago was the only one of the 15 CARICOM member states to vote against a United Nations resolution calling for an end to the U.S. emba",
+   "published": "2026-12-25T18:15:50-05:00",
+   "link": "https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "years",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Justice Denied: 4 environmental cases GUTTED by Trump's DOJ you should know",
+   "dek": "MS NOW Senior Investigative Reporter Carol Leonnig is examining how the Trump administration dismantled the Justice Department unit responsible for enforcing environmental laws — and what that means for communities across the country. Her investigation is a multipart series that asks the question: How did this happen? MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journal",
+   "opening": "",
+   "published": "2026-12-25T18:00:10+00:00",
+   "link": "https://www.youtube.com/watch?v=uu96OfPuivA",
+   "videoId": "uu96OfPuivA",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "NFL officiating under scrutiny after penalties and missed calls shape Packers vs Bears outcome",
+   "dek": "A disputed roughing the punter call and fumble ruling fueled the Chicago Bears&apos; Christmas Day win, and Green Bay Packers coach Matt LaFleur had questions.",
+   "opening": "It is a loser's lament as old as time to blame the officiating for affecting the outcome of a game, and that's where the Green Bay Packers could be now after their loss Friday to the Chicago Bears . The Bears clinched a playoff berth with the Christmas Day victory over the rival Packers and congratulations are appropriate for all the responsible parties. So ... Congratulations to the Bears players. Congratulations to the Bears coaching staff. And congratulations to the game officials who helped the Bears. Fine, so I'm taking some editorial liberties by including the striped ones among those responsible for the outcome of the game, but anyone who watched understands the officials played a role. And that role was significantly to the benefit of the Bears and to the detriment of the Packers. It was so obvious that it became a narrative on the Netflix broadcast. \"...You play against the other team,\" Netflix game analyst Luke Kuechly noted. \"Sometimes you play against the fans. And the refs are also part of the game.\" They definitely were part of this game, particularly in affecting Chicago's first two touchdowns. CLICK HERE FOR MORE OUTKICK SPORTS COVERAGE It began, but definitely did not end, when the Packers stopped the Bears on third down on the game's first drive, forcing a Bears punt. But a roughing the punter call gave the Bears an automatic first down. On replay, the Netflix broadcasters said they thought it should have been running into the punter because the Chicago rush",
+   "published": "2026-12-25T17:21:14-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/nfl-officiating-scrutiny-penalties-missed-calls-shape-packers-bears-outcome",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "running"
+    ],
+    "obj_x_block-game-ncaa-playoff": [
+     "playoff",
+     "game"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "‘Was it worth it?’: Nancy Pelosi’s daughter asks her about the toll politics took on their family",
+   "dek": "In MS NOW presents “Hello, Goodbye: A New Congress,” director and executive producer Alexandra Pelosi sits down with her mother, House Speaker Emerita Nancy Pelosi, to discuss the toll life in public service has taken on their family. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day cl",
+   "opening": "",
+   "published": "2026-12-25T16:17:02+00:00",
+   "link": "https://www.youtube.com/shorts/mxC4Ovw7s38",
+   "videoId": "mxC4Ovw7s38",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_congress_benefit-changing-congress-life": [
+     "life",
+     "congress"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump Cabinet’s ‘LIES and SMEARS’ against longtime ally | 2026 MAJOR developments",
+   "dek": "MS NOW hosts and guests react to President Trump ramping up his trade war with Canada in 2026. MS NOW’s Alex Tabet asked Canadians in Toronto what they thought about Trump’s “disastrous” trade war. Meanwhile, Canadian Prime Minister Mark Carney rejected Trump's executive order to rename Lake Ontario to \"Lake America.\" Plus, as Canada targeted $20 billion in U.S. imports with retaliatory tariffs, Former Deputy Canadian Prime Minister Chrystia Freeland joined Katy Tur with a warning about the state of democracy in the U.S. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW",
+   "opening": "",
+   "published": "2026-12-25T16:00:29+00:00",
+   "link": "https://www.youtube.com/watch?v=Qj5rGDYtifg",
+   "videoId": "Qj5rGDYtifg",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "tariffs": [
+     "tariff"
+    ],
+    "obj_thepresi_governments-lake-ontario-renaming": [
+     "lake",
+     "ontario"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Ford sued over Bronco Sport carbon monoxide deaths after recall involving 704,000 vehicles",
+   "dek": "Two federal wrongful-death lawsuits in Ohio accuse Ford over carbon monoxide deaths in a 2021 Bronco Sport as a 704,152-vehicle recall awaits a remedy expected in August 2027.",
+   "opening": "Ford Motor Company is facing two federal wrongful-death lawsuits in Ohio after the deaths of two college students found inside a 2021 Ford Bronco Sport after the automaker announced a 704,152-vehicle carbon monoxide recall . The families of Luke Reimer and Mary Mich, 20-year-old juniors at Franciscan University of Steubenville, filed separate complaints Monday, Dec. 21, in U.S. District Court for the Southern District of Ohio, Eastern Division (Reimer v. Ford Motor Company, No. 1:26-cv-01316-MB, and Mich v. Ford Motor Company, No. 1:26-cv-01315-JPH), according to a Business Wire press release from their attorneys at Brewster &amp; De Angelis. Reimer and Mich were found dead Jan. 19, 2026, inside Reimer’s parked 2021 Bronco Sport outside a campus hall. Both complaints cite an autopsy performed at the Cuyahoga County Medical Examiner’s Office concluding they died of carbon monoxide poisoning, while CBS News separately reported that an official at the Jefferson County Medical Examiner’s Office confirmed the carbon monoxide cause of death. FORD RECALLS 704K VEHICLES OVER CARBON MONOXIDE RISK POTENTIALLY LINKED TO 2 DEATHS The lawsuits allege Ford opened an investigation in 2023 into a catalytic converter exhaust defect that can allow carbon monoxide to enter the passenger cabin but closed the review without issuing a warning or remedy. The complaints further allege the families requested production of the vehicle’s faulty catalytic converter. According to the release, legal couns",
+   "published": "2026-12-25T15:44:35-05:00",
+   "link": "https://www.foxbusiness.com/lifestyle/ford-sued-over-bronco-sport-carbon-monoxide-deaths-after-704k-recall",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "lawsuits",
+     "accuse"
+    ],
+    "obj_x_bets-case-convicted-fraud": [
+     "wire",
+     "involving"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
+   "dek": "The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech.",
+   "opening": "",
+   "published": "2026-12-25T15:34:32+00:00",
+   "link": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Cubans find little to celebrate as hardships mount with sanctions and U.S. energy blockade",
+   "dek": "Cubans are ending one of their most difficult years in decades, burdened by a sweeping U.S. energy blockade affecting every aspect of their lives and facing mounting questions over a possible U.S. military intervention.",
+   "opening": "",
+   "published": "2026-12-25T14:47:31-05:00",
+   "link": "https://www.pbs.org/newshour/world/cubans-find-little-to-celebrate-as-hardships-mount-with-sanctions-and-u-s-energy-blockade",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "russia-sanctions": [
+     "sanction"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
+   "dek": "IRGC&apos;s Brigadier General Hossein Mohebbi says Iran would turn U.S. artificial intelligence infrastructure across the Middle East &quot;into ashes.&quot;",
+   "opening": "At a press conference in Tehran Friday, Islamic Revolutionary Guard Corps (IRGC) spokesperson Brigadier General Hossein Mohebbi confirmed Iran would target American artificial intelligence infrastructure across the Middle East if the United States launches another attack. Mohebbi added that Iran would turn that infrastructure \"into ashes\" should hostilities continue, putting hundreds of billions of dollars in U.S. investments at risk. U.S.-linked AI and cloud infrastructure in the Middle East is concentrated heavily in the Persian Gulf, specifically the United Arab Emirates, Bahrain, Saudi Arabia and Qatar and Israel . Mohebbi's remarks followed several statements this week in which President Donald Trump signaled a possible resumption of U.S. strikes on Iran. AMERICA MUST DEFEND OUR DIGITAL INFRASTRUCTURE, HERE AND OVERSEAS, TO WIN THE NEXT WAR In Christmas Eve phone calls from Mar-a-Lago to U.S. troops stationed in the region, Trump told them the U.S. doesn't \"fight to tie.\" Later that same day, Trump told reporters the Iranian regime \"won't be around very long\" if it doesn't change course. He clarified there is no \"immediate plan\" for new strikes. \"We control the oil in Iran. We control the Hormuz Strait. We control everything in Iran,\" Trump said. \"Terrible thing to say at Christmastime, but if they don't behave, they won't be around very long.\" In a brief interview with Axios Wednesday, Trump said he is \"thinking about\" restarting major combat operations in Iran. He said",
+   "published": "2026-12-25T14:15:48-05:00",
+   "link": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "diesel": [
+     "hormuz"
+    ],
+    "iran": [
+     "iran",
+     "tehran",
+     "irgc"
+    ],
+    "dollar": [
+     "dollar"
+    ],
+    "hormuz": [
+     "hormuz"
+    ],
+    "iran-strikes": [
+     "strikes on iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Beyond Trump: How conservatives are defining the GOP’s roadmap back to power",
+   "dek": "Tim Anderson says the GOP must break from Donald Trump after midterm losses, warning that tariffs and silence on Iran drove voters to reject the ticket.",
+   "opening": "As Republicans pick up the pieces from November's midterm losses, the fight over the party's future is already coming into focus: How does the GOP win again, both under President Donald Trump and after he leaves office? In interviews with Fox News Digital, three conservatives offered sharply different takes ahead of 2028. A former Virginia lawmaker urged the party to establish independence from the president, while a free-market economist called for a break from tariffs and heavy spending. A southern House speaker took a different tack, steering clear of criticizing Trump and crediting localized, pocketbook-first messaging for keeping his state largely unaffected by the blue wave. While their approaches diverge, all three pointed to the same issue driving voters: economics. PENCE LEAVES DOOR OPEN TO 2028 WHITE HOUSE RUN, ISSUES STARK WARNING TO GOP AFTER MIDTERM DISASTER Virginia Beach attorney and former Delegate Tim Anderson, who has kept Democrats on defense with out-of-state concealed-carry classes, election-integrity fights and viral pushback against Gov. Abigail Spanberger told Fox News Digital it is long past time for the GOP to break from Trump. \"Donald Trump is not the Republican Party . He is the president,\" Anderson said. \"But the Republican Party needs to have its own voice.\" As far back as 2022, Anderson urged Republicans to move on from Trump, writing that the \"Trump effect\" mobilized the left and cost the GOP both legislative chambers in Richmond before former ",
+   "published": "2026-12-25T14:00:57-05:00",
+   "link": "https://www.foxnews.com/politics/beyond-trump-how-conservatives-defining-gops-roadmap-back-power",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "tariffs": [
+     "tariff"
+    ],
+    "midterms": [
+     "midterm"
+    ],
+    "obj_thepresi_becomes-doj-epstein-first": [
+     "republican",
+     "first"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump says ‘America is Great Again’ while calling out blue state crime in Christmas post",
+   "dek": "Donald Trump excluded violent criminals from his Christmas greeting on Truth Social, saying crime is down 90% in Washington, D.C. and bashing blue states.",
+   "opening": "President Donald Trump declared \"America is great again\" Friday as he wished a merry Christmas to everyone except violent offenders, particularly in Democrat-run blue states and cities, in his annual holiday social media post. \"MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick,\" Trump wrote on Truth Social. Trump's holiday \"exception\" message has become a signature tradition, routinely using his Christmas and New Year’s Day posts to extend season's greetings to the public while carving out his fiercest critics, political opponents or alleged evildoers. This year, he trained his holiday fire squarely on violent crime, illegal immigration and Democratic-led cities. 'EVEN MY MANY ENEMIES': TRUMP'S MOST MEMORABLE HOLIDAY GREETINGS THROUGH THE YEARS \"Our Country has the best Crime Stats in its History, especially with regard to Murder, where it’s at its Lowest Level since 1900 or, 126 years,\" Trump's post continued, before rebuking the holdout cities deep under the control of Democratic rule in New York, Illinois and California. \"In Blue States, like the subways of New York City, the crime infested streets of Chicago, and the out of control illegal immigrants in L.A., it is a problem that is getting worse, not better, but one that I can easily solve, quickly and effectively — a matter of weeks or months — The same as I have done in Washington, ",
+   "published": "2026-12-25T11:48:28-05:00",
+   "link": "https://www.foxnews.com/politics/trump-says-america-is-great-again-calling-out-blue-state-crime-christmas-post",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_afederal_administration-again-enforcement-fema": [
+     "again",
+     "immigration"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "years",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Christmas coal: Trump signs 100% tariff on anthracite imports, citing national security",
+   "dek": "President Donald Trump imposed a 100% tariff on imported anthracite coal on Christmas Eve, invoking national security powers to shield Pennsylvania&apos;s mines.",
+   "opening": "President Donald Trump announced on Christmas Eve he is imposing a 100% tariff on imports of anthracite, a coal used in steelmaking. Trump signed the order Thursday night, citing national security powers, to shield the U.S. from lower-priced foreign shipments. The nation's anthracite mines are all located in Pennsylvania. \"I have just signed documents imposing a 100% Tariff on Anthracite Coal Imports that will make our coal mines BOOM, while at the same time providing additional National Security,\" Trump wrote on Truth Social. \"Merry Christmas and a Happy New Year to our great U.S. Coal Miners.\" TRUMP WARNS THAT CHIPS BILL PASSED UNANIMOUSLY BY THE HOUSE COULD DRIVE DOWN STOCKS Anthracite coal is a high-carbon specialty coal used primarily in blast-furnace steelmaking. \"The United States has an abundant supply of high-grade anthracite coal, yet unfairly lower-priced foreign imports whose price advantage stems from low labor costs, foreign government subsidies and a lax regulatory environment have markedly increased in the last few years and continue to penetrate the United States market,\" a White House Dec. 21 presidential proclamation, Adjusting Imports of Anthracite Coal into the United States , stated. The new duties, issued under Section 232 of the Trade Expansion Act of 1962 after a Commerce Department investigation, take effect at 12:01 a.m. ET on Jan. 11, 2027, according to the proclamation. The tariffs stack on top of existing duties for many countries. Several major ",
+   "published": "2026-12-25T09:38:04-05:00",
+   "link": "https://www.foxbusiness.com/politics/christmas-coal-trump-signs-100-tariff-anthracite-coal-imports-citing-national-security",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "tariffs": [
+     "tariff",
+     "section 232"
+    ],
+    "obj_bill_hr-119-11270": [
+     "national",
+     "security"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "years",
+     "costs",
+     "states"
+    ],
+    "obj_congress_big-bring-congress-costs": [
+     "high",
+     "costs"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump’s weed push dealt blow in legal fight led by his former impeachment lawyer",
+   "dek": "President Donald Trump&apos;s marijuana rescheduling push suffered a setback after a DEA judge found the government failed its case, lawyer Patrick Philbin says.",
+   "opening": "A lawyer who helped defend President Donald Trump during his first impeachment trial is now fighting against one of his administration's initiatives and has secured a significant legal victory in the battle over changes in marijuana policy. Patrick Philbin, Trump's former deputy White House counsel, told Fox News Digital the administration faces a difficult path forward after a federal drug agency judge concluded that the government had failed to make its case for loosening restrictions on recreational cannabis. While the Trump administration retains the authority to proceed with rescheduling marijuana, Philbin said such a move would invite another legal challenge. \"That decision really goes through in a lot of detail the failures in the government's case where they didn't present the evidence that they needed to, and that's going to be very difficult for the government to overcome,\" Philbin said. FORMER NBA PLAYER AL HARRINGTON CREDITS TRUMP AS BEST PRESIDENT FOR CANNABIS MOVEMENT; CALLS FOR MORE PROGRESS Drug Enforcement Administration (DEA) Chief Administrative Law Judge Derek Julius recommended that marijuana not covered by an earlier medical marijuana reclassification remain classified as a Schedule I drug, which is the same scheduling for drugs like heroin and LSD. The push to reclassify marijuana originated under former President Joe Biden's administration, but Trump embraced the effort when he returned to office for his second term. Trump signed an executive order in ",
+   "published": "2026-12-25T06:00:16-05:00",
+   "link": "https://www.foxnews.com/politics/trumps-weed-push-dealt-blow-legal-fight-led-his-former-impeachment-lawyer",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_afederal_administration-again-enforcement-fema": [
+     "judge",
+     "enforcement"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+   "dek": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+   "opening": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell. (Image credit: Jacquelyn Martin)",
+   "published": "2026-12-25T05:56:42-05:00",
+   "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_congress_advanced-allowing-china-chips": [
+     "advanced",
+     "chips"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump plans to sign sweeping AI chip export bill as China threatens countermeasures",
+   "dek": "President Donald Trump will sign a bill tightening U.S. AI chip export controls as Beijing vows &quot;resolute countermeasures&quot; and weighs rare earth curbs.",
+   "opening": "President Donald Trump announced Thursday he plans to sign a bill restricting China's access to U.S. artificial intelligence chips, prompting Beijing to warn of potential retaliatory measures that could disrupt key manufacturing supply chains. The legislation seeks to strengthen U.S. export controls on advanced semiconductors and chipmaking equipment. After Trump's announcement, Chinese officials vowed to respond with \"resolute countermeasures.\" TRUMP EXTENDS CHINA TRADE TRUCE BY 6 MONTHS AS HE WEIGHS CHIP EXPORT CURBS \"China once again calls on the U.S. to stop politicizing and weaponizing trade and tech issues and halt the legislation process,\" the Chinese Embassy in Washington said in a statement to Reuters. \"Otherwise, China will respond with resolute countermeasures.\" China had been considering new restrictions on its rare earth exports, including a potential ban, if Trump signed the measure, according to Reuters. Such a move could create additional challenges for American manufacturers, which rely on China’s rare earth magnets and other materials. Trump brushed off China's threat when asked about potential risks, telling reporters, \"I think we're going to be in good shape. China and I have a good relationship.\" The decision marks a shift from earlier this week, when Trump appeared reluctant to impose broader AI chip restrictions, citing concerns in an interview with The Wall Street Journal that such measures could hurt the U.S. chip industry and strain relations with Ch",
+   "published": "2026-12-25T03:51:15-05:00",
+   "link": "https://www.foxbusiness.com/politics/trump-ai-chip-export-bill-china-retaliation",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "chips": [
+     "semiconductor",
+     "export control"
+    ],
+    "obj_x_block-game-ncaa-playoff": [
+     "seeks",
+     "tech"
+    ],
+    "obj_congress_chip-congress-export-passes": [
+     "chip",
+     "export",
+     "restrictions"
+    ],
+    "obj_congress_advanced-allowing-china-chips": [
+     "advanced",
+     "chips"
+    ],
+    "obj_thehouse_aftermath-bill-controls-export": [
+     "export",
+     "controls"
+    ]
+   },
+   "baseline": false
+  }
+ ],
+ "log": []
+}
