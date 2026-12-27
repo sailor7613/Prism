@@ -1,0 +1,1091 @@
+{
+ "schema": "press/sweep/v1",
+ "date": "2026-12-27",
+ "index": "roster",
+ "objects": [
+  "blockade",
+  "bypass",
+  "chips",
+  "diesel",
+  "diesel-cargo",
+  "dollar",
+  "dyed-diesel",
+  "eu-stocks",
+  "exit-poll",
+  "farm-relief",
+  "fed",
+  "forever-war",
+  "gecf",
+  "ghost-fleet",
+  "gulf-pact",
+  "heating-oil",
+  "hormuz",
+  "housing",
+  "iran",
+  "iran-strikes",
+  "iran-terms",
+  "iran-war",
+  "iron-gate",
+  "june-mou",
+  "me-sen",
+  "midterms",
+  "refining-margin",
+  "russia-sanctions",
+  "shutdown",
+  "tariffs",
+  "tx-sen",
+  "venezuela",
+  "war-cost",
+  "war-funding",
+  "war-powers",
+  "wh-memo"
+ ],
+ "registerObjects": 37,
+ "route": "press-sweep.py on the GitHub Action (keyless; captions via yt-dlp, non-fatal)",
+ "publications": {
+  "daily-show": {
+   "station": "LI",
+   "items": 3,
+   "hits": 1,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCwWhs_6x42TyRM4Wstoq8HA"
+   ],
+   "note": null
+  },
+  "al-jazeera": {
+   "station": "LI",
+   "items": 25,
+   "hits": 4,
+   "feeds": [
+    "www.aljazeera.com/xml/rss/all.xml"
+   ],
+   "note": null
+  },
+  "ms-now": {
+   "station": "LI",
+   "items": 15,
+   "hits": 5,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCaXkIU1QidjPwiAYu6GcHjg"
+   ],
+   "note": null
+  },
+  "npr-pbs": {
+   "station": "LI",
+   "items": 25,
+   "hits": 4,
+   "feeds": [
+    "feeds.npr.org/1001/rss.xml",
+    "feeds.npr.org/1014/rss.xml",
+    "www.pbs.org/newshour/feeds/rss/headlines"
+   ],
+   "note": null
+  },
+  "atlantic": {
+   "station": "LI",
+   "items": 7,
+   "hits": 0,
+   "feeds": [
+    "www.theatlantic.com/feed/all/"
+   ],
+   "note": null
+  },
+  "the-close": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "odd-lots": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "surveillance": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "bloomberg-streams": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "breaking-points": {
+   "station": "LP+RP",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCDRIjKy6eZOvKtOELtTdeUA"
+   ],
+   "note": null
+  },
+  "secular-talk": {
+   "station": "LP",
+   "items": 1,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCldfgbzNILYZA4dmDt4Cd6A"
+   ],
+   "note": null
+  },
+  "hasan": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCnI_h3e6b5jGLfly2SY57SA"
+   ],
+   "note": null
+  },
+  "chapo": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "note": "no feed on file — add `feeds` to the roster entry"
+  },
+  "tcn": {
+   "station": "RP",
+   "items": 4,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCjjBjVc0b1cIpNGEeZtS2lg"
+   ],
+   "note": null
+  },
+  "freepress": {
+   "station": "RP",
+   "items": 3,
+   "hits": 2,
+   "feeds": [
+    "www.thefp.com/feed"
+   ],
+   "note": null
+  },
+  "tim-dillon": {
+   "station": "RP",
+   "items": 0,
+   "hits": 0,
+   "note": "no feed on file — add `feeds` to the roster entry"
+  },
+  "nyt": {
+   "station": "LI",
+   "items": 45,
+   "hits": 5,
+   "feeds": [
+    "rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/World.xml",
+    "feeds.simplecast.com/54nAGcIl"
+   ],
+   "note": null
+  },
+  "fox": {
+   "station": "RI?",
+   "items": 38,
+   "hits": 22,
+   "feeds": [
+    "moxie.foxnews.com/google-publisher/latest.xml",
+    "moxie.foxnews.com/google-publisher/politics.xml",
+    "moxie.foxnews.com/google-publisher/world.xml",
+    "moxie.foxbusiness.com/google-publisher/latest.xml"
+   ],
+   "note": null
+  },
+  "grayzone": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "thegrayzone.com/feed/"
+   ],
+   "note": null
+  },
+  "shapiro": {
+   "station": "RP",
+   "items": 3,
+   "hits": 2,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCxUQLGMbb2cI8CqiwZ0WhAQ"
+   ],
+   "note": null
+  },
+  "kirk": {
+   "station": "RP",
+   "items": 3,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCVrK_pMRp_q8IelpfUCTGLQ"
+   ],
+   "note": null
+  },
+  "bad-faith": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "badfaith.libsyn.com/rss"
+   ],
+   "note": null
+  }
+ },
+ "queue": [
+  {
+   "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
+   "dek": "Iranians from all walks of life fear difficult year ahead after 2026 is defined by protests, war and internet shutdowns.",
+   "opening": "",
+   "published": "2026-12-27T11:11:06+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "shutdown": [
+     "shutdown"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "In Yemen, an Ancient Port City Girds for War",
+   "dek": "Aden has long been prized by empires and traders. Now, as Iranian-allied Houthi fighters draw closer, its residents are on edge.",
+   "opening": "",
+   "published": "2026-12-27T10:01:02+00:00",
+   "link": "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran",
+     "houthi"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
+   "dek": "Yemeni forces, backed by the Saudi coalition, claim a series of attacks on Houthi targets.",
+   "opening": "",
+   "published": "2026-12-27T09:41:08+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "houthi"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+   "dek": "The killing of Hajj Abu Issa comes amid the group&#039;s widespread protests against the Lebanese government.",
+   "opening": "",
+   "published": "2026-12-27T09:15:20+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Las Vegas continues sporting transformation with NBA expansion franchise",
+   "dek": "NBA heading to Las Vegas in first league expansion for more than 20 years, as city set to complete Major League lineup.",
+   "opening": "",
+   "published": "2026-12-27T08:54:58+00:00",
+   "link": "https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "years"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Drinking on Ozempic or Wegovy? Here's why your regular glass of wine may hit differently",
+   "dek": "GLP-1 medications like Ozempic and Wegovy change how the body reacts to alcohol, delaying absorption and blood sugar effects, medical professionals say.",
+   "opening": "Taking a GLP-1 medication such as Ozempic or Wegovy alters the body's response to alcohol, causing some patients on GLP-1s to rethink their approach to drinking, according to medical professionals. \"The world of GLP-1 is ever-changing, as everyone knows, and a lot of patients are starting to realize that their regular glass of wine is just not the same anymore,\" Elizabeth Begun, a Long Island, New York-based nurse practitioner and GLP-1 specialist, told Fox News Digital. \"When it comes to alcohol consumption and digestion on the GLP-1, it's important to note that people who are on these medications already may have a lower blood sugar than they're normally used to, due to the decrease in food intake, as well as alcohol causes the liver to decrease glucose excretion, which is low blood sugar.\" WEIGHT-LOSS DRUGS ARE CHANGING DINING AS CUSTOMERS EAT HALF THEIR MEALS, TAKE REST HOME, CELEBRITY CHEF SAYS It usually takes more time for people on GLP-1 medications to feel the effects of an alcoholic beverage. \"Because GLP-1s cause a delay in food emptying from the stomach, alcohol absorption is also delayed,\" Dr. Angela Tran, owner and founder of Denver-based Med-Fit Medical Weight Loss clinic, told Fox News Digital. \"That means one may start on a second glass before feeling the effects of the first one,\" she said. CLICK HERE TO SIGN UP FOR OUR LIFESTYLE NEWSLETTER This could lead to feelings of nausea after a couple of glasses of wine or multiple cocktails. However, the medication ",
+   "published": "2026-12-27T06:00:59-05:00",
+   "link": "https://www.foxnews.com/food-drink/drinking-ozempic-wegovy-heres-why-your-regular-glass-wine-may-hit-differently",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "delaying"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "‘Existential threat’ or ‘huge bonus’? High-stakes battle intensifies over who controls future of transit",
+   "dek": "Uber driver Emily Williams fears Waymo&apos;s robotaxi expansion could cost rideshare and taxi drivers their livelihoods as autonomous vehicles spread.",
+   "opening": "America Up Close is a Fox News Digital Politics series taking the country’s biggest political debates beyond Washington to uncover their real-world costs for the Americans living with the results. The rapid expansion of driverless cars across the U.S. is sparking a fierce debate over the future of transportation, pitting federal leaders and tech advocates who tout lower costs and fewer crashes against anxious drivers and city officials worried about job losses and street safety. Waymo, a commercial robotaxi company and subsidiary of Google’s parent company, Alphabet, is operating in 15 major cities across the country. Testing is already underway in several others, including the nation’s capital. Drivers like 60-year-old Emily Williams, who has worked as an Uber driver in Washington, D.C., since 2014, are now questioning what the future holds. \"I depend on this money to make it by,\" Williams told Fox News Digital. \"I pay for my cars, my mortgage. I have a lot of responsibilities. Uber pays for the majority of it.\" WELDER TURNED LAWMAKER SEES A ‘NUCLEAR BOMB FOR WORK’ — AND A CHANCE TO HELP BLUE COLLAR AMERICANS Williams, who also has a full-time job on top of Uber driving, said the money she earns helps support her two daughters, five grandchildren and mother, who has stage 3 cancer. \"I'm the primary source of income,\" she said. She described how Waymo’s expansion could take away the flexibility Uber offers for college students and people looking to earn extra money outside of",
+   "published": "2026-12-27T05:00:52-05:00",
+   "link": "https://www.foxnews.com/politics/existential-threat-huge-bonus-high-stakes-battle-intensifies-controls-future-transit",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_big-bring-congress-costs": [
+     "high",
+     "costs"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Millions could LOSE Medicaid under new rules starting NEXT WEEK",
+   "dek": "Starting Jan. 1, millions could lose Medicaid coverage because of new work requirements taking effect. Those ages 19 to 64 will have to show 80 hours a month of work, school, volunteering or job training, or qualify for an exemption. The hard part is proving it. Politico’s Alice Miranda Ollstein explains that the chaotic and confusing rollout could case many Americans to fall through the cracks on “Connect with Jacob Soboroff.” MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membersh",
+   "opening": "",
+   "published": "2026-12-27T01:04:29+00:00",
+   "link": "https://www.youtube.com/shorts/RjiMgLN8Jpk",
+   "videoId": "RjiMgLN8Jpk",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The 16th Annual Revvie Awards",
+   "dek": "The 2026 midterms bring no shortage of unforgettable moments! From Scott Colom’s “Pick Another Protein” catchphrase to Alaska’s battle of the Dan Sullivans and President Trump’s surprising campaign commentary, Rev. Al Sharpton breaks down the political moments that steal the spotlight on the 16th Annual Revvies Awards on PoliticsNation. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-",
+   "opening": "",
+   "published": "2026-12-27T00:06:35+00:00",
+   "link": "https://www.youtube.com/shorts/f4oxcTvRGXE",
+   "videoId": "f4oxcTvRGXE",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Kirk Cousins 'disastrous' fourth-quarter interception sinks Vikings, Commanders keep playoff hopes alive",
+   "dek": "Kirk Cousins&apos; late interception sealed the Minnesota Vikings&apos; fate against the Washington Commanders, marking his eighth straight game with a pick.",
+   "opening": "The Washington Commanders ' playoff hopes remain alive after Kirk Cousins, like he did last week, threw a backbreaking interception that cemented the Vikings' loss. The Commanders won 17-10 over the Minnesota Vikings on Saturday night at U.S. Bank Stadium behind a strong defensive performance. If the Commanders lost, a New York Giants win over the Detroit Lions would have eliminated them from playoff contention. Instead, their faint playoff hopes remain alive. THE CRAIG CARTON SHOW–UNFILTERED, UNAPOLOGETIC AND UNMISSABLE. DOWNLOAD HIS DAILY PODCAST NOW! If the Vikings won, they would have clinched a playoff berth, becoming the third team from the NFC North to make the playoffs, and they would have eliminated the Los Angeles Rams from the postseason. Instead, the loss guarantees that they will not win the NFC North, and the Rams can still pull off the improbable and make the playoffs. The Vikings, despite their offense being dormant for the entire second half, had an opportunity to tie the game up late, but linebacker K'Lavon Chaisson intercepted Cousins. The veteran quarterback was trying to drive the ball to Jordan Addison, but it was tipped up in the air by a Commanders defensive back, allowing Chaisson to make the play. \"Another disastrous fourth-quarter interception by Kirk Cousins,\" ESPN broadcaster Dave Pasch said. It was Cousins' eighth straight game with an interception and his ninth since rejoining the Vikings at the trade deadline. If you were late getting to the te",
+   "published": "2026-12-26T23:55:15-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/kirk-cousins-disastrous-fourth-quarter-interception-sinks-vikings-commanders-keep-playoff-hopes-alive",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_block-game-ncaa-playoff": [
+     "playoff",
+     "game"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Hackers exploit Coinbase platform bug to steal 'small amount' of corporate cash, exchange says",
+   "dek": "Coinbase says hackers exploited a deposit processing bug to steal corporate cash on Christmas Day, as Jeff Lunglhofer says customer funds were safe.",
+   "opening": "Coinbase said Friday that hackers exploited a bug in its platform and stole a \"small amount\" of the cryptocurrency exchange 's corporate cash, as experts warn major financial institutions face a growing threat of cyberattacks. The company confirmed the breach in response to an unverified post on X claiming roughly $80 million was withdrawn during the Christmas Day hack. Jeff Lunglhofer, the exchange's chief security officer, emphasized that customer funds were not impacted. MICROSOFT CEO WARNS AI COULD IMPOSE 'PERMANENT TAX' ON CYBER DEFENSE \"Earlier this morning we detected a deposit processing bug that was exploited to take a small amount of our corporate cash,\" Lunglhofer posted on X. \"We've patched the bug,\" he continued. \"We're now pursuing the individuals responsible, and working to recover the funds. Thanks to everyone helping out on this on Christmas Day, of all days.\" The incident comes just two months after hackers drained approximately $6.3 billion in virtual assets from Binance, the world's largest cryptocurrency exchange, marking the largest crypto theft in history. The FBI officially attributed the Binance breach to the North Korean state-sponsored hacking group TraderTraitor. WHY INVESTORS ARE SUDDENLY OBSESSED WITH 2 CENTURY-OLD ANALOG BRANDS Eric Schiffer, chairman of Patriarch and Reputation Management Consultants, previously told FOX Business that the scale of that theft underscored the growing cybersecurity challenges facing financial companies. He warned ",
+   "published": "2026-12-26T23:15:02-05:00",
+   "link": "https://www.foxbusiness.com/technology/hackers-exploit-coinbase-platform-bug-steal-small-amount-corporate-cash-exchange-says",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_against-alleged-charged-companies": [
+     "hacking",
+     "group"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Watch Maddow's best 2026 TAKES on Trump, ICE, Iran war | Part 2",
+   "dek": "MS NOW's Rachel Maddow show looks back at 2026. From the ICE interventions in Minneapolis & the ensuing protests and fallout from Iran war, watch the best moments from The Rachel Maddow Show. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/ #RachelMaddow #",
+   "opening": "",
+   "published": "2026-12-26T23:00:35+00:00",
+   "link": "https://www.youtube.com/watch?v=C9sWqiM92co",
+   "videoId": "C9sWqiM92co",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-war": [
+     "iran war"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "NYC becomes first in country to regulate Amazon deliveries",
+   "dek": "Jonathan Capehart breaks down New York’s newly passed Delivery Protection Act, a major legislative win for Mayor Zohran Mamdani that could reshape Amazon’s delivery business in the city. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/",
+   "opening": "",
+   "published": "2026-12-26T21:51:47+00:00",
+   "link": "https://www.youtube.com/shorts/SblxgPtemaU",
+   "videoId": "SblxgPtemaU",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_becomes-doj-epstein-first": [
+     "becomes",
+     "first"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
+   "dek": "The IDF targeted Hezbollah chief of staff Bilal Abu Issa near Mount Lebanon, its first strike on a senior figure since Gadi Eisenkot became prime minister.",
+   "opening": "Hezbollah's chief of staff, Bilal Abu Issa, was killed in an Israeli military strike near Mount Lebanon on Saturday, both Hezbollah and the Israel Defense Forces confirmed, marking the most significant operation since Israel's new leadership took office earlier this month. The Israel Defense Forces (IDF) said in a statement it carried out the strike south of Beirut, where Abu Issa was believed to be hiding. The strike was carried out to remove an \"immediate threat,\" the IDF said. In a joint statement Sunday morning, Israeli Prime Minister Gadi Eisenkot and Defense Minister Avigdor Liberman said they \"commend the IDF and the ISA on the successful targeting, over the past 24 hours, of Hezbollah Chief-of-Staff Bilal Abu Issa, and the head of Hamas's West Bank headquarters in Gaza, Shakib Awiwi.\" \"The State of Israel will act with force and determination against any enemy intending to harm the citizens and security of Israel,\" they added. IDF ANNOUNCES ELIMINATION OF HEZBOLLAH COMMANDER BEHIND MURDER OF 5 AMERICAN SOLDIERS Earlier, an Israeli military official said at a news conference that Abu Issa's condition would become clearer in the coming hours. Following the strike, the Israel Foreign Ministry posted a statement on X saying Abu Isa \"posed an immediate threat to regional security and stability.\" \"He was responsible for Hezbollah’s rearmament and military reconstitution, as well as advancing operational plans and terrorist activities intended to harm IDF forces and Israeli ",
+   "published": "2026-12-26T21:42:33-05:00",
+   "link": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "hours",
+     "first"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Illinois man, 23, dies after contracting rare Powassan virus from a single tick bite",
+   "dek": "Chandler Reliford of Illinois died after a tick bite led to Powassan virus, seizures and paralysis, as U.S. cases hit a record high in 2025, data show.",
+   "opening": "A 23-year-old Illinois man has died of a rare tick-borne disease that doesn’t have a vaccine. Chandler Reliford, 23, who loved to fix old cars, was working outside last year when he was bitten by a tick. Reliford faced seizures and multiple surgeries, including six spinal taps, after he contracted the rare Powassan virus from a tick bite in June 2025 and was eventually left paralyzed from the neck down, according to the New York Post. His family announced that Reliford died on Dec. 10, telling WMBD-TV he \"passed away peacefully surrounded with love.\" TICK BITE ER VISITS HIT HIGHEST SEASONAL LEVEL IN YEARS AS DOCTORS WARN OF DISEASE SURGE His younger sister, Tabby Reliford, told the station last year, \"The hardest part for me was seeing him lying there, fighting through. Whatever they were trying to put him under, he was fighting it. I went up to him and I told him, ‘Chandler, it’s going to be OK, bud. You got this. We’re going to be here for you throughout this whole thing.’\" Reliford’s diagnosis was the first in the state, according to the station. While once considered an obscure medical anomaly , Powassan virus cases have reached historic highs in the U.S., data show. According to the Centers for Disease Control and Prevention, 76 Americans were diagnosed with the virus in 2025, the highest annual total on record. Previously, the U.S. averaged just seven to eight diagnoses each year. MISSOURI MAN DIES HOURS AFTER EATING CHEESESTEAK, REVEALING RARE HIDDEN THREAT The virus i",
+   "published": "2026-12-26T21:11:01-05:00",
+   "link": "https://www.foxnews.com/health/illinois-man-23-dies-contracting-rare-powassan-virus-single-tick-bite",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "hours",
+     "first"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "years"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
+   "dek": "Saturday’s deaths in Riyadh were the first since 12 people were killed and over 300 injured after the Iran-allied group struck the city’s international airport in October.",
+   "opening": "",
+   "published": "2026-12-26T20:45:09+00:00",
+   "link": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran",
+     "houthi"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Bengals steamroll the Colts and take control of AFC North while Joe Burrow throws four touchdowns",
+   "dek": "Joe Burrow threw four touchdowns, his 14th such career game, as the Cincinnati Bengals beat the Indianapolis Colts 41-23 to seize control of the AFC North.",
+   "opening": "The Cincinnati Bengals steamrolled the Indianapolis Colts and are all but guaranteed to make the playoffs for the first time since 2022. After beating the Colts 41-23, the Bengals improved to 10-5 and, while they haven’t yet clinched a playoff berth, they have taken control of the AFC North. They are trailed by the 8-5-1 Steelers — though things aren’t exactly going smoothly in Pittsburgh — and the 8-6 Cleveland Browns . THE CRAIG CARTON SHOW–UNFILTERED, UNAPOLOGETIC AND UNMISSABLE. DOWNLOAD HIS DAILY PODCAST NOW! The Colts dropped to 4-11 with the loss, while the fate of coach Shane Steichen feels more uncertain than ever. The Bengals, for the first time all season, ran the ball very well despite star running back Chase Brown being inactive with an ankle injury. Backup Samaje Perine ran for 137 yards and a touchdown with three catches for 29 yards and a receiving touchdown. Joe Burrow threw for just 117 yards, but completed 17 of 23 passes with four touchdown passes in the victory. It was his 14th time throwing for four touchdowns in a game in his career. Richardson struggled mightily for the Colts, completing 18 of 33 passes for 203 yards with one touchdown and four interceptions and a fumble lost while rushing for 83 yards and a touchdown. Despite the game being a day earlier than usual, the offenses came ready to play. The defenses? They still might have mentally been unwrapping Christmas presents. Points were scored on the first five possessions of the game. Both teams h",
+   "published": "2026-12-26T20:25:10-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/bengals-steamroll-colts-take-control-afc-north-joe-burrow-throws-four-touchdowns",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "running"
+    ],
+    "obj_x_block-game-ncaa-playoff": [
+     "playoff",
+     "game"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "DOJ intensifies criminal probe into Ilhan Omar’s citizenship as woman tied to lawmaker fights subpoena: report",
+   "dek": "Hindi Omar Mohamed, subpoenaed in the Ilhan Omar immigration probe, sought to withdraw from grand jury testimony, citing a brain aneurysm, her lawyer says.",
+   "opening": "A woman connected to Rep. Ilhan Omar , D-Minn., has been fighting a Department of Justice (DOJ) grand jury subpoena for weeks as prosecutors intensify a criminal investigation into the embattled congresswoman's immigration history. Hindi Omar Mohamed, a Virginia woman in her late 60s, received a subpoena dated Nov. 12, ordering her to travel to Minnesota to testify Dec. 9, according to a copy obtained by The New York Times . Her attorney, Bruce Rivers, told the Times she sought to withdraw it because she is being treated for a brain aneurysm and is unfit to travel. Prosecutors instead issued a new subpoena for testimony before a grand jury in Northern Virginia, telling Rivers they believe she has insight into Omar's path to U.S. citizenship in 2000. The Nov. 12 subpoena was the 80th issued by the U.S. attorney's office in Minnesota, a figure former prosecutors described to the Times as evidence of substantial resources being devoted to scrutinizing Omar's 1990s resettlement from Somalia. FEDERAL GRAND JURY HEARS EVIDENCE IN ILHAN OMAR INVESTIGATION, AS COURT RECORDS USE 3 VERSIONS OF HER NAME Investigators are examining whether Omar and relatives lied on immigration forms, whether she qualified for citizenship through her father's naturalization and whether she entered a sham marriage in 2009 to help a man — whom Trump administration officials contend is her brother — obtain a green card, the Times reported. The subpoena lists Department of Homeland Security (DHS) Special Age",
+   "published": "2026-12-26T20:04:09-05:00",
+   "link": "https://www.foxnews.com/politics/doj-intensifies-criminal-probe-rep-ilhan-omar-citizenship-relative-fights-subpoena",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_afederal_court-footage-home-ilhan": [
+     "ilhan",
+     "omar",
+     "records"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Anthony Richardson's bid to revive his Colts career crashes with a 2026 NFL single-game high in turnovers",
+   "dek": "Anthony Richardson threw four interceptions and lost a fumble against the Cincinnati Bengals, then hurt his left elbow as the Colts fell behind by 18.",
+   "opening": "It has been such a terrible day for Indianapolis Colts quarterback Anthony Richardson against the Cincinnati Bengals that it's hard to pick the worst part. The interceptions? The fumble? The injuries? THE CRAIG CARTON SHOW–UNFILTERED, UNAPOLOGETIC AND UNMISSABLE. DOWNLOAD HIS DAILY PODCAST NOW! Richardson , you should know, is the former first-round pick of the Colts in the 2023 draft and the player who was supposed to be the future of the franchise. It hasn't worked out like that. At all. Richardson has had a roller-coaster ride with the team over the past few years, including asking for a trade before this season began, but he’s gotten a chance to start and revive his career over the last month. The problem is that Richardson needs to play well to pull that off, and he didn't do that on Saturday. He threw four interceptions against the Bengals. He's lucky in this regard because Bengals safety Jordan Battle dropped what would have been another interception near the goal line in the fourth quarter. Battle had two interceptions this game. Richardson also lost a fumble on a quarterback scramble. So five turnovers. That is more turnovers than any other player has had in a game during the 2026 NFL season. CLICK HERE FOR MORE OUTKICK SPORTS COVERAGE \"That's terrible,\" Richardson said afterward. \"Yeah, that's terrible. \"You know some days you're going to have bad plays. Unfortunately, today, my bad plays were really bad for the team. But bad plays are going to happen. You have to k",
+   "published": "2026-12-26T19:52:22-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/anthony-richardson-bid-revive-colts-career-crashes-2026-nfl-single-game-high-turnovers",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "years"
+    ],
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "NY Dem state Sen Cordell Cleare sued for unpaid rent since 2018 on $583 rent-stabilized Harlem unit: report",
+   "dek": "New York State Sen. Cordell Cleare faces a Manhattan Supreme Court suit alleging $56,500 in back rent and denied access to her rent-stabilized apartment.",
+   "opening": "New York state Sen. Cordell Cleare, a Harlem Democrat, is facing a Manhattan Supreme Court lawsuit seeking alleged unpaid rent dating back to November 2018 and court-ordered access to her rent-stabilized $583 per month Harlem apartment. The verified complaint, filed June 23, 2026, by landlord Tremada Adam Clayton LLC, alleges Cleare, who has lived in Apartment 15 at 1851 Seventh Ave. for more than 20 years, has repeatedly refused reasonable access to inspectors and workers needed to verify completed repairs, clear open city violations and lift a decades-old rent freeze. The New York Post , which reported the dispute, put the alleged unpaid rent at more than $56,500. NEW YORK CITY LANDLORDS WARN AMERICAN DREAM IS SLIPPING AWAY UNDER SOCIALIST RENT POLICIES According to court records, Cleare’s collectible rent was reduced to $582.71 a month, effective Aug. 1, 2003, under a New York State Division of Housing and Community Renewal order. Under that order, the landlord cannot restore lawful rent until repairs are completed, verified and approved. The complaint states the landlord pursued prior litigation and temporary relocation arrangements to finish the work, then submitted dismissal requests to the New York City Department of Housing Preservation and Development in July 2025 and early 2026. MAMDANI LAUNCHES FAST-TRACK HOUSING COURT PUSH, SAYS LANDLORDS UNABLE TO COMPLY ‘SHOULD NOT BE A LANDLORD’ Between August 2025 and April 2026, the landlord sent certified mailings, text mess",
+   "published": "2026-12-26T19:30:55-05:00",
+   "link": "https://www.foxnews.com/politics/ny-dem-state-sen-cordell-cleare-sued-unpaid-rent-since-2018-583-rent-stabilized-harlem-unit-report",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "years",
+     "states"
+    ],
+    "obj_afederal_court-footage-home-ilhan": [
+     "lawsuit",
+     "records"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The New ‘Harry Potter’ Show Is for the Readers",
+   "dek": "HBO&#8217;s series is not for the millennial fan base of &#8216;Harry Potter.&#8217; It&#8217;s something more wonderful: a love letter to its literary source material, as rich and immersive as the books themselves, writes Kat Rosenfield.",
+   "opening": "To understand the effect of Harry Potter on the collective millennial psyche, you should understand first that it was that generation&#8217;s relationship with those stories&#8212;and more specifically, the penchant of terminally online Potterheads for reducing any and every political issue into a Manichaean battle between Dumbledore&#8217;s Army and Death Eaters&#8212;which first sparked the now-classic meme: I am begging you to read another book . The above phrase began with a viral 2016 tweet, one man&#8217;s exasperated response to seeing someone describe the House Un-American Activities Committee as &#8220;very Harry Potter Hogwarts kind of language&#8221;; it eventually begat a Facebook group, multiple op-eds, two subreddits, and an Urban Dictionary entry. &#8217;Twas an understandable sentiment, but a fruitless one. Millennials, by then, had lived for nearly two decades in the grips of Pottermania. Reading the books; watching the films; writing several-hundred-thousand-word sexually explicit fan fiction about Crabbe and Goyle getting it on with Moaning Myrtle. Adulthood did nothing to dim our enthusiasm&#8212;and the opportunities to indulge it were abundant. We donned the virtual sorting hat on Pottermore. We put our Hogwarts house affiliations in our Twitter bios. We formed actual, real-life Quidditch leagues and spent our weekends running around with brooms between our legs. The fandom was so massive that even if you weren&#8217;t in it, you could not help but be aw",
+   "published": "2026-12-26T19:08:00+00:00",
+   "link": "https://www.thefp.com/p/the-new-harry-potter-show-is-for-the-readers",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "running"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "‘We need to take this seriously: Anxiety grows as U.S. warship spotted near Cuba",
+   "dek": "Representative Madeleine Dean, a member of the House Foreign Relations Committee, joins “The Weekend’ to weigh in on the mounting tensions with Cuba after a U.S. warship was reportedly spotted in the region. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.no",
+   "opening": "",
+   "published": "2026-12-26T18:59:22+00:00",
+   "link": "https://www.youtube.com/shorts/vxrlWFaRHRc",
+   "videoId": "vxrlWFaRHRc",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "fed": [
+     "warsh"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+   "dek": "The threat from Kataib Hezbollah escalated the armed group’s dispute with the United States and the Iraqi government, which has moved to disarm militias in the country.",
+   "opening": "",
+   "published": "2026-12-26T18:51:15+00:00",
+   "link": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Democrat warns war with Cuba would be 'illegal and unconstitutional' as US pressure mounts",
+   "dek": "Rep. Robert Garcia, D-Calif., claims Cuba &quot;poses no immediate threat&quot; to the United States after a U.S. Navy warship was spotted off the coast of Cuba Christmas Eve.",
+   "opening": "Rep. Robert Garcia, D-Calif., on Saturday claimed Cuba \"poses no immediate threat to the United States\" and that launching a war against the country would be \"illegal and unconstitutional.\" Garcia’s comments come after U.S. Ambassador to the United Nations Mike Waltz declared Saturday that the Cuban regime is \"shaky\" and the \"most diplomatically isolated than it has ever been.\" His remarks come as a U.S. Navy warship was spotted off the coast of Cuba on Christmas Eve, with speculation mounting that the Trump administration may soon launch a military operation against the communist-led island. CUBA'S REGIME IS 'SHAKY' AND 'LOSING ITS FOOTING,' UN AMBASSADOR MIKE WALTZ SAYS \"Cuba poses no immediate threat to the United States, and launching another foreign war would be illegal and unconstitutional,\" Garcia, who is the ranking member and incoming chairman of the U.S. House Committee on Oversight and Government Reform, wrote on X. \"We should end our inhumane embargo on the Cuban people and focus instead on lowering costs for American families. Congress must prepare to adopt a war powers resolution immediately.\" He also called on Secretary of State Marco Rubio to \"engage in direct negotiations with Cuba.\" In a video message on Saturday, Waltz said, \"Folks, the regime is losing its footing. It's shaky. It's the most diplomatically isolated than it has ever been, and ... the fake propaganda on which it's sustained itself for nearly seven decades is crumbling and falling apart before",
+   "published": "2026-12-26T18:27:44-05:00",
+   "link": "https://www.foxnews.com/politics/democrat-warns-war-cuba-illegal-unconstitutional-us-pressure-mounts",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "fed": [
+     "warsh"
+    ],
+    "war-powers": [
+     "war powers"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "costs",
+     "states"
+    ],
+    "obj_congress_approval-congress-extension-final": [
+     "powers",
+     "congress"
+    ],
+    "obj_congress_big-bring-congress-costs": [
+     "congress",
+     "costs"
+    ],
+    "obj_congress_106-1300-boebert-congress": [
+     "congress",
+     "immediately"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Police find 3 children, woman stabbed to death in Florida apartment complex after 911 call: 'Horrific'",
+   "dek": "Three children and a woman were found dead in their St. Petersburg apartment after a 911 caller said he killed his family, police said.",
+   "opening": "Three children and a woman were stabbed to death Saturday morning at a Florida apartment complex after a man called 911 and told dispatchers he had killed his family, police said, calling it a \"horrific\" incident. Officers responded shortly after 6 a.m. to the Marisol Vista Apartment Homes in St. Petersburg, according to the St. Petersburg Police Department ( SPPD ). When officers arrived, they found three children and a woman dead inside the apartment, SPPD Assistant Chief Michael Kovacsev said during a news conference. All the children involved were younger than 12, according to police. MAN KILLS WIFE AND 7-YEAR-OLD DAUGHTER BEFORE TAKING OWN LIFE AT MINNESOTA HOME DAYCARE; FOURTH VICTIM FOUND A child who could not speak let officers into the apartment, Kovacsev told reporters. Two other children were taken to a hospital with serious injuries. Police said both were in stable condition, adding investigators are hopeful they will recover. The male suspect, believed to be around 40 years old, also suffered serious injuries after police said he allegedly tried to kill himself. He was hospitalized and stabilized, according to police, who said he was the person who placed the 911 call. FLORIDA SHOOTING SPREE KILLS 4-MONTH-OLD BABY, TODDLER, THEIR MOTHER AND GRANDMOTHER ACROSS TWO SCENES Kovacsev called the incident \"one of the most horrific incidents we've had to deal with in a very long time.\" \"Obviously, dealing with something like this during the holidays is just terrible,\" he",
+   "published": "2026-12-26T17:36:45-05:00",
+   "link": "https://www.foxnews.com/us/police-find-3-children-woman-stabbed-death-florida-apartment-complex-911-call-horrific",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_apologizes-brian-ceo-family": [
+     "family",
+     "victim"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Kwanzaa marks 60 years as Detroit, New York and other cities host public celebrations",
+   "dek": "Kwanzaa was founded 60 years ago this month by Maulana Karenga, an author, activist and professor. Running from the day after Christmas through New Year's Day, Kwanzaa emerged from the Black Freedom Movement of the 1960s.",
+   "opening": "",
+   "published": "2026-12-26T17:35:30-05:00",
+   "link": "https://www.pbs.org/newshour/nation/kwanzaa-marks-60-years-as-detroit-new-york-and-other-cities-host-public-celebrations",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "years",
+     "running"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Sean McVay takes full blame for Rams' loss to Seahawks that put playoff hopes in jeopardy",
+   "dek": "Sean McVay took full blame for a fourth-and-1 quarterback sneak that Matthew Stafford was stuffed on, one play before Sam Darnold&apos;s game-winning TD.",
+   "opening": "The Los Angeles Rams simply had to beat the Seattle Seahawks on Friday night if they wanted to keep their playoff hopes in their own control, but they lost, and coach Sean McVay is taking all the blame. McVay said the loss is squarely on him and pointed to one fourth-down call that completely flipped the game. The game was tied 10-10, and the Rams faced a fourth-and-1 on their own 29-yard line. THE CRAIG CARTON SHOW–UNFILTERED, UNAPOLOGETIC AND UNMISSABLE. DOWNLOAD HIS DAILY PODCAST NOW! McVay called a quarterback sneak, and Matthew Stafford was stuffed for a turnover on downs. One play later, Sam Darnold threw the game-winning touchdown to Jaxon Smith-Njigba, sealing the Rams' fate. \"This one is on me, the fourth-down call there is no excuse for it. I didn't see the front structure. It's terrible, and it's hard to overcome bad coaching,\" McVay told reporters postgame. \"And that one, that really cost us. And so, I got to live with that one. \"I didn't do a good enough job of putting our football team a chance to have successful outcomes. Some of the decisions I made I think cost us and this one's on me.\" McVay said if he saw \"what their front mechanics were,\" he would have called something else. He said there is \"no excuse\" for running that play. CLICK HERE FOR MORE OUTKICK SPORTS COVERAGE \"There's a lot of other options that I had and that we had in this game plan,\" he added. \"Take no credit away from (Seattle), but I did think we had some other options that I could have acti",
+   "published": "2026-12-26T17:30:25-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/sean-mcvay-takes-full-blame-rams-loss-seahawks-playoff-hopes-jeopardy",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_block-game-ncaa-playoff": [
+     "playoff",
+     "game"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "How the death of bowl season stole another holiday tradition from college football fans",
+   "dek": "Merry Christmas leftovers and Twilight Week bowl games go hand in hand, from the Pop-Tarts Bowl toaster ritual to mayo dumped on a winning coach&apos;s head.",
+   "opening": "I hope all of you had a very Merry Christmas yesterday. We have now entered an incredibly special time on the calendar between Christmas and the New Year that I have affectionately deemed \"Twilight Week.\" CLICK HERE FOR MORE OUTKICK SPORTS COVERAGE I wrote about it around this time last year, but Twilight Week is essentially the stretch of days between December 26 and December 31 where nothing gets done, and more effort goes into looking busy than actually doing any work. Most people take time off during this week anyway, but if you're one of the poor suckers who used up all their vacation time earlier in the year, you know the bittersweet tinge of showing up to the office during that final block of days. One of my favorite parts about Twilight Week, though, is the fact that the peak of college football bowl season happens to fall around the same time every year. The post-Christmas, pre-New Year's Day bowls are often some of the wackiest and most entertaining of the lot. Between the intriguing matchups from a football perspective and the off-the-wall sponsors involved — as well as the fact that most of them take place in the middle of the afternoon during the workweek — Twilight Week bowls hold a very special place in a lot of college football fans' hearts. And yet, with an ever-expanding College Football Playoff on the horizon, bowl games in their entirety are set to fall by the wayside. Everyone always argues that bowl games are meaningless and that no one cares about them,",
+   "published": "2026-12-26T17:10:10-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/death-bowl-season-stole-another-holiday-tradition-college-football-fans",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_block-game-ncaa-playoff": [
+     "block",
+     "playoff"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Why 2026 Was Secretly a Great Year for Movies",
+   "dek": "Taylor Swift got roasted for cheering on her husband, Ed Sheeran got canceled for staying out of politics, and Christopher Nolan's \"The Odyssey\" split even the Daily Wire newsroom. In this special holiday episode, Tim Rice and Daily Wire Upstream editor Madeline Fry Schultz look back at the year in culture--pop and otherwise. They break down why celebrities seem to have lost their political megaphone, pick their favorite films of 2026 (from \"Project Hail Mary\" to a $750,000 horror movie that shocked by making half a billion dollars), and explain what's gone wrong with kids' movies. Plus, they ",
+   "opening": "",
+   "published": "2026-12-26T17:00:22+00:00",
+   "link": "https://www.youtube.com/watch?v=zBUScLYGJkg",
+   "videoId": "zBUScLYGJkg",
+   "publication": "shapiro",
+   "source": "shapiro",
+   "station": "RP",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Couples warned against 5 sneaky relationship habits that erode trust and intimacy",
+   "dek": "As Americans set New Year&apos;s resolutions, therapist Robin Hamilton shares five relationship habits to drop, from keeping score to fighting to win.",
+   "opening": "Roughly 20% to 31% of married couples experience \" marital discord ,\" research shows, yet health, fitness and finances still dominate most Americans' New Year's resolutions, according to recent polling. Rather than adding another goal to the list, experts recommend focusing on what’s not working and eliminating those harmful habits. From keeping score to expecting your partner to know what you need without communicating it, seemingly small behaviors can quietly create resentment, emotional distance and recurring conflict, according to Robin Hamilton, a licensed clinical marriage and family therapist in Baltimore, Maryland. WHY EVERYTHING YOUR SPOUSE SAYS IRRITATES YOU — AND WHAT IT COULD MEAN FOR YOUR MARRIAGE \"It's never just about the person. It's about the pattern,\" she said. Hamilton shared the following five relationship habits worth leaving behind in the new year. Treating your relationship like a scoreboard creates resentment rather than connection, Hamilton warned. Tracking who did what (\"I did this yesterday, you promised to do it last week\") acts as an unhealthy defense mechanism that breeds discord rather than solving anything. THE MARRIAGE WARNING SIGN THAT MAY BE WORSE THAN FIGHTING — AND 4 WAYS TO TURN THINGS AROUND \"People tend to keep score because they're basically filled with resentment. ... It really doesn't correct anything,\" Hamilton told Fox News Digital. \"It's a defense mechanism that people use, unbeknownst to them, but it's very unhealthy.\" Instead, t",
+   "published": "2026-12-26T16:03:47-05:00",
+   "link": "https://www.foxnews.com/lifestyle/couples-warned-against-5-sneaky-relationship-habits-erode-trust-intimacy",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "midterms": [
+     "polling"
+    ],
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+   "dek": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
+   "opening": "",
+   "published": "2026-12-26T15:35:16+00:00",
+   "link": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_x_chip-megaspeed-singapore-smuggling": [
+     "chip",
+     "smuggling"
+    ],
+    "obj_thepresi_bill-chip-export-keep": [
+     "chip",
+     "sales"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Ex-LA mayor Karen Bass under the microscope as California expands AT&T investigation",
+   "dek": "The California Fair Political Practices Commission expanded its Karen Bass probe over AT&amp;T payments made 22 days before the council doubled the contract.",
+   "opening": "The California Fair Political Practices Commission (FPPC) recently expanded its probes into former Los Angeles Mayor Karen Bass after an investigation by The Center Square found undisclosed potential conflicts of interest. The most recent case is seemingly linked to payments Bass requested from AT&amp;T while the major telecommunications company had multiple multimillion-dollar contracts before Los Angeles, The Center Square first reported Tuesday. In July 2024, the Los Angeles City Council voted to double AT&amp;T's contract ceiling from $30 million to $60 million just 22 days after the company disbursed a payment to the Getty House Foundation at Bass' request, according to the outlet. The Getty House Foundation is a nonprofit organization \"dedicated to the preservation of Getty House, the official residence of the Mayor of Los Angeles, and to advancing civic education, community engagement, and global partnerships,\" according to the foundation's website. KAREN BASS RIPPED AFTER VIRAL VIDEO LAYS OUT TAXPAYER-FUNDED MATCH OF CAMPAIGN DONATIONS Getty House Foundation President Lupita Sanchez-Cornejo notably also serves as regional vice president of external and legislative affairs for AT&amp;T California. Bass previously failed to disclose AT&amp;T's business dealings with Los Angeles when reporting three separate donations from the company, The Center Square reported. FPPC Executive Director Galena West confirmed to The Center Square that the agency had opened a \"Commission-i",
+   "published": "2026-12-26T14:36:39-05:00",
+   "link": "https://www.foxnews.com/politics/ex-la-mayor-karen-bass-microscope-california-expands-att-investigation",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ],
+    "obj_x_council-escorted-gavel-georgia": [
+     "mayor",
+     "council"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The Best of Jon Stewart in 2026 | The Daily Show",
+   "dek": "Jon Stewart takes aim at the biggest stories of 2026, including Trump's obsession with taking over Greenland, Ross Douthat making the president squirm on \"60 Minutes,\" and the limits of denying the reality of the Iran War. Jon also examines the growing threat posed by unregulated AI and MAGA's about-face on the Second Amendment in the wake of Alex Pretti's killing by federal agents in Minneapolis. #DailyShow #Comedy #JonStewart #2026 Subscribe to The Daily Show: https://www.youtube.com/channel/UCwWhs_6x42TyRM4Wstoq8HA/?sub_confirmation=1 Follow The Daily Show: Twitter: https://twitter.com/TheD",
+   "opening": "",
+   "published": "2026-12-26T14:00:24+00:00",
+   "link": "https://www.youtube.com/watch?v=Q1_J4FkRUaU",
+   "videoId": "Q1_J4FkRUaU",
+   "publication": "daily-show",
+   "source": "daily-show",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-war": [
+     "iran war"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Millions faced retirement fund nightmare after cyber incident; expert shares 7 ways to protect your savings",
+   "dek": "Principal Financial customers can log in again after its outage, but passkeys, two-factor authentication and strong passwords can help protect a 401(k).",
+   "opening": "For nearly two weeks, millions of Americans were unable to access their retirement accounts after Principal Financial detected suspicious activity in its systems. For savers who needed to check balances, change contributions or request a withdrawal, the outage was a nightmare scenario. The Iowa-based company manages $625 billion in retirement assets and serves about 42,000 workplace retirement plans covering more than 11 million eligible participants, making the prolonged outage unusual for a provider of its size. Account access has since been restored, but Principal Financial says its investigation into what happened and whether personal information was affected is ongoing. The outage also put a spotlight on how companies communicate with customers during a cyber incident. \"This is also a wake-up call here for every financial institution in America,\" Kurt Knutsson of the CyberGuy Report told Fox News digital of the nearly two-week disruption. YOUR 401(K) IS THE NEW IDENTITY THEFT TARGET \"You cannot leave customers hanging without a reliable way to reach a human being during an outage, technical glitch or cyberattack. When you’re entrusted with someone’s life savings, communication is just as critical as cybersecurity.\" He said the incident raised concerns about both the attack’s reach and Principal Financial’s recovery plans. The Department of Labor’s Employee Benefits Security Administration (EBSA), the primary federal watchdog for 401(k) plans, pensions and other retiremen",
+   "published": "2026-12-26T14:00:07-05:00",
+   "link": "https://www.foxnews.com/politics/millions-faced-retirement-fund-nightmare-cyber-incident-expert-shares-7-ways-protect-savings",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_148-coaches-fbs-fired": [
+     "report",
+     "million"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "What to Know About the Anti-Government Protests in Israel",
+   "dek": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.",
+   "opening": "",
+   "published": "2026-12-26T13:32:54+00:00",
+   "link": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump's intel chief backs feds' plan to ensure New York City subway safety",
+   "dek": "DNI Jay Clayton says the federal government will step in if New York City officials can&apos;t deliver subway safety after chef Jacky Liang&apos;s fatal beating.",
+   "opening": "The federal government is prepared to step in if New York City officials \"can't deliver safety\" after the death of a 42-year-old Chinese immigrant chef who was fatally beaten on a Brooklyn subway platform, a top Trump administration official said Friday. \"I think it’s great that the federal government is saying, 'If the state and local system can't deliver safety, we're going to step in and do it,'\" Director of National Intelligence Jay Clayton told WABC Radio's John Catsimatidis during an interview, The Hill reported . \"It's like I like to say, that’s not an 80-20 issue, it’s not a 90-10 issue. It’s a 99-to-one issue. Our greatest city has to be a city that's safe … if we're going to project peace around the world.\" Neither Clayton nor New York City Mayor Zohran Mamdani's office responded to Fox News Digital's request for comment on Saturday. TODD BLANCHE OFFERS FEDERAL LAW ENFORCEMENT SURGE FOR NYC SUBWAYS AS MAMDANI REJECTS NATIONAL GUARD Clayton's comments come after the fatal beating of Brooklyn-based chef Jie Cai \"Jacky\" Liang on a New York City subway platform on Thanksgiving Eve. Liang was laid to rest on Dec. 18, two weeks after he died from his injuries. FBI TARGETS VIOLENT REPEAT OFFENDERS IN NYC SUBWAY SYSTEM WITH NEW FEDERAL CRACKDOWN President Donald Trump similarly said in a Dec. 6 post on Truth Social that the federal government was \"ready, willing, and able\" to help New York City leaders tackle crime across the city's subway system. \"The United States Governm",
+   "published": "2026-12-26T12:44:10-05:00",
+   "link": "https://www.foxnews.com/politics/trumps-intel-chief-backs-feds-plan-ensure-new-york-city-subway-safety",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "news",
+     "radio"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Congress' outgoing budget scorekeeper expects U.S. will solve fiscal impasse. It's just unclear when",
+   "dek": "\"We still as a nation come together and solve problems,\" said Phillip Swagel, who will leave the Congressional Budget Office next month after running the agency for more than seven years. \"Maybe we do it a little bit later than would be most desirable, but we do it.\"",
+   "opening": "",
+   "published": "2026-12-26T12:22:41-05:00",
+   "link": "https://www.pbs.org/newshour/economy/congress-outgoing-budget-scorekeeper-expects-u-s-will-solve-fiscal-impasse-its-just-unclear-when",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "years",
+     "running"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "They Became Symbols This Year",
+   "dek": "Senior editor Freya Sanders looks back at Free Press stories about individuals who represent something so much bigger than themselves.",
+   "opening": "When does the story of an individual become the story of our times? You&#8217;ll have found a hundred answers to that question in our pages this year: when they do something so brutal that it shocks the nation; when they make us really think about what we&#8217;re teaching our daughters; when they ignite a trend that worms its way into the eyes and ears and minds of young men. Between now and the new year, instead of your morning Front Page, you will receive a roundup from a different Free Press editor of the stories we&#8217;ve published this year that have most moved them, or made them think. (You&#8217;ll also get a great brand-new story every afternoon.) I&#8217;m kicking it off, with a series of stories about people who became symbols, for better or worse. They sparked cultural conversations we needed to have, or heralded a political shift we didn&#8217;t know was coming. If you missed any of these stories, print them out and settle in. They&#8217;ve become only more relevant as the year&#8217;s gone on. I suppose every Jane Doe whose case captures the public&#8217;s attention is an everywoman, but it felt especially true in the debate over the Cornell 7. The personal essay Larissa Phillips contributed to the conversation is about so much more than the decision of one 20-year-old woman to walk into a frat house and have sex with two guys, only for the drug-filled situation to escalate into what the men might describe as an orgy, and what Jane Doe described, in a lawsuit ",
+   "published": "2026-12-26T11:01:52+00:00",
+   "link": "https://www.thefp.com/p/they-became-symbols-this-year",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "From federal raids to fiery hearings: 6 moments that defined Capitol Hill in 2026",
+   "dek": "Treasury Secretary Scott Bessent fired back at Maxine Waters&apos; &quot;Can you shut him up?&quot; demand during a fiery House Financial Services Committee hearing.",
+   "opening": "From a fiery clash with a Trump administration official to congressional investigations, a tidal wave shift in political power and an unexpected dropout from politics, Capitol Hill weathered a tumultuous 2026 that culminated in Democrats winning control of Congress. Here are six moments that defined Capitol Hill in 2026. REPUBLICAN STATE LAWMAKERS REPORTED OMAR TO THE IRS IN 2019 Rep. Ilhan Omar, D-Minn., became the center of a political firestorm in October after federal agents raided her Washington, D.C., residence as part of an investigation into potential immigration-related offenses dating back years. The Minnesota Democrat subsequently appeared at a Somali shopping mall in Minneapolis as questions surrounding the investigation intensified and Republican lawmakers raised the prospect of expelling her from Congress. Meanwhile, 175 House Democrats called on the Trump administration to end its investigation into Omar, escalating the confrontation between congressional Democrats and the administration. The episode raised questions about congressional accountability, federal investigative authority and the potential expulsion of a sitting member of Congress. ILHAN OMAR HIT WITH EXPULSION THREAT AS GOP LAWMAKER VOWS TO BOOT HER FROM CONGRESS A Feb. 4 House Financial Services Committee hearing descended into a heated exchange between Rep. Maxine Waters, D-Calif., and Treasury Secretary Scott Bessent as the two sparred over the administration's economic policies. Waters pressed ",
+   "published": "2026-12-26T11:00:31-05:00",
+   "link": "https://www.foxnews.com/politics/from-federal-raids-fiery-hearings-6-moments-defined-capitol-hill-2026",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "years"
+    ],
+    "obj_afederal_court-footage-home-ilhan": [
+     "ilhan",
+     "omar"
+    ],
+    "obj_thepenta_committee-hearing-hegseth-iran": [
+     "committee",
+     "hearing"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Cuba's regime is 'shaky' and 'losing its footing,' UN Ambassador Mike Waltz says",
+   "dek": "Mike Waltz claims the Cuban regime is &quot;shaky&quot; and more isolated than ever after a U.S. Navy warship was spotted off Cuba on Christmas Eve amid tensions.",
+   "opening": "U.S. Ambassador to the United Nations Mike Waltz declared Saturday that the Cuban regime is \"shaky\" and is the \"most diplomatically isolated than it has ever been.\" The remarks come as a U.S. Navy warship was spotted off the coast of Cuba on Christmas Eve and speculation mounting that the Trump administration may soon launch a military operation against the communist-led island. \"Folks, the regime is losing its footing. It's shaky,\" Waltz said in a video message. \"It's the most diplomatically isolated than it has ever been, and ... the fake propaganda on which it's sustained itself for nearly seven decades is crumbling and falling apart before the eyes of the world.\" Waltz mentioned that, ten years ago, former President Barack Obama was photographed sitting alongside former Cuban President Raul Castro at a baseball game in Havana . US NAVY WARSHIP SPOTTED OFF CUBA ON CHRISTMAS EVE AS INVASION FEARS MOUNT \"That same year, not a single country, not one, not even the United States, voted against the Cuban regime's annual embargo resolution at the United Nations,\" Waltz said, referencing the resolution, titled, \"Necessity of ending the economic, commercial and financial embargo imposed by the United States of America against Cuba.\" \"This is a resolution that so many of you know, the regime has used for decades to whitewash its crimes, to blame America for its own failures, for the failures of communism and to parade it all before the suffering Cuban people and the world on state ",
+   "published": "2026-12-26T10:25:28-05:00",
+   "link": "https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "fed": [
+     "warsh"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "years",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Matthew West on the Growing Backlash Against Christian Artists",
+   "dek": "Christian music is finding a new audience, but artists who openly express their faith can still face cultural backlash. On this holiday episode of Morning Wire, Christian singer-songwriter Matthew West discusses his new album, \"Jesus Is King,\" the growing popularity of Christian entertainment among younger listeners, and the pressure to stay quiet about controversial beliefs. He also shares how a humorous song about modesty nearly got him canceled, why Christian music should confront life's struggles without losing its message of hope, and the advice Billy Graham gave him about sharing his fai",
+   "opening": "",
+   "published": "2026-12-26T09:30:07+00:00",
+   "link": "https://www.youtube.com/watch?v=75QXyt9VjOg",
+   "videoId": "75QXyt9VjOg",
+   "publication": "shapiro",
+   "source": "shapiro",
+   "station": "RP",
+   "matched": {
+    "obj_x_anxiety-doechii-gotye-sample": [
+     "singer",
+     "song"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
+   "dek": "The USS Hershel &quot;Woody&quot; Williams was filmed off Cuba near Playa Covarrubias carrying at least four MH-60 helicopters, fueling invasion fears.",
+   "opening": "A U.S. Navy warship was spotted off the coast of Cuba on Christmas Eve in a social media video verified by Reuters, fueling fears that the U.S. could soon launch a military incursion against the communist-led island. A passenger on a cruise ship recorded a video of the USS Hershel \"Woody\" Williams, an expeditionary mobile base that serves as a staging platform for helicopters and maritime security missions, passing by the coast of Cuba near Playa Covarrubias. Reuters verified the ship's identity by using tracking data to confirm its location. The vessel was first spotted by cruise passenger Scott Sanfilippo and appeared to be carrying at least four MH-60 attack helicopters. TRUMP WEIGHS IN ON IRAN, CUBA DURING CHRISTMAS EVE REMARKS AFTER NORAD CALLS, WARNS TEHRAN 'BETTER BEHAVE' The Navy and U.S. Southern Command (SOUTHCOM) did not immediately respond to Fox News Digital's request for comment. This comes after rumors that the U.S. may invade Cuba , which is 90 miles from Florida's southernmost point. U.S. officials previously told Fox News that Washington had moved military personnel to Guantánamo Bay Naval Base for training exercises amid a broader pressure campaign aimed at pushing Cuba's leadership out of power. \"U.S. Southern Command is conducting a series of maritime and amphibious training events in the Caribbean, including in the vicinity of U.S. Naval Station Guantánamo Bay, Cuba,\" a command spokesperson said in a statement. DESPERATE CUBANS LOOK TO TRUMP TO TOPPLE CO",
+   "published": "2026-12-26T08:32:25-05:00",
+   "link": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran",
+     "tehran"
+    ],
+    "fed": [
+     "warsh"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028",
+   "dek": "",
+   "opening": "",
+   "published": "2026-12-26T07:38:21-05:00",
+   "link": "https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire",
+   "dek": "The 119th Congress ends with a unanimous passage of a chips export bill and marks the close for the notable legislative careers of Rep. Nancy Pelosi (D-Calif.) and Sen. Mitch McConnell (R-Ky.).",
+   "opening": "The 119th Congress ends with a unanimous passage of a chips export bill and marks the close for the notable legislative careers of Rep. Nancy Pelosi (D-Calif.) and Sen. Mitch McConnell (R-Ky.).",
+   "published": "2026-12-26T07:38:18-05:00",
+   "link": "https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_congress_chip-congress-export-passes": [
+     "congress",
+     "export"
+    ],
+    "obj_congress_advanced-allowing-china-chips": [
+     "congress",
+     "close",
+     "chips"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Snake bites, DJ gigs and toddler trouble: The Trump administration's wildest viral moments of 2026",
+   "dek": "Marco Rubio memes show him in the Oval Office in doctored photos, capping a year of viral Trump administration moments that hijacked the internet.",
+   "opening": "Snake wrangling, wedding DJ gigs and impromptu babysitting aren't exactly in the job descriptions of Washington's most powerful officials. But in 2026, members of the Trump administration found themselves going viral for reasons that had little to do with their day jobs. Here's a look back at some of the year's wildest, funniest and most unexpected political moments. HOW MARCO RUBIO IS RIDING LAUGHTER AND MEMES TO SOCIAL MEDIA DOMINANCE Ahead of a January midterm kickoff speech near Des Moines, Trump paused his visit to the Machine Shed restaurant in Urbandale, Iowa, when a diner asked, \"Can I pray for you real quick?\" Trump immediately replied, \"Absolutely! Come on. Let’s go,\" bowing his head as the man prayed for his wisdom and protection to a chorus of \"Amens\" and applause from the packed dining room. Rubio went viral in May for stepping behind a DJ booth at a family wedding and hyping up the crowd. The video, posted by White House deputy chief of staff Dan Scavino on X, shows Rubio wearing headphones and standing behind a DJ setup, leaning over the controls as music plays and guests dance nearby. At several points, he pumps his fist, nods along to the beat and appears to cue up the next track, drawing cheers from people gathered around the booth. Trump briefly turned on his grandpa skills when a toddler wandered toward the edge of the platform at an August 5 tax policy event at the Red Rock Casino Resort and Spa in Las Vegas. WHO WANTS THEIR CHILD TO BE A MILLIONAIRE? TRU",
+   "published": "2026-12-26T06:00:07-05:00",
+   "link": "https://www.foxnews.com/politics/snake-bites-dj-gigs-toddler-trouble-trump-administrations-wildest-viral-moments-2026",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ]
+   },
+   "baseline": false
+  }
+ ],
+ "log": []
+}
