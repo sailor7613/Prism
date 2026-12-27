@@ -1,20 +1,26 @@
-# Newsroom digest — 2026-12-26
+# Newsroom digest — 2026-12-27
 
-Register: 302 objects · this scan: 0 new, 0 seen again, 0 returned.
+Register: 304 objects · this scan: 2 new, 0 seen again, 0 returned.
 
-## Queued for drafting (0)
-- (nothing cleared the bar)
+## Queued for drafting (2)
+- **DOJ seeks new judge in lawsuit over Trump DC projects** — suit · sued · holder: a federal court · formed 2026-12-27 · 31 outlets (peak 31) · `obj_afederal_doj-judge-lawsuit-projects`
+- **Trump to sign chip export bill but keep say on chip sales** — law · signed · holder: the President · formed 2026-12-26 · 6 outlets (peak 6) · `obj_thepresi_bill-chip-export-keep`
 
 ## Permanence breaks (went silent while unresolved)
-- **Upstate New York governments sue Trump over renaming Lake Ontario** — suit · sued · holder: the President · formed 2026-12-20 · 4 outlets (peak 4) · `obj_thepresi_governments-lake-ontario-renaming` · silent 5d after 3 scans
-- **Congress moves to close loopholes allowing advanced US chips to reach China** — vote · voted · holder: Congress · formed 2026-12-21 · 4 outlets (peak 5) · `obj_congress_advanced-allowing-china-chips` · silent 5d after 2 scans
-- **2 alleged members of ShinyHunters hacking group charged with ransom plot against companies** — indictment · charged · holder: ? · formed 2026-12-21 · 3 outlets (peak 3) · `obj_x_against-alleged-charged-companies` · silent 5d after 6 scans
+- **Congress passed a big healthcare package . But it wont bring down high costs** — vote · voted · holder: Congress · formed 2026-12-21 · 3 outlets (peak 3) · `obj_congress_big-bring-congress-costs` · silent 5d after 2 scans
+- **Congress Passes AI Chip Export Restrictions** — vote · voted · holder: Congress · formed 2026-12-21 · 9 outlets (peak 13) · `obj_congress_chip-congress-export-passes` · silent 5d after 2 scans
+- **Boebert Resigns From Congress Immediately | Newsradio WOOD 1300 and 106 . 9 FM** — appointment · personnel · holder: Congress · formed 2026-12-22 · 3 outlets (peak 4) · `obj_congress_106-1300-boebert-congress` · silent 5d after 5 scans
+- **House passes bill to tighten AI export controls in aftermath of Nvidia hearings** — vote · voted · holder: the House · formed 2026-12-21 · 7 outlets (peak 7) · `obj_thehouse_aftermath-bill-controls-export` · silent 5d after 7 scans
+- **Parenting advice YouTuber Ruby Franke , convicted of child abuse in Utah , denied parole** — indictment · charged · holder: ? · formed 2026-12-22 · 8 outlets (peak 8) · `obj_x_abuse-advice-child-convicted` · silent 5d after 6 scans
+- **Colorado Rep . Lauren Boebert resigns from Congress** — appointment · personnel · holder: Congress · formed 2026-12-22 · 4 outlets (peak 4) · `obj_congress_boebert-colorado-congress-lauren` · silent 5d after 5 scans
+- **Senate Committee Summons Hegseth For Iran Hearing** — hearing · compelled · holder: the Pentagon · formed 2026-12-22 · 5 outlets (peak 5) · `obj_thepenta_committee-hearing-hegseth-iran` · silent 5d after 7 scans
 
 ## Returned after a break
 - none today
 
 ## New objects (all)
-- none
+- **DOJ seeks new judge in lawsuit over Trump DC projects** — suit · sued · holder: a federal court · formed 2026-12-27 · 31 outlets (peak 31) · `obj_afederal_doj-judge-lawsuit-projects`
+- **Trump to sign chip export bill but keep say on chip sales** — law · signed · holder: the President · formed 2026-12-26 · 6 outlets (peak 6) · `obj_thepresi_bill-chip-export-keep`
 
 ## Watching (78)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
