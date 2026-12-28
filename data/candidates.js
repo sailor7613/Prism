@@ -1,15 +1,15 @@
 // Auto-generated — legislative: scripts/fetch-activity.js · news: scripts/fetch-news.js
-// 2026-12-27T19:54:27.666Z · 14 legislative + 2 news (GDELT, 3d)
+// 2026-12-28T01:23:56.560Z · 14 legislative + 3 news (GDELT, 3d)
 // Consumed by the admin-surface 📡 newsroom → PrismDB.importCandidates
 window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-221",
     "source": "legislative",
-    "ts": 1798401212396,
+    "ts": 1798420984550,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-221",
-      "salience": 0.798,
+      "salience": 0.797,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/221",
       "votes": [
         {
@@ -262,11 +262,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_s-119-4784",
     "source": "legislative",
-    "ts": 1798401212396,
+    "ts": 1798420984551,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "s-119-4784",
-      "salience": 0.789,
+      "salience": 0.788,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4784",
       "votes": [
         {
@@ -535,11 +535,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-2913",
     "source": "legislative",
-    "ts": 1798401212396,
+    "ts": 1798420984550,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-2913",
-      "salience": 0.783,
+      "salience": 0.782,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2913",
       "votes": [
         {
@@ -807,11 +807,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hjres-119-210",
     "source": "legislative",
-    "ts": 1798401212396,
+    "ts": 1798420984550,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hjres-119-210",
-      "salience": 0.756,
+      "salience": 0.755,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/210",
       "votes": [
         {
@@ -1062,11 +1062,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-213",
     "source": "legislative",
-    "ts": 1798401212396,
+    "ts": 1798420984550,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-213",
-      "salience": 0.748,
+      "salience": 0.747,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/213",
       "votes": [
         {
@@ -1318,11 +1318,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hjres-119-213",
     "source": "legislative",
-    "ts": 1798401212396,
+    "ts": 1798420984550,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hjres-119-213",
-      "salience": 0.725,
+      "salience": 0.724,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/213",
       "votes": [
         {
@@ -1565,11 +1565,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-204",
     "source": "legislative",
-    "ts": 1798401212396,
+    "ts": 1798420984550,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-204",
-      "salience": 0.703,
+      "salience": 0.702,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/204",
       "votes": [
         {
@@ -1810,11 +1810,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_s-119-4668",
     "source": "legislative",
-    "ts": 1798401212396,
+    "ts": 1798420984551,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "s-119-4668",
-      "salience": 0.688,
+      "salience": 0.687,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
       "votes": [
         {
@@ -2198,11 +2198,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-2347",
     "source": "legislative",
-    "ts": 1798401212396,
+    "ts": 1798420984550,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-2347",
-      "salience": 0.654,
+      "salience": 0.653,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
       "votes": [
         {
@@ -2725,11 +2725,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-11270",
     "source": "legislative",
-    "ts": 1798401212396,
+    "ts": 1798420984550,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-11270",
-      "salience": 0.554,
+      "salience": 0.553,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
       "votes": [
         {
@@ -3250,11 +3250,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-197",
     "source": "legislative",
-    "ts": 1798401212396,
+    "ts": 1798420984550,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-197",
-      "salience": 0.477,
+      "salience": 0.476,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/197",
       "votes": [
         {
@@ -3507,11 +3507,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-7008",
     "source": "legislative",
-    "ts": 1798401212396,
+    "ts": 1798420984550,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-7008",
-      "salience": 0.468,
+      "salience": 0.467,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/7008",
       "votes": [
         {
@@ -3764,11 +3764,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-9340",
     "source": "legislative",
-    "ts": 1798401212396,
+    "ts": 1798420984550,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-9340",
-      "salience": 0.432,
+      "salience": 0.431,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9340",
       "votes": [
         {
@@ -4021,11 +4021,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-185",
     "source": "legislative",
-    "ts": 1798401212396,
+    "ts": 1798420984551,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-185",
-      "salience": 0.401,
+      "salience": 0.4,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/185",
       "votes": [
         {
@@ -4274,106 +4274,14 @@ window.PRISM_CANDIDATES = [
     "status": "new"
   },
   {
-    "cid": "cand_news_bernie-calls-china",
-    "source": "news",
-    "ts": 1798401267664,
-    "raw": {
-      "method": "gdelt_docapi_v1",
-      "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
-      "timespan": "3d",
-      "salience": 0.996,
-      "articles": [
-        {
-          "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China | News Radio 1410 AM & 100 . 9 FM",
-          "url": "https://newsradio1410.iheart.com/content/2026-12-27-bernie-sanders-calls-for-ai-regulation-and-cooperation-with-china/",
-          "domain": "newsradio1410.iheart.com",
-          "seendate": "2026-12-27T19:15:00Z",
-          "image": "https://i.iheart.com/v3/re/assets.getty/6b31574e4b053bf06e7fbfea?ops=gravity(%22north%22),fit(1200,675),quality(65)"
-        },
-        {
-          "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China",
-          "url": "https://wflaorlando.iheart.com/content/2026-12-27-bernie-sanders-calls-for-ai-regulation-and-cooperation-with-china/",
-          "domain": "wflaorlando.iheart.com",
-          "seendate": "2026-12-27T19:00:00Z",
-          "image": "https://i.iheart.com/v3/re/assets.getty/6b31574e4b053bf06e7fbfea?ops=gravity(%22north%22),fit(1200,675),quality(65)"
-        },
-        {
-          "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China | PowerTalk 1460 AM & 101 . 1 FM",
-          "url": "https://powertalk1460.iheart.com/content/2026-12-27-bernie-sanders-calls-for-ai-regulation-and-cooperation-with-china/",
-          "domain": "powertalk1460.iheart.com",
-          "seendate": "2026-12-27T19:00:00Z",
-          "image": "https://i.iheart.com/v3/re/assets.getty/6b31574e4b053bf06e7fbfea?ops=gravity(%22north%22),fit(1200,675),quality(65)"
-        },
-        {
-          "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China",
-          "url": "https://wham1180.iheart.com/content/2026-12-27-bernie-sanders-calls-for-ai-regulation-and-cooperation-with-china/",
-          "domain": "wham1180.iheart.com",
-          "seendate": "2026-12-27T19:00:00Z",
-          "image": "https://i.iheart.com/v3/re/assets.getty/6b31574e4b053bf06e7fbfea?ops=gravity(%22north%22),fit(1200,675),quality(65)"
-        },
-        {
-          "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China",
-          "url": "https://wrko.iheart.com/content/2026-12-27-bernie-sanders-calls-for-ai-regulation-and-cooperation-with-china/",
-          "domain": "wrko.iheart.com",
-          "seendate": "2026-12-27T19:00:00Z",
-          "image": "https://i.iheart.com/v3/re/assets.getty/6b31574e4b053bf06e7fbfea?ops=gravity(%22north%22),fit(1200,675),quality(65)"
-        },
-        {
-          "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China",
-          "url": "https://newsradio1170.iheart.com/content/2026-12-27-bernie-sanders-calls-for-ai-regulation-and-cooperation-with-china/",
-          "domain": "newsradio1170.iheart.com",
-          "seendate": "2026-12-27T19:00:00Z",
-          "image": "https://i.iheart.com/v3/re/assets.getty/6b31574e4b053bf06e7fbfea?ops=gravity(%22north%22),fit(1200,675),quality(65)"
-        },
-        {
-          "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China",
-          "url": "https://wilm.iheart.com/content/2026-12-27-bernie-sanders-calls-for-ai-regulation-and-cooperation-with-china/",
-          "domain": "wilm.iheart.com",
-          "seendate": "2026-12-27T19:00:00Z",
-          "image": "https://i.iheart.com/v3/re/assets.getty/6b31574e4b053bf06e7fbfea?ops=gravity(%22north%22),fit(1200,675),quality(65)"
-        },
-        {
-          "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China",
-          "url": "https://943wsc.iheart.com/content/2026-12-27-bernie-sanders-calls-for-ai-regulation-and-cooperation-with-china/",
-          "domain": "943wsc.iheart.com",
-          "seendate": "2026-12-27T19:00:00Z",
-          "image": "https://i.iheart.com/v3/re/assets.getty/6b31574e4b053bf06e7fbfea?ops=gravity(%22north%22),fit(1200,675),quality(65)"
-        },
-        {
-          "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China",
-          "url": "https://wdov.iheart.com/content/2026-12-27-bernie-sanders-calls-for-ai-regulation-and-cooperation-with-china/",
-          "domain": "wdov.iheart.com",
-          "seendate": "2026-12-27T19:00:00Z",
-          "image": "https://i.iheart.com/v3/re/assets.getty/6b31574e4b053bf06e7fbfea?ops=gravity(%22north%22),fit(1200,675),quality(65)"
-        },
-        {
-          "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China",
-          "url": "https://600kcol.iheart.com/content/2026-12-27-bernie-sanders-calls-for-ai-regulation-and-cooperation-with-china/",
-          "domain": "600kcol.iheart.com",
-          "seendate": "2026-12-27T18:45:00Z",
-          "image": "https://i.iheart.com/v3/re/assets.getty/6b31574e4b053bf06e7fbfea?ops=gravity(%22north%22),fit(1200,675),quality(65)"
-        }
-      ]
-    },
-    "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China",
-    "summary": "2026-12-27 newsradio1410.iheart.com: Bernie Sanders Calls For AI Regulation And Cooperation With China | News Radio 1410 AM & 100 . 9 FM\n2026-12-27 wflaorlando.iheart.com: Bernie Sanders Calls For AI Regulation And Cooperation With China\n2026-12-27 powertalk1460.iheart.com: Bernie Sanders Calls For AI Regulation And Cooperation With China | PowerTalk 1460 AM & 101 . 1 FM\n2026-12-27 wham1180.iheart.com: Bernie Sanders Calls For AI Regulation And Cooperation With China\n2026-12-27 wrko.iheart.com: Bernie Sanders Calls For AI Regulation And Cooperation With China\n2026-12-27 newsradio1170.iheart.com: Bernie Sanders Calls For AI Regulation And Cooperation With China",
-    "framingDraft": null,
-    "suggestedAxes": null,
-    "prevalentAxisGuess": null,
-    "members": [],
-    "bills": [],
-    "fitness": null,
-    "status": "new"
-  },
-  {
     "cid": "cand_news_charge-copyright-head",
     "source": "news",
-    "ts": 1798401267664,
+    "ts": 1798421036557,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.993,
+      "salience": 0.958,
       "articles": [
         {
           "title": "The president is now in charge of picking the head of the Copyright Office",
@@ -4463,6 +4371,120 @@ window.PRISM_CANDIDATES = [
     },
     "title": "The president is now in charge of picking the head of the Copyright Office",
     "summary": "2026-12-27 ijpr.org: The president is now in charge of picking the head of the Copyright Office\n2026-12-27 wnyc.org: The president is now in charge of picking the head of the Copyright Office\n2026-12-27 kansaspublicradio.org: The president is now in charge of picking the head of the Copyright Office\n2026-12-27 kawc.org: The president is now in charge of picking the head of the Copyright Office\n2026-12-27 kalw.org: The president is now in charge of picking the head of the Copyright Office\n2026-12-27 wvxu.org: The president is now in charge of picking the head of the Copyright Office",
+    "framingDraft": null,
+    "suggestedAxes": null,
+    "prevalentAxisGuess": null,
+    "members": [],
+    "bills": [],
+    "fitness": null,
+    "status": "new"
+  },
+  {
+    "cid": "cand_news_abandons-bill-china",
+    "source": "news",
+    "ts": 1798421036557,
+    "raw": {
+      "method": "gdelt_docapi_v1",
+      "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
+      "timespan": "3d",
+      "salience": 0.833,
+      "articles": [
+        {
+          "title": "Trump abandons pledge to sign chip bill , leaving China export curbs to take effect",
+          "url": "https://wach.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect",
+          "domain": "wach.com",
+          "seendate": "2026-12-28T01:00:00Z",
+          "image": "https://wach.com/resources/media2/16x9/6000/1320/0x168/90/f9e05bc7-14d7-48f7-b25a-123514d97875-GettyImages2311579762.jpg"
+        },
+        {
+          "title": "Trump abandons pledge to sign chip bill , leaving China export curbs to take effect",
+          "url": "https://wsbt.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect",
+          "domain": "wsbt.com",
+          "seendate": "2026-12-28T00:00:00Z",
+          "image": "https://wsbt.com/resources/media2/16x9/6000/1320/0x168/90/f9e05bc7-14d7-48f7-b25a-123514d97875-GettyImages2311579762.jpg"
+        },
+        {
+          "title": "Trump abandons pledge to sign chip bill , leaving China export curbs to take effect",
+          "url": "https://foxbaltimore.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect",
+          "domain": "foxbaltimore.com",
+          "seendate": "2026-12-28T00:00:00Z",
+          "image": "https://foxbaltimore.com/resources/media2/16x9/6000/1320/0x168/90/f9e05bc7-14d7-48f7-b25a-123514d97875-GettyImages2311579762.jpg"
+        },
+        {
+          "title": "Trump abandons pledge to sign chip bill , leaving China export curbs to take effect",
+          "url": "https://fox11online.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect",
+          "domain": "fox11online.com",
+          "seendate": "2026-12-28T00:00:00Z",
+          "image": "https://fox11online.com/resources/media2/16x9/6000/1320/0x168/90/f9e05bc7-14d7-48f7-b25a-123514d97875-GettyImages2311579762.jpg"
+        },
+        {
+          "title": "Trump abandons pledge to sign chip bill , leaving China export curbs to take effect",
+          "url": "https://myfox28columbus.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect",
+          "domain": "myfox28columbus.com",
+          "seendate": "2026-12-28T00:00:00Z",
+          "image": "https://myfox28columbus.com/resources/media2/16x9/6000/1320/0x168/90/f9e05bc7-14d7-48f7-b25a-123514d97875-GettyImages2311579762.jpg"
+        },
+        {
+          "title": "Trump abandons pledge to sign chip bill , leaving China export curbs to take effect",
+          "url": "https://krcgtv.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect",
+          "domain": "krcgtv.com",
+          "seendate": "2026-12-28T00:00:00Z",
+          "image": "https://krcgtv.com/resources/media2/16x9/6000/1320/0x168/90/f9e05bc7-14d7-48f7-b25a-123514d97875-GettyImages2311579762.jpg"
+        },
+        {
+          "title": "Trump abandons pledge to sign chip bill , leaving China export curbs to take effect",
+          "url": "https://foxsanantonio.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect",
+          "domain": "foxsanantonio.com",
+          "seendate": "2026-12-28T00:00:00Z",
+          "image": "https://foxsanantonio.com/resources/media2/16x9/6000/1320/0x168/90/f9e05bc7-14d7-48f7-b25a-123514d97875-GettyImages2311579762.jpg"
+        }
+      ]
+    },
+    "title": "Trump abandons pledge to sign chip bill , leaving China export curbs to take effect",
+    "summary": "2026-12-28 wach.com: Trump abandons pledge to sign chip bill , leaving China export curbs to take effect\n2026-12-28 wsbt.com: Trump abandons pledge to sign chip bill , leaving China export curbs to take effect\n2026-12-28 foxbaltimore.com: Trump abandons pledge to sign chip bill , leaving China export curbs to take effect\n2026-12-28 fox11online.com: Trump abandons pledge to sign chip bill , leaving China export curbs to take effect\n2026-12-28 myfox28columbus.com: Trump abandons pledge to sign chip bill , leaving China export curbs to take effect\n2026-12-28 krcgtv.com: Trump abandons pledge to sign chip bill , leaving China export curbs to take effect",
+    "framingDraft": null,
+    "suggestedAxes": null,
+    "prevalentAxisGuess": null,
+    "members": [],
+    "bills": [],
+    "fitness": null,
+    "status": "new"
+  },
+  {
+    "cid": "cand_news_about-cuba-know",
+    "source": "news",
+    "ts": 1798421036557,
+    "raw": {
+      "method": "gdelt_docapi_v1",
+      "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
+      "timespan": "3d",
+      "salience": 0.613,
+      "articles": [
+        {
+          "title": "What to know about rising tensions between the U . S . and Cuba – NBC10 Philadelphia",
+          "url": "https://www.nbcphiladelphia.com/news/national-international/what-to-know-rising-tensions-cuba-usa/4517963/",
+          "domain": "nbcphiladelphia.com",
+          "seendate": "2026-12-28T01:00:00Z",
+          "image": "https://media.nbcphiladelphia.com/2026/12/GettyImages-2281643158-e1798327427385.jpg?quality=85&strip=all"
+        },
+        {
+          "title": "What to know about rising tensions between the US and Cuba",
+          "url": "https://lancasteronline.com/news/world/what-to-know-about-rising-tensions-between-the-us-and-cuba/article_2517528d-e66b-5d75-8ec3-c82cb7c1ac73.html",
+          "domain": "lancasteronline.com",
+          "seendate": "2026-12-27T23:15:00Z",
+          "image": "https://bloximages.newyork1.vip.townnews.com/lancasteronline.com/content/tncms/assets/v3/editorial/d/aa/daa9ab32-b969-577d-93e6-a38070574644/6b135bf6a2698.image.jpg?crop=1763%2C926%2C0%2C124"
+        },
+        {
+          "title": "What to know about rising US - Cuba tensions",
+          "url": "https://www.actionnewsjax.com/news/world/what-know-about/H2H3VKAD6A7PNGBCAILMLP6MC4/",
+          "domain": "actionnewsjax.com",
+          "seendate": "2026-12-27T23:15:00Z",
+          "image": "https://cmg-cmg-tv-10050-prod.cdn.arcpublishing.com/resizer/v2/https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fcmg%2FITIIGVGWBEYL7CKQDTVWTDEG5Q.jpg?auth=18d6ad67c02adf21e662367a130821d3dc95b7cd64e2fcc9c68c9babc7a8fa3d&smart=true"
+        }
+      ]
+    },
+    "title": "What to know about rising tensions between the US and Cuba",
+    "summary": "2026-12-28 nbcphiladelphia.com: What to know about rising tensions between the U . S . and Cuba – NBC10 Philadelphia\n2026-12-27 lancasteronline.com: What to know about rising tensions between the US and Cuba\n2026-12-27 actionnewsjax.com: What to know about rising US - Cuba tensions",
     "framingDraft": null,
     "suggestedAxes": null,
     "prevalentAxisGuess": null,
