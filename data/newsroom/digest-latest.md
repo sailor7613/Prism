@@ -1,10 +1,9 @@
 # Newsroom digest — 2026-12-28
 
-Register: 306 objects · this scan: 2 new, 0 seen again, 0 returned.
+Register: 306 objects · this scan: 0 new, 0 seen again, 0 returned.
 
-## Queued for drafting (2)
-- **Trump wont sign chips export control bill** — law · signed · holder: the President · formed 2026-12-27 · 52 outlets (peak 52) · `obj_thepresi_bill-chips-control-export`
-- **Trump wont sign China AI chip bill but will let it become law | WSAU News / Talk 550 AM · 99 . 9 FM** — law · signed · holder: the President · formed 2026-12-27 · 4 outlets (peak 4) · `obj_thepresi_550-become-bill-china`
+## Queued for drafting (0)
+- (nothing cleared the bar)
 
 ## Permanence breaks (went silent while unresolved)
 - none today
@@ -13,8 +12,7 @@ Register: 306 objects · this scan: 2 new, 0 seen again, 0 returned.
 - none today
 
 ## New objects (all)
-- **Trump wont sign China AI chip bill but will let it become law | WSAU News / Talk 550 AM · 99 . 9 FM** — law · signed · holder: the President · formed 2026-12-27 · 4 outlets (peak 4) · `obj_thepresi_550-become-bill-china`
-- **Trump wont sign chips export control bill** — law · signed · holder: the President · formed 2026-12-27 · 52 outlets (peak 52) · `obj_thepresi_bill-chips-control-export`
+- none
 
 ## Watching (78)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
