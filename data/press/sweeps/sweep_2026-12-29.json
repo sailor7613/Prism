@@ -1,0 +1,2009 @@
+{
+ "schema": "press/sweep/v1",
+ "date": "2026-12-29",
+ "index": "roster",
+ "objects": [
+  "blockade",
+  "bypass",
+  "chips",
+  "diesel",
+  "diesel-cargo",
+  "dollar",
+  "dyed-diesel",
+  "eu-stocks",
+  "exit-poll",
+  "farm-relief",
+  "fed",
+  "forever-war",
+  "gecf",
+  "ghost-fleet",
+  "gulf-pact",
+  "heating-oil",
+  "hormuz",
+  "housing",
+  "iran",
+  "iran-strikes",
+  "iran-terms",
+  "iran-war",
+  "iron-gate",
+  "june-mou",
+  "me-sen",
+  "midterms",
+  "refining-margin",
+  "russia-sanctions",
+  "shutdown",
+  "tariffs",
+  "tx-sen",
+  "venezuela",
+  "war-cost",
+  "war-funding",
+  "war-powers",
+  "wh-memo"
+ ],
+ "registerObjects": 38,
+ "route": "press-sweep.py on the GitHub Action (keyless; captions via yt-dlp, non-fatal)",
+ "publications": {
+  "daily-show": {
+   "station": "LI",
+   "items": 2,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCwWhs_6x42TyRM4Wstoq8HA"
+   ],
+   "note": null
+  },
+  "al-jazeera": {
+   "station": "LI",
+   "items": 25,
+   "hits": 4,
+   "feeds": [
+    "www.aljazeera.com/xml/rss/all.xml"
+   ],
+   "note": null
+  },
+  "ms-now": {
+   "station": "LI",
+   "items": 15,
+   "hits": 14,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCaXkIU1QidjPwiAYu6GcHjg"
+   ],
+   "note": null
+  },
+  "npr-pbs": {
+   "station": "LI",
+   "items": 36,
+   "hits": 9,
+   "feeds": [
+    "feeds.npr.org/1001/rss.xml",
+    "feeds.npr.org/1014/rss.xml",
+    "www.pbs.org/newshour/feeds/rss/headlines"
+   ],
+   "note": null
+  },
+  "atlantic": {
+   "station": "LI",
+   "items": 21,
+   "hits": 0,
+   "feeds": [
+    "www.theatlantic.com/feed/all/"
+   ],
+   "note": null
+  },
+  "the-close": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "odd-lots": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "surveillance": {
+   "station": "RI",
+   "items": 1,
+   "hits": 1,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "bloomberg-streams": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "breaking-points": {
+   "station": "LP+RP",
+   "items": 1,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCDRIjKy6eZOvKtOELtTdeUA"
+   ],
+   "note": null
+  },
+  "secular-talk": {
+   "station": "LP",
+   "items": 8,
+   "hits": 2,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCldfgbzNILYZA4dmDt4Cd6A"
+   ],
+   "note": null
+  },
+  "hasan": {
+   "station": "LP",
+   "items": 1,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCnI_h3e6b5jGLfly2SY57SA"
+   ],
+   "note": null
+  },
+  "chapo": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "note": "no feed on file — add `feeds` to the roster entry"
+  },
+  "tcn": {
+   "station": "RP",
+   "items": 2,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCjjBjVc0b1cIpNGEeZtS2lg"
+   ],
+   "note": null
+  },
+  "freepress": {
+   "station": "RP",
+   "items": 9,
+   "hits": 7,
+   "feeds": [
+    "www.thefp.com/feed"
+   ],
+   "note": null
+  },
+  "tim-dillon": {
+   "station": "RP",
+   "items": 0,
+   "hits": 0,
+   "note": "no feed on file — add `feeds` to the roster entry"
+  },
+  "nyt": {
+   "station": "LI",
+   "items": 79,
+   "hits": 14,
+   "feeds": [
+    "rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/World.xml",
+    "feeds.simplecast.com/54nAGcIl"
+   ],
+   "note": null
+  },
+  "fox": {
+   "station": "RI?",
+   "items": 47,
+   "hits": 29,
+   "feeds": [
+    "moxie.foxnews.com/google-publisher/latest.xml",
+    "moxie.foxnews.com/google-publisher/politics.xml",
+    "moxie.foxnews.com/google-publisher/world.xml",
+    "moxie.foxbusiness.com/google-publisher/latest.xml"
+   ],
+   "note": null
+  },
+  "grayzone": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "thegrayzone.com/feed/"
+   ],
+   "note": null
+  },
+  "shapiro": {
+   "station": "RP",
+   "items": 2,
+   "hits": 1,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCxUQLGMbb2cI8CqiwZ0WhAQ"
+   ],
+   "note": null
+  },
+  "kirk": {
+   "station": "RP",
+   "items": 3,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCVrK_pMRp_q8IelpfUCTGLQ"
+   ],
+   "note": null
+  },
+  "bad-faith": {
+   "station": "LP",
+   "items": 1,
+   "hits": 1,
+   "feeds": [
+    "badfaith.libsyn.com/rss"
+   ],
+   "note": null
+  }
+ },
+ "queue": [
+  {
+   "title": "‘When is this going to end?‘: NYT’s Mara Gay on Trump’s overworked military",
+   "dek": "In the wake of President Donald Trump’s orders to strike Cuba, The New York Times’ Mara Gay comments on the state of an overworked military currently serving, she says, as a distraction mechanism for Trump. “When is this going to end?” she asks, calling for Democratic congressional investigations in the new year. #news #politics #military #donaldtrump MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking new",
+   "opening": "",
+   "published": "2026-12-29T13:40:30+00:00",
+   "link": "https://www.youtube.com/shorts/y54Nc4yifls",
+   "videoId": "y54Nc4yifls",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "'A VERY DANGEROUS period': Putin TESTING NATO with missile in Finland",
+   "dek": "The Morning Joe panel examines President Trump’s claim that the U.S. is doing well in Iran as talks stall and reports of attacks on ships in the Strait of Hormuz continue. Retired Lt. Gen. Mark Hertling says the U.S. is stuck in an expensive conflict and that military resources are stretched thin. The discussion turns to Putin’s acknowledgment that a Russian missile crossed into Finland and other reported incidents in Europe, as panelists consider whether Moscow is testing NATO. They also discuss the risk of a future test near the Baltic states and questions about the U.S. commitment to the al",
+   "opening": "",
+   "published": "2026-12-29T13:24:01+00:00",
+   "link": "https://www.youtube.com/watch?v=Q-JakC8ygNg",
+   "videoId": "Q-JakC8ygNg",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "diesel": [
+     "hormuz",
+     "strait of"
+    ],
+    "iran": [
+     "iran"
+    ],
+    "hormuz": [
+     "hormuz"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump's claims of Cuba threat 'LAUGHABLE!': Ed Luce",
+   "dek": "The Morning Joe panel examines President Trump’s stated rationale for the Cuba strikes and questions raised by the weapons images released so far. The New York Times reported that experts who reviewed those images doubted the drones could pose an immediate security risk to the U.S. mainland. Retired Lt. Gen. Mark Hertling says the president did not make the case for a preemptive strike to Congress or the public, while Financial Times columnist Ed Luce says Trump may be picking a fight he thinks he can win. The panel also considers possible escalation, U.S. military capacity and Senate Republic",
+   "opening": "",
+   "published": "2026-12-29T12:34:44+00:00",
+   "link": "https://www.youtube.com/watch?v=Ed5IyBLkUbU",
+   "videoId": "Ed5IyBLkUbU",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_act-benefits-ending-fight": [
+     "fight",
+     "military"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Cuba Libre? Plus. . .",
+   "dek": "In today&#8217;s Front Page, Victor Davis Hanson, Eli Lake, Martin Gurri, and Aaron MacLean on what yesterday&#8217;s strikes on Cuba mean. Arthur Brooks on what to do before you die. Kat Rosenfield on the new \"Harry Potter.\" And more.",
+   "opening": "It&#8217;s Tuesday, December 29. This is The Front Page , your daily window into the world of The Free Press &#8212;and our take on the world at large. Today: Arthur Brooks explains why writing a will will make you happy. Kat Rosenfield tells us who the new &#8220;Harry Potter&#8221; is really for. Our best international stories of 2026. And much more. But first: What is Trump&#8217;s endgame in Cuba? Early Monday morning, American F-35s struck a naval shipyard in Havana in the first U.S. attack on Cuba since the Bay of Pigs invasion in 1961. President Donald Trump said the reason for the strikes was a covert drone and missile program that posed a &#8220;direct threat&#8221; to the United States. The administration offered photographs but little other public evidence of that threat. Pressed on whether Cuba actually planned to use the weapons, Trump said, &#8220;We had a very strong indication that, based upon fact, that something would have happened at some point.&#8221; Cuba&#8217;s president called the justification &#8220;utterly slanderous and false&#8221; and said the attack was an attempt at &#8220;genocide&#8221; against the Cuban people. So why did Trump decide to strike, and what does it mean for the future of Cuba and the rest of the world? Today, we bring you two different answers. Victor Davis Hanson , one of the best explainers of Trump&#8217;s thinking on international affairs, sees the strikes as the logical next step of the president&#8217;s foreign policy, on",
+   "published": "2026-12-29T12:02:25+00:00",
+   "link": "https://www.thefp.com/p/cuba-libre-plus",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "'WHITE HOUSE COVER-UP!': Top Dem slams Trump's DOJ over Epstein files release",
+   "dek": "MS NOW legal affairs reporter Fallon Gallagher joins Way Too Early to explain why Democrats are pressing the Justice Department for more Epstein-related records under the Epstein Files Transparency Act. She says the DOJ argues the law provides unredacted access to lawmakers, not congressional staff, while Rep. Robert Garcia says the material made available so far is not enough. Gallagher outlines possible next steps, including a potential lawsuit by Garcia and cases from survivors and prosecutors seeking records tied to their work. She also explains why court challenges could take time as the ",
+   "opening": "",
+   "published": "2026-12-29T11:34:28+00:00",
+   "link": "https://www.youtube.com/watch?v=6qFuE2fWWnI",
+   "videoId": "6qFuE2fWWnI",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files"
+    ],
+    "obj_bill_hr-119-185": [
+     "epstein",
+     "files",
+     "transparency"
+    ],
+    "obj_afederal_court-footage-home-ilhan": [
+     "lawsuit",
+     "records"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump DEFENDS Cuba strikes, House Democrats prepare RESPONSE",
+   "dek": "MS NOW’s Julia Jester joins Way Too Early to discuss Trump’s case for the strikes on Cuba and what may come next. Jester details conflicting accounts over talks led by Secretary of State Marco Rubio, Havana cutting diplomatic ties and questions over why U.S. diplomats were not evacuated. The segment also highlights New York Times reporting in which weapons experts doubt the drones shown by the administration posed an imminent threat to the U.S. mainland. The segment examines bipartisan questions about the strikes, Democrats’ planned war powers resolution and Sen. Chris Coons’ request for Secre",
+   "opening": "",
+   "published": "2026-12-29T11:00:03+00:00",
+   "link": "https://www.youtube.com/watch?v=1na-5UZhUmQ",
+   "videoId": "1na-5UZhUmQ",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "war-powers": [
+     "war powers"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The Cuba attack: A desperate attempt to distract",
+   "dek": "Striking an embargoed island cannot make dismal approval ratings, the Iran debacle and the Epstein files go away.",
+   "opening": "",
+   "published": "2026-12-29T10:53:42+00:00",
+   "link": "https://www.aljazeera.com/opinions/2026/12/29/the-cuba-attack-a-desperate-attempt-to-distract?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files"
+    ],
+    "obj_bill_hr-119-185": [
+     "epstein",
+     "files"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The U.S. Attack on Cuba",
+   "dek": "President Trump announced on Monday that American forces had launched a strike on Cuba. It was a dramatic escalation of Mr. Trump’s pressure campaign to bring down the Cuban government. The news was met with celebrations by Cubans in Miami and protests in Havana. Eric Schmitt, a national security correspondent for The New York Times, explains why the United States attacked Cuba and what might come next. Guest: Eric Schmitt , a national security correspondent for The New York Times in Washington. Background reading:&nbsp; Hours after the attacks, Mr. Trump warned, “ We’re not finished .” Cubans",
+   "opening": "President Trump announced on Monday that American forces had launched a strike on Cuba. It was a dramatic escalation of Mr. Trump’s pressure campaign to bring down the Cuban government. The news was met with celebrations by Cubans in Miami and protests in Havana. Eric Schmitt, a national security correspondent for The New York Times, explains why the United States attacked Cuba and what might come next. Guest: Eric Schmitt , a national security correspondent for The New York Times in Washington. Background reading:&nbsp; Hours after the attacks, Mr. Trump warned, “ We’re not finished .” Cubans are worried about what may come next. Analysis: The Cuba strike serves Mr. Trump’s hemispheric vision . Photo: Ramon Espinosa/Associated Press For more information on today’s episode, visit nytimes.com/thedaily . Transcripts of each episode will be made available by the next workday. Subscribe today at nytimes.com/podcasts or on Apple Podcasts, Spotify and Amazon Music. You can also subscribe via your favorite podcast app here https://www.nytimes.com/activate-access/audio?source=podcatcher . For more podcasts and narrated articles, download The New York Times app at nytimes.com/app. Hosted by Simplecast, an AdsWizz company. See pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+   "published": "2026-12-29T10:45:00+00:00",
+   "link": "https://www.nytimes.com/the-daily",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_bill_hr-119-11270": [
+     "national",
+     "security"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Fight, submit or rise up? What are Cuba’s options after US attack?",
+   "dek": "Havana cuts ties with Washington, but analysts say a deal is still possible if its sovereignty is respected.",
+   "opening": "",
+   "published": "2026-12-29T10:41:31+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "fight"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
+   "dek": "Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.",
+   "opening": "",
+   "published": "2026-12-29T10:04:29+00:00",
+   "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "What to Know About Elizabeth Holmes’s New Legal Fight",
+   "dek": "The Theranos founder, seeking to have her fraud conviction thrown out, says prosecutors hid evidence. A judge takes up next steps on Tuesday.",
+   "opening": "",
+   "published": "2026-12-29T10:01:50+00:00",
+   "link": "https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-theranos-court.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know",
+     "elizabeth",
+     "holmes",
+     "fight",
+     "fraud",
+     "conviction",
+     "thrown"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+   "dek": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
+   "opening": "",
+   "published": "2026-12-29T10:01:06+00:00",
+   "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
+   "dek": "Top officials accuse Washington of flouting international law and declare solidarity with Cuba after Havana strikes.",
+   "opening": "",
+   "published": "2026-12-29T09:43:25+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "After U.S. Strikes Cuba, Trump Warns, ‘We’re Not Finished’",
+   "dek": "The predawn strike on a Cuban facility that the Trump administration said contained offensive weaponry came as the president pushed for regime change in the country. But experts questioned the threat posed by Havana’s weapons.",
+   "opening": "",
+   "published": "2026-12-29T09:18:35+00:00",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran-strikes": [
+     "regime change"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Iowa coach Kirk Ferentz likens Notre Dame to the Dallas Cowboys ahead of Cotton Bowl showdown",
+   "dek": "Kirk Ferentz says Notre Dame looks like a pro football team as his Hawkeyes prep for the Cotton Bowl, with QB CJ Carr&apos;s 27 TDs looming large.",
+   "opening": "Kirk Ferentz will be coaching in his 355th game as the Iowa head football coach when his Hawkeyes take on the Notre Dame Fighting Irish in the Cotton Bowl on Friday afternoon. In other words, the man has seen a lot of football, but this Notre Dame squad stands out to him. Notre Dame will enter Friday's College Football Playoff quarterfinal contest as a heavy favorite, and while Ferentz will have his Iowa team locked in for a fight as he always does, even he understands all of the hype around this Irish bunch. THE CRAIG CARTON SHOW–UNFILTERED, UNAPOLOGETIC AND UNMISSABLE. DOWNLOAD HIS DAILY PODCAST NOW! AT&amp;T Stadium, home of the Dallas Cowboys, will serve as the stage for Friday's matchup, and that's rather fitting given Ferentz's opinion about Notre Dame. \"When they walk in, they look like a pro football team,\" Ferentz told the media in Iowa on Monday. \"It's kind of appropriate we're playing in the Cowboys' stadium because they look like the Dallas Cowboys. \"More impressive is how they operate, and that's all three phases. They're very well coached, and they've got really good players. The offense is a very precision offense. They run the ball, throw the ball, and the quarterback is obviously an X-factor, because, not that I'm an expert, but I'm pretty sure he'll be a first-round pick whenever he chooses to come out.\" KYREN WILLIAMS BELIEVES MARCUS FREEMAN HAS NOTRE DAME READY FOR CFP'S COTTON BOWL QUARTERFINAL Notre Dame's roster is full of guys who will play on Sundays ",
+   "published": "2026-12-29T08:52:03-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/iowa-coach-kirk-ferentz-likens-notre-dame-dallas-cowboys-cotton-bowl-showdown",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_block-game-ncaa-playoff": [
+     "playoff",
+     "game"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "49ers star's wife critical of officiating in team's loss to Chiefs",
+   "dek": "Sydney Warner questioned the officiating after Fred Warner&apos;s taunting penalty while Travis Kelce avoided a flag in the 49ers&apos; loss to the Chiefs.",
+   "opening": "San Francisco 49ers linebacker Fred Warner’s wife didn’t appear to be too pleased with some of the calls during the team’s loss to the Kansas City Chiefs over the weekend. Sydney Warner shared a couple of clips from the game on her Instagram Stories that highlighted the difference in calls. THE CRAIG CARTON SHOW–UNFILTERED, UNAPOLOGETIC AND UNMISSABLE. DOWNLOAD HIS DAILY PODCAST NOW! On one play, Fred Warner was called for taunting after making a tackle on Chiefs wide receiver Xavier Worthy. A second clip appeared to show Chiefs lineman Jaylon Moore do the same thing after Kenneth Walker III scored a touchdown. A second post on her Stories pointed out how Travis Kelce avoided a flag for flipping off Nick Bosa . The post also contrasted Fred Warner’s penalty with Kelce’s lack of a foul. \"That’s all,\" Sydney Warner added. A third post also contrasted the Warner-Kelce differences. This time, Sydney appeared to directly criticize the officiating. CLICK HERE FOR MORE OUTKICK SPORTS COVERAGE \"The employee benefits must be incredible. Somebody check the payroll,\" she wrote. Kansas City won the game 20-9. It probably had nothing to do with the officiating on those particular plays. If anything, the penalty disparity between the two teams was the most eye-popping stat from the game. San Francisco was penalized 11 times for 91 yards . Kansas City was penalized twice for 15 yards. Brock Purdy was 20-of-33 for 206 yards. He was sacked three times and threw two interceptions. It was proba",
+   "published": "2026-12-29T08:25:41-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/49ers-star-wife-critical-officiating-team-loss-chiefs",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thepresi_act-benefits-ending-fight": [
+     "star",
+     "benefits"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Before-and-after images show scale of US bombing raid on naval shipyard in Cuba and more top headlines",
+   "dek": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
+   "opening": "1. Before-and-after images show scale of US bombing raid in Cuba 2. Trump's Havana strike lights fuse on war powers showdown 3. Whistleblower lawsuit rocks Minnesota as insider speaks out HOLIDAY NIGHTMARE — Family learns details of woman’s fatal police encounter in press release. Continue reading … SWIFT EXIT — School board member who raised immigration concerns faces 32 felony charges. Continue reading … HOLIDAY BREAK — HOA dispute ends in holiday homecoming for lawyer jailed over secret identities. Continue reading … ‘WE HAD TO FLEE’ — Communist exiles chanting for freedom in streets of Miami have harsh words for DSA Dems. Continue reading … LAW AND DISORDER — NYPD employee accused of rape identified as illegal immigrant following ICE arrest. Continue reading … -- HAWK V. DOVE — JD Vance absent as Trump announces Cuba strike, raising questions about his role. Continue reading … 'MUST DO' — Ro Khanna condemns Cuba strike, says Democrats 'must' impeach Trump in January. Continue reading … FOLLOW THE MONEY — Beyond military strikes, Trump has another way to squeeze Cuba’s communist regime. Continue reading … WORLD WEIGHS IN — UN Security Council to convene in response to Trump military strikes on Cuba. Continue reading … Click here for more cartoons… COYOTE COVERAGE — Outlet mocked for report on immigrant smugglers 'struggling' after border crackdown. Continue reading … ON NOTICE — Former reparations leader urges $1,000 federal payments to Black Americans now. Continue readin",
+   "published": "2026-12-29T07:44:17-05:00",
+   "link": "https://www.foxnews.com/us/before-and-after-images-show-scale-us-bombing-raid-naval-shipyard-cuba-more-top-headlines",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "war-powers": [
+     "war powers"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Warriors' Steve Kerr criticizes US strike on Cuba while admitting he doesn't know a 'whole lot' about country",
+   "dek": "Steve Kerr admitted he didn&apos;t &quot;know a whole lot&quot; about Cuba after criticizing the strike, as Cuban Americans in South Florida celebrated for freedom.",
+   "opening": "Golden State Warriors head coach Steve Kerr weighed in on the Trump administration’s foreign policy decisions after the U.S. struck a Cuban military site early Monday. Kerr, a staunch critic of President Donald Trump, went on a diatribe about the U.S. striking Cuba and lamenting military involvement in Iran. But at the end of his soliloquy, Kerr snuck in that he didn’t \"know a whole lot\" about Cuba. THE CRAIG CARTON SHOW–UNFILTERED, UNAPOLOGETIC AND UNMISSABLE. DOWNLOAD HIS DAILY PODCAST NOW! The NBA champion’s education may want to start with the celebrations that took place in South Florida with thousands of Cuban Americans chanting \"we want to be free from communists.\" Or, at the very least, read OutKick's Armando Salguero's column this morning. Instead, Kerr told reporters before the Warriors’ game against the Suns that he was \"shocked\" to hear about the strike. \"I heard the news last night when we got in. I was kinda shocked,\" he said, via the California Post . \"It’s like, I saw an Onion headline today that said, ‘Trump will continue to start wars until he finds one that people agree with.’ I think that’s kinda the general sentiment. It’s like, why are we continuing to fight these wars? It’s really sad. \"People are struggling. People are dying. There’s an article in The New York Times today about the school in Iran where 200 little girls are killed. I couldn’t bring myself to read it because I was thinking about those families, those little girls. And people say that it ",
+   "published": "2026-12-29T07:41:17-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/warriors-steve-kerr-criticizes-us-strike-cuba-admitting-doesnt-know-whole-lot-country",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_x_about-conviction-elizabeth-fight": [
+     "know",
+     "fight"
+    ],
+    "obj_thepresi_act-benefits-ending-fight": [
+     "fight",
+     "military"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Secret of an effective workout has nothing to do with sweat, says gym CEO",
+   "dek": "Crunch Fitness CEO Chequan Lewis says group classes and &quot;mind and body&quot; fitness are booming as gym-goers chase wellness, longevity and recovery over sweat.",
+   "opening": "The secret to an effective workout isn't always lifting heavy and sweating through your shirt, according to one fitness expert. Chequan Lewis, the Texas-based CEO of Crunch Fitness, recently shared his outlook on what’s trending and what’s working for gym-goers. One of the biggest shifts is a renewed appetite for group fitness , with classes like Pilates drawing bigger crowds than ever. According to Lewis, more people are trading solo sessions for the studio. JENNIFER ANISTON’S SECRET TO STAYING FIT AT 57 STARTS WITH ONE SIMPLE WORKOUT ROUTINE \"There's a real rise in the growth and popularity of group fitness,\" Lewis told Fox News Digital, adding that Crunch originally launched as a studio focused on classes back in 1989. \"The idea of people saying, ‘Hey, we want to be together as we pursue a set of common goals. I want to be in a community as I'm striving to be the best version of myself,' is actually really exciting.\" More members are requesting the flexibility to choose between taking a class, working with a trainer or training individually, all in the same space, according to Lewis. LONGEVITY DOCTOR REVEALS WHAT MATTERS MOST FOR AGING WELL, BEYOND PRICEY BIOHACKS At Crunch, he said, \"mind-body\" classes like reformer Pilates and yoga have been especially popular. \"Sometimes it’s not just about how big my muscles are getting or how much weight I'm losing,\" he said, noting that members are increasingly focused on overall wellness and longevity . There has also been a rise in",
+   "published": "2026-12-29T07:00:45-05:00",
+   "link": "https://www.foxnews.com/health/secret-effective-workout-nothing-do-sweat-says-gym-ceo",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_against-alleged-charged-companies": [
+     "members",
+     "group"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Lindsay Clancy's holdout juror and Karmelo Anthony's track meet killing drove the biggest trials of 2026",
+   "dek": "A jury convicted Duane &quot;Keffe D&quot; Davis of Tupac Shakur&apos;s 1996 Las Vegas drive-by killing, as Lindsay Clancy and Karmelo Anthony&apos;s cases gripped courts.",
+   "opening": "From a Utah mother who published a children’s book on grief after killing her husband to the murder conviction in Tupac Shakur’s notorious Las Vegas killing, 2026 delivered courtroom trials that captivated the country. Jurors weighed claims of mental illness, self-defense and financial greed, while one high-profile case ended in a mistrial after a bitter fight over a lone holdout juror. Here are five of the most gripping criminal trials that defined the year: Kouri Richins published a children’s book about grief after fatally poisoning her husband with a fentanyl-laced Moscow mule drink in Utah, following an earlier attempt to kill him with a tainted Valentine’s Day sandwich. After Eric Richins died in March 2022, his wife published \"Are You With Me?\" in 2023, a book detailing children coping with loss. Three years later, a Utah jury convicted her in March of murdering Eric in a scheme aimed to collect nearly $2 million in life insurance benefits, according to prosecutors. During the trial in Summit County, prosecutors said Richins tried to poison Eric weeks earlier by slipping fentanyl into a sandwich she made for him on Valentine’s Day. The drug made him break out in hives and struggle to catch his breath. Eric later told a friend he suspected his wife of poisoning him. FOLLOW THE FOX TRUE CRIME TEAM ON X Prosecutors pointed to Richins’ financial problems as a motive, arguing that she had nearly $8 million in debt from a house-flipping business. A forensic accountant testif",
+   "published": "2026-12-29T07:00:04-05:00",
+   "link": "https://www.foxnews.com/us/lindsay-clancy-holdout-juror-karmelo-anthony-track-meet-killing-drove-biggest-trials-2026",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "fight",
+     "conviction"
+    ],
+    "obj_x_bets-case-convicted-fraud": [
+     "convicted",
+     "case"
+    ],
+    "obj_thepresi_act-benefits-ending-fight": [
+     "fight",
+     "benefits"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Inside the financial empire behind Cuba’s communist regime",
+   "dek": "Experts say President Donald Trump&apos;s sanctions and lost Venezuelan oil are pushing GAESA, the Cuban military&apos;s financial empire, toward bankruptcy.",
+   "opening": "As President Donald Trump escalates pressure on Cuba with military strikes, another potential threat to the survival of the communist regime lies thousands of miles from Havana — in overseas bank accounts and investments belonging to a sprawling financial empire controlled by the island’s military elite. Known as the Grupo de Administración Empresarial S.A. (GAESA), the conglomerate controls some of Cuba’s most lucrative businesses, from luxury hotels and ports to supermarkets, banking and money transfers from Cubans living abroad. While its exact wealth remains shrouded in secrecy, Secretary of State Marco Rubio said in May that the conglomerate held $18 billion in assets. Experts now believe the combination of mounting U.S. sanctions, the loss of Venezuelan oil and collapsing tourism is leaving the financial machinery sustaining communist rule increasingly vulnerable. \"The regime and GAESA are closer to bankruptcy and are more economically vulnerable than at any point in their history, including during the so-called ‘special period’ of hardship after the fall of the Soviet Union,\" Judge Glock, director of research and senior fellow at the Manhattan Institute, told Fox News Digital. \"The tightening of sanctions under Trump, especially against fuel, has made even the most rudimentary economic activities almost impossible.\" RUBIO CALLS CUBA A 'FAILED STATE,' SAYS TRUMP ADMINISTRATION WILL PUSH TO 'ACCELERATE' CHANGE Established in the 1990s under then-Defense Minister Raúl Cas",
+   "published": "2026-12-29T06:54:34-05:00",
+   "link": "https://www.foxnews.com/world/inside-financial-empire-behind-cubas-communist-regime",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "russia-sanctions": [
+     "sanction"
+    ],
+    "venezuela": [
+     "venezuela"
+    ],
+    "obj_thepresi_deport-halts-judge-plan": [
+     "judge",
+     "thousands"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+   "dek": "Nakilat reports no crew injuries after the Bu Samra gas carrier is hit in the Strait of Hormuz.",
+   "opening": "",
+   "published": "2026-12-29T06:37:58+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "diesel": [
+     "hormuz",
+     "strait of"
+    ],
+    "hormuz": [
+     "hormuz"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "No tip for a cone: Woman rejects $2 checkout prompt at ice cream shop, gets 'scowl'",
+   "dek": "Sydney Littlefield asked for an empty cone at an ice cream shop, declined the tip screen on her $2 order and got a scowl, leading her to recap the encounter in a viral video.",
+   "opening": "Sydney Littlefield didn't even order ice cream . Smelling fresh waffle cones during a recent visit to an ice cream shop in New England, the TikTok content creator simply asked for an empty cone. The entire interaction took three to five seconds, she said. She made her request, received the cone and tapped her card. But when the digital payment screen flipped around, prompting a tip on a $2 order, Littlefield declined. The cashier's reaction, Littlefield told Fox News Digital, consisted of a visible \"scowl\" and an icy \"look up and down.\" NO SEAT, NO TIP: WOMAN GETS 'SIDE EYE' OVER $8 ICED COFFEE, REIGNITING TIPPING DEBATE \"If I had been scooped a sundae or something that would require some kind of service or labor, yeah, I'll throw a dollar or round to the nearest dollar,\" said Littlefield, who spent years paying her rent and college tuition as a hospitality worker. \"But a three-second interaction of just handing me a good? … There's times where a tip makes sense and others where it, quite frankly, doesn't.\" Littlefield shared her experience in a viral video — her awkward encounter clearly resonating online. MANDATORY 18% TIP FOR COUNTER SERVICE SPARKS HOT DEBATE AS DIVE BAR OWNER RESPONDS \"I was mortified for that person and just a little bit shocked by their behavior,\" Littlefield said. \"To have the expectation of a tip in that situation was surprising to me, but it's more so the outward response to a customer, publicly, was what was the most shocking to me.\" Unlike traditio",
+   "published": "2026-12-29T06:00:33-05:00",
+   "link": "https://www.foxnews.com/food-drink/no-tip-cone-woman-rejects-2-checkout-prompt-ice-cream-shop-gets-scowl",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Ford F-Series marks 50 consecutive years as America's best-selling truck",
+   "dek": "With roughly 34 million trucks sold since 1977, Ford is leaning on bold engineering bets and lower-priced trims to keep its &quot;crown jewels&quot; on top.",
+   "opening": "The Ford F-Series is celebrating a rare milestone in American business , marking 50 consecutive years as the best-selling truck in the country. Nearly eight decades after the F-Series first rolled out in 1948, the pickup — which first claimed the No. 1 sales spot in 1977, two years after the debut of the F-150 — has evolved far beyond its roots as a farm and work truck to become a staple of many families' lives. \"If you look just across the U.S. [at] just brands, products that have had 50 years of leadership — I mean, the air gets very thin on the amount of products that do that,\" Rob Kaffl, executive director of U.S. sales at Ford Motor Company, told FOX Business. \"For F-Series to not only have 50 years of leadership, but consecutive leadership, I think just speaks to the DNA that this truck has had.\" FORD UNVEILS 2027 F-150 WITH HANDS-FREE TOWING, FIRST-EVER CARHARTT EDITION Since 1977, Ford has sold roughly 34 million F-Series trucks. Built with the help of 25,000 American manufacturing workers, the lineup remains what Kaffl calls the \"crown jewels\" of the automaker's profitability. Staying on top meant taking risks rivals initially doubted — including switching to an all-aluminum body for the 2015 F-150, and betting on a twin-turbo V6 in 2011 when buyers were fiercely loyal to V8s. \"I think we continue to evolve, but I think the success of it clearly is what we're hearing from our owner base,\" Kaffl said. With rising costs putting pressure on household budgets, Ford is wo",
+   "published": "2026-12-29T06:00:25-05:00",
+   "link": "https://www.foxbusiness.com/lifestyle/ford-f-series-marks-50-consecutive-years-as-americas-best-selling-truck",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "farm",
+     "years",
+     "costs"
+    ],
+    "obj_thepresi_bill-chip-export-keep": [
+     "keep",
+     "sales"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Florida HOA dispute ends in holiday homecoming for lawyer jailed 9 months over secret identities",
+   "dek": "Florida attorney Bruce Burtoff was freed before Christmas after nine months jailed for alleged contempt of court, but his $500 daily fine now tops $150,000.",
+   "opening": "A 78-year-old Florida attorney who spent nine months behind bars after refusing to release the identities of homeowners suing their homeowners association (HOA) was freed from jail just before Christmas. Bruce Burtoff, 78, was jailed for alleged contempt of court after he declined to disclose the identities of two homeowners he was representing in a lawsuit. The suit accused board members of the North Shore at Lake Hart HOA of tampering with elections, misappropriating homeowners' funds and retaliating against residents who questioned their authority. Orange County Circuit Court Judge Kevin Weiss issued an order on Wednesday — two days before Christmas — that freed Burtoff, but ruled he's still in civil contempt. \"(The) Court finds that continued confinement in a jail setting presents a serious and increasing risk to Mr. Burtoff’s health, given his age and his repeated respiratory illnesses while in custody,\" Weiss wrote. FLORIDA HOA BATTLE LEAVES MAN, 78, BEHIND BARS AFTER STANDING UP FOR HOMEOWNERS ALLEGING CORRUPTION Burtoff told News 6 he was thankful for his release, as he walked beside his wife and attorney. \"I do want to thank everyone who had thoughts and prayers,\" Burtoff said. \"Everybody should know that God performs miracles.\" The $500 daily fine issued by a judge in March remains in place, with Burtoff now owing over $150,000. ARIZONA MAN SAYS HE LOST $475K HOME TO HOA FORECLOSURE OVER LESS THAN $1,000 IN UNPAID DUES The original suit, filed in September 2020, all",
+   "published": "2026-12-29T06:00:00-05:00",
+   "link": "https://www.foxnews.com/us/florida-hoa-dispute-ends-holiday-homecoming-lawyer-jailed-9-months-secret-identities",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_afederal_court-footage-home-ilhan": [
+     "lawsuit",
+     "home"
+    ],
+    "obj_x_against-alleged-charged-companies": [
+     "alleged",
+     "members"
+    ],
+    "obj_afederal_dismisses-florida-judge-lawsuit": [
+     "florida",
+     "judge",
+     "lawsuit"
+    ],
+    "obj_afederal_doj-judge-lawsuit-projects": [
+     "judge",
+     "lawsuit"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Grieving family digs up 3.82-carat diamond on road-trip stop: ‘Something shiny’",
+   "dek": "Mike Daurio of Minnesota spotted a &quot;shiny&quot; stone just seven minutes into digging at Crater of Diamonds State Park, unearthing a 3.82-carat white diamond with his children in Arkansas.",
+   "opening": "A Minnesota family recently uncovered a 3.82-carat white diamond at an Arkansas state park — and it happened just seven minutes into their search. The discovery was announced by Arkansas State Parks last week. Mike and Rebecca Daurio were on a weekslong road trip with their children, Bear and Willow, when they stopped at Crater of Diamonds State Park in Murfreesboro in mid-November. GRANDFATHER FINDS HIDDEN TREASURE IN PLAIN SIGHT AS PARK OFFICIALS 'DUMBFOUNDED' BY DISCOVERY It was a return trip for the family, who had visited years earlier when the children were younger. \"They are at an age now where they are a little more adventurous, so we thought a second trip out there would be worth it,\" Mike Daurio said, as a press release noted. The family had also endured a very difficult year, the release said, and were still mourning the loss of loved ones. While Rebecca Daurio took a work call at their camper, the dad and the kids rented a basic kit and headed to the north end of the park's 37.5-acre search area. Seven minutes in, the father \"spotted something shiny in the dirt.\" ANCIENT ROMAN RELIC UNEARTHED ON ROOKIE'S VERY FIRST DAY OF DIGGING: ‘REALLY SURREAL’ \"Prepared for this moment, he yelled a code word that he and the kids had made up in case one of them spotted something valuable ,\" the Arkansas State Parks release said. \"Bear ran over and dug the glimmering stone out of the dirt with a pocketknife. They were shocked by how much bigger it was than it originally appeared",
+   "published": "2026-12-29T05:46:18-05:00",
+   "link": "https://www.foxnews.com/travel/grieving-family-digs-up-3-82-carat-diamond-road-trip-stop-something-shiny",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "years"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "'There is no plan': Why it's pointless to look for sense in Trump's Cuba attack",
+   "dek": "Michael Steele points out that Donald Trump's explanations for attacking Cuba make no sense, and Trump's muddled thinking combined with his emotional fragility makes assigning a rational explanation a fool's errand. Former CIA director John Brennan and Ben Rhodes, former deputy national security advisor, join to discuss. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion jour",
+   "opening": "",
+   "published": "2026-12-29T05:05:55+00:00",
+   "link": "https://www.youtube.com/watch?v=RqdGnmlEPcU",
+   "videoId": "RqdGnmlEPcU",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_bill_hr-119-11270": [
+     "national",
+     "security"
+    ],
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Newsom should take his own advice and opt California into federal scholarships",
+   "dek": "Gavin Newsom urged parents to embrace Trump Accounts for kids, yet he has not opted California into the federal tax credit scholarship program.",
+   "opening": "California Gov. Gavin Newsom urged parents to ignore politics and open Trump Accounts for their children. In a press conference earlier this year, he said that he is \"enthusiastic about encouraging people to get a Trump Account.\" Newsom added that \"It’s direct. It’s tangible. It’s results-oriented. It’s not lost in bureaucracy.\" He said that families should \"not fall prey to the politics or the cynicism or maybe even the fear that if I download a Trump Account, somehow that means something. It doesn’t. It just means something for your kid. It’s not Trump’s money. It’s your child’s money.\" Gov. Newsom should apply that same logic to the federal tax credit scholarship program . Beginning in 2027, individuals can claim a dollar-for-dollar federal tax credit of up to $1,700 each year for contributions to scholarship-granting organizations. Families could use the funds to cover tuition and fees at private schools or for wrap-around services such as tutoring and after-school programs for children enrolled in public schools. It does not touch a single penny of state or local public-school funding. TRUMP EDUCATION TAX CREDIT HAS SOME BIPARTISAN STATE SUPPORT, BUT SOME DEM GOVERNORS ARE OPPOSED Thirty-four states plus Washington, D.C., have already opted in. The list includes the nation’s capital, where Kamala Harris secured 92.5% of the vote in 2024, and six other states with Democratic governors. Most recently, New Jersey Gov. Mikie Sherrill said, \"I’m not leaving money on the table",
+   "published": "2026-12-29T05:00:50-05:00",
+   "link": "https://www.foxnews.com/opinion/newsom-take-his-own-advice-opt-california-federal-scholarships",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ],
+    "obj_x_abuse-advice-child-convicted": [
+     "advice",
+     "child"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump's Havana strike lights fuse on war powers showdown",
+   "dek": "Pete Hegseth says U.S. strikes destroyed Cuban attack drones threatening the homeland, as legal experts clash over Donald Trump&apos;s Article II war powers.",
+   "opening": "U.S. airstrikes on Cuba early Monday morning drew immediate pushback from congressional Democrats and several Republicans questioning whether President Donald Trump bypassed Congress illegally. Legal scholars told Fox News Digital the president has the constitutional authority to order limited strikes against imminent threats without lawmakers’ immediate approval, setting up a familiar clash over the boundaries of executive war powers. \"Presidents enjoy wide latitude under Article II to defend the country from imminent threats through the limited use of military force,\" Charles Stimson, acting director of the Heritage Foundation’s Legal Policy Center, told Fox News Digital. \"Congress should be informed immediately about the nature of the threat and presidents owe the American people the duty to explain why the actions were necessary.\" Article II describes the president as the \"Commander in Chief of the Army and Navy of the United States,\" an authority that presidents from both political parties have used to justify small-scale military engagements over the years. TRUMP HAILS 'FLAWLESS PERFORMANCE' IN CUBA MILITARY OPERATION, WARNS HAVANA AGAINST 'FOOLISH' RETALIATION \"The president, as the commander in chief, has the Article II constitutional power — and duty — to prevent an attack on Americans and our interests. He doesn’t need permission from anyone to do this,\" Mike Davis, president of the conservative Article III Project, told Fox News Digital. Lawmakers and liberal polic",
+   "published": "2026-12-29T05:00:38-05:00",
+   "link": "https://www.foxnews.com/politics/trumps-havana-strike-lights-fuse-war-powers-showdown",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "war-powers": [
+     "war powers"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "years",
+     "states"
+    ],
+    "obj_congress_approval-congress-extension-final": [
+     "powers",
+     "congress",
+     "approval"
+    ],
+    "obj_congress_106-1300-boebert-congress": [
+     "congress",
+     "immediately"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Democrats’ Supreme Court strategy could guarantee their radical agenda",
+   "dek": "Pete Buttigieg says expanding the Supreme Court to 13 or 15 justices would make it &quot;less partisan,&quot; as Democrats also push Puerto Rico and D.C. statehood.",
+   "opening": "Every four years, Americans are warned that the coming presidential election will be the most consequential of their lifetimes. This time, it is true. Democrats have veered so far left that they are proposing fundamental changes to our republic that would have been unthinkable just 20 years ago. They are challenging the very existence of the Electoral College, for example, as well as laws that determine the rights of states to allow non-union labor or set their own voting practices. They want to grant statehood to Puerto Rico and Washington, D.C., knowing that those states would vote Democratic, thereby almost guaranteeing a permanent congressional majority. They would like to overturn our existing healthcare industries and enact Medicare for All. They will also revert to past policies phasing out fossil fuels and could put critical energy resources in Alaska off limits. And they hunger to pass a wealth tax. ARI FLEISCHER: A DEMOCRATIC MAJORITY MEANS A MAD DASH TO THE LEFT FOR 2028 What stands in their way? The Supreme Court, especially as it is now constituted, with a 6-3 conservative majority. That’s why nearly every Democrat expected to run for president in 2028 has recently leaned into the possibility of \"packing the court.\" Former Transportation Secretary Pete Buttigieg has called to increase the number of Supreme Court justices from nine to either 13 or 15, saying he thought it would make the court \"less partisan.\" Former Vice President Kamala Harris told the National U",
+   "published": "2026-12-29T05:00:28-05:00",
+   "link": "https://www.foxnews.com/opinion/democrats-supreme-court-strategy-could-guarantee-radical-agenda",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_afederal_alabama-congressional-court-gop": [
+     "supreme",
+     "congressional"
+    ],
+    "obj_afederal_alabama-congressional-court-maps": [
+     "supreme",
+     "congressional"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "years",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "What the first Muslim U.S. senator will mean to these American Muslims",
+   "dek": "When the new Congress convenes on Jan. 3, Abdul El-Sayed will be sworn in as the new U.S. senator from Michigan. He'll be the first Muslim American to serve in the Senate.",
+   "opening": "When the new Congress convenes on Jan. 3, Abdul El-Sayed will be sworn in as the new U.S. senator from Michigan. He'll be the first Muslim American to serve in the Senate.",
+   "published": "2026-12-29T05:00:00-05:00",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6068146/what-the-first-muslim-u-s-senator-will-mean-to-these-american-muslims",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "first"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
+   "dek": "A long-time former Chinese envoy to the U.S. tells NPR that Beijing may push back against U.S. tech export controls, while preserving stability in relationship.",
+   "opening": "A long-time former Chinese envoy to the U.S. tells NPR that Beijing may push back against U.S. tech export controls, while preserving stability in relationship. (Image credit: Andrea Verdelli)",
+   "published": "2026-12-29T05:00:00-05:00",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "export control"
+    ],
+    "obj_thehouse_aftermath-bill-controls-export": [
+     "export",
+     "controls"
+    ],
+    "obj_thepresi_bill-chips-control-export": [
+     "export",
+     "control"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Report exposing Trump's Iran disaster comes to light as he picks a new fight",
+   "dek": "As Donald Trump embarks on another ill-conceived military adventure in Cuba, the New York Times has revealed a secret report commissioned by the Air Force that shows Trump's series of failures in the early days of his war on Iran that not only made a mess of that operation but did lasting damage to the U.S. military. Rep. Adam Smith, incoming chair of the Armed Services Committee, joins to discuss. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destinati",
+   "opening": "",
+   "published": "2026-12-29T04:47:47+00:00",
+   "link": "https://www.youtube.com/watch?v=uiyL0k4gL28",
+   "videoId": "uiyL0k4gL28",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_thepenta_committee-hearing-hegseth-iran": [
+     "committee",
+     "iran"
+    ],
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news"
+    ],
+    "obj_thepresi_act-benefits-ending-fight": [
+     "fight",
+     "military"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "4 million Americans lack a vote in Congress. Their delegates want change",
+   "dek": "There are four million Americans who lack voting representation in Congress. They live in Washington, D.C. and the overseas territories – and their combined population exceeds that of 20 states.",
+   "opening": "There are four million Americans who lack voting representation in Congress. They live in Washington, D.C. and the overseas territories – and their combined population exceeds that of 20 states.",
+   "published": "2026-12-29T04:43:07-05:00",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6062165/4-million-americans-lack-a-vote-in-congress-their-delegates-want-change",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "'America is sick of this': NAACP’s Derrick Johnson on Trump’s Cuba war",
+   "dek": "NAACP President and CEO Derrick Johnson joins MS NOW’s Ali Velshi to discuss Donald Trump’s claims that Cuba funded Black Lives Matter and Minnesota protests, and why Johnson says Trump is “drowning” amid questions surrounding the Epstein files, a Democratic Congress ready to hold him accountable, and growing public frustration. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most ",
+   "opening": "",
+   "published": "2026-12-29T04:40:47+00:00",
+   "link": "https://www.youtube.com/watch?v=zNodj5E4LPg",
+   "videoId": "zNodj5E4LPg",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_690-bill-epstein-files": [
+     "epstein",
+     "files",
+     "news"
+    ],
+    "obj_bill_hr-119-185": [
+     "epstein",
+     "files"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "What Trump is claiming about the threat from Cuba is a 'LIE,' says House Intel. Dem.",
+   "dek": "Rep. Jason Crow joins MS NOW’s Ali Velshi to discuss why he thinks Donald Trump attacked Cuba when it was not a threat to the United States, whether it’s the “grift and corruption” of this administration or the “wag the dog element” that Trump is using to distract from his disastrous economy and failing war in Iran. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important sto",
+   "opening": "",
+   "published": "2026-12-29T04:17:45+00:00",
+   "link": "https://www.youtube.com/watch?v=T27Lc4_BWUw",
+   "videoId": "T27Lc4_BWUw",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "2026 in Review: On the Front Lines of a World in Turmoil",
+   "dek": "Staff Editor Jillian Lederman looks back on the global disorder of 2026, and the people whose stories lie at the center of it.",
+   "opening": "Free Press editors are rounding out 2026 by looking back at our work this year that is worth revisiting. On Saturday, Freya Sanders wrote about the people we covered who came to represent something bigger than themselves , and on Monday, Mene Ukueberuwa recapped our coverage of the year&#8217;s political drama . Today, Staff Editor Jillian Lederman looks back on the past 12 months of major international stories, and how we covered them. From the operation to capture Maduro in January, to the war with Iran, to the strike on Havana this week, it has been a busy, turbulent year. With her picks today, Jillian focuses not on snap reactions to the twists and turns of 2026&#8212;though there have been plenty of those&#8212;but on our stories about, or by, the people whose lives have been most affected by the new world disorder. We often describe our job as helping Free Press ers make sense of the world around them. In a time of profound change and geopolitical upheaval, that is not always easy. How is one to make sense of a Russia-Ukraine war now nearing its fifth anniversary, with each day bringing new bloodshed on top of the hundreds of thousands already killed? Or the on-again, off-again war with an Iranian regime that continues to brutalize its own citizens, more than 10 months after the U.S. launched its first strike? Or the standoff with America&#8217;s most powerful geopolitical foe since the Soviet Union? Or the young protesters smashing storefronts in Western Europe? Time a",
+   "published": "2026-12-29T03:32:00+00:00",
+   "link": "https://www.thefp.com/p/2026-in-review-on-the-frontlines-iran-russia-cuba-2026-war-international-affairs",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "venezuela": [
+     "maduro"
+    ],
+    "iran-war": [
+     "war with iran"
+    ],
+    "obj_x_2026-capture-iran-maduro": [
+     "maduro",
+     "capture",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Michael on what comes next in Cuba: 'Trump ain’t going to be there for you, boo'",
+   "dek": "Michael reacts to Cuban Americans celebrating Trump’s strike on Cuba. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/ #trump #cuba",
+   "opening": "",
+   "published": "2026-12-29T02:36:05+00:00",
+   "link": "https://www.youtube.com/shorts/mPrQLhWDTOA",
+   "videoId": "mPrQLhWDTOA",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Symone: Nothing Trump did 'is going to free the people of Cuba'",
+   "dek": "Symone sets the record straight for those applauding Donald Trump’s overnight attack on Cuba. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/ #trump #cuba #missiles",
+   "opening": "",
+   "published": "2026-12-29T02:35:01+00:00",
+   "link": "https://www.youtube.com/shorts/FUYYU3_iYbM",
+   "videoId": "FUYYU3_iYbM",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "'All hands on deck': House Dems plan response on Cuba",
+   "dek": "Hours after Donald Trump’s unauthorized strikes on Cuba, incoming Speaker Hakeem Jeffries announced that the Democrats are going to advance a war powers resolution next week when the new Congress is sworn in. Congresswoman Sydney Kamlager-Dove, incoming co-chair of the Democratic Policy and Communications Committee, joins All In. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Subscribe to MS NOW’s We the People Newsletter for exclusive content from your favorite MS NOW anchors. Sign up now for free at https://ms.now/joinus MS NOW is ",
+   "opening": "",
+   "published": "2026-12-29T02:26:59+00:00",
+   "link": "https://www.youtube.com/watch?v=rmaFI2ov5r4",
+   "videoId": "rmaFI2ov5r4",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "war-powers": [
+     "war powers"
+    ],
+    "obj_congress_approval-congress-extension-final": [
+     "powers",
+     "congress"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Antonia: The hardest part for Cubans may be what comes next",
+   "dek": "“One of my cousins in Cuba sent me a text this past summer that kind of surprised me.” After the U.S. struck Cuba overnight, Antonia Hylton shares how her own Cuban family is divided: Some see a final shot at democracy. Others see echoes of a long history of U.S. meddling. Read her full analysis at MS.NOW MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For mo",
+   "opening": "",
+   "published": "2026-12-29T02:19:10+00:00",
+   "link": "https://www.youtube.com/shorts/F2woqb84KMM",
+   "videoId": "F2woqb84KMM",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Incoming intelligence chair: Cuba was not a 'real threat' to the security of the U.S.'",
+   "dek": "Following a telephone briefing from Secretary of State Marco Rubio and Secretary of Defense Pete Hegseth to the Gang of Eight lawmakers, the incoming chair of the House Intelligence Committee, Democratic Rep. Jim Himes of Connecticut, told MS NOW that there was nothing presented to the group suggesting an imminent capability or intent that Cuba would attack the U.S. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and internation",
+   "opening": "",
+   "published": "2026-12-29T02:16:29+00:00",
+   "link": "https://www.youtube.com/shorts/dtCD7vLK8Tc",
+   "videoId": "dtCD7vLK8Tc",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thepenta_committee-hearing-hegseth-iran": [
+     "committee",
+     "hegseth"
+    ],
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "In Striking Cuba, Trump Defies Post-Midterm Politics",
+   "dek": "The president has made clear that he will ignore the sharp shift against him in the political climate and that he has no intention of governing like a lame duck.",
+   "opening": "",
+   "published": "2026-12-29T00:15:50+00:00",
+   "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "What to Know About the U.S. Military Strikes on Cuba",
+   "dek": "The attack drastically escalated the Trump administration’s campaign to topple Cuba’s Communist government.",
+   "opening": "",
+   "published": "2026-12-28T23:45:02+00:00",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
+   "dek": "The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control.",
+   "opening": "",
+   "published": "2026-12-28T22:48:03+00:00",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "war-powers": [
+     "war powers"
+    ],
+    "obj_congress_approval-congress-extension-final": [
+     "powers",
+     "congress"
+    ],
+    "obj_thepresi_act-benefits-ending-fight": [
+     "fight",
+     "military"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Taiwan Rejects Trump’s Claim that Island is Part of China",
+   "dek": "President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I. chips to China would be dangerous.",
+   "opening": "",
+   "published": "2026-12-28T22:09:52+00:00",
+   "link": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_congress_advanced-allowing-china-chips": [
+     "advanced",
+     "chips"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Don Jr. TURNS ON HIS DAD Over Iran War!! | The Kyle Kulinski Show",
+   "dek": "Support The Show On Patreon!: https://www.patreon.com/seculartalk Subscribe to Krystal Kyle & Friends On Substack!: https://krystalkyleandfriends.substack.com Join our Discord!: https://discord.gg/teyN4ce Follow Kyle on Twitter: http://www.twitter.com/kylekulinski \"The first time I ever really listened to Kyle Kulinski’s show was in the back of a cab last summer. The driver had his phone hooked up through the stereo and was pumping out an episode through the car speakers — loudly, as if looking to convert a captive audience. “Do you like Kyle Kulinski?” The driver, Ahmed, was a recent immigran",
+   "opening": "",
+   "published": "2026-12-28T22:00:39+00:00",
+   "link": "https://www.youtube.com/watch?v=ojLLSvOaNbk",
+   "videoId": "ojLLSvOaNbk",
+   "publication": "secular-talk",
+   "source": "secular-talk",
+   "station": "LP",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-war": [
+     "iran war"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Will the Cuba Strikes Embolden America’s Rivals?",
+   "dek": "The attack may herald a new age in which strong countries feel justified in assaulting weaker neighbors. That could put Europe and the Pacific at risk, writes Eli Lake.",
+   "opening": "The U.S. strikes on Havana Monday morning look like a geopolitical flex at first glance. President Donald Trump did something not even the most hawkish Cold War presidents dared. And if these precision strikes trigger the collapse of a Cuban regime, then his administration will deserve credit for removing a blot that has stained the Western Hemisphere for nearly 70 years. In isolation, the strikes look like a confident demonstration of American might. But zoom out, and the attack on Havana represents a new conception of American power. Just as Trump appears to be siding with Russia in its war against Ukraine and has recently defended the export of AI chips to China, he is also paying deference to the spheres of influence of America&#8217;s great power rivals. In this conception, the U.S. is no longer the global hegemon and defender of the principle that weak states should not be at the mercy of stronger ones. Instead, America&#8217;s role in the world has diminished. We are another regional power, supreme in our sphere of influence but merely an observer of the predations of other rival powers in Eurasia and the Pacific. The current UN ambassador and incoming White House spokesman Mike Waltz emphasized how Monday&#8217;s strikes were in keeping with the administration&#8217;s emphasis on the Americas. He posted on X: &#8220;This action is fully consistent with the Donroe Doctrine: securing the Western Hemisphere from the Arctic to our southern border, to the Panama Canal, and",
+   "published": "2026-12-28T21:40:16+00:00",
+   "link": "https://www.thefp.com/p/will-the-cuba-strikes-embolden-americas-trump-foreign-policy",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "years",
+     "states"
+    ],
+    "obj_thepresi_bill-chips-control-export": [
+     "chips",
+     "export"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Unclear What Comes Next For Cuba’s Leaders",
+   "dek": "After Nicolás Maduro was ousted as president of Venezuela in January, U.S. officials predicted that Cuba’s Communist leaders would soon follow. They are hanging on.",
+   "opening": "",
+   "published": "2026-12-28T21:02:41+00:00",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "venezuela": [
+     "venezuela",
+     "maduro"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "‘F*CK OFF’: Iran REJECTS OUTRIGHT Meeting With Trump & Vance | The Kyle Kulinski Show",
+   "dek": "Support The Show On Patreon!: https://www.patreon.com/seculartalk Subscribe to Krystal Kyle & Friends On Substack!: https://krystalkyleandfriends.substack.com Join our Discord!: https://discord.gg/teyN4ce Follow Kyle on Twitter: http://www.twitter.com/kylekulinski \"The first time I ever really listened to Kyle Kulinski’s show was in the back of a cab last summer. The driver had his phone hooked up through the stereo and was pumping out an episode through the car speakers — loudly, as if looking to convert a captive audience. “Do you like Kyle Kulinski?” The driver, Ahmed, was a recent immigran",
+   "opening": "",
+   "published": "2026-12-28T21:00:35+00:00",
+   "link": "https://www.youtube.com/watch?v=0fvfZJEx-kA",
+   "videoId": "0fvfZJEx-kA",
+   "publication": "secular-talk",
+   "source": "secular-talk",
+   "station": "LP",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Is This the End of Communist Cuba? With Martin Gurri",
+   "dek": "Former CIA analyst and Cuban exile Martin Gurri on the American strikes in Havana and the prospects for regime change",
+   "opening": "Martin Gurri, former CIA analyst, Cuban exile, and author of The Revolt of the Public and the Crisis of Authority in the New Millennium , joins School of War in the wake of American strikes on Havana to discuss the possibility of regime change in Cuba, why the Fidel Castro regime has outlived its revolutionary ideology, and whether President Donald Trump&#8230; Read more",
+   "published": "2026-12-28T20:53:04+00:00",
+   "link": "https://www.thefp.com/p/is-this-the-end-of-communist-cuba",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "iran-strikes": [
+     "regime change"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "After US strikes on Havana, Florida official warns drone danger is far from over",
+   "dek": "Florida Lt. Gov. Jay Collins warns cheap drone warfare threatens the U.S. homeland, saying Havana&apos;s possible hidden stockpiles could have survived the Port of Havana strikes.",
+   "opening": "Following predawn U.S. airstrikes targeting alleged drone and missile storage facilities in the Port of Havana on Monday, Florida Lt. Gov. Jay Collins praised the Trump administration’s actions while warning that low-cost, commercially available drone technology poses a serious threat not just 90 miles off the Florida coast, but across the U.S. homeland. During the nighttime operation, U.S. F-35A fighter jets struck a weapons facility and a naval shipyard in the Cuban capital after U.S. officials accused the island's communist leadership of developing naval and offensive drones. Havana and several independent experts have disputed those claims and the notion that Cuba poses a direct military threat to the United States. Following the attack, Cuban President Miguel Díaz-Canel stated that Cuba does not possess offensive weapons intended to strike the U.S. US LAUNCHES MILITARY OPERATION IN CUBA AFTER MONTHS OF TRUMP PRESSURE ON COMMUNIST REGIME Collins, a U.S. Army veteran and retired Green Beret, argued that modern drone warfare no longer relies on large, long-range military hardware. \"It's not like when drones first came out and [you] have this giant drone system that we grew up with in '05, '06, '07 in the military,\" Collins told Fox News Digital. \"These are small. These are very nimble. They're easily replaced.\" TERRIFYING FACT OF IRAN WAR IS AMERICA IS NO LONGER SAFE FROM THIS NEW THREAT Meanwhile, President Donald Trump alleged that Cuba has been developing a sophisticated",
+   "published": "2026-12-28T20:33:55-05:00",
+   "link": "https://www.foxnews.com/world/after-u-s-strikes-havana-florida-official-warns-drone-danger-far-from-over",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "me-sen": [
+     "collins"
+    ],
+    "iran-war": [
+     "iran war"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "US forces take out Iranian sea drone suspected of attempting to plant mines in critical waterway",
+   "dek": "CENTCOM released video showing U.S. forces destroying an Iranian sea drone suspected of a mine-laying operation in the Strait of Hormuz, a vital oil route.",
+   "opening": "U.S. forces destroyed an Iranian sea drone Monday after it was suspected of attempting to lay mines in the Strait of Hormuz, one of the world’s most vital oil shipping routes, according to U.S. Central Command. The military released dramatic video of the strike, showing the destruction of the unmanned vessel launched by Iran’s Islamic Revolutionary Guard Corps (IRGC). \"CENTCOM forces destroyed an Iranian sea drone suspected of attempting to lay mines in the Strait of Hormuz, Dec. 28,\" the military said in a post on X. US FORCES DESTROY IRANIAN SEA DRONE ATTEMPTING TO LAY MINES IN STRAIT OF HORMUZ, MILITARY SAYS \"A U.S. military aircraft struck the unmanned vessel using precision munitions after the Islamic Revolutionary Guard Corps launched the sea drone from Iran's central coastal area.\" The eight-second video quickly drew praise on social media, with users cheering the strike and applauding American military personnel. \"Excellent!! Y'all are doing a stellar job!!\" one user wrote. \"Thank you for your service,\" another commented. IRAN ORDERS MILITARY TO 'NEUTRALIZE' US BLOCKADE, WARNS IT CAN SEIZE US WARPLANES Monday's strike is the latest in a series of U.S. military operations targeting Iranian threats to commercial shipping through the Strait of Hormuz. Less than a month earlier, on Nov. 29, American forces foiled a similar Iranian mine-laying operation , destroying an IRGC sea drone before it could deploy any mines, according to CENTCOM. 'VAST MAJORITY' OF IRAN'S ATTEMPTE",
+   "published": "2026-12-28T20:15:45-05:00",
+   "link": "https://www.foxnews.com/world/us-forces-take-out-iranian-sea-drone-suspected-attempting-plant-mines-critical-waterway",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "diesel": [
+     "hormuz",
+     "strait of"
+    ],
+    "iran": [
+     "iran",
+     "irgc"
+    ],
+    "hormuz": [
+     "hormuz",
+     "centcom"
+    ],
+    "blockade": [
+     "us blockade"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Meet the first Hmong American elected to statewide office in the U.S.",
+   "dek": "Wisconsin's new state treasurer is the children of Hmong refugees who has quickly risen to manage billions of dollars in the state's trust funds.",
+   "opening": "Wisconsin's new state treasurer is the children of Hmong refugees who has quickly risen to manage billions of dollars in the state's trust funds.",
+   "published": "2026-12-28T19:45:06-05:00",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6089041/meet-the-first-hmong-american-elected-to-statewide-office-in-the-u-s",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump Strikes Cuba — What Comes Next?",
+   "dek": "The United States struck Cuba last night, targeting a military facility and naval shipyard. We speak with Justin Logan, Director of Defense and Foreign Policy Studies at the Cato Institute, and Brian Fonseca, Former USSOUTHCOM Intelligence Official. to discuss the fallout. Get the facts first with Morning Wire. Start your morning with 15 minutes of what matters — and none of what doesn’t. Welcome to Morning Wire. 🔔 Subscribe and catch new episodes every day at 3:30 AM CT 🚨 Tired of the ads? Join DailyWire+ today and watch Morning Wire, along with all of our live news coverage, ad-free: https:/",
+   "opening": "",
+   "published": "2026-12-28T19:42:19+00:00",
+   "link": "https://www.youtube.com/watch?v=BGj6-QJELGU",
+   "videoId": "BGj6-QJELGU",
+   "publication": "shapiro",
+   "source": "shapiro",
+   "station": "RP",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Cuba Strike Is Trump’s Latest Western Hemisphere Power Play",
+   "dek": "The United States has used military force to assert dominance in the region, including by capturing Venezuela’s leader and launching deadly boat strikes.",
+   "opening": "",
+   "published": "2026-12-28T19:30:56+00:00",
+   "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "venezuela": [
+     "venezuela"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+   "dek": "The city-state is under mounting pressure to demonstrate that it is not a conduit for advanced American technology that Washington is trying to keep out of China’s hands.",
+   "opening": "",
+   "published": "2026-12-28T19:03:14+00:00",
+   "link": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_x_chip-megaspeed-singapore-smuggling": [
+     "singapore",
+     "megaspeed",
+     "chip"
+    ],
+    "obj_thepresi_bill-chip-export-keep": [
+     "chip",
+     "keep"
+    ],
+    "obj_thepresi_550-become-bill-china": [
+     "china",
+     "chip"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump defends Cuba strikes, but critics question evidence of weapons threat",
+   "dek": "President Trump ordered airstrikes on military facilities in Cuba to destroy what he called a \"direct threat\" to U.S. national security. The president said the Cuban government was stockpiling offensive drones and torpedoes, but offered little evidence of the alleged threat. Special correspondent John Yang reports.",
+   "opening": "",
+   "published": "2026-12-28T18:55:12-05:00",
+   "link": "https://www.pbs.org/newshour/show/trump-defends-cuba-strikes-but-critics-question-evidence-of-weapons-threat",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_bill_hr-119-11270": [
+     "national",
+     "security"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Meet the new class of military veterans bringing their experience to Congress",
+   "dek": "Congress left Washington last week, and for the first time in 65 years, they did so without passing the annual defense policy bill known as the National Defense Authorization Act. The unfinished business falls to the next Congress, where a new class of military veterans will report for duty. Lisa Desjardins explores how their prior service will shape the way they legislate.",
+   "opening": "",
+   "published": "2026-12-28T18:35:40-05:00",
+   "link": "https://www.pbs.org/newshour/show/meet-the-new-class-of-military-veterans-bringing-their-experience-to-congress",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_congress_benefit-changing-congress-life": [
+     "congress",
+     "veterans"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "first",
+     "years"
+    ],
+    "obj_bill_s-119-4784": [
+     "national",
+     "defense",
+     "authorization"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Why electric ferries could be the next wave of clean transportation",
+   "dek": "Electric vehicles are now a familiar sight on America's roads. But on the water, most boats still run on diesel. But now, advances in battery technology are opening the door to all kinds of electric boats that help cut down on planet-warming pollution. Special correspondent Ben Tracy with Climate Central takes us aboard this new wave of clean transit.",
+   "opening": "",
+   "published": "2026-12-28T18:20:57-05:00",
+   "link": "https://www.pbs.org/newshour/show/why-electric-ferries-could-be-the-next-wave-of-clean-transportation",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "diesel": [
+     "diesel"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "What to know about how new U.S. chip export controls may affect China and the world",
+   "dek": "The new measures are set to become law on Jan. 1 after they were overwhelmingly passed by both houses of Congress, though President Donald Trump did not sign the legislation.",
+   "opening": "",
+   "published": "2026-12-28T17:56:48-05:00",
+   "link": "https://www.pbs.org/newshour/world/what-to-know-about-how-new-u-s-chip-export-controls-may-affect-china-and-the-world",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "export control"
+    ],
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ],
+    "obj_congress_chip-congress-export-passes": [
+     "congress",
+     "chip",
+     "export"
+    ],
+    "obj_thehouse_aftermath-bill-controls-export": [
+     "export",
+     "controls"
+    ],
+    "obj_thepresi_bill-chip-export-keep": [
+     "chip",
+     "export"
+    ],
+    "obj_thepresi_550-become-bill-china": [
+     "china",
+     "chip",
+     "become"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Promo: Episode 632 - Accounting for the War Machine (w/ Stephen Semler)",
+   "dek": "Subscribe at patreon.com/badfaithpodcast to watch/listen to the full episode, or watch an extended clip on Bad Faith YouTube. Cofounder of the Security Policy Reform Institute, contributor to the costs of War Project at Brown University, senior fellow at the Center for International Policy & Transition Security Project, & author of the Polygraph returns to Bad Faith to breakdown the truth about what happened to section 219 of the NDAA which would integrate the US and Israeli militaries. Some claimed that 219 had been removed, while others say it was merely chopped up and distributed through th",
+   "opening": "Subscribe at patreon.com/badfaithpodcast to watch/listen to the full episode, or watch an extended clip on Bad Faith YouTube. Cofounder of the Security Policy Reform Institute, contributor to the costs of War Project at Brown University, senior fellow at the Center for International Policy & Transition Security Project, & author of the Polygraph returns to Bad Faith to breakdown the truth about what happened to section 219 of the NDAA which would integrate the US and Israeli militaries. Some claimed that 219 had been removed, while others say it was merely chopped up and distributed through the National Defense Authorization Act so that it could sneak through. Semler weighs in on what's true, and explains congresses choice to continue to fund the Iran war. He also weighs in on the best anti-imperialists in the 2028 field, the left's skepticism of Ro Khanna, and his recent appearance on Tucker Carlson. Subscribe for an additional Monday episode at patreon.com/badfaithpodcast. Theme by Nick Thorburn (@nickfromislands). Produced by (@armandaviram)",
+   "published": "2026-12-28T17:53:00+00:00",
+   "link": "https://www.patreon.com/badfaithpodcast/posts/episode-632-for-179651110?pr=true",
+   "publication": "bad-faith",
+   "source": "bad-faith",
+   "station": "LP",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "shutdown": [
+     "ndaa"
+    ],
+    "iran-war": [
+     "iran war"
+    ],
+    "obj_bill_hr-119-11270": [
+     "national",
+     "security"
+    ],
+    "obj_bill_s-119-4784": [
+     "national",
+     "defense",
+     "authorization"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "How to Die Well",
+   "dek": "Your lawyer or accountant will tell you how to keep your money safe. What they won&#8217;t tell you is how after-death planning relates to happiness&#8212;yours and your loved ones&#8217;, writes Arthur Brooks.",
+   "opening": "Exactly one month before the new year, the legendary investor Warren Buffett passed away at the age of 96. His net worth was $158 billion, making his will a document of significant interest&#8212;and, indeed, when it became public, it made major news. More than 99 percent of Buffett&#8217;s fortune was earmarked for charity, under the stewardship of his children. He left $100 million in trust to his widow, a relatively modest $20 million to each of his kids, and $100,000 or more to each employee who worked at Berkshire Hathaway&#8217;s headquarters for at least six months, as well as $100,000 to a few friends. He also set up a $20 million fund for 28 relatives, friends, and associates facing medical or financial catastrophes. There were all sorts of practical reasons for Buffett to leave a crystal-clear will. And even if your estate is worth a bit less than $158 billion, there are reasons for you to do so, too. Most notably, writing a will means you get to decide while still alive who will inherit your assets, instead of leaving that decision to the Solomonic wisdom of your state government. An even better idea for people with more than average resources is to set up a living trust. This will allow you to avoid the bureaucracy and hassle of probate (the court-supervised process of settling your estate and distributing your assets), preserve privacy (if you want it, which Buffett apparently didn&#8217;t), and afford various other benefits to your loved ones. All this your lawy",
+   "published": "2026-12-28T17:01:56+00:00",
+   "link": "https://www.thefp.com/p/how-to-die-well",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "obj_thepresi_act-benefits-ending-fight": [
+     "major",
+     "benefits"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Cuba’s economic collapse: Inside the steepest plunge since 1993",
+   "dek": "Cuba&apos;s economy is projected to shrink 11.5% in 2026, its worst downturn since 1993, after losing cheap Venezuelan oil as U.S. sanctions and blackouts deepen the crisis.",
+   "opening": "Cuba's economy is experiencing its most severe downturn in more than 30 years, contracting sharply after losing access to cheap oil imports from Venezuela amid long-standing structural issues. A report by the United Nations Economic Commission for Latin America and the Caribbean estimated that Cuba's economy contracted by 11.5% in 2026. That followed a recorded decline of 3.8% in 2025, while the commission forecasts that Cuba's economy will shrink further by 5.2% in 2027. Cuba's economy minister, Joaquin Alonso Vazquez, earlier this month offered a similar outlook for the country's economy, projecting a 12% decline in gross domestic product for 2026. The downturn is the worst the Cuban economy has experienced since 1993, when the so-called \"special period\" occurred after the collapse of the Soviet Union – which resulted in shortages of key goods like fuel, food, electricity and medicine after preferential deals with its communist superpower ally went away. FAA BANS US AIRCRAFT FROM CUBAN AIRSPACE; AIRLINES CANCEL FLIGHTS The 1993 and 2026 downturns Cuba's economy has experienced are similar due to the loss of access to oil and other financial support from a key benefactor. Unlike the economic crisis that occurred after the fall of the Soviet Union, there isn't a clear benefactor to step in to assist Cuba as Venezuela eventually did starting in 2000. Venezuelan leader Nicolás Maduro was captured by the U.S. military in an early January raid, which cut off Cuba's access to subs",
+   "published": "2026-12-28T16:58:29-05:00",
+   "link": "https://www.foxbusiness.com/economy/cubas-economic-collapse-inside-steepest-plunge-since-1993",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "russia-sanctions": [
+     "sanction"
+    ],
+    "venezuela": [
+     "venezuela",
+     "maduro"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Bloomberg Surveillance 12/28/2026",
+   "dek": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day than \"Bloomberg Surveillance.\" Chapters: 00:00 US Strikes Cuba, China Chip Curbs Threaten Santa Rally 04:09 Earnings Growth Could Keep Stock Rally Alive in 2027 — Dan Farley, US Bank Asset Management 16:39 More US Strikes on Cuba Likely — George Pollack, Signum Global 38:16 China Rare Earth Retaliation Threatens US Tech — Daniel Newman, Futurum Group 51:28 AI Financing Risks Co",
+   "opening": "",
+   "published": "2026-12-28T16:20:34+00:00",
+   "link": "https://www.youtube.com/watch?v=SKQK9MyCNrA",
+   "videoId": "SKQK9MyCNrA",
+   "publication": "surveillance",
+   "source": "surveillance",
+   "station": "RI",
+   "matched": {
+    "obj_thepresi_bill-chip-export-keep": [
+     "chip",
+     "keep"
+    ],
+    "obj_thepresi_550-become-bill-china": [
+     "china",
+     "chip"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Cuba strikes put Russia, China and Iran on notice as Trump revives Monroe Doctrine",
+   "dek": "President Donald Trump&apos;s Cuba strikes target Russian and Chinese intelligence footholds, but experts say Moscow and Beijing may stop at protests.",
+   "opening": "President Donald Trump’s military strikes against Cuba on Monday sent a warning extending far beyond Havana: challenging decades of efforts by China, Russia and Iran to establish a strategic foothold just 90 miles from American shores. Speaking from Mar-a-Lago, Trump hailed the operation as a \"flawless performance,\" accusing Cuba of developing sophisticated weapons and serving as a \"landing base\" for U.S. adversaries. He explicitly invoked his administration’s revival of the Monroe Doctrine. Secretary of State Marco Rubio said Washington had communicated its vision for a free Cuba directly to the island’s leadership. Acknowledging that political change would take time, Rubio said, \"That process must begin.\" Havana denied possessing offensive weapons intended to attack the United States, while Russia, China and Iran condemned the strikes. US LAUNCHES MILITARY OPERATION IN CUBA AFTER MONTHS OF TRUMP PRESSURE ON COMMUNIST REGIME Ernesto Soberón Guzmán, Cuba's Permanent Representative to the United Nations, condemned the military strikes on military facilities, calling for emergency U.N. Security Council and General Assembly meetings while announcing Havana is severing diplomatic ties with Washington. Melissa Ford Maldonado, director of the Western Hemisphere Initiative at the America First Policy Institute (AFPI), said Havana’s military relationships with Washington’s adversaries extend beyond ideological alliances. \"These go way beyond just diplomatic relationships that share a",
+   "published": "2026-12-28T15:52:52-05:00",
+   "link": "https://www.foxnews.com/world/cuba-strikes-put-russia-china-iran-notice-trump-revives-monroe-doctrine",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump Strikes Cuba—and Rolls the Dice Again",
+   "dek": "The U.S. has struck Cuba. Is the operation a one-off, or a prelude to more military action? Aaron MacLean weighs in.",
+   "opening": "This morning&#8217;s strike on Cuba was not another Operation Epic Fury, the combined American-Israeli campaign that opened with a spectacular attack on Iran&#8217;s leadership and continued with weeks of punishing bombing. It was not another Operation Absolute Resolve, the special operations raid that briefly put boots on the ground in Venezuela to bring Nicol&#225;s Maduro before an American court. Rather than pursuing leadership targets and seeking political change at the first shot, the overnight action, in which American F-35s bombed drone and missile targets in Havana, pursued a tactical goal: reducing the threat from reportedly new offensive capabilities that Cuba&#8217;s communist government could use to strike American targets. What comes next, including whether there will be further military action, appears to depend on how Cuban President Miguel D&#237;az-Canel and other Cuban leaders respond to the attack. In a social media message announcing the strikes, President Donald Trump asserted that &#8220;if Cuba makes any offensive moves against the U.S., a much more powerful and severe attack will be thrust upon them. We are locked and loaded and ready to go!&#8221; But Trump is already signaling that he would prefer this attack to be a one-off&#8212;and it seems the Cubans were notified about the strikes ahead of time, further evidence that Trump would like to avoid military escalation. The broader strategy for Cuba remains one of relentless pressure: economic, diplom",
+   "published": "2026-12-28T14:44:39+00:00",
+   "link": "https://www.thefp.com/p/trump-strikes-cubaand-rolls-the-dice-military-operation-international-policy",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "venezuela": [
+     "venezuela",
+     "maduro"
+    ],
+    "iran-strikes": [
+     "epic fury"
+    ],
+    "obj_x_2026-capture-iran-maduro": [
+     "maduro",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Vance misses second major Trump military briefing in a year after Cuba strikes while Rubio flanks Trump",
+   "dek": "JD Vance was absent from Donald Trump&apos;s Mar-a-Lago appearance after the Havana Harbor strike, but a source says he was kept fully apprised of it.",
+   "opening": "Vice President JD Vance was noticeably absent from the spotlight during and after President Donald Trump’s targeted strike on a military facility in Havana Harbor, Cuba, on Monday. Vance and Secretary of State Marco Rubio — who stood beside Trump at Mar-a-Lago around 10 a.m. ET — are both seen as top contenders to lead the GOP in 2028. Vance is more skeptical of foreign intervention than the more hawkish Rubio, and Monday marked the second time in a year he missed the announcement of a major U.S. military operation. A source familiar with the situation said Vance was kept fully apprised of the strikes and the preparations for them, while adding that Cuba has not been an arena where Vance has been particularly involved. TRUMP’S CUBA STRIKE DRAWS BATTLE LINES BETWEEN ANTI-REGIME LAWMAKERS AND GROWING NUMBER OF DEMOCRATS Instead, Vance has spent much of 2026 focused on other high-profile portfolios, including leading diplomatic outreach to Iran and overseeing the administration’s task force targeting fraud in Democratic-led states. The vice president does not have any issues with the strikes, given their extremely limited nature, the source told Fox News Digital. JD VANCE WARNS JOE ROGAN A FULL IRAN WAR WOULD FLOOD WEST WITH REFUGEES, TERRORISTS Vance’s absence at Mar-a-Lago can also be attributed to the fact that his departure from Ohio would have been a last-minute recorded movement that could have compromised the security and secrecy of the operation, the source said. The Whi",
+   "published": "2026-12-28T14:00:02-05:00",
+   "link": "https://www.foxnews.com/politics/vance-misses-second-major-trump-military-briefing-year-cuba-strikes-rubio-flanks-trump",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-war": [
+     "iran war"
+    ],
+    "obj_thepresi_act-benefits-ending-fight": [
+     "major",
+     "military"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Venezuela opposition leader Machado throws support behind Trump strikes against Cuba as Democrats push back",
+   "dek": "María Corina Machado, a 2025 Nobel Peace Prize laureate, backs Donald Trump&apos;s Cuba strikes, calling the island&apos;s freedom a moral imperative.",
+   "opening": "Venezuelan opposition leader María Corina Machado has publicly thrown her support behind President Donald Trump's decision to launch strikes against Cuba. Machado, who won the 2025 Nobel Peace Prize for her pro-democracy advocacy in Venezuela, shared a message of solidarity with Cubans living under a regime similar to the one she confronted under Nicolás Maduro. \"From Venezuela, we send our Cuban brothers and sisters all our strength in these decisive hours. Both our peoples have suffered for decades under the misery, terror, and separation brought by communism,\" she wrote in an X post late Monday morning. She said the Cuban regime has been \"one of the greatest threats to peace, security, and democracy in the hemisphere\" since Fidel Castro rose to power in 1959. DESPERATE CUBANS LOOK TO TRUMP TO TOPPLE COMMUNIST REGIME AS US MILITARY PRESSURE GROWS \"We Venezuelans have experienced it firsthand: the Cuban dictatorship put its intelligence and repression apparatus at the service of Chavismo to establish a totalitarian regime in Venezuela, responsible for crimes against humanity,\" Machado said. \"That is why we support the actions of President Donald Trump and the efforts of Secretary of State Marco Rubio to confront this threat and restore freedom to the Cuban people after 68 years of suffering.\" She praised Trump for his actions and openly mused about \"how many lives could have been saved\" had \"the world's democracies had acted sooner.\" She accused Cuba of carrying out military",
+   "published": "2026-12-28T13:57:59-05:00",
+   "link": "https://www.foxnews.com/politics/venezuela-opposition-leader-machado-throws-support-behind-trump-strikes-against-cuba-democrats-push-back",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "venezuela": [
+     "venezuela",
+     "maduro"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "What we know about the U.S. military strike on Cuba",
+   "dek": "President Donald Trump and senior members of his administration said Monday an early morning attack by the U.S. military on a naval shipyard in Cuba was in response to a \"direct threat\" posed by the island nation's large accumulation of highly sophisticated weapons.",
+   "opening": "",
+   "published": "2026-12-28T13:36:25-05:00",
+   "link": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Cuba denies developing drone weapons to attack US, calls for emergency UN meeting",
+   "dek": "Cuban Ambassador Ernesto Soberon Guzman denies Cuba built weapons to strike the U.S., calls America the &quot;only aggressor,&quot; and demands emergency U.N. talks.",
+   "opening": "Cuban Ambassador to the U.N. Ernesto Soberon Guzman denied claims from the U.S. that Cuba was developing weapons to strike America on Monday. Guzman said Monday that the U.S. is the \"only aggressor\" in the conflict and called for an emergency meeting of both the U.N. Security Council and General Assembly. \"Regarding the military attack carried out by the United States Military Force against Cuban territory, early this morning, I want to highlight the following points. First, the people and government of Cuba strongly condemn the US military aggression against our country. Second, This is a massive violation of international law and the UN Charter, as the Secretary General just a few minutes ago reiterated,\" Guzman said. WORLD GOVERNMENTS REACT TO TRUMP'S CUBA STRIKES WITH SKEPTICISM, URGE NO FURTHER ESCALATION Guzman said he \"categorically\" denies that his country \"has developed or acquired offensive military equipment to attack the United States.\" \"Cuba has the right to legitimate defense and has prepared for that, but never, I insist, never has it developed plans to attack the United States. In this regard, the people of Cuba, along with our armed force, are ready to defend our sovereignty, independence and territorial integrity. The only one responsible for the current situation, the only aggressor, is the government of the United States,\" he said. President Donald Trump hailed U.S. strikes against Cuba as a \"flawless performance,\" addressing the nation from Mar-a-Lago on ",
+   "published": "2026-12-28T13:33:09-05:00",
+   "link": "https://www.foxnews.com/politics/cuba-denies-developing-drone-weapons-attack-us-calls-emergency-un-meeting",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
+   "dek": "The joint letter from early December sought to cut out intermediaries and move beyond the “status quo of neither peace nor war,” U.S. officials said.",
+   "opening": "",
+   "published": "2026-12-28T12:09:25+00:00",
+   "link": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "2026 in Review: The Crack-Up We Saw Coming",
+   "dek": "Our politics editor Mene Ukueberuwa looks back at the political stories that defined the year.",
+   "opening": "We&#8217;ll be bringing you reporting and essays on some of the most pressing news this week&#8212;including the analysis of the news out of Cuba&#8212;but we&#8217;re also rounding out 2026 by taking stock of the year. Free Press editors are looking back at the stories we published this year that are worth returning to. On Saturday, Senior Editor Freya Sanders revisited stories about individuals who came to represent something bigger than themselves. Today, Politics Editor Mene Ukueberuwa looks back on our coverage of the political turning points of the year, and the forces driving them. The political convulsions of 2026 may have caught Washington by surprise, but the warning signs were there all year. From January through Election Day and beyond, The Free Press reporters and columnists were often ahead of the story, or ready at a moment&#8217;s notice to make sense of each turn. Our team saw President Donald Trump&#8217;s midterm debacle coming months beforehand, offered an inside look at an insurgent socialist left, reported on the rise of the radical right, and profiled the &#8220;normie&#8221; Democrats who were quietly figuring out how to win again. Niall Ferguson predicted Trump&#8217;s midterm troubles long before they arrived. In February, he warned that the president was approaching the familiar year-six reckoning that has plagued other two-term presidents: voter fatigue, a stalled agenda, and political self-sabotage. Trump, Ferguson argued, was heading for a famili",
+   "published": "2026-12-28T11:00:49+00:00",
+   "link": "https://www.thefp.com/p/2026-in-review-the-crack-up-we-saw",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "How a federal tech rulebook could bring clarity — and ignite a new oversight fight",
+   "dek": "The White House backs a uniform federal AI framework as states push their own rules, while Brad Carson demands mandatory safety standards and enforcement.",
+   "opening": "Washington is weighing a national approach to artificial intelligence (AI) as states move ahead with rules of their own — setting up a debate over who should regulate the fast-growing technology and how much influence AI companies should hold when it comes to deciding who owns that power. The White House has called for a uniform federal framework that could override some state AI laws. The administration argues a patchwork of rules could hinder innovation and U.S. competitiveness — especially in the AI race against top U.S. tech adversary China. The debate is playing out as the Trump administration backs major data-center build-outs on U.S. soil to power the AI boom. In Texas, a Democratic sweep has put one of the country’s biggest AI infrastructure hubs under new political leadership, raising questions about billions of dollars in planned investment. The shift highlights how state and local decisions can shape AI growth even as Washington pushes for a more uniform national policy. ONE INDUSTRY FACES MULTITRILLION-DOLLAR RECKONING AFTER HISTORIC MIDTERM ELECTION RESHUFFLE Industry representatives say lawmakers need to understand AI to craft practical rules without stifling innovation. Critics warn companies’ financial interests could shape the debate, especially if federal rules weaken safeguards or curb stronger state protections. Brittany Kaiser, CEO of Alpha Compute , said AI companies should have a voice in shaping policy but that lawmakers should scrutinize what those co",
+   "published": "2026-12-28T11:00:05-05:00",
+   "link": "https://www.foxnews.com/politics/federal-tech-rulebook-bring-clarity-ignite-new-oversight-fight",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ],
+    "midterms": [
+     "midterm"
+    ],
+    "obj_x_block-game-ncaa-playoff": [
+     "texas",
+     "tech"
+    ],
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "fight"
+    ],
+    "obj_thepresi_act-benefits-ending-fight": [
+     "major",
+     "fight"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "FAA bans US aircraft from Cuban airspace; airlines cancel flights",
+   "dek": "The Federal Aviation Administration barred U.S. flights from Cuban airspace after military strikes hit four warehouses at the Port of Havana early Monday.",
+   "opening": "The Federal Aviation Administration (FAA) on Monday issued an emergency notice temporarily prohibiting U.S. airlines and pilots from flying in airspace controlled by Cuba due to ongoing military activity. The FAA's notice barred all U.S. air carriers and commercial operators, as well as all persons exercising the privileges of an FAA airman certificate and all operators of civil aircraft from operating at all altitudes in Cuban airspace until Monday afternoon at 2 p.m. ET. It followed precision strikes by the U.S. military on what the Trump administration said were Cuba's offensive drone and missile program using 32 precision-guided weapons to target four warehouses at the Port of Havana shortly after 2 a.m. ET. A senior official told Fox News that F-35 stealth fighter jets carried out the strikes without entering Cuban airspace. The FAA order permits flights in restricted airspace if authorized by another U.S. government agency with the FAA's approval, or through a deviation, exemption or other authorization from the FAA administrator. TRUMP ANNOUNCES US 'PRECISION STRIKE' AGAINST MILITARY FACILITY, NAVAL SHIPYARD IN CUBA American Airlines canceled all flights to and from Cuba that were scheduled for Monday and was working to reroute other flights already in the air at the time the restriction was put in place. The airspace closure was also affecting flights to and through Venezuela, Jamaica and Mexico, the carrier said. Southwest Airlines also warned of possible flight dela",
+   "published": "2026-12-28T10:52:18-05:00",
+   "link": "https://www.foxbusiness.com/economy/faa-bans-us-aircraft-from-cuban-airspace-airlines-cancel-flights",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "venezuela": [
+     "venezuela"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Ro Khanna condemns Cuba strike, says Democrats 'must' impeach Trump when they take over Congress in January",
+   "dek": "Rep. Ro Khanna says Democrats must impeach Donald Trump after the Cuba strike, citing the Iran war and firings as the House reconvenes on January 3.",
+   "opening": "Rep. Ro Khanna, D-Calif., said Monday that Democrats should move to impeach President Donald Trump after he ordered a military strike early this morning on Cuba. \"The first thing Democrats must do after being sworn in on January 3 is impeach Trump,\" Khanna wrote on social media. \"The world needs to see that the American people reject a reckless president who launches illegal &amp; immoral military strikes.\" The White House didn't immediately respond to a Fox News Digital request for comment. Khanna, a possible 2028 presidential contender, has previously advocated for impeaching Trump in part over the Iran war . He also voted to impeach Trump both times the House approved articles during Trump's first term as president. TRUMP’S CUBA STRIKE DRAWS BATTLE LINES BETWEEN ANTI-REGIME LAWMAKERS AND GROWING NUMBER OF DEMOCRATS In a September interview with The Hill ahead of Democrats' midterm victory, Khanna pointed to Trump's mass firings of federal bureaucrats and alleged deals with foreign governments as additional grounds for impeachment. \"Impeachment says that you can’t get into an illegal war in Iran without constitutional approval,\" Khanna said. \"Impeachment says that you can’t just start firing federal employees in defiance of what Congress says. Impeachment says you can’t do deals with foreign governments to allegedly enrich your own family. It’s about setting a standard.\" In a social media post, Trump said he ordered the strikes on Cuba to eliminate the country's \"offensive ",
+   "published": "2026-12-28T10:37:54-05:00",
+   "link": "https://www.foxnews.com/politics/ro-khanna-condemns-cuba-strike-says-democrats-must-impeach-trump-they-take-congress-january",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "midterms": [
+     "midterm"
+    ],
+    "iran-war": [
+     "iran war"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "first"
+    ],
+    "obj_congress_approval-congress-extension-final": [
+     "congress",
+     "approval"
+    ],
+    "obj_congress_106-1300-boebert-congress": [
+     "congress",
+     "immediately"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "How One Trader Tried to Ride Out the Nvidia Storm",
+   "dek": "Retail investors like Daniel Clay have poured into the stock market in recent years. Some have been getting a harsh lesson in the risks that come with that.",
+   "opening": "",
+   "published": "2026-12-28T10:01:52+00:00",
+   "link": "https://www.nytimes.com/2026/12/28/business/nvidia-retail-investors.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump hails 'flawless performance' in Cuba military operation, warns Havana against 'foolish' retaliation",
+   "dek": "President Donald Trump defended U.S. military strikes against Cuba, citing threats to American national security and Havana&apos;s ties to U.S. adversaries, as experts weighed the prospects for ending communist rule.",
+   "opening": "President Donald Trump hailed U.S. strikes against Cuba as a \"flawless performance,\" addressing the nation from Mar-a-Lago on Monday morning. The president said Cuba had amassed a \"sophisticated\" arsenal and was a \"landing base\" for U.S. adversaries. He advised Havana not to retaliate, saying such a move would be \"foolish.\" Trump ordered a U.S. military operation against Cuba on Monday morning, following months of escalating economic and diplomatic pressure aimed at forcing fundamental change on the communist-run island just 90 miles from Florida. TRUMP'S CUBA STRIKE DRAWS BATTLE LINES BETWEEN ANTI-REGIME LAWMAKERS AND GROWING NUMBER OF DEMOCRATS Trump sought to justify the military action by pointing to Cuba's longstanding ties to America's adversaries and what he described as the growing threat posed by its offensive weapons capabilities. \"The island’s corrupt communist leaders have also spent decades sheltering our enemies, as well as funding and fueling anti-American movements and activities in our own country and around the world,\" Trump said. \"Under the principles of our renewed and strengthened Monroe Doctrine, the United States will ensure that America is never threatened in our own hemisphere,\" Trump said, arguing Cuba possessed \"weaponized drones\" capable of reaching American shores in \"a matter of minutes.\" Trump also indicated that diplomatic negotiations remained underway, revealing that Secretary of State Marco Rubio had spoken with Cuban leaders as recently as ",
+   "published": "2026-12-28T10:00:22-05:00",
+   "link": "https://www.foxnews.com/politics/trump-hails-flawless-performance-cuba-military-operation-warns-havana-foolish-retaliation",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_bill_hr-119-11270": [
+     "national",
+     "security"
+    ],
+    "obj_thepresi_act-benefits-ending-fight": [
+     "ending",
+     "military"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Stocks edge lower on renewed AI trade concerns, rising geopolitical tensions",
+   "dek": "Stocks slid Monday as chip restrictions on China stoked AI trade fears, while President Donald Trump said the U.S. military strike on Cuba destroyed key weapons stockpiles.",
+   "opening": "Stocks closed lower on Monday, as the potential for tighter restrictions on China's chip access reignited AI trade concerns. The tech-heavy Nasdaq Composite fell 0.38%, while the S&amp;P 500 slipped 0.16% and the Dow Jones Industrial Average ended57.23 points, or 0.11%, lower to settle at 50,481.92. The major indexes pared some of their earlier losses as investors' fears about broader geopolitical tensions stemming from a U.S. military strike on Cuba eased. President Donald Trump said Monday morning that the overnight U.S. military strikes on Havana Harbor destroyed a significant stockpile of offensive weapons based on \"exquisite\" intelligence, adding that Cuban officials told Secretary of State Marco Rubio they \"want peace,\" according to Fox News' Bret Baier. TRUMP ANNOUNCES US 'PRECISION STRIKE' AGAINST MILITARY FACILITY, NAVAL SHIPYARD IN CUBA Speaking on air after getting off the phone with the president, Baier reported that Trump described the targeted Cuban capabilities as \"a large amount\" and \"big stuff.\" Meanwhile, on Sunday, Trump said he would allow a bill Congress passed last week intended to restrict China's access to advanced AI chips to become law, even while warning that it would harm relations with Beijing. The impending restrictions weighed on tech stocks, which dragged the Nasdaq down the most. TRUMP SAYS HE WON'T SIGN AI CHIP EXPORT BILL, CITES DAMAGE TO FARMERS AND CHINA TIES Chips, which were down earlier in Monday's session, reversed to close modestly hi",
+   "published": "2026-12-28T09:42:39-05:00",
+   "link": "https://www.foxbusiness.com/markets/stocks-12-28-2026",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_chip-congress-export-passes": [
+     "congress",
+     "chip",
+     "export",
+     "restrictions"
+    ],
+    "obj_congress_advanced-allowing-china-chips": [
+     "congress",
+     "close",
+     "advanced",
+     "chips"
+    ],
+    "obj_thepresi_bill-chip-export-keep": [
+     "chip",
+     "export"
+    ],
+    "obj_thepresi_550-become-bill-china": [
+     "china",
+     "chip",
+     "become",
+     "news"
+    ],
+    "obj_thepresi_bill-chips-control-export": [
+     "chips",
+     "export"
+    ],
+    "obj_thepresi_act-benefits-ending-fight": [
+     "major",
+     "military"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Key 2026 White House moments: Staff shake-ups, foreign policy reset and crushing midterms mark whirlwind year",
+   "dek": "President Donald Trump&apos;s sixth year brought the Iran War, Kristi Noem&apos;s DHS firing and crushing GOP midterm losses.",
+   "opening": "Against the backdrop of the 250th birthday of the United States of America, President Donald Trump is rounding off his sixth year in the White House, spanning two nonconsecutive terms in office, and preparing for his final two years in a lame-duck session. Major staff shake-ups, a controversial foreign policy move and sweeping midterm losses dominated headlines in 2026 — along with some major White House wins. Here are the top 10 most consequential White House moments of the year: Former Venezuelan dictator Nicolás Maduro and his wife, Celia Flores, were snatched from their beds in Caracas by U.S. special forces in Operation Absolute Resolve, which kicked off 2026 with a bang on Jan. 3. In only 30 minutes, Army Delta Force operators raided the property, battling Maduro's Venezuelan and Cuban security guards, and took Maduro into custody before he could escape into a steel-reinforced safe room in the home. NICOLAS MADURO AND WIFE CILIA FLORES FACE NEW CHARGE OF CONSPIRACY TO TORTURE AMERICANS Maduro and his wife were transported by helicopter to the USS Iwo Jima, and eventually taken to New York City. The former Venezuelan leader now sits in a high security unit at the Metropolitan Detention Center awaiting trial on narco-terrorism conspiracy charges, among others. Trump also drew ire from supporters of \"no new wars\" after the president directed the military to conduct strikes in Iran on Feb. 26, believing that Tehran was only two weeks away from producing a nuclear weapon. Mi",
+   "published": "2026-12-28T08:00:12-05:00",
+   "link": "https://www.foxnews.com/politics/key-2026-white-house-moments-staff-shakeups-foreign-policy-reset-crushing-midterms-mark-whirlwind-year",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran",
+     "tehran"
+    ],
+    "midterms": [
+     "midterm"
+    ],
+    "venezuela": [
+     "venezuela",
+     "maduro",
+     "caracas"
+    ],
+    "iran-war": [
+     "iran war"
+    ],
+    "forever-war": [
+     "no new wars",
+     "new wars"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "years",
+     "states"
+    ],
+    "obj_thepresi_act-benefits-ending-fight": [
+     "major",
+     "military"
+    ],
+    "obj_x_2026-capture-iran-maduro": [
+     "maduro",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Wigs and dresses, 'phantom' day cares and bogus placental bandages: 2026's wildest fraud schemes",
+   "dek": "The White House Task Force to Eliminate Fraud exposed 2026&apos;s biggest schemes, from a $730M healthcare fraud to a $906M wound-care billing case.",
+   "opening": "2026 was a year in which fraud was at the top of the national conversation, highlighted by the Trump administration creating the White House Task Force to Eliminate Fraud. Here are some of the most egregious fraud allegations that surfaced over the course of the year: Earlier this month, federal prosecutors charged 30 Venezuelan nationals and one other person with enrolling more than 536,000 fictitious people in federally subsidized health insurance, costing taxpayers roughly $730 million, according to a Trump administration official. The defendants are accused of being part of a large-scale scheme to defraud the federal government of hundreds of millions in premium healthcare payments from the Treasury Department by fraudulently registering as brokers and selling healthcare to people who never existed. WHITE HOUSE TO YANK 750,000 FRAUDSTERS OFF OBAMACARE, SAVE TAXPAYERS $2.2 BILLION, VANCE SAYS Some male defendants allegedly used wigs, makeup and dresses to pose as other people to take Missouri's broker licensing exam, the official told Fox News Digital. The defendants then used reciprocity to obtain licenses in other states and enroll hundreds of thousands of fake identities across the country in healthcare plans, the official said. Minnesota has been ground zero for fraud allegations in the United States after billions of dollars of potential fraud prompted Gov. Tim Walz to drop his re-election hopes amid a scandal that could end up costing taxpayers over $9 billion, accor",
+   "published": "2026-12-28T06:00:26-05:00",
+   "link": "https://www.foxnews.com/politics/wigs-dresses-phantom-day-cares-bogus-placental-bandages-2026s-wildest-fraud-schemes",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ],
+    "venezuela": [
+     "venezuela"
+    ],
+    "obj_x_bets-case-convicted-fraud": [
+     "fraud",
+     "case"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump’s Cuba strike draws battle lines between anti-regime lawmakers and growing number of Democrats",
+   "dek": "President Donald Trump ordered a strike on Cuba&apos;s Havana drone program as Rep. Gimenez cheered it and Sen. Ruben Gallego fumed over a &quot;stupid war.&quot;",
+   "opening": "Congress’ only Cuban-born member was one of the quickest voices to cheer President Donald Trump and Secretary of War Pete Hegseth’s early-morning strike against attack drones at a Havana shipyard while several Democrats burned the midnight oil with outrage. The communist-run island sits just 90 miles off Key West, Florida, and was ruled for decades by the late Fidel Castro, followed by his brother Raúl until he handed over the reins of power to Miguel Diaz-Canel in 2018. Cuba is physically closer to Florida’s Lower Keys than its nearest Walmart in Miami-Dade, locals point out. Rep. Carlos Gimenez, R-Fla., fired back at Cuba’s vice foreign minister’s condemnation of the strikes early Monday, writing in Spanish \"Homeland and Life: Leave Now\" after Carlos de Cossio wrote \"Homeland or Death: We shall overcome.\" LONE CUBAN-BORN REP 'AMPED UP' TO SEE NATION LIBERATED AFTER EMOTIONAL RETURN 64 YEARS IN THE MAKING \"Tonight the president ordered a targeted and successful strike on the dangerous drone program developed by the regime in Cuba which was a threat to the national security of the United States,\" Gimenez, who recently visited his birth country for the first time since fleeing the regime at age 6 – during a congressional visit to the U.S.’ Guantánamo Bay base, said in a statement. \"The Cuban people deserve freedom, prosperity and peace not the failed system that has brought them oppression and poverty for 68 years,\" his statement added. HAVANA REGIME IN SUSPENSE AFTER CASTRO I",
+   "published": "2026-12-28T06:00:12-05:00",
+   "link": "https://www.foxnews.com/politics/trumps-cuba-strike-draws-battle-lines-between-anti-regime-lawmakers-growing-number-democrats",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_bill_hr-119-11270": [
+     "national",
+     "security"
+    ],
+    "obj_afederal_alabama-congressional-court-gop": [
+     "lower",
+     "congressional"
+    ],
+    "obj_congress_benefit-changing-congress-life": [
+     "life",
+     "congress"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "first",
+     "years",
+     "states"
+    ]
+   },
+   "baseline": false
+  }
+ ],
+ "log": []
+}
