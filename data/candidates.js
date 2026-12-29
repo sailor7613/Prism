@@ -1,15 +1,15 @@
 // Auto-generated — legislative: scripts/fetch-activity.js · news: scripts/fetch-news.js
-// 2026-12-29T17:25:52.803Z · 11 legislative + 5 news (GDELT, 3d)
+// 2026-12-29T23:48:38.545Z · 11 legislative + 5 news (GDELT, 3d)
 // Consumed by the admin-surface 📡 newsroom → PrismDB.importCandidates
 window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-221",
     "source": "legislative",
-    "ts": 1798565136287,
+    "ts": 1798588067023,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-221",
-      "salience": 0.79,
+      "salience": 0.789,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/221",
       "votes": [
         {
@@ -262,11 +262,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_s-119-4784",
     "source": "legislative",
-    "ts": 1798565136288,
+    "ts": 1798588067024,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "s-119-4784",
-      "salience": 0.781,
+      "salience": 0.779,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4784",
       "votes": [
         {
@@ -535,11 +535,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-2913",
     "source": "legislative",
-    "ts": 1798565136287,
+    "ts": 1798588067023,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-2913",
-      "salience": 0.775,
+      "salience": 0.774,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2913",
       "votes": [
         {
@@ -807,11 +807,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hjres-119-210",
     "source": "legislative",
-    "ts": 1798565136287,
+    "ts": 1798588067023,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hjres-119-210",
-      "salience": 0.747,
+      "salience": 0.746,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/210",
       "votes": [
         {
@@ -1062,11 +1062,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-213",
     "source": "legislative",
-    "ts": 1798565136287,
+    "ts": 1798588067023,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-213",
-      "salience": 0.739,
+      "salience": 0.738,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/213",
       "votes": [
         {
@@ -1318,11 +1318,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hjres-119-213",
     "source": "legislative",
-    "ts": 1798565136287,
+    "ts": 1798588067023,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hjres-119-213",
-      "salience": 0.716,
+      "salience": 0.715,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/213",
       "votes": [
         {
@@ -1565,11 +1565,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-204",
     "source": "legislative",
-    "ts": 1798565136287,
+    "ts": 1798588067023,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-204",
-      "salience": 0.695,
+      "salience": 0.694,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/204",
       "votes": [
         {
@@ -1810,11 +1810,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_s-119-4668",
     "source": "legislative",
-    "ts": 1798565136288,
+    "ts": 1798588067024,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "s-119-4668",
-      "salience": 0.68,
+      "salience": 0.679,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
       "votes": [
         {
@@ -2198,11 +2198,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-2347",
     "source": "legislative",
-    "ts": 1798565136287,
+    "ts": 1798588067023,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-2347",
-      "salience": 0.646,
+      "salience": 0.645,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
       "votes": [
         {
@@ -2725,11 +2725,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-11270",
     "source": "legislative",
-    "ts": 1798565136287,
+    "ts": 1798588067024,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-11270",
-      "salience": 0.546,
+      "salience": 0.545,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
       "votes": [
         {
@@ -3250,11 +3250,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-185",
     "source": "legislative",
-    "ts": 1798565136287,
+    "ts": 1798588067024,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-185",
-      "salience": 0.392,
+      "salience": 0.391,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/185",
       "votes": [
         {
@@ -3505,12 +3505,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_cuba-democrats-quickly",
     "source": "news",
-    "ts": 1798565152800,
+    "ts": 1798588118543,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.979,
+      "salience": 0.939,
       "articles": [
         {
           "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress - Boston News , Weather , Sports",
@@ -3591,9 +3591,9 @@ window.PRISM_CANDIDATES = [
         },
         {
           "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
-          "url": "https://www.koco.com/article/democrats-blast-trump-cuba-strikes/74805351",
-          "domain": "koco.com",
-          "seendate": "2026-12-28T23:30:00Z",
+          "url": "https://www.koat.com/article/democrats-blast-trump-cuba-strikes/74805351",
+          "domain": "koat.com",
+          "seendate": "2026-12-28T23:00:00Z",
           "image": "https://kubrick.htvapps.com/htv-prod/images/dc6ff41b-0050-48eb-97f2-9b7c2f50c0a6.jpg?crop=1.00xw%3A0.846xh%3B0%2C0.154xh"
         }
       ]
@@ -3611,12 +3611,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_2026-capture-iran",
     "source": "news",
-    "ts": 1798565152799,
+    "ts": 1798588118543,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.872,
+      "salience": 0.832,
       "articles": [
         {
           "title": "2026 in politics : Maduro capture , a tariff showdown , war with Iran , and more",
@@ -3717,12 +3717,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_abandons-bill-china",
     "source": "news",
-    "ts": 1798565152800,
+    "ts": 1798588118543,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.768,
+      "salience": 0.728,
       "articles": [
         {
           "title": "Trump abandons pledge to sign chip bill , leaving China export curbs to take effect",
@@ -3809,12 +3809,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_congress-cuba-power",
     "source": "news",
-    "ts": 1798565152799,
+    "ts": 1798588118543,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.561,
+      "salience": 0.521,
       "articles": [
         {
           "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war ? ",
@@ -3859,12 +3859,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_charge-copyright-head",
     "source": "news",
-    "ts": 1798565152799,
+    "ts": 1798588118543,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.304,
+      "salience": 0.265,
       "articles": [
         {
           "title": "The president is now in charge of picking the head of the Copyright Office",
