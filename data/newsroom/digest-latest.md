@@ -1,20 +1,22 @@
-# Newsroom digest — 2026-12-28
+# Newsroom digest — 2026-12-29
 
-Register: 309 objects · this scan: 3 new, 0 seen again, 0 returned.
+Register: 309 objects · this scan: 0 new, 0 seen again, 0 returned.
 
-## Queued for drafting (1)
-- **Trump signs Major Richard Star Act into law , ending fight over military benefits** — law · signed · holder: the President · formed 2026-12-28 · 9 outlets (peak 9) · `obj_thepresi_act-benefits-ending-fight`
+## Queued for drafting (0)
+- (nothing cleared the bar)
 
 ## Permanence breaks (went silent while unresolved)
-- none today
+- **Report : FBS Schools Owe Fired Coaches Over $148 Million** — appointment · personnel · holder: ? · formed 2026-12-24 · 15 outlets (peak 15) · `obj_x_148-coaches-fbs-fired` · silent 5d after 5 scans
+- **Pres Trump Signs Farm Bill Into Law** — law · signed · holder: the President · formed 2026-12-24 · 15 outlets (peak 15) · `obj_thepresi_bill-farm-into-law` · silent 5d after 6 scans
+- **Judge halts Trump plan to deport thousands of Somali refugees** — ruling · ruled · holder: the President · formed 2026-12-23 · 4 outlets (peak 4) · `obj_thepresi_deport-halts-judge-plan` · silent 5d after 3 scans
+- **Florida Judge Dismisses Lawsuit Over Trump Library** — ruling · ruled · holder: a federal court · formed 2026-12-24 · 6 outlets (peak 6) · `obj_afederal_dismisses-florida-judge-lawsuit` · silent 5d after 5 scans
+- **Singapore to Sue Megaspeed Over Chip Smuggling** — suit · sued · holder: ? · formed 2026-12-24 · 10 outlets (peak 10) · `obj_x_chip-megaspeed-singapore-smuggling` · silent 5d after 2 scans
 
 ## Returned after a break
 - none today
 
 ## New objects (all)
-- **Trump signs Major Richard Star Act into law , ending fight over military benefits** — law · signed · holder: the President · formed 2026-12-28 · 9 outlets (peak 9) · `obj_thepresi_act-benefits-ending-fight`
-- **Our heroes put everything on the line : Trump signs sweeping veterans benefits package** — law · signed · holder: the President · formed 2026-12-28 · 7 outlets (peak 7) · `obj_thepresi_benefits-everything-heroes-line`
-- **2026 in politics : Maduro capture , a tariff showdown , war with Iran , and more** — tariff/sanction · imposed · holder: ? · formed 2026-12-28 · 5 outlets (peak 5) · `obj_x_2026-capture-iran-maduro`
+- none
 
 ## Watching (79)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
