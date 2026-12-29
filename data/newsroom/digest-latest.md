@@ -1,9 +1,10 @@
 # Newsroom digest — 2026-12-29
 
-Register: 309 objects · this scan: 0 new, 0 seen again, 0 returned.
+Register: 311 objects · this scan: 2 new, 0 seen again, 0 returned.
 
-## Queued for drafting (0)
-- (nothing cleared the bar)
+## Queued for drafting (2)
+- **Lawyers for Elizabeth Holmes head to court over latest attempt to throw out conviction** — indictment · charged · holder: a federal court · formed 2026-12-29 · 4 outlets (peak 4) · `obj_afederal_attempt-conviction-court-elizabeth`
+- **Trump plans executive order to block remittances to Somalia** — order · issued · holder: the President · formed 2026-12-29 · 3 outlets (peak 3) · `obj_thepresi_block-executive-order-plans`
 
 ## Permanence breaks (went silent while unresolved)
 - **Report : FBS Schools Owe Fired Coaches Over $148 Million** — appointment · personnel · holder: ? · formed 2026-12-24 · 15 outlets (peak 15) · `obj_x_148-coaches-fbs-fired` · silent 5d after 5 scans
@@ -16,7 +17,8 @@ Register: 309 objects · this scan: 0 new, 0 seen again, 0 returned.
 - none today
 
 ## New objects (all)
-- none
+- **Trump plans executive order to block remittances to Somalia** — order · issued · holder: the President · formed 2026-12-29 · 3 outlets (peak 3) · `obj_thepresi_block-executive-order-plans`
+- **Lawyers for Elizabeth Holmes head to court over latest attempt to throw out conviction** — indictment · charged · holder: a federal court · formed 2026-12-29 · 4 outlets (peak 4) · `obj_afederal_attempt-conviction-court-elizabeth`
 
 ## Watching (79)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`

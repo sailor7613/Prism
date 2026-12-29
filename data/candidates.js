@@ -1,15 +1,15 @@
 // Auto-generated — legislative: scripts/fetch-activity.js · news: scripts/fetch-news.js
-// 2026-12-29T07:27:40.480Z · 13 legislative + 6 news (GDELT, 3d)
+// 2026-12-29T17:25:52.803Z · 11 legislative + 5 news (GDELT, 3d)
 // Consumed by the admin-surface 📡 newsroom → PrismDB.importCandidates
 window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-221",
     "source": "legislative",
-    "ts": 1798529205868,
+    "ts": 1798565136287,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-221",
-      "salience": 0.792,
+      "salience": 0.79,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/221",
       "votes": [
         {
@@ -262,11 +262,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_s-119-4784",
     "source": "legislative",
-    "ts": 1798529205868,
+    "ts": 1798565136288,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "s-119-4784",
-      "salience": 0.782,
+      "salience": 0.781,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4784",
       "votes": [
         {
@@ -535,11 +535,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-2913",
     "source": "legislative",
-    "ts": 1798529205868,
+    "ts": 1798565136287,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-2913",
-      "salience": 0.777,
+      "salience": 0.775,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2913",
       "votes": [
         {
@@ -807,11 +807,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hjres-119-210",
     "source": "legislative",
-    "ts": 1798529205868,
+    "ts": 1798565136287,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hjres-119-210",
-      "salience": 0.749,
+      "salience": 0.747,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/210",
       "votes": [
         {
@@ -1062,11 +1062,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-213",
     "source": "legislative",
-    "ts": 1798529205868,
+    "ts": 1798565136287,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-213",
-      "salience": 0.741,
+      "salience": 0.739,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/213",
       "votes": [
         {
@@ -1318,11 +1318,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hjres-119-213",
     "source": "legislative",
-    "ts": 1798529205868,
+    "ts": 1798565136287,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hjres-119-213",
-      "salience": 0.718,
+      "salience": 0.716,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/213",
       "votes": [
         {
@@ -1565,11 +1565,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-204",
     "source": "legislative",
-    "ts": 1798529205868,
+    "ts": 1798565136287,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-204",
-      "salience": 0.697,
+      "salience": 0.695,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/204",
       "votes": [
         {
@@ -1810,11 +1810,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_s-119-4668",
     "source": "legislative",
-    "ts": 1798529205868,
+    "ts": 1798565136288,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "s-119-4668",
-      "salience": 0.682,
+      "salience": 0.68,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
       "votes": [
         {
@@ -2198,11 +2198,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-2347",
     "source": "legislative",
-    "ts": 1798529205868,
+    "ts": 1798565136287,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-2347",
-      "salience": 0.648,
+      "salience": 0.646,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
       "votes": [
         {
@@ -2725,11 +2725,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-11270",
     "source": "legislative",
-    "ts": 1798529205868,
+    "ts": 1798565136287,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-11270",
-      "salience": 0.548,
+      "salience": 0.546,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
       "votes": [
         {
@@ -3248,527 +3248,13 @@ window.PRISM_CANDIDATES = [
     "status": "new"
   },
   {
-    "cid": "cand_leg_hr-119-7008",
-    "source": "legislative",
-    "ts": 1798529205868,
-    "raw": {
-      "method": "legislative_rollcall_v1",
-      "billId": "hr-119-7008",
-      "salience": 0.461,
-      "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/7008",
-      "votes": [
-        {
-          "voteId": "s-119-2-253",
-          "chamber": "senate",
-          "date": "September 30, 2026,  11:58 AM",
-          "question": "On Cloture on the Motion to Proceed",
-          "result": "Cloture on the Motion to Proceed Rejected",
-          "margin": 0.06,
-          "totals": {
-            "yea": 53,
-            "nay": 47,
-            "present": 0,
-            "notVoting": 0
-          },
-          "party": {
-            "D": {
-              "yea": 0,
-              "nay": 45
-            },
-            "R": {
-              "yea": 53,
-              "nay": 0
-            },
-            "I": {
-              "yea": 0,
-              "nay": 2
-            }
-          },
-          "positions": {
-            "yea": [
-              "B001299",
-              "B001261",
-              "B001243",
-              "B001236",
-              "B001319",
-              "B001305",
-              "C001047",
-              "C001075",
-              "C001035",
-              "C001056",
-              "C001095",
-              "C001096",
-              "C000880",
-              "C001098",
-              "C001114",
-              "D000618",
-              "E000295",
-              "F000463",
-              "G000359",
-              "G000386",
-              "H000601",
-              "H001089",
-              "H001061",
-              "H001104",
-              "H001079",
-              "J000293",
-              "J000312",
-              "K000393",
-              "L000575",
-              "L000577",
-              "L000571",
-              "M001198",
-              "M000355",
-              "M001243",
-              "M001244",
-              "M000934",
-              "M001242",
-              "M001153",
-              "P000603",
-              "R000618",
-              "R000584",
-              "R000605",
-              "S001227",
-              "S001217",
-              "S001184",
-              "S001232",
-              "S001198",
-              "T000250",
-              "T000476",
-              "T000278",
-              "W000437",
-              "Y000064"
-            ],
-            "nay": [
-              "A000382",
-              "B001230",
-              "B001267",
-              "B001277",
-              "B001303",
-              "B001288",
-              "C000127",
-              "C001088",
-              "C001113",
-              "D000622",
-              "D000563",
-              "F000479",
-              "G000574",
-              "G000555",
-              "H001076",
-              "H001046",
-              "H000273",
-              "H001042",
-              "K000384",
-              "K000377",
-              "K000394",
-              "K000383",
-              "K000367",
-              "M000133",
-              "M001176",
-              "M001169",
-              "M001111",
-              "O000174",
-              "P000145",
-              "P000595",
-              "R000122",
-              "R000608",
-              "S000033",
-              "S001194",
-              "S001150",
-              "S000148",
-              "S001181",
-              "S001208",
-              "S001203",
-              "V000128",
-              "W000805",
-              "W000790",
-              "W000817",
-              "W000800",
-              "W000802",
-              "W000779"
-            ],
-            "present": [],
-            "notVoting": []
-          }
-        }
-      ]
-    },
-    "title": "Stop Insider Trading Act",
-    "summary": "2026-09-30 senate: On Cloture on the Motion to Proceed — Cloture on the Motion to Proceed Rejected (53-47; D 0-45 · R 53-0 · I 0-2)",
-    "framingDraft": null,
-    "suggestedAxes": null,
-    "prevalentAxisGuess": null,
-    "members": [
-      "B001299",
-      "B001261",
-      "B001243",
-      "B001236",
-      "B001319",
-      "B001305",
-      "C001047",
-      "C001075",
-      "C001035",
-      "C001056",
-      "C001095",
-      "C001096",
-      "C000880",
-      "C001098",
-      "C001114",
-      "D000618",
-      "E000295",
-      "F000463",
-      "G000359",
-      "G000386",
-      "H000601",
-      "H001089",
-      "H001061",
-      "H001104",
-      "H001079",
-      "J000293",
-      "J000312",
-      "K000393",
-      "L000575",
-      "L000577",
-      "L000571",
-      "M001198",
-      "M000355",
-      "M001243",
-      "M001244",
-      "M000934",
-      "M001242",
-      "M001153",
-      "P000603",
-      "R000618",
-      "R000584",
-      "R000605",
-      "S001227",
-      "S001217",
-      "S001184",
-      "S001232",
-      "S001198",
-      "T000250",
-      "T000476",
-      "T000278",
-      "W000437",
-      "Y000064",
-      "A000382",
-      "B001230",
-      "B001267",
-      "B001277",
-      "B001303",
-      "B001288",
-      "C000127",
-      "C001088",
-      "C001113",
-      "D000622",
-      "D000563",
-      "F000479",
-      "G000574",
-      "G000555",
-      "H001076",
-      "H001046",
-      "H000273",
-      "H001042",
-      "K000384",
-      "K000377",
-      "K000394",
-      "K000383",
-      "K000367",
-      "M000133",
-      "M001176",
-      "M001169",
-      "M001111",
-      "O000174",
-      "P000145",
-      "P000595",
-      "R000122",
-      "R000608",
-      "S000033",
-      "S001194",
-      "S001150",
-      "S000148",
-      "S001181",
-      "S001208",
-      "S001203",
-      "V000128",
-      "W000805",
-      "W000790",
-      "W000817",
-      "W000800",
-      "W000802",
-      "W000779"
-    ],
-    "bills": [
-      "hr-119-7008"
-    ],
-    "fitness": null,
-    "status": "new"
-  },
-  {
-    "cid": "cand_leg_hr-119-9340",
-    "source": "legislative",
-    "ts": 1798529205868,
-    "raw": {
-      "method": "legislative_rollcall_v1",
-      "billId": "hr-119-9340",
-      "salience": 0.426,
-      "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/9340",
-      "votes": [
-        {
-          "voteId": "s-119-2-254",
-          "chamber": "senate",
-          "date": "September 30, 2026,  12:51 PM",
-          "question": "On Cloture on the Motion to Proceed",
-          "result": "Cloture on the Motion to Proceed Rejected",
-          "margin": 0.14,
-          "totals": {
-            "yea": 57,
-            "nay": 43,
-            "present": 0,
-            "notVoting": 0
-          },
-          "party": {
-            "D": {
-              "yea": 4,
-              "nay": 41
-            },
-            "R": {
-              "yea": 53,
-              "nay": 0
-            },
-            "I": {
-              "yea": 0,
-              "nay": 2
-            }
-          },
-          "positions": {
-            "yea": [
-              "B001299",
-              "B001261",
-              "B001243",
-              "B001236",
-              "B001319",
-              "B001305",
-              "C001047",
-              "C001075",
-              "C001035",
-              "C001056",
-              "C001095",
-              "C001096",
-              "C000880",
-              "C001098",
-              "C001114",
-              "D000618",
-              "E000295",
-              "F000463",
-              "G000359",
-              "G000386",
-              "H000601",
-              "H001076",
-              "H001089",
-              "H001061",
-              "H001104",
-              "H001079",
-              "J000293",
-              "J000312",
-              "K000393",
-              "K000367",
-              "L000575",
-              "L000577",
-              "L000571",
-              "M001198",
-              "M000355",
-              "M001243",
-              "M001244",
-              "M000934",
-              "M001242",
-              "M001153",
-              "O000174",
-              "P000603",
-              "R000618",
-              "R000584",
-              "R000605",
-              "S001227",
-              "S001217",
-              "S001184",
-              "S001232",
-              "S001198",
-              "T000250",
-              "T000476",
-              "T000278",
-              "W000790",
-              "W000437",
-              "Y000064"
-            ],
-            "nay": [
-              "A000382",
-              "B001230",
-              "B001267",
-              "B001277",
-              "B001303",
-              "B001288",
-              "C000127",
-              "C001088",
-              "C001113",
-              "D000622",
-              "D000563",
-              "F000479",
-              "G000574",
-              "G000555",
-              "H001046",
-              "H000273",
-              "H001042",
-              "K000384",
-              "K000377",
-              "K000394",
-              "K000383",
-              "M000133",
-              "M001176",
-              "M001169",
-              "M001111",
-              "P000145",
-              "P000595",
-              "R000122",
-              "R000608",
-              "S000033",
-              "S001194",
-              "S001150",
-              "S000148",
-              "S001181",
-              "S001208",
-              "S001203",
-              "V000128",
-              "W000805",
-              "W000817",
-              "W000800",
-              "W000802",
-              "W000779"
-            ],
-            "present": [],
-            "notVoting": []
-          }
-        }
-      ]
-    },
-    "title": "Ratepayer Protection Act",
-    "summary": "2026-09-30 senate: On Cloture on the Motion to Proceed — Cloture on the Motion to Proceed Rejected (57-43; D 4-41 · R 53-0 · I 0-2)",
-    "framingDraft": null,
-    "suggestedAxes": null,
-    "prevalentAxisGuess": null,
-    "members": [
-      "B001299",
-      "B001261",
-      "B001243",
-      "B001236",
-      "B001319",
-      "B001305",
-      "C001047",
-      "C001075",
-      "C001035",
-      "C001056",
-      "C001095",
-      "C001096",
-      "C000880",
-      "C001098",
-      "C001114",
-      "D000618",
-      "E000295",
-      "F000463",
-      "G000359",
-      "G000386",
-      "H000601",
-      "H001076",
-      "H001089",
-      "H001061",
-      "H001104",
-      "H001079",
-      "J000293",
-      "J000312",
-      "K000393",
-      "K000367",
-      "L000575",
-      "L000577",
-      "L000571",
-      "M001198",
-      "M000355",
-      "M001243",
-      "M001244",
-      "M000934",
-      "M001242",
-      "M001153",
-      "O000174",
-      "P000603",
-      "R000618",
-      "R000584",
-      "R000605",
-      "S001227",
-      "S001217",
-      "S001184",
-      "S001232",
-      "S001198",
-      "T000250",
-      "T000476",
-      "T000278",
-      "W000790",
-      "W000437",
-      "Y000064",
-      "A000382",
-      "B001230",
-      "B001267",
-      "B001277",
-      "B001303",
-      "B001288",
-      "C000127",
-      "C001088",
-      "C001113",
-      "D000622",
-      "D000563",
-      "F000479",
-      "G000574",
-      "G000555",
-      "H001046",
-      "H000273",
-      "H001042",
-      "K000384",
-      "K000377",
-      "K000394",
-      "K000383",
-      "M000133",
-      "M001176",
-      "M001169",
-      "M001111",
-      "P000145",
-      "P000595",
-      "R000122",
-      "R000608",
-      "S000033",
-      "S001194",
-      "S001150",
-      "S000148",
-      "S001181",
-      "S001208",
-      "S001203",
-      "V000128",
-      "W000805",
-      "W000817",
-      "W000800",
-      "W000802",
-      "W000779"
-    ],
-    "bills": [
-      "hr-119-9340"
-    ],
-    "fitness": null,
-    "status": "new"
-  },
-  {
     "cid": "cand_leg_hr-119-185",
     "source": "legislative",
-    "ts": 1798529205868,
+    "ts": 1798565136287,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-185",
-      "salience": 0.394,
+      "salience": 0.392,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/185",
       "votes": [
         {
@@ -4019,13 +3505,48 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_cuba-democrats-quickly",
     "source": "news",
-    "ts": 1798529260478,
+    "ts": 1798565152800,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.989,
+      "salience": 0.979,
       "articles": [
+        {
+          "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress - Boston News , Weather , Sports",
+          "url": "https://whdh.com/news/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress/",
+          "domain": "whdh.com",
+          "seendate": "2026-12-29T14:00:00Z",
+          "image": null
+        },
+        {
+          "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
+          "url": "https://www.durangoherald.com/articles/associated-press/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress/",
+          "domain": "durangoherald.com",
+          "seendate": "2026-12-29T09:00:00Z",
+          "image": "https://imengine.public.prod.dur.navigacloud.com/?uuid=CE0B7BDF-A5CB-57A7-B050-E58F3E6CD79E&function=cover&type=preview&source=false"
+        },
+        {
+          "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
+          "url": "http://www.dailyadvance.com/news/national/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress/article_1f2f5063-8bf4-56d2-9c5b-2a4ef0563d82.html",
+          "domain": "dailyadvance.com",
+          "seendate": "2026-12-29T08:30:00Z",
+          "image": "https://bloximages.newyork1.vip.townnews.com/dailyadvance.com/content/tncms/assets/v3/editorial/5/6b/56b2679d-e6f8-5540-b7d9-7fc5e60fb472/6b32c88b10e84.image.jpg?crop=1763%2C926%2C0%2C124"
+        },
+        {
+          "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
+          "url": "https://lancasteronline.com/news/politics/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress/article_978ad466-961a-5e8c-902a-efb1f85d6fab.html",
+          "domain": "lancasteronline.com",
+          "seendate": "2026-12-29T08:15:00Z",
+          "image": "https://bloximages.newyork1.vip.townnews.com/lancasteronline.com/content/tncms/assets/v3/editorial/e/bb/ebb42b20-e74c-5de4-8971-4953c5ddd413/6b2773e087ae7.image.jpg?crop=1763%2C926%2C0%2C124"
+        },
+        {
+          "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
+          "url": "https://www.news-gazette.com/news/nation-world/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress/article_af909d51-98e3-5092-864f-a0a461c43b90.html",
+          "domain": "news-gazette.com",
+          "seendate": "2026-12-29T08:00:00Z",
+          "image": "https://bloximages.newyork1.vip.townnews.com/news-gazette.com/content/tncms/custom/image/3d3bfbd4-3cf5-11ec-9461-574a9d514a20.jpg"
+        },
         {
           "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
           "url": "https://www.bostonherald.com/2026/12/28/democrats-trump-cuba/",
@@ -4074,152 +3595,11 @@ window.PRISM_CANDIDATES = [
           "domain": "koco.com",
           "seendate": "2026-12-28T23:30:00Z",
           "image": "https://kubrick.htvapps.com/htv-prod/images/dc6ff41b-0050-48eb-97f2-9b7c2f50c0a6.jpg?crop=1.00xw%3A0.846xh%3B0%2C0.154xh"
-        },
-        {
-          "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
-          "url": "https://www.koat.com/article/democrats-blast-trump-cuba-strikes/74805351",
-          "domain": "koat.com",
-          "seendate": "2026-12-28T23:00:00Z",
-          "image": "https://kubrick.htvapps.com/htv-prod/images/dc6ff41b-0050-48eb-97f2-9b7c2f50c0a6.jpg?crop=1.00xw%3A0.846xh%3B0%2C0.154xh"
-        },
-        {
-          "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
-          "url": "https://www.wlwt.com/article/democrats-blast-trump-cuba-strikes/74805351",
-          "domain": "wlwt.com",
-          "seendate": "2026-12-28T23:00:00Z",
-          "image": "https://kubrick.htvapps.com/htv-prod/images/dc6ff41b-0050-48eb-97f2-9b7c2f50c0a6.jpg?crop=1.00xw%3A0.846xh%3B0%2C0.154xh"
-        },
-        {
-          "title": "Democrats vow to quickly restrain Trump on Cuba",
-          "url": "https://www.boston.com/news/politics/2026/12/28/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress/",
-          "domain": "boston.com",
-          "seendate": "2026-12-28T22:45:00Z",
-          "image": "https://bdc2020.o0bc.com/wp-content/uploads/2026/12/Cuba-6b32d435af332-768x432.jpg"
-        },
-        {
-          "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
-          "url": "https://www.wboc.com/news/national/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress/article_45551517-fdb9-5958-8951-67f4c6fe14f4.html",
-          "domain": "wboc.com",
-          "seendate": "2026-12-28T22:45:00Z",
-          "image": "https://bloximages.newyork1.vip.townnews.com/wboc.com/content/tncms/assets/v3/editorial/9/bf/9bf179a6-9925-5f32-bd58-c27cf0cf9a88/6b32b634dbf90.image.jpg?crop=1763%2C926%2C0%2C124"
-        },
-        {
-          "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
-          "url": "https://www.winchesterstar.com/associated_press/washington/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress/article_e3ba9607-b168-5568-be81-fe54d7e044e7.html",
-          "domain": "winchesterstar.com",
-          "seendate": "2026-12-28T22:45:00Z",
-          "image": "https://bloximages.newyork1.vip.townnews.com/winchesterstar.com/content/tncms/assets/v3/editorial/3/a3/3a37fa74-52b1-5680-9196-17b7699a3690/6b27736685e5d.image.jpg?crop=1763%2C926%2C0%2C124"
         }
       ]
     },
     "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
-    "summary": "2026-12-29 bostonherald.com: Democrats vow to quickly restrain Trump on Cuba once they take power in Congress\n2026-12-29 wmur.com: Democrats vow to quickly restrain Trump on Cuba once they take power in Congress\n2026-12-29 wesh.com: Democrats vow to quickly restrain Trump on Cuba once they take power in Congress\n2026-12-29 krgv.com: Democrats vow to quickly restrain Trump on Cuba once they take power in Congress\n2026-12-28 wbaltv.com: Democrats vow to quickly restrain Trump on Cuba once they take power in Congress\n2026-12-28 kcra.com: Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
-    "framingDraft": null,
-    "suggestedAxes": null,
-    "prevalentAxisGuess": null,
-    "members": [],
-    "bills": [],
-    "fitness": null,
-    "status": "new"
-  },
-  {
-    "cid": "cand_news_congress-cuba-power",
-    "source": "news",
-    "ts": 1798529260477,
-    "raw": {
-      "method": "gdelt_docapi_v1",
-      "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
-      "timespan": "3d",
-      "salience": 0.953,
-      "articles": [
-        {
-          "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war ? ",
-          "url": "https://knpr.org/npr/2026-12-28/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
-          "domain": "knpr.org",
-          "seendate": "2026-12-29T00:00:00Z",
-          "image": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/d8/1d/e1ec77824c43bda5214667164437/ap26362537771986.jpg"
-        },
-        {
-          "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war ? ",
-          "url": "https://www.ksut.org/2026-12-28/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
-          "domain": "ksut.org",
-          "seendate": "2026-12-28T23:45:00Z",
-          "image": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/d8/1d/e1ec77824c43bda5214667164437/ap26362537771986.jpg"
-        },
-        {
-          "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war ? ",
-          "url": "https://kansaspublicradio.org/npr-news/2026-12-28/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
-          "domain": "kansaspublicradio.org",
-          "seendate": "2026-12-28T23:45:00Z",
-          "image": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/d8/1d/e1ec77824c43bda5214667164437/ap26362537771986.jpg"
-        },
-        {
-          "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war ? ",
-          "url": "https://www.krcu.org/2026-12-28/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
-          "domain": "krcu.org",
-          "seendate": "2026-12-28T23:45:00Z",
-          "image": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/d8/1d/e1ec77824c43bda5214667164437/ap26362537771986.jpg"
-        },
-        {
-          "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war ? ",
-          "url": "https://www.kuow.org/npr-news/2026-12-28/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
-          "domain": "kuow.org",
-          "seendate": "2026-12-28T23:45:00Z",
-          "image": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/d8/1d/e1ec77824c43bda5214667164437/ap26362537771986.jpg"
-        },
-        {
-          "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war ? ",
-          "url": "https://www.iowapublicradio.org/news-from-npr/2026-12-28/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
-          "domain": "iowapublicradio.org",
-          "seendate": "2026-12-28T23:30:00Z",
-          "image": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/d8/1d/e1ec77824c43bda5214667164437/ap26362537771986.jpg"
-        },
-        {
-          "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war ? ",
-          "url": "https://www.wkms.org/npr-news/2026-12-28/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
-          "domain": "wkms.org",
-          "seendate": "2026-12-28T23:30:00Z",
-          "image": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/d8/1d/e1ec77824c43bda5214667164437/ap26362537771986.jpg"
-        },
-        {
-          "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war ? ",
-          "url": "https://www.ypradio.org/npr-news/2026-12-28/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
-          "domain": "ypradio.org",
-          "seendate": "2026-12-28T23:30:00Z",
-          "image": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/d8/1d/e1ec77824c43bda5214667164437/ap26362537771986.jpg"
-        },
-        {
-          "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war ? ",
-          "url": "https://www.ketr.org/2026-12-28/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
-          "domain": "ketr.org",
-          "seendate": "2026-12-28T23:30:00Z",
-          "image": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/d8/1d/e1ec77824c43bda5214667164437/ap26362537771986.jpg"
-        },
-        {
-          "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war ? ",
-          "url": "https://www.ideastream.org/npr-news/2026-12-28/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
-          "domain": "ideastream.org",
-          "seendate": "2026-12-28T23:00:00Z",
-          "image": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/d8/1d/e1ec77824c43bda5214667164437/ap26362537771986.jpg"
-        },
-        {
-          "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war ? ",
-          "url": "https://www.kalw.org/npr-news/2026-12-28/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
-          "domain": "kalw.org",
-          "seendate": "2026-12-28T23:00:00Z",
-          "image": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/d8/1d/e1ec77824c43bda5214667164437/ap26362537771986.jpg"
-        },
-        {
-          "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war ? ",
-          "url": "https://wysu.org/npr-national-news/2026-12-28/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
-          "domain": "wysu.org",
-          "seendate": "2026-12-28T23:00:00Z",
-          "image": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/d8/1d/e1ec77824c43bda5214667164437/ap26362537771986.jpg"
-        }
-      ]
-    },
-    "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war ? ",
-    "summary": "2026-12-29 knpr.org: Will strikes on Cuba pressure the new Congress to reassert its power over war ? \n2026-12-28 ksut.org: Will strikes on Cuba pressure the new Congress to reassert its power over war ? \n2026-12-28 kansaspublicradio.org: Will strikes on Cuba pressure the new Congress to reassert its power over war ? \n2026-12-28 krcu.org: Will strikes on Cuba pressure the new Congress to reassert its power over war ? \n2026-12-28 kuow.org: Will strikes on Cuba pressure the new Congress to reassert its power over war ? \n2026-12-28 iowapublicradio.org: Will strikes on Cuba pressure the new Congress to reassert its power over war ? ",
+    "summary": "2026-12-29 whdh.com: Democrats vow to quickly restrain Trump on Cuba once they take power in Congress - Boston News , Weather , Sports\n2026-12-29 durangoherald.com: Democrats vow to quickly restrain Trump on Cuba once they take power in Congress\n2026-12-29 dailyadvance.com: Democrats vow to quickly restrain Trump on Cuba once they take power in Congress\n2026-12-29 lancasteronline.com: Democrats vow to quickly restrain Trump on Cuba once they take power in Congress\n2026-12-29 news-gazette.com: Democrats vow to quickly restrain Trump on Cuba once they take power in Congress\n2026-12-29 bostonherald.com: Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
     "framingDraft": null,
     "suggestedAxes": null,
     "prevalentAxisGuess": null,
@@ -4231,12 +3611,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_2026-capture-iran",
     "source": "news",
-    "ts": 1798529260477,
+    "ts": 1798565152799,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.935,
+      "salience": 0.872,
       "articles": [
         {
           "title": "2026 in politics : Maduro capture , a tariff showdown , war with Iran , and more",
@@ -4335,99 +3715,14 @@ window.PRISM_CANDIDATES = [
     "status": "new"
   },
   {
-    "cid": "cand_news_conflict-cuban-limits",
-    "source": "news",
-    "ts": 1798529260478,
-    "raw": {
-      "method": "gdelt_docapi_v1",
-      "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
-      "timespan": "3d",
-      "salience": 0.923,
-      "articles": [
-        {
-          "title": "A weakened Trump tests limits of Republican loyalty in launching Cuban conflict",
-          "url": "https://www.ksat.com/news/politics/2026/12/28/a-weakened-trump-tests-limits-of-republican-loyalty-in-launching-cuban-conflict/",
-          "domain": "ksat.com",
-          "seendate": "2026-12-29T04:00:00Z",
-          "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/URQNQWTQY5ETRMZLZQ72USYMMQ.jpg?api_key=ksat_9a37fc89631abedf"
-        },
-        {
-          "title": "Weakened Trump tests limits of Republican loyalty in Cuban conflict",
-          "url": "https://www.citizensvoice.com/2026/12/28/trump-cuba-attack-republicans/",
-          "domain": "citizensvoice.com",
-          "seendate": "2026-12-29T01:30:00Z",
-          "image": "https://www.citizensvoice.com/wp-content/uploads/2026/12/APTOPIX_US_Cuba_Trump_89794-1.jpg"
-        },
-        {
-          "title": "Weakened Trump tests limits of Republican loyalty in Cuban conflict",
-          "url": "https://www.bostonherald.com/2026/12/28/trump-cuba-attack-republicans/",
-          "domain": "bostonherald.com",
-          "seendate": "2026-12-29T01:15:00Z",
-          "image": "https://www.bostonherald.com/wp-content/uploads/2026/12/APTOPIX_US_Cuba_Trump_89794-1.jpg"
-        },
-        {
-          "title": "A weakened Trump tests limits of Republican loyalty in launching Cuban conflict",
-          "url": "https://www.clickorlando.com/news/politics/2026/12/28/a-weakened-trump-tests-limits-of-republican-loyalty-in-launching-cuban-conflict/",
-          "domain": "clickorlando.com",
-          "seendate": "2026-12-29T01:00:00Z",
-          "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/URQNQWTQY5ETRMZLZQ72USYMMQ.jpg?api_key=clickorlando_488cff2bcc157b2e"
-        },
-        {
-          "title": "A weakened Trump tests limits of Republican loyalty in launching Cuban conflict - Las Vegas Sun News",
-          "url": "https://lasvegassun.com/news/2026/dec/28/a-weakened-trump-tests-limits-of-republican-loyalt/",
-          "domain": "lasvegassun.com",
-          "seendate": "2026-12-29T00:00:00Z",
-          "image": null
-        },
-        {
-          "title": "A weakened Trump tests limits of Republican loyalty in launching Cuban conflict",
-          "url": "https://www.newsday.com/news/nation/cuba-trump-republicans-congress-n57730",
-          "domain": "newsday.com",
-          "seendate": "2026-12-28T23:45:00Z",
-          "image": "https://cdn.newsday.com/ace/c:YjM0Zjk2ZTItYTU5Yi00:YTY0ODVjMTgtMzgzMy00/square/770"
-        },
-        {
-          "title": "Weakened Trump tests limits of Republican loyalty in Cuban conflict",
-          "url": "https://www.orlandosentinel.com/2026/12/28/trump-cuba-attack-republicans/",
-          "domain": "orlandosentinel.com",
-          "seendate": "2026-12-28T22:15:00Z",
-          "image": "https://www.orlandosentinel.com/wp-content/uploads/2026/12/APTOPIX_US_Cuba_Trump_89794-1.jpg"
-        },
-        {
-          "title": "Weakened Trump tests limits of Republican loyalty in Cuban conflict",
-          "url": "https://www.sandiegouniontribune.com/2026/12/28/trump-cuba-attack-republicans/",
-          "domain": "sandiegouniontribune.com",
-          "seendate": "2026-12-28T22:15:00Z",
-          "image": "https://www.sandiegouniontribune.com/wp-content/uploads/2026/12/APTOPIX_US_Cuba_Trump_89794-1.jpg"
-        },
-        {
-          "title": "Weakened Trump tests limits of Republican loyalty in Cuban conflict",
-          "url": "https://www.dailypress.com/2026/12/28/trump-cuba-attack-republicans/",
-          "domain": "dailypress.com",
-          "seendate": "2026-12-28T22:15:00Z",
-          "image": "https://www.dailypress.com/wp-content/uploads/2026/12/APTOPIX_US_Cuba_Trump_89794-1.jpg"
-        }
-      ]
-    },
-    "title": "Weakened Trump tests limits of Republican loyalty in Cuban conflict",
-    "summary": "2026-12-29 ksat.com: A weakened Trump tests limits of Republican loyalty in launching Cuban conflict\n2026-12-29 citizensvoice.com: Weakened Trump tests limits of Republican loyalty in Cuban conflict\n2026-12-29 bostonherald.com: Weakened Trump tests limits of Republican loyalty in Cuban conflict\n2026-12-29 clickorlando.com: A weakened Trump tests limits of Republican loyalty in launching Cuban conflict\n2026-12-29 lasvegassun.com: A weakened Trump tests limits of Republican loyalty in launching Cuban conflict - Las Vegas Sun News\n2026-12-28 newsday.com: A weakened Trump tests limits of Republican loyalty in launching Cuban conflict",
-    "framingDraft": null,
-    "suggestedAxes": null,
-    "prevalentAxisGuess": null,
-    "members": [],
-    "bills": [],
-    "fitness": null,
-    "status": "new"
-  },
-  {
     "cid": "cand_news_abandons-bill-china",
     "source": "news",
-    "ts": 1798529260477,
+    "ts": 1798565152800,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.83,
+      "salience": 0.768,
       "articles": [
         {
           "title": "Trump abandons pledge to sign chip bill , leaving China export curbs to take effect",
@@ -4512,14 +3807,64 @@ window.PRISM_CANDIDATES = [
     "status": "new"
   },
   {
-    "cid": "cand_news_charge-copyright-head",
+    "cid": "cand_news_congress-cuba-power",
     "source": "news",
-    "ts": 1798529260477,
+    "ts": 1798565152799,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.367,
+      "salience": 0.561,
+      "articles": [
+        {
+          "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war ? ",
+          "url": "https://knpr.org/npr/2026-12-28/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
+          "domain": "knpr.org",
+          "seendate": "2026-12-29T00:00:00Z",
+          "image": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/d8/1d/e1ec77824c43bda5214667164437/ap26362537771986.jpg"
+        },
+        {
+          "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war ? ",
+          "url": "https://www.ideastream.org/npr-news/2026-12-28/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
+          "domain": "ideastream.org",
+          "seendate": "2026-12-28T23:00:00Z",
+          "image": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/d8/1d/e1ec77824c43bda5214667164437/ap26362537771986.jpg"
+        },
+        {
+          "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war ? ",
+          "url": "https://www.kalw.org/npr-news/2026-12-28/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
+          "domain": "kalw.org",
+          "seendate": "2026-12-28T23:00:00Z",
+          "image": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/d8/1d/e1ec77824c43bda5214667164437/ap26362537771986.jpg"
+        },
+        {
+          "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war ? ",
+          "url": "https://www.kpbs.org/news/national/2026/12/28/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
+          "domain": "kpbs.org",
+          "seendate": "2026-12-28T21:45:00Z",
+          "image": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/d8/1d/e1ec77824c43bda5214667164437/ap26362537771986.jpg"
+        }
+      ]
+    },
+    "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war ? ",
+    "summary": "2026-12-29 knpr.org: Will strikes on Cuba pressure the new Congress to reassert its power over war ? \n2026-12-28 ideastream.org: Will strikes on Cuba pressure the new Congress to reassert its power over war ? \n2026-12-28 kalw.org: Will strikes on Cuba pressure the new Congress to reassert its power over war ? \n2026-12-28 kpbs.org: Will strikes on Cuba pressure the new Congress to reassert its power over war ? ",
+    "framingDraft": null,
+    "suggestedAxes": null,
+    "prevalentAxisGuess": null,
+    "members": [],
+    "bills": [],
+    "fitness": null,
+    "status": "new"
+  },
+  {
+    "cid": "cand_news_charge-copyright-head",
+    "source": "news",
+    "ts": 1798565152799,
+    "raw": {
+      "method": "gdelt_docapi_v1",
+      "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
+      "timespan": "3d",
+      "salience": 0.304,
       "articles": [
         {
           "title": "The president is now in charge of picking the head of the Copyright Office",
