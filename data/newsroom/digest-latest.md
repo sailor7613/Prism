@@ -1,6 +1,6 @@
 # Newsroom digest — 2026-12-30
 
-Register: 322 objects · this scan: 1 new, 2 seen again, 0 returned.
+Register: 324 objects · this scan: 2 new, 0 seen again, 0 returned.
 
 ## Queued for drafting (0)
 - (nothing cleared the bar)
@@ -12,9 +12,10 @@ Register: 322 objects · this scan: 1 new, 2 seen again, 0 returned.
 - none today
 
 ## New objects (all)
-- **Judge rules $100K a month charge for early access to Trump posts likely unconstitutional** — ruling · ruled · holder: a federal court · formed 2026-12-30 · 6 outlets (peak 6) · `obj_afederal_100k-access-charge-early`
+- **No new psychiatric exam for Lindsay Clancy before murder retrial , judge says** — ruling · ruled · holder: a federal court · formed 2026-12-30 · 11 outlets (peak 11) · `obj_afederal_before-clancy-exam-judge`
+- **Washington Supreme Court upholds pause on I - 638** — ruling · ruled · holder: a federal court · formed 2026-12-30 · 3 outlets (peak 3) · `obj_afederal_638-court-pause-supreme`
 
-## Watching (82)
+## Watching (84)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
 - **Former state senator sentenced to 16 months in child solicitation case** — indictment · charged · holder: the Senate · formed 2026-09-23 · 4 outlets (peak 4) · `obj_thesenat_case-child-former-months`
 - **CNN , MS NOW and Politico back at the White House after judge ordered Trump to lift ban** — ruling · ruled · holder: the House · formed 2026-09-24 · 18 outlets (peak 18) · `obj_thehouse_back-ban-cnn-house`
