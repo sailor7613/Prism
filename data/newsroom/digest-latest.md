@@ -1,22 +1,18 @@
-# Newsroom digest — 2026-12-29
+# Newsroom digest — 2026-12-30
 
-Register: 314 objects · this scan: 1 new, 0 seen again, 0 returned.
+Register: 315 objects · this scan: 1 new, 0 seen again, 0 returned.
 
-## Queued for drafting (0)
-- (nothing cleared the bar)
+## Queued for drafting (1)
+- **Senate Democrat urges halt to $25M Red Cross sale** — ruling · ruled · holder: the Senate · formed 2026-12-30 · 6 outlets (peak 6) · `obj_thesenat_25m-cross-democrat-halt`
 
 ## Permanence breaks (went silent while unresolved)
-- **Report : FBS Schools Owe Fired Coaches Over $148 Million** — appointment · personnel · holder: ? · formed 2026-12-24 · 15 outlets (peak 15) · `obj_x_148-coaches-fbs-fired` · silent 5d after 5 scans
-- **Pres Trump Signs Farm Bill Into Law** — law · signed · holder: the President · formed 2026-12-24 · 15 outlets (peak 15) · `obj_thepresi_bill-farm-into-law` · silent 5d after 6 scans
-- **Judge halts Trump plan to deport thousands of Somali refugees** — ruling · ruled · holder: the President · formed 2026-12-23 · 4 outlets (peak 4) · `obj_thepresi_deport-halts-judge-plan` · silent 5d after 3 scans
-- **Florida Judge Dismisses Lawsuit Over Trump Library** — ruling · ruled · holder: a federal court · formed 2026-12-24 · 6 outlets (peak 6) · `obj_afederal_dismisses-florida-judge-lawsuit` · silent 5d after 5 scans
-- **Singapore to Sue Megaspeed Over Chip Smuggling** — suit · sued · holder: ? · formed 2026-12-24 · 10 outlets (peak 10) · `obj_x_chip-megaspeed-singapore-smuggling` · silent 5d after 2 scans
+- none today
 
 ## Returned after a break
 - none today
 
 ## New objects (all)
-- **Leaders of top AI companies are set to testify before Congress in February as security fears grow** — hearing · compelled · holder: Congress · formed 2026-12-29 · 13 outlets (peak 13) · `obj_congress_before-companies-congress-fears`
+- **Senate Democrat urges halt to $25M Red Cross sale** — ruling · ruled · holder: the Senate · formed 2026-12-30 · 6 outlets (peak 6) · `obj_thesenat_25m-cross-democrat-halt`
 
 ## Watching (79)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
