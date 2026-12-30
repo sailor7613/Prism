@@ -1,6 +1,6 @@
 # Newsroom digest — 2026-12-30
 
-Register: 321 objects · this scan: 4 new, 1 seen again, 0 returned.
+Register: 322 objects · this scan: 1 new, 2 seen again, 0 returned.
 
 ## Queued for drafting (0)
 - (nothing cleared the bar)
@@ -12,12 +12,9 @@ Register: 321 objects · this scan: 4 new, 1 seen again, 0 returned.
 - none today
 
 ## New objects (all)
-- **Trump designates Tulsa Race Massacre site a national monument** — law · signed · holder: the President · formed 2026-12-30 · 3 outlets (peak 3) · `obj_thepresi_designates-massacre-monument-national`
-- **Philomena Lee , Irish mother who inspired Oscar - nominated film about the search for her son , has died** — appointment · personnel · holder: ? · formed 2026-12-30 · 3 outlets (peak 3) · `obj_x_about-died-film-inspired`
-- **Sen . Tina Smith prepares to pass the baton after 9 years in the US Senate - InForum | Fargo , Moorhead and West Fargo news , weather and sports** — vote · voted · holder: the Senate · formed 2026-12-30 · 3 outlets (peak 3) · `obj_thesenat_baton-fargo-inforum-moorhead`
-- **Texas Lottery ID Scanning Rule Begins January 1** — ruling · ruled · holder: ? · formed 2026-12-30 · 3 outlets (peak 3) · `obj_x_begins-january-lottery-rule`
+- **Judge rules $100K a month charge for early access to Trump posts likely unconstitutional** — ruling · ruled · holder: a federal court · formed 2026-12-30 · 6 outlets (peak 6) · `obj_afederal_100k-access-charge-early`
 
-## Watching (81)
+## Watching (82)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
 - **Former state senator sentenced to 16 months in child solicitation case** — indictment · charged · holder: the Senate · formed 2026-09-23 · 4 outlets (peak 4) · `obj_thesenat_case-child-former-months`
 - **CNN , MS NOW and Politico back at the White House after judge ordered Trump to lift ban** — ruling · ruled · holder: the House · formed 2026-09-24 · 18 outlets (peak 18) · `obj_thehouse_back-ban-cnn-house`
