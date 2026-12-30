@@ -1,9 +1,10 @@
 # Newsroom digest — 2026-12-30
 
-Register: 315 objects · this scan: 1 new, 0 seen again, 0 returned.
+Register: 317 objects · this scan: 2 new, 0 seen again, 0 returned.
 
-## Queued for drafting (1)
-- **Senate Democrat urges halt to $25M Red Cross sale** — ruling · ruled · holder: the Senate · formed 2026-12-30 · 6 outlets (peak 6) · `obj_thesenat_25m-cross-democrat-halt`
+## Queued for drafting (2)
+- **Geo Group confirms work continued on ICE detention center in Colorado** — appointment · personnel · holder: DHS · formed 2026-12-30 · 3 outlets (peak 3) · `obj_dhs_center-colorado-confirms-continued`
+- **Over 1 , 000 small businesses ask new Democrat - led Congress for tariff relief** — tariff/sanction · imposed · holder: Congress · formed 2026-12-30 · 3 outlets (peak 3) · `obj_congress_000-ask-businesses-congress`
 
 ## Permanence breaks (went silent while unresolved)
 - none today
@@ -12,7 +13,8 @@ Register: 315 objects · this scan: 1 new, 0 seen again, 0 returned.
 - none today
 
 ## New objects (all)
-- **Senate Democrat urges halt to $25M Red Cross sale** — ruling · ruled · holder: the Senate · formed 2026-12-30 · 6 outlets (peak 6) · `obj_thesenat_25m-cross-democrat-halt`
+- **Geo Group confirms work continued on ICE detention center in Colorado** — appointment · personnel · holder: DHS · formed 2026-12-30 · 3 outlets (peak 3) · `obj_dhs_center-colorado-confirms-continued`
+- **Over 1 , 000 small businesses ask new Democrat - led Congress for tariff relief** — tariff/sanction · imposed · holder: Congress · formed 2026-12-30 · 3 outlets (peak 3) · `obj_congress_000-ask-businesses-congress`
 
 ## Watching (79)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
