@@ -1,9 +1,9 @@
 # Newsroom digest — 2026-12-31
 
-Register: 325 objects · this scan: 0 new, 0 seen again, 0 returned.
+Register: 327 objects · this scan: 2 new, 0 seen again, 0 returned.
 
-## Queued for drafting (0)
-- (nothing cleared the bar)
+## Queued for drafting (1)
+- **Trump signs bill banning Chinese autos from US for at least 15 years , handing a win to US automakers** — law · signed · holder: the President · formed 2026-12-31 · 21 outlets (peak 21) · `obj_thepresi_automakers-autos-banning-bill`
 
 ## Permanence breaks (went silent while unresolved)
 - none today
@@ -12,7 +12,8 @@ Register: 325 objects · this scan: 0 new, 0 seen again, 0 returned.
 - none today
 
 ## New objects (all)
-- none
+- **Trump signs bill banning Chinese autos from US for at least 15 years , handing a win to US automakers** — law · signed · holder: the President · formed 2026-12-31 · 21 outlets (peak 21) · `obj_thepresi_automakers-autos-banning-bill`
+- **Co - pilot charged with terrorism in attempted hijacking of FlyDubai flight : Prosecutors** — indictment · charged · holder: ? · formed 2026-12-31 · 6 outlets (peak 6) · `obj_x_attempted-charged-flight-flydubai`
 
 ## Watching (84)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
