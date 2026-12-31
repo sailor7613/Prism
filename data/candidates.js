@@ -1,15 +1,15 @@
 // Auto-generated — legislative: scripts/fetch-activity.js · news: scripts/fetch-news.js
-// 2026-12-31T17:23:49.836Z · 11 legislative + 6 news (GDELT, 3d)
+// 2026-12-31T23:46:13.036Z · 11 legislative + 5 news (GDELT, 3d)
 // Consumed by the admin-surface 📡 newsroom → PrismDB.importCandidates
 window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-221",
     "source": "legislative",
-    "ts": 1798737774524,
+    "ts": 1798760702725,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-221",
-      "salience": 0.781,
+      "salience": 0.78,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/221",
       "votes": [
         {
@@ -262,11 +262,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_s-119-4784",
     "source": "legislative",
-    "ts": 1798737774525,
+    "ts": 1798760702725,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "s-119-4784",
-      "salience": 0.772,
+      "salience": 0.77,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4784",
       "votes": [
         {
@@ -535,11 +535,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-2913",
     "source": "legislative",
-    "ts": 1798737774524,
+    "ts": 1798760702725,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-2913",
-      "salience": 0.766,
+      "salience": 0.765,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2913",
       "votes": [
         {
@@ -807,11 +807,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hjres-119-210",
     "source": "legislative",
-    "ts": 1798737774524,
+    "ts": 1798760702725,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hjres-119-210",
-      "salience": 0.739,
+      "salience": 0.737,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/210",
       "votes": [
         {
@@ -1062,11 +1062,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-213",
     "source": "legislative",
-    "ts": 1798737774524,
+    "ts": 1798760702725,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-213",
-      "salience": 0.731,
+      "salience": 0.729,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/213",
       "votes": [
         {
@@ -1318,11 +1318,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hjres-119-213",
     "source": "legislative",
-    "ts": 1798737774524,
+    "ts": 1798760702725,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hjres-119-213",
-      "salience": 0.707,
+      "salience": 0.706,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/213",
       "votes": [
         {
@@ -1565,11 +1565,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-204",
     "source": "legislative",
-    "ts": 1798737774524,
+    "ts": 1798760702725,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-204",
-      "salience": 0.686,
+      "salience": 0.685,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/204",
       "votes": [
         {
@@ -1810,11 +1810,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_s-119-4668",
     "source": "legislative",
-    "ts": 1798737774525,
+    "ts": 1798760702725,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "s-119-4668",
-      "salience": 0.671,
+      "salience": 0.67,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
       "votes": [
         {
@@ -2198,11 +2198,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-2347",
     "source": "legislative",
-    "ts": 1798737774524,
+    "ts": 1798760702725,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-2347",
-      "salience": 0.637,
+      "salience": 0.636,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
       "votes": [
         {
@@ -2725,11 +2725,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-11270",
     "source": "legislative",
-    "ts": 1798737774525,
+    "ts": 1798760702725,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-11270",
-      "salience": 0.537,
+      "salience": 0.536,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
       "votes": [
         {
@@ -3250,11 +3250,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-185",
     "source": "legislative",
-    "ts": 1798737774525,
+    "ts": 1798760702725,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-185",
-      "salience": 0.384,
+      "salience": 0.382,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/185",
       "votes": [
         {
@@ -3505,12 +3505,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_countries-cubans-deportation",
     "source": "news",
-    "ts": 1798737829833,
+    "ts": 1798760773033,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.929,
+      "salience": 0.889,
       "articles": [
         {
           "title": "Homan Threatens Deportation Of Cubans To Third Countries | News Radio 920 AM & 104 . 7 FM",
@@ -3562,6 +3562,20 @@ window.PRISM_CANDIDATES = [
           "image": "https://i.iheart.com/v3/re/assets.getty/6b359fbc78a34230af0cf3d2?ops=gravity(%22north%22),fit(1200,675),quality(65)"
         },
         {
+          "title": "Homan Threatens Deportation Of Cubans To Third Countries",
+          "url": "https://1430kasi.iheart.com/content/2026-12-31-homan-threatens-deportation-of-cubans-to-third-countries/",
+          "domain": "1430kasi.iheart.com",
+          "seendate": "2026-12-31T03:45:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b359fbc78a34230af0cf3d2?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        },
+        {
+          "title": "Homan Threatens Deportation Of Cubans To Third Countries",
+          "url": "https://kste.iheart.com/content/2026-12-31-homan-threatens-deportation-of-cubans-to-third-countries/",
+          "domain": "kste.iheart.com",
+          "seendate": "2026-12-31T03:45:00Z",
+          "image": "https://i.iheart.com/v3/re/assets.getty/6b359fbc78a34230af0cf3d2?ops=gravity(%22north%22),fit(1200,675),quality(65)"
+        },
+        {
           "title": "Homan Threatens Deportation Of Cubans To Third Countries | Newstalk 1400 , 104 . 5 , and 105 . 9 WJMX",
           "url": "https://newstalk1400online.iheart.com/content/2026-12-31-homan-threatens-deportation-of-cubans-to-third-countries/",
           "domain": "newstalk1400online.iheart.com",
@@ -3581,20 +3595,6 @@ window.PRISM_CANDIDATES = [
           "domain": "wmrn.iheart.com",
           "seendate": "2026-12-31T03:45:00Z",
           "image": "https://i.iheart.com/v3/re/assets.getty/6b359fbc78a34230af0cf3d2?ops=gravity(%22north%22),fit(1200,675),quality(65)"
-        },
-        {
-          "title": "Homan Threatens Deportation Of Cubans To Third Countries",
-          "url": "https://1430kasi.iheart.com/content/2026-12-31-homan-threatens-deportation-of-cubans-to-third-countries/",
-          "domain": "1430kasi.iheart.com",
-          "seendate": "2026-12-31T03:45:00Z",
-          "image": "https://i.iheart.com/v3/re/assets.getty/6b359fbc78a34230af0cf3d2?ops=gravity(%22north%22),fit(1200,675),quality(65)"
-        },
-        {
-          "title": "Homan Threatens Deportation Of Cubans To Third Countries",
-          "url": "https://kste.iheart.com/content/2026-12-31-homan-threatens-deportation-of-cubans-to-third-countries/",
-          "domain": "kste.iheart.com",
-          "seendate": "2026-12-31T03:45:00Z",
-          "image": "https://i.iheart.com/v3/re/assets.getty/6b359fbc78a34230af0cf3d2?ops=gravity(%22north%22),fit(1200,675),quality(65)"
         }
       ]
     },
@@ -3611,12 +3611,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_congress-democrats-investigations",
     "source": "news",
-    "ts": 1798737829831,
+    "ts": 1798760773032,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.91,
+      "salience": 0.87,
       "articles": [
         {
           "title": "Democrats prepare to launch wide - ranging investigations when they take Congress",
@@ -3715,14 +3715,71 @@ window.PRISM_CANDIDATES = [
     "status": "new"
   },
   {
-    "cid": "cand_news_cuba-democrats-quickly",
+    "cid": "cand_news_acting-ambassador-epa",
     "source": "news",
-    "ts": 1798737829832,
+    "ts": 1798760773033,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.827,
+      "salience": 0.72,
+      "articles": [
+        {
+          "title": "Trump says EPA Lee Zeldin will serve as acting US ambassador to the UN",
+          "url": "https://www.bostonglobe.com/2026/12/31/nation/trump-lee-zeldin-acting-un-ambassador/",
+          "domain": "bostonglobe.com",
+          "seendate": "2026-12-31T23:00:00Z",
+          "image": "https://bostonglobe-prod.cdn.arcpublishing.com/resizer/v2/Z4A45ZWZPSRAWTCBMRWWKRWV2M.jpg?auth=ca20d269e0c594f0e1a87636e35b99c0f6e853b3a4c42b68bf28c1b1b8f9a8f6"
+        },
+        {
+          "title": "Trump says EPA Lee Zeldin will serve as acting US ambassador to UN",
+          "url": "https://www.dailyherald.com/2026/12/31/trump-un-ambassador-lee-zeldin/",
+          "domain": "dailyherald.com",
+          "seendate": "2026-12-31T23:00:00Z",
+          "image": "https://www.dailyherald.com/wp-content/uploads/2026/12/AP26365763707843.jpg"
+        },
+        {
+          "title": "Trump says EPA Lee Zeldin will serve as acting US ambassador to the UN , replacing Mike Waltz",
+          "url": "https://www.ksat.com/news/politics/2026/12/31/trump-says-epas-lee-zeldin-will-serve-as-acting-us-ambassador-to-the-un-replacing-mike-waltz/",
+          "domain": "ksat.com",
+          "seendate": "2026-12-31T22:15:00Z",
+          "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/2E5I4G6FMJFT5CSAUKKDQU4JAQ.jpg?api_key=ksat_9a37fc89631abedf"
+        },
+        {
+          "title": "Trump says EPA Lee Zeldin will serve as acting US ambassador to UN",
+          "url": "https://www.orlandosentinel.com/2026/12/31/trump-un-ambassador-lee-zeldin/",
+          "domain": "orlandosentinel.com",
+          "seendate": "2026-12-31T22:15:00Z",
+          "image": "https://www.orlandosentinel.com/wp-content/uploads/2026/12/AP26365763707843.jpg"
+        },
+        {
+          "title": "Trump says EPA Zeldin will serve as acting US ambassador to the UN",
+          "url": "https://www.wsbradio.com/news/politics/trump-says-epas-lee/XSS73AWTIU7AZAQP7YZVJCXQBM/",
+          "domain": "wsbradio.com",
+          "seendate": "2026-12-31T22:15:00Z",
+          "image": "https://cmg-cmg-rd-20021-prod.cdn.arcpublishing.com/resizer/v2/https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fcmg%2FUUEDQLPFRA733LVLXTD5BC4KUE.jpg?auth=9698440cb530a79e6bd315d8a463499a9afec5e21b2f043f641dfce69da511ea&smart=true"
+        }
+      ]
+    },
+    "title": "Trump says EPA Lee Zeldin will serve as acting US ambassador to the UN",
+    "summary": "2026-12-31 bostonglobe.com: Trump says EPA Lee Zeldin will serve as acting US ambassador to the UN\n2026-12-31 dailyherald.com: Trump says EPA Lee Zeldin will serve as acting US ambassador to UN\n2026-12-31 ksat.com: Trump says EPA Lee Zeldin will serve as acting US ambassador to the UN , replacing Mike Waltz\n2026-12-31 orlandosentinel.com: Trump says EPA Lee Zeldin will serve as acting US ambassador to UN\n2026-12-31 wsbradio.com: Trump says EPA Zeldin will serve as acting US ambassador to the UN",
+    "framingDraft": null,
+    "suggestedAxes": null,
+    "prevalentAxisGuess": null,
+    "members": [],
+    "bills": [],
+    "fitness": null,
+    "status": "new"
+  },
+  {
+    "cid": "cand_news_congress-cuba-democrats",
+    "source": "news",
+    "ts": 1798760773033,
+    "raw": {
+      "method": "gdelt_docapi_v1",
+      "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
+      "timespan": "3d",
+      "salience": 0.622,
       "articles": [
         {
           "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress - WSVN 7News | Miami News , Weather , Sports",
@@ -3772,41 +3829,6 @@ window.PRISM_CANDIDATES = [
           "domain": "krgv.com",
           "seendate": "2026-12-29T00:30:00Z",
           "image": "https://dcer237tfveol.cloudfront.net/v2/GS58qbs_KrfbRKtMa6Z4sgxbiURbB732WsHWsl9YUglqMMmSo_nAcwWyEfyBW5ISSF6XU98S1p3dyiyy45r50I4S214F0jpilPK8_vlR6vaba5egETyxA6m47CMLcCmw4"
-        },
-        {
-          "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
-          "url": "https://www.koat.com/article/democrats-blast-trump-cuba-strikes/74805351",
-          "domain": "koat.com",
-          "seendate": "2026-12-28T23:00:00Z",
-          "image": "https://kubrick.htvapps.com/htv-prod/images/dc6ff41b-0050-48eb-97f2-9b7c2f50c0a6.jpg?crop=1.00xw%3A0.846xh%3B0%2C0.154xh"
-        },
-        {
-          "title": "Democrats vow to quickly restrain Trump on Cuba",
-          "url": "https://www.boston.com/news/politics/2026/12/28/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress/",
-          "domain": "boston.com",
-          "seendate": "2026-12-28T22:45:00Z",
-          "image": "https://bdc2020.o0bc.com/wp-content/uploads/2026/12/Cuba-6b32d435af332-768x432.jpg"
-        },
-        {
-          "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
-          "url": "https://www.wboc.com/news/national/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress/article_45551517-fdb9-5958-8951-67f4c6fe14f4.html",
-          "domain": "wboc.com",
-          "seendate": "2026-12-28T22:45:00Z",
-          "image": "https://bloximages.newyork1.vip.townnews.com/wboc.com/content/tncms/assets/v3/editorial/9/bf/9bf179a6-9925-5f32-bd58-c27cf0cf9a88/6b32b634dbf90.image.jpg?crop=1763%2C926%2C0%2C124"
-        },
-        {
-          "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
-          "url": "https://www.pilotonline.com/2026/12/28/democrats-trump-cuba/",
-          "domain": "pilotonline.com",
-          "seendate": "2026-12-28T22:30:00Z",
-          "image": "https://www.pilotonline.com/wp-content/uploads/2026/12/AP26362731072122.jpg"
-        },
-        {
-          "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
-          "url": "https://www.click2houston.com/news/world/2026/12/28/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress/",
-          "domain": "click2houston.com",
-          "seendate": "2026-12-28T22:15:00Z",
-          "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/EJCNNK4MA5BV3LQWQY5LGRECFE.jpg?api_key=click2houston_85fdeb57f8cd3635"
         }
       ]
     },
@@ -3823,12 +3845,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_25m-cross-democrat",
     "source": "news",
-    "ts": 1798737829832,
+    "ts": 1798760773033,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.637,
+      "salience": 0.597,
       "articles": [
         {
           "title": "Senate Democrat urges halt to $25M Red Cross sale | FOX 4 Dallas - Fort Worth",
@@ -3876,113 +3898,6 @@ window.PRISM_CANDIDATES = [
     },
     "title": "Senate Democrat urges halt to $25M Red Cross sale",
     "summary": "2026-12-30 fox4news.com: Senate Democrat urges halt to $25M Red Cross sale | FOX 4 Dallas - Fort Worth\n2026-12-30 fox6now.com: Senate Democrat urges halt to $25M Red Cross sale\n2026-12-30 fox10phoenix.com: Senate Democrat urges halt to $25M Red Cross sale\n2026-12-30 fox5atlanta.com: Senate Democrat urges halt to $25M Red Cross sale\n2026-12-30 ktvu.com: Senate Democrat urges halt to $25M Red Cross sale\n2026-12-30 fox32chicago.com: Senate Democrat urges halt to $25M Red Cross sale",
-    "framingDraft": null,
-    "suggestedAxes": null,
-    "prevalentAxisGuess": null,
-    "members": [],
-    "bills": [],
-    "fitness": null,
-    "status": "new"
-  },
-  {
-    "cid": "cand_news_2026-capture-iran",
-    "source": "news",
-    "ts": 1798737829831,
-    "raw": {
-      "method": "gdelt_docapi_v1",
-      "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
-      "timespan": "3d",
-      "salience": 0.353,
-      "articles": [
-        {
-          "title": "2026 in politics : Maduro capture , a tariff showdown , war with Iran , and more",
-          "url": "https://www.abc15.com/politics/how-2026-reshaped-us-politics-maduros-capture-a-tariff-showdown-war-with-iran-and-a-blue-midterm-wave",
-          "domain": "abc15.com",
-          "seendate": "2026-12-28T21:00:00Z",
-          "image": "https://ewscripps.brightspotcdn.com/70/7c/6304afe647db907ed47f2d728ec7/ap26293687641904.jpg"
-        },
-        {
-          "title": "2026 in politics : Maduro capture , a tariff showdown , war with Iran , and more",
-          "url": "https://www.wcpo.com/politics/how-2026-reshaped-us-politics-maduros-capture-a-tariff-showdown-war-with-iran-and-a-blue-midterm-wave",
-          "domain": "wcpo.com",
-          "seendate": "2026-12-28T21:00:00Z",
-          "image": "https://ewscripps.brightspotcdn.com/70/7c/6304afe647db907ed47f2d728ec7/ap26293687641904.jpg"
-        },
-        {
-          "title": "2026 in politics : Maduro capture , a tariff showdown , war with Iran , and more",
-          "url": "https://www.lex18.com/politics/how-2026-reshaped-us-politics-maduros-capture-a-tariff-showdown-war-with-iran-and-a-blue-midterm-wave",
-          "domain": "lex18.com",
-          "seendate": "2026-12-28T20:00:00Z",
-          "image": "https://ewscripps.brightspotcdn.com/70/7c/6304afe647db907ed47f2d728ec7/ap26293687641904.jpg"
-        },
-        {
-          "title": "2026 in politics : Maduro capture , a tariff showdown , war with Iran , and more",
-          "url": "https://www.wxyz.com/politics/how-2026-reshaped-us-politics-maduros-capture-a-tariff-showdown-war-with-iran-and-a-blue-midterm-wave",
-          "domain": "wxyz.com",
-          "seendate": "2026-12-28T19:15:00Z",
-          "image": "https://ewscripps.brightspotcdn.com/70/7c/6304afe647db907ed47f2d728ec7/ap26293687641904.jpg"
-        },
-        {
-          "title": "2026 in politics : Maduro capture , a tariff showdown , war with Iran , and more",
-          "url": "https://www.kxxv.com/politics/how-2026-reshaped-us-politics-maduros-capture-a-tariff-showdown-war-with-iran-and-a-blue-midterm-wave",
-          "domain": "kxxv.com",
-          "seendate": "2026-12-28T19:00:00Z",
-          "image": "https://ewscripps.brightspotcdn.com/70/7c/6304afe647db907ed47f2d728ec7/ap26293687641904.jpg"
-        },
-        {
-          "title": "2026 in politics : Maduro capture , a tariff showdown , war with Iran , and more",
-          "url": "https://www.wkbw.com/politics/how-2026-reshaped-us-politics-maduros-capture-a-tariff-showdown-war-with-iran-and-a-blue-midterm-wave",
-          "domain": "wkbw.com",
-          "seendate": "2026-12-28T18:00:00Z",
-          "image": "https://ewscripps.brightspotcdn.com/70/7c/6304afe647db907ed47f2d728ec7/ap26293687641904.jpg"
-        }
-      ]
-    },
-    "title": "2026 in politics : Maduro capture , a tariff showdown , war with Iran , and more",
-    "summary": "2026-12-28 abc15.com: 2026 in politics : Maduro capture , a tariff showdown , war with Iran , and more\n2026-12-28 wcpo.com: 2026 in politics : Maduro capture , a tariff showdown , war with Iran , and more\n2026-12-28 lex18.com: 2026 in politics : Maduro capture , a tariff showdown , war with Iran , and more\n2026-12-28 wxyz.com: 2026 in politics : Maduro capture , a tariff showdown , war with Iran , and more\n2026-12-28 kxxv.com: 2026 in politics : Maduro capture , a tariff showdown , war with Iran , and more\n2026-12-28 wkbw.com: 2026 in politics : Maduro capture , a tariff showdown , war with Iran , and more",
-    "framingDraft": null,
-    "suggestedAxes": null,
-    "prevalentAxisGuess": null,
-    "members": [],
-    "bills": [],
-    "fitness": null,
-    "status": "new"
-  },
-  {
-    "cid": "cand_news_congress-cuba-power",
-    "source": "news",
-    "ts": 1798737829832,
-    "raw": {
-      "method": "gdelt_docapi_v1",
-      "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
-      "timespan": "3d",
-      "salience": 0.206,
-      "articles": [
-        {
-          "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war ? ",
-          "url": "https://knpr.org/npr/2026-12-28/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
-          "domain": "knpr.org",
-          "seendate": "2026-12-29T00:00:00Z",
-          "image": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/d8/1d/e1ec77824c43bda5214667164437/ap26362537771986.jpg"
-        },
-        {
-          "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war ? ",
-          "url": "https://www.ideastream.org/npr-news/2026-12-28/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
-          "domain": "ideastream.org",
-          "seendate": "2026-12-28T23:00:00Z",
-          "image": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/d8/1d/e1ec77824c43bda5214667164437/ap26362537771986.jpg"
-        },
-        {
-          "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war ? ",
-          "url": "https://www.kalw.org/npr-news/2026-12-28/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
-          "domain": "kalw.org",
-          "seendate": "2026-12-28T23:00:00Z",
-          "image": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/d8/1d/e1ec77824c43bda5214667164437/ap26362537771986.jpg"
-        }
-      ]
-    },
-    "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war ? ",
-    "summary": "2026-12-29 knpr.org: Will strikes on Cuba pressure the new Congress to reassert its power over war ? \n2026-12-28 ideastream.org: Will strikes on Cuba pressure the new Congress to reassert its power over war ? \n2026-12-28 kalw.org: Will strikes on Cuba pressure the new Congress to reassert its power over war ? ",
     "framingDraft": null,
     "suggestedAxes": null,
     "prevalentAxisGuess": null,
