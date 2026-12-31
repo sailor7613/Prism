@@ -1,9 +1,9 @@
 # Newsroom digest — 2026-12-31
 
-Register: 327 objects · this scan: 2 new, 0 seen again, 0 returned.
+Register: 329 objects · this scan: 2 new, 1 seen again, 0 returned.
 
 ## Queued for drafting (1)
-- **Trump signs bill banning Chinese autos from US for at least 15 years , handing a win to US automakers** — law · signed · holder: the President · formed 2026-12-31 · 21 outlets (peak 21) · `obj_thepresi_automakers-autos-banning-bill`
+- **President Trump Copper Tariffs Rattle Markets On 2026 Final Trading Day** — tariff/sanction · imposed · holder: the President · formed 2026-12-31 · 5 outlets (peak 5) · `obj_thepresi_2026-copper-day-final`
 
 ## Permanence breaks (went silent while unresolved)
 - none today
@@ -12,10 +12,10 @@ Register: 327 objects · this scan: 2 new, 0 seen again, 0 returned.
 - none today
 
 ## New objects (all)
-- **Trump signs bill banning Chinese autos from US for at least 15 years , handing a win to US automakers** — law · signed · holder: the President · formed 2026-12-31 · 21 outlets (peak 21) · `obj_thepresi_automakers-autos-banning-bill`
-- **Co - pilot charged with terrorism in attempted hijacking of FlyDubai flight : Prosecutors** — indictment · charged · holder: ? · formed 2026-12-31 · 6 outlets (peak 6) · `obj_x_attempted-charged-flight-flydubai`
+- **President Trump Copper Tariffs Rattle Markets On 2026 Final Trading Day** — tariff/sanction · imposed · holder: the President · formed 2026-12-31 · 5 outlets (peak 5) · `obj_thepresi_2026-copper-day-final`
+- **Trump signed 103 Congressional bills into law so far during his second term : White House** — law · signed · holder: the President · formed 2026-12-31 · 4 outlets (peak 4) · `obj_thepresi_103-bills-congressional-during`
 
-## Watching (84)
+## Watching (85)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
 - **Former state senator sentenced to 16 months in child solicitation case** — indictment · charged · holder: the Senate · formed 2026-09-23 · 4 outlets (peak 4) · `obj_thesenat_case-child-former-months`
 - **CNN , MS NOW and Politico back at the White House after judge ordered Trump to lift ban** — ruling · ruled · holder: the House · formed 2026-09-24 · 18 outlets (peak 18) · `obj_thehouse_back-ban-cnn-house`
