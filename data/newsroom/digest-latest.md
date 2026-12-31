@@ -1,9 +1,9 @@
 # Newsroom digest — 2026-12-31
 
-Register: 325 objects · this scan: 1 new, 0 seen again, 0 returned.
+Register: 325 objects · this scan: 0 new, 0 seen again, 0 returned.
 
-## Queued for drafting (1)
-- **Trump signs legislation to ban Chinese cars through at least 2042** — law · signed · holder: the President · formed 2026-12-31 · 5 outlets (peak 5) · `obj_thepresi_2042-ban-cars-chinese`
+## Queued for drafting (0)
+- (nothing cleared the bar)
 
 ## Permanence breaks (went silent while unresolved)
 - none today
@@ -12,7 +12,7 @@ Register: 325 objects · this scan: 1 new, 0 seen again, 0 returned.
 - none today
 
 ## New objects (all)
-- **Trump signs legislation to ban Chinese cars through at least 2042** — law · signed · holder: the President · formed 2026-12-31 · 5 outlets (peak 5) · `obj_thepresi_2042-ban-cars-chinese`
+- none
 
 ## Watching (84)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`

@@ -1,0 +1,2196 @@
+{
+ "schema": "press/sweep/v1",
+ "date": "2026-12-31",
+ "index": "roster",
+ "objects": [
+  "blockade",
+  "bypass",
+  "chips",
+  "diesel",
+  "diesel-cargo",
+  "dollar",
+  "dyed-diesel",
+  "eu-stocks",
+  "exit-poll",
+  "farm-relief",
+  "fed",
+  "forever-war",
+  "gecf",
+  "ghost-fleet",
+  "gulf-pact",
+  "heating-oil",
+  "hormuz",
+  "housing",
+  "iran",
+  "iran-strikes",
+  "iran-terms",
+  "iran-war",
+  "iron-gate",
+  "june-mou",
+  "me-sen",
+  "midterms",
+  "refining-margin",
+  "russia-sanctions",
+  "shutdown",
+  "tariffs",
+  "tx-sen",
+  "venezuela",
+  "war-cost",
+  "war-funding",
+  "war-powers",
+  "wh-memo"
+ ],
+ "registerObjects": 50,
+ "route": "press-sweep.py on the GitHub Action (keyless; captions via yt-dlp, non-fatal)",
+ "publications": {
+  "daily-show": {
+   "station": "LI",
+   "items": 2,
+   "hits": 1,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCwWhs_6x42TyRM4Wstoq8HA"
+   ],
+   "note": null
+  },
+  "al-jazeera": {
+   "station": "LI",
+   "items": 25,
+   "hits": 4,
+   "feeds": [
+    "www.aljazeera.com/xml/rss/all.xml"
+   ],
+   "note": null
+  },
+  "ms-now": {
+   "station": "LI",
+   "items": 15,
+   "hits": 12,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCaXkIU1QidjPwiAYu6GcHjg"
+   ],
+   "note": null
+  },
+  "npr-pbs": {
+   "station": "LI",
+   "items": 37,
+   "hits": 8,
+   "feeds": [
+    "feeds.npr.org/1001/rss.xml",
+    "feeds.npr.org/1014/rss.xml",
+    "www.pbs.org/newshour/feeds/rss/headlines"
+   ],
+   "note": null
+  },
+  "atlantic": {
+   "station": "LI",
+   "items": 14,
+   "hits": 1,
+   "feeds": [
+    "www.theatlantic.com/feed/all/"
+   ],
+   "note": null
+  },
+  "the-close": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "odd-lots": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "surveillance": {
+   "station": "RI",
+   "items": 1,
+   "hits": 1,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "bloomberg-streams": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "breaking-points": {
+   "station": "LP+RP",
+   "items": 2,
+   "hits": 2,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCDRIjKy6eZOvKtOELtTdeUA"
+   ],
+   "note": null
+  },
+  "secular-talk": {
+   "station": "LP",
+   "items": 9,
+   "hits": 2,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCldfgbzNILYZA4dmDt4Cd6A"
+   ],
+   "note": null
+  },
+  "hasan": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCnI_h3e6b5jGLfly2SY57SA"
+   ],
+   "note": null
+  },
+  "chapo": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "note": "no feed on file — add `feeds` to the roster entry"
+  },
+  "tcn": {
+   "station": "RP",
+   "items": 2,
+   "hits": 1,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCjjBjVc0b1cIpNGEeZtS2lg"
+   ],
+   "note": null
+  },
+  "freepress": {
+   "station": "RP",
+   "items": 5,
+   "hits": 2,
+   "feeds": [
+    "www.thefp.com/feed"
+   ],
+   "note": null
+  },
+  "tim-dillon": {
+   "station": "RP",
+   "items": 0,
+   "hits": 0,
+   "note": "no feed on file — add `feeds` to the roster entry"
+  },
+  "nyt": {
+   "station": "LI",
+   "items": 69,
+   "hits": 17,
+   "feeds": [
+    "rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/World.xml",
+    "feeds.simplecast.com/54nAGcIl"
+   ],
+   "note": null
+  },
+  "fox": {
+   "station": "RI?",
+   "items": 54,
+   "hits": 44,
+   "feeds": [
+    "moxie.foxnews.com/google-publisher/latest.xml",
+    "moxie.foxnews.com/google-publisher/politics.xml",
+    "moxie.foxnews.com/google-publisher/world.xml",
+    "moxie.foxbusiness.com/google-publisher/latest.xml"
+   ],
+   "note": null
+  },
+  "grayzone": {
+   "station": "LP",
+   "items": 1,
+   "hits": 0,
+   "feeds": [
+    "thegrayzone.com/feed/"
+   ],
+   "note": null
+  },
+  "shapiro": {
+   "station": "RP",
+   "items": 2,
+   "hits": 1,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCxUQLGMbb2cI8CqiwZ0WhAQ"
+   ],
+   "note": null
+  },
+  "kirk": {
+   "station": "RP",
+   "items": 3,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCVrK_pMRp_q8IelpfUCTGLQ"
+   ],
+   "note": null
+  },
+  "bad-faith": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "badfaith.libsyn.com/rss"
+   ],
+   "note": null
+  }
+ },
+ "queue": [
+  {
+   "title": "Oil Prices Jump on Prospect of U.S. Strikes on Iran",
+   "dek": "Reports that President Trump is considering a resumption of attacks have jolted oil traders.",
+   "opening": "",
+   "published": "2026-12-31T13:28:28+00:00",
+   "link": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "diesel": [
+     "oil price"
+    ],
+    "iran": [
+     "iran"
+    ],
+    "iran-strikes": [
+     "strikes on iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Republicans say Trump doesn’t need to change after historic election losses",
+   "dek": "Republicans have continued to defend President Trump in the weeks since the midterm elections, despite historic defeats stemming in part from Trump’s poor approval rating. MS NOW’s Jack Fitzpatrick reports. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now",
+   "opening": "",
+   "published": "2026-12-31T13:00:27+00:00",
+   "link": "https://www.youtube.com/shorts/xfg_i-lSP3s",
+   "videoId": "xfg_i-lSP3s",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ],
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Tour Bus Crash in Turkey Kills at Least 23",
+   "dek": "In icy conditions, a passenger bus broke through barriers and rolled some 50 yards down a snowy bank. The vehicle had been traveling to Georgia for New Year’s.",
+   "opening": "",
+   "published": "2026-12-31T13:00:22+00:00",
+   "link": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_2042-ban-cars-chinese": [
+     "through",
+     "least"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
+   "dek": "Political bloc says Houthi attack hit residential areas in besieged Taiz, killing two and wounding at least 47.",
+   "opening": "",
+   "published": "2026-12-31T12:59:41+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "houthi"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The Last Word with Lawrence O'Donnell - Dec. 30 | Audio Only",
+   "dek": "Listen to the audio version of The Last Word With Lawrence O’Donnell from the Dec. 30 broadcast. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/ #Trump #Politics #MSNOW",
+   "opening": "",
+   "published": "2026-12-31T12:47:10+00:00",
+   "link": "https://www.youtube.com/watch?v=gCa1jEysL-g",
+   "videoId": "gCa1jEysL-g",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Iran ‘Ready for War,’ Foreign Minister Says, as U.S. Considers Strikes",
+   "dek": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
+   "opening": "",
+   "published": "2026-12-31T12:18:57+00:00",
+   "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Unfortunately, Trump saying he won in Iran doesn’t make it so",
+   "dek": "Michael Steele rounds up a dizzying number of times Donald Trump has said the U.S. has won his war against Iran even as the U.S. is still fighting that war after ten months with no end appearing to be imminent. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms",
+   "opening": "",
+   "published": "2026-12-31T12:18:47+00:00",
+   "link": "https://www.youtube.com/shorts/8Gsk7A2unZk",
+   "videoId": "8Gsk7A2unZk",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
+   "dek": "Assassinations mark the continuation of Israel’s covert operations, alongside open conflict.",
+   "opening": "",
+   "published": "2026-12-31T12:12:55+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran",
+     "tehran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "'THEY ARE LYING': Trump admin exposed for chaotic and dangerously SECRETIVE war plans",
+   "dek": "Laura Barrón-López — in for Nicolle Wallace — is joined by Mark Mazzetti, John Hudson, and former U.S. Air Force Secretary Frank Kendall for analysis on Deadline: White House. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/ #Trump #Politics #Military",
+   "opening": "",
+   "published": "2026-12-31T12:11:05+00:00",
+   "link": "https://www.youtube.com/watch?v=IGHBkZeGXx0",
+   "videoId": "IGHBkZeGXx0",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
+   "dek": "Several airlines and industry groups said the proposed 10 percent tariff on aircraft from Brazil could disrupt operations and lead to higher fares.",
+   "opening": "",
+   "published": "2026-12-31T12:00:50+00:00",
+   "link": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "tariffs": [
+     "tariff"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "From Trump to Zacharia: Watch the best PSAKI BOMBS! of 2026",
+   "dek": "From Katie Zacharia's disastrous press briefing to Trump's botched job on the Reflecting Pool, Jen Psaki had a LOT to talk about in 2026. Watch all the best moments from The Briefing with Jen Psaki of 2026. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/ ",
+   "opening": "",
+   "published": "2026-12-31T12:00:33+00:00",
+   "link": "https://www.youtube.com/watch?v=C3ASf2AX_RY",
+   "videoId": "C3ASf2AX_RY",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news",
+     "talk"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Judge Allows Federal Planning Board to Meet on Trump’s Construction Projects",
+   "dek": "The panel is expected to vote on some of the president’s prized projects at an unusual meeting on New Year’s Eve, days before Democrats take control of Congress.",
+   "opening": "",
+   "published": "2026-12-31T12:00:13+00:00",
+   "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_afederal_doj-judge-lawsuit-projects": [
+     "judge",
+     "projects"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Who’s in Charge in Cuba",
+   "dek": "Our correspondent Jack Nicas explains the potential complications of regime change in Cuba.",
+   "opening": "",
+   "published": "2026-12-31T11:38:20+00:00",
+   "link": "https://www.nytimes.com/video/world/americas/100000011370979/whos-in-charge-in-cuba.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran-strikes": [
+     "regime change"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Turkiye expects return to F-35 programme after removal of S-400s",
+   "dek": "Ankara says it expects US to lift sanctions, restrictions on Turkiye after Russia&#039;s S-400 systems left the country.",
+   "opening": "",
+   "published": "2026-12-31T11:29:04+00:00",
+   "link": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "russia-sanctions": [
+     "sanction"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+   "dek": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
+   "opening": "",
+   "published": "2026-12-31T11:01:54+00:00",
+   "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran",
+     "tehran"
+    ],
+    "iran-war": [
+     "iran war"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
+   "dek": "The measure locks China, the world’s largest auto exporter, out of the U.S. market until at least 2042.",
+   "opening": "",
+   "published": "2026-12-31T10:33:41+00:00",
+   "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_2042-ban-cars-chinese": [
+     "chinese",
+     "cars",
+     "least"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Niall Ferguson. Live!",
+   "dek": "Bari Weiss and Niall Ferguson talk AI, the new Cold War, and how to know what&#8217;s true, all in front of a live audience of Free Pressers.",
+   "opening": "In December, we gathered the entire Free Press team for our annual off-site. And since we had one of the world&#8217;s great historians in the room, we figured we&#8217;d ask him about the future. I sat down with Sir Niall Ferguson for a conversation about AI, the new Cold War, and the increasingly difficult business of figuring out what&#8217;s true. Then we turned the mi&#8230; Read more",
+   "published": "2026-12-31T10:01:51+00:00",
+   "link": "https://www.thefp.com/p/niall-ferguson-live",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "A Month’s Rain in a Few Days: What to Know About California’s Storm",
+   "dek": "This winter’s El Niño is helping to drive powerful weather systems.",
+   "opening": "",
+   "published": "2026-12-31T10:01:45+00:00",
+   "link": "https://www.nytimes.com/2026/12/31/climate/california-storm-sierra-snow.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "What Are You Doing New Year’s Eve?",
+   "dek": "Here’s what to know about different ways to celebrate tonight, from a roller rink in Bushwick to an overnight run in Central Park — not to mention the ball drop in Times Square.",
+   "opening": "",
+   "published": "2026-12-31T10:01:30+00:00",
+   "link": "https://www.nytimes.com/2026/12/31/nyregion/new-years-eve-activities-nyc.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+   "dek": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.",
+   "opening": "",
+   "published": "2026-12-31T08:39:21+00:00",
+   "link": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "diesel": [
+     "oil price",
+     "crude",
+     "brent"
+    ],
+    "iran": [
+     "iran"
+    ],
+    "iran-strikes": [
+     "strikes on iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Inflation climbed in 2026 as Iran war energy shock pushed gas prices higher",
+   "dek": "The CPI rose 3.7% year over year in November, reinforcing the inflation pressures that prompted the Federal Reserve&apos;s September and December rate hikes.",
+   "opening": "The resurgence of inflation amid the energy market disruptions caused by the Iran war strained consumers in 2026, spurring the Federal Reserve into a fresh cycle of interest rate hikes that's expected to continue into next year. Inflation has remained above the Fed's 2% target for nearly six years dating back to March 2021 amid the economic disruptions of the COVID-19 pandemic, and moved further from that target over the course of 2026. The consumer price index (CPI) – a popular measure of inflation tracked by the Bureau of Labor Statistics – rose from an annual rate of 2.4% in January to 3.7% year over year in November, when the most recent data available. Much of that rise was caused by higher energy prices, as the CPI's energy index was up 13.9% in November compared with the same month the prior year. FED CHAIR KEVIN WARSH SAY RATE HIKE AIMS TO PROTECT AMERICANS' BUYING POWER Gas prices were a significant driver of inflation in 2026, with the CPI showing prices jumped 22.2% over the past 12 months ending in November. Fuel oil prices rose even faster, increasing 51.9% in that period, while electricity cost increases were in line with headline CPI at 3.7% year over year. Airline fares were heavily impacted by the 2026 surge in energy prices, as they were up 29.7% from a year ago in November. CONSUMER PRICES DIP IN NOVEMBER BUT REMAIN ELEVATED OVER THE LAST YEAR, CPI REPORT SHOWS Food prices were up 3.4% year over year as of November. That category featured a gap between the ",
+   "published": "2026-12-31T08:00:05-05:00",
+   "link": "https://www.foxbusiness.com/economy/inflation-climbed-2026-iran-war-energy-shock-pushed-gas-prices-higher",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "diesel": [
+     "oil price"
+    ],
+    "iran": [
+     "iran"
+    ],
+    "iran-war": [
+     "iran war"
+    ],
+    "heating-oil": [
+     "fuel oil"
+    ],
+    "fed": [
+     "rate hike",
+     "warsh"
+    ],
+    "obj_x_costco-dallas-drops-fort": [
+     "prices",
+     "popular"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "‘Desperate for normal’: Obama spotlights rising Dem stars amid calls to dial down drama for 2028",
+   "dek": "Barack Obama&apos;s Democracy Forum gathered top 2028 Democratic prospects in Chicago as Josh Shapiro, JB Pritzker and James Talarico echoed bipartisan tones.",
+   "opening": "Liberal dignitaries from across the country descended on Chicago earlier this month to attend former President Barack Obama’s Democracy Forum, offering a glimpse into what could become the Democratic Party’s strategy heading into 2028. With Election Day still almost two years away, Obama is no doubt conscious of the influence he still wields within the Democratic Party. With that in mind, the former president gathered Democratic notables at his marquee democracy forum — including several potential 2028 contenders — who delivered remarks that hit strikingly similar tones, at least during the publicly streamed sessions. By and large, the speakers at Democracy Forum insisted that voters are tired of the political polarization and rhetoric that have characterized the Trump era, emphasized the importance of bipartisan cooperation and said that politicians should spend their political capital on addressing kitchen table issues. OBAMA WARNS DEMOCRATS NOT TO OVERREAD MIDTERM WINS, SAYS VOTERS STILL NOT 'THRILLED' WITH PARTY The rhetoric employed at Obama’s forum, though at times at odds with the records of those speaking it, echoes the messaging that preceded the historic Democratic victories in the 2026 midterm elections. \"I think everybody is exhausted by the yelling and exhausted by the extremism and wants to find ways to accomplish tasks together,\" said Democratic Pennsylvania Gov. Josh Shapiro . \"You have to figure out a way to get your mindset away from what's happening online,",
+   "published": "2026-12-31T08:00:03-05:00",
+   "link": "https://www.foxnews.com/politics/desperate-normal-obama-spotlights-rising-dem-stars-amid-calls-dial-down-drama-2028",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "tx-sen": [
+     "talarico"
+    ],
+    "midterms": [
+     "midterm"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "FTC sues Roblox and its CEO over child safety concerns",
+   "dek": "The FTC alleges Roblox misled parents about chat settings, saying kids could still message in some games after chat was turned off. Roblox disputes it.",
+   "opening": "If you have children or grandchildren who play Roblox, I have a question for you. If you went into the parental controls and turned off the chat feature, would you expect your child to still be able to exchange messages with other players? I certainly wouldn't. However, as I discovered while looking into a new federal lawsuit, the answer depends on the type of communication we're talking about. The Federal Trade Commission (FTC) is suing Roblox and its co-founder and CEO, David Baszucki, over allegations that the company misled parents about its safety protections and exposed children to online sexual predators. Now, Baszucki is firing back, arguing that the government's approach could actually put more children in danger. We reached out to Roblox to get some clarification about how its parental controls work. What we learned is something you'll want to know before your kids or grandkids log back on. NEW! Free live CyberGuy class: Is Your New Tech Spying on You? 5 Ways to Fight Back Did you unwrap a new gadget over the holidays? Whether it’s a new phone, smart TV or fitness tracker, your favorite tech could be watching, listening and tracking more than you think. Join Kurt \"CyberGuy\" Knutsson on Saturday, January 16, at 11 a.m. ET / 8 a.m. PT as he walks you through five easy ways to take back your privacy. No tech skills required! You’ll also get a free printable privacy checklist and access to the class recording. Reserve your free spot today at CyberGuyLive.com. HOLIDAY GI",
+   "published": "2026-12-31T07:20:32-05:00",
+   "link": "https://www.foxnews.com/tech/ftc-sues-roblox-ceo-child-safety-concerns",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "know",
+     "fight"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "NBA should move games off Christmas Day after NFL ratings domination | BOBBY BURACK",
+   "dek": "NBA Christmas Day ratings dropped 6% as the NFL&apos;s Netflix doubleheader soared 40%, with Bills-Broncos becoming the most-streamed NFL game ever.",
+   "opening": "Pat McAfee told NBA Commissioner Adam Silver a few years ago that the league should move its signature Christmas Day slate to Christmas Eve to avoid the NFL's encroachment on the holiday. His advice was wise. Last Friday, the NFL aired three games on Christmas Day, competing head-to-head with four of the NBA's five games. Here were the viewership averages: THE CRAIG CARTON SHOW–UNFILTERED, UNAPOLOGETIC AND UNMISSABLE. DOWNLOAD HIS DAILY PODCAST NOW! NFL NBA (all on ABC and ESPN) For context, Netflix's NFL doubleheader was up 40% from a season ago. The nightcap on Fox was up 22%, though last year's equivalent aired on Amazon Prime Video. NBA viewership was down 6% from Christmas Day 2025. There is some additional context worth providing. Last year's NFL slate featured just one eventual playoff team among the six competing. Patrick Mahomes missed the Chiefs-Broncos game due to injury. This year, all three Christmas Day football games carried significant playoff implications. Bills-Broncos likely settled the race for the No. 1 seed in the AFC and became the most-streamed NFL game ever. Thus, a 6% decline for the NBA isn't particularly bad. The league faced considerably stronger competition this year, as evidenced by the NFL's year-over-year gains. Still, the NBA struggled to command attention on what was once its most prominent regular-season day. That's unlikely to change. Based on the Thanksgiving numbers , there's an argument that the two games on Netflix could have drawn ano",
+   "published": "2026-12-31T07:16:05-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/nba-move-games-off-christmas-day-after-nfl-ratings-domination",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_block-game-ncaa-playoff": [
+     "playoff",
+     "game"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Bessent says US grounded flights to leave IRGC-linked travelers stranded after vacation and more top headlines",
+   "dek": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
+   "opening": "1. Bessent says US grounded flights to leave IRGC vacationers stranded in Thailand 2. Pope Leo faces backlash over Cuba comments after Christians are beheaded 3. María Corina Machado says Venezuela stands with the Cuban people after US strike DISARMING TERROR — Peacekeeping mission ends on New Year’s Eve with terrorists still armed half a century later. Continue reading … FALL FROM GRACE — Eleven young moguls celebrated by Forbes later faced prison or felony charges. Continue reading … FAR-LEFT FLOP — Chicago mayor sparks outrage from Jewish leaders with budget briefing remarks. Continue reading … HAZMAT EMERGENCY — Texas explosion at possible petroleum facility triggers evacuation orders. Continue reading ... STAY VIGILANT — US tells travelers in historic region to brace for aerial attacks, airspace closures. Continue reading … -- CHEERS TO THAT — Most iconic New Year's staple actually got cheaper this year as other prices continue to surge. Continue reading … ‘GAME OVER’ — Trump's border overhaul exposes alleged immigration abuses. Continue reading … RULES FOR THEE — State Dems move to exempt themselves from new voter-approved public records law. Continue reading … ‘NO KNOWN THREAT’ — NYPD says no credible threats to Times Square ball drop but Iran raises alert level. Continue reading … Click here for more cartoons… PARTY FRACTURE — Democratic senator's Foreign Relations seat sparks warning from CNN political analyst. Continue reading … RINSE AND REPEAT — Carville urges Dem",
+   "published": "2026-12-31T07:04:02-05:00",
+   "link": "https://www.foxnews.com/us/bessent-says-us-grounded-flights-leave-irgc-linked-travelers-stranded-after-vacation-more-top-headlines",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "diesel": [
+     "petrol"
+    ],
+    "iran": [
+     "iran",
+     "irgc"
+    ],
+    "venezuela": [
+     "venezuela"
+    ],
+    "obj_x_block-game-ncaa-playoff": [
+     "texas",
+     "game"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Millionaire Costco cashier knows more about building wealth than the Democrats",
+   "dek": "Elon Musk and SpaceX gave $2.8 billion in stock to more than 9 million children through Trump Accounts, while Democrats push a Billionaires Income Tax.",
+   "opening": "Elon Musk and SpaceX gave nearly $2.8 billion in stock to more than 9 million American children through their Trump Accounts on Dec. 21. A party concerned about concentrated wealth might welcome a gift that makes millions of children shareholders. The Democrats most invested in taxing billionaires seem considerably less enthusiastic. Sen. Ron Wyden, D-Ore., the incoming chairman of the Senate Finance Committee, offered a revealing response. \"Obviously, we want to encourage philanthropy,\" he told Politico, before adding: \"What we’re saying is we need a tax system that’s fair.\" Even when a billionaire shares his wealth, the conversation returns almost immediately to how much more Washington should collect. Wyden says he’ll be busy \"passing my Billionaires Income Tax.\" Sen. Elizabeth Warren , D-Mass., lists \"Make billionaires pay their fair share\" among her priorities. Sen. Bernie Sanders, I-Vt., wants to \"enact a wealth tax on billionaires\" and pass Medicare for All. The agenda is familiar: higher taxes on private wealth to finance a larger government. AOC AND THE DEMOCRATS’ ‘TAX THE RICH’ PUSH THREATENS YOUR AMERICAN DREAM There is a remarkably convenient politics at work here. Entrepreneurs become villains for accumulating wealth, while politicians become champions of working people by promising to spend it. The harder question — how to help more Americans build wealth of their own — gets considerably less attention. Musk’s politics and Amazon founder and executive chairman J",
+   "published": "2026-12-31T07:00:58-05:00",
+   "link": "https://www.foxnews.com/opinion/millionaire-costco-cashier-knows-more-about-building-wealth-than-democrats",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "elizabeth"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Some anti-aging fads may be overhyped and best avoided in 2027, pharmacists warn",
+   "dek": "Leonard Pastrana and Franck Kacou of nuBioAge reveal which 2027 longevity trends are worth watching, from VO2 max tracking to GLP-1 muscle preservation.",
+   "opening": "Roughly eight in 10 U.S. adults take at least one health supplement , including about one in five who take herbal supplements, according to a September 2026 Pew Research Center survey — but as the search for a longer, healthier life continues, experts say some popular products, tests and practices may not live up to the hype. The goal is not only a longer life (lifespan), but how people can improve their quality of life (healthspan), according to Leonard Pastrana, a pharmacist who is co-founder and scientific director of nuBioAge in West Palm Beach, Florida. \"The future of longevity is not about finding a miracle molecule,\" Pastrana, who specializes in clinical longevity medicine , told Fox News Digital. \"It is about identifying individual risk earlier, intervening intelligently and measuring whether those interventions meaningfully improve health.\" WORST HEALTH HABITS FOR PEOPLE 55 AND UP, ACCORDING TO LONGEVITY EXPERTS Pastrana and Franck Kacou — a pharmacist, healthcare entrepreneur and co-founder and CEO of nuBioAge — shared their perspectives on which health and longevity trends are worth watching in 2027 and which may be overhyped. \"Longevity medicine is moving from collecting data to acting on it,\" Kacou told Fox News Digital. Key health measures, including the following, can help clinicians personalize care, prevent chronic disease and extend healthspan , according to the pharmacist. NEW BLOOD TEST COULD CATCH A DEADLY CANCER BEFORE IT’S TOO LATE, RESEARCHERS SAY \"Kno",
+   "published": "2026-12-31T07:00:54-05:00",
+   "link": "https://www.foxnews.com/health/anti-aging-fads-overhyped-best-avoided-2027-pharmacists-warn",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_costco-dallas-drops-fort": [
+     "popular",
+     "products"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Fifty-two years after mom vanished, college helps put name to serial killer's confession",
+   "dek": "Clara Marrone&apos;s wedding rings were returned to her son after 52 years, as Ramapo College&apos;s genetic genealogy team cracked the 1974 Florida cold case.",
+   "opening": "It took almost 52 years to identify the body. But with the help of a New Jersey college’s genetic research team, investigators say they now know the name of a woman found stabbed to death in Florida in 1974. After more than five decades, they’ve identified her as Clara Marrone, of New Jersey , who was in her early 40s. MURDERED FLORIDA TEEN ID'D DECADES AFTER MOM'S DESPERATE PLEA – NOW POLICE HUNT FOR 2 MEN WHO MAY HAVE ANSWERS Marrone’s body was found on Nov. 24, 1974, by a 15-year-old riding a motorbike. Convicted serial killer Gerald Stano later confessed to killing her. But he told investigators that he didn’t know her name. INVESTIGATORS REVISIT FLORIDA SERIAL KILLER CASE AS SEARCH RESUMES FOR POSSIBLE ADDITIONAL VICTIMS So investigators knew how she died. But they didn’t know who she was. DNA testing was unsuccessful. Investigators also examined her jewelry and personal items. Nothing provided the evidence they needed to identify her. TEEN FOUND IN SHALLOW CALIFORNIA VINEYARD GRAVE IDENTIFIED NEARLY 50 YEARS LATER AS FAMILY WARNS KILLER She became a Jane Doe for more than half a century. Meanwhile, Stano was convicted of nine murders spanning from 1973 to 1980, according to the Florida Department of Corrections. Some news reports from the time say he admitted to killing more than 30 women. He was locked away in the Florida State Prison, the same location and around the same time as convicted serial killer Ted Bundy . Stano received three death sentences and six life sen",
+   "published": "2026-12-31T07:00:45-05:00",
+   "link": "https://www.foxnews.com/us/fifty-two-years-after-mom-vanished-college-helps-put-name-serial-killers-confession",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_bets-case-convicted-fraud": [
+     "convicted",
+     "case"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Former MLB star Alex Rodriguez's ex-financial advisor died following dispute with JPMorgan: report",
+   "dek": "Gwen Campbell, a JPMorgan adviser who managed $1 billion and worked with Alex Rodriguez, died by suicide at her San Francisco home, Barron&apos;s says.",
+   "opening": "Gwen Campbell, a mother of two, died at her San Francisco home Sept. 14, 2025, according to an obituary published in the San Francisco Chronicle . She was 56. Barron’s reported that Campbell died by suicide. A financial advisor, Campbell received recognition from Barron’s and Forbes during her career and worked with World Series champion Alex Rodriguez, according to the publication. In her role as a financial advisor, Campbell reportedly managed more than $1 billion for a roster of high-profile clients that included bestselling authors and music stars. Earlier this month, Barron’s also reported that JPMorgan offered Campbell something in the neighborhood of \"tens of millions of dollars\" to settle her claims before she moved forward with a lawsuit in December 2021. However, a federal judge eventually denied her request for a temporary restraining order less than two days after the filing, per the report. THE CRAIG CARTON SHOW–UNFILTERED, UNAPOLOGETIC AND UNMISSABLE. DOWNLOAD HIS DAILY PODCAST NOW! JPMorgan presented an offer to Campbell before the lawsuit was filed. The move was made with the intent of facilitating an \"amicable departure from the bank,\" the New York Post reported, citing a source close to the situation. The offer, however, \"did not constitute an acknowledgment that Campbell’s allegations had merit,\" the source told The Post. A source familiar with the matter disputed claims in the Barron’s report of an eight-figure settlement offer, telling The Post that the p",
+   "published": "2026-12-31T06:58:32-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/former-mlb-star-alex-rodriguez-ex-financial-dies-following-dispute-jpmorgon-report",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ],
+    "obj_afederal_court-footage-home-ilhan": [
+     "lawsuit",
+     "home"
+    ],
+    "obj_afederal_dismisses-florida-judge-lawsuit": [
+     "judge",
+     "lawsuit"
+    ],
+    "obj_afederal_doj-judge-lawsuit-projects": [
+     "judge",
+     "lawsuit"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "How to avoid a New Year's Day hangover — and the drinks experts say to skip",
+   "dek": "Canned cocktails and seltzers may hide ingredients that fuel a hangover, experts warn, sharing New Year&apos;s Eve advice on sugary drinks, hydration and food.",
+   "opening": "Celebrating New Year's Eve doesn't have to leave revelers nursing a hangover on Jan. 1 — provided they have a game plan, drink experts told Fox News Digital. Hangovers can stem from a range of common holiday missteps, including mixing spirits and wine, skipping meals , failing to drink enough water or simply overindulging. By making a few strategic choices before and during the festivities, experts say it is possible to ring in the new year without spending the first day of it out of commission. DRINKING ON OZEMPIC OR WEGOVY? HERE'S WHY YOUR REGULAR GLASS OF WINE MAY HIT DIFFERENTLY Below are a few tips and tricks from drink experts on how to safely and wisely enjoy the festivities, from the time the first bottle is uncorked to the first hours of the new year. Experts recommend selecting a specific drink — or at least one type of alcohol — and sticking with it throughout the night. \"Drinking wine and spirits in the same night can leave you hungover, just as either one can on its own. Sticking to one drink makes it easier to keep track of what you've had,\" Adam Spiegel, managing director of California-based spirits distribution company Freebrook Imports, told Fox News Digital. CLICK HERE TO SIGN UP FOR OUR LIFESTYLE NEWSLETTER The amount of alcohol consumed is even more important than the type of alcohol consumed, according to Ian Blessing, a former sommelier at The French Laundry, a fine-dining restaurant in California, and co-founder of All the Bitter, a non-alcoholic cockta",
+   "published": "2026-12-31T06:00:46-05:00",
+   "link": "https://www.foxnews.com/food-drink/how-avoid-new-years-day-hangover-drinks-experts-say-skip",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "hours",
+     "first"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Peacekeeping mission ends on New Year’s Eve with terrorists still armed half a century later",
+   "dek": "Israel&apos;s military opposes any United Nations successor force in southern Lebanon, saying decades of international intervention failed to disarm Hezbollah.",
+   "opening": "The nearly five-decade-long United Nations peacekeeping mission in Lebanon ends Thursday, leaving Israel, Lebanon and the U.S. with a remaining critical challenge: how to finally disarm Iran-backed terrorist group Hezbollah. As the mandate for the United Nations Interim Force in Lebanon (UNIFIL) ends on New Year's Eve, a new diplomatic compromise between Washington and Paris takes shape after passing earlier this month. The French-drafted Security Council Resolution 2844 establishes direct cooperation between Israel and Lebanon to reduce Iranian influence. Meanwhile, Israel's military opposes deployment of another international force to replace U.N. peacekeepers in southern Lebanon, warning that half a century of international intervention failed to prevent the Iran-backed terrorist organization from building up its military capabilities. Outgoing U.S. Ambassador to the U.N. and incoming White House press secretary Mike Waltz characterized UNIFIL's mission as \"a failure,\" in an interview with Fox News Digital. A senior Israeli military official said on Wednesday that the intention of the UNIFIL mandate and the reality that played out are \"two different stories.\" ISRAELI AMBASSADOR WARNS IRAN'S GRIP ON LEBANON IS A 'WARNING SIGN' FOR MIDDLE EAST PEACE \"From the Israeli perspective, I think the story of UNIFIL is a story of the gap between the international commitments and the goodwill, everybody wanting to see prosperity and stability in Lebanon and the security reality on the",
+   "published": "2026-12-31T06:00:35-05:00",
+   "link": "https://www.foxnews.com/world/peacekeeping-mission-ends-new-years-eve-terrorists-still-armed-half-century-later",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Most iconic New Year's staple actually got cheaper this year as other prices continue to surge",
+   "dek": "At-home alcohol prices fell 0.7% over the year through November as CPI data show spirits and wine cost less while beer and grocery prices keep rising.",
+   "opening": "With the price of nearly all consumables and goods rising in the U.S., holiday hosts could see a rare price break when it comes to libations Americans often sip when ringing in the New Year. Wine and spirits bought for home consumption got cheaper over the past year, while beer and drinks at bars and restaurants got more expensive, according to federal data. The relief on booze for the household comes as grocery prices continue to put pressure on Americans' budgets . At-home prices for spirits dropped 2.5% and wine prices fell 1.5%, according to the latest Consumer Price Index (CPI) report from the Bureau of Labor Statistics. HOLIDAY STAPLES STILL SURGING AHEAD OF CHRISTMAS DINNER. ECONOMIST SHARES HOW TO SAVE ON THE SPREAD Meanwhile, prices climbed 1.5% for beer, ale and other malt beverages compared to a year prior. Drinks out also cost more. Prices for alcoholic beverages at bars and restaurants rose 2.6%, including a 3.6% increase for distilled spirits and a 2.3% increase for beer. This year, Americans might opt to buy wine and spirits at the store and host a New Year's celebration rather than go out to ring in 2027 amid the affordability squeeze. The booze industry is also facing pressure from tariffs on imported spirits, according to Lisa Hawkins, chief of communications and public affairs for the Distilled Spirits Council of the United States. \"The holiday selling season is critically important to the spirits sector, but tariffs on imported spirits continue to create c",
+   "published": "2026-12-31T06:00:29-05:00",
+   "link": "https://www.foxnews.com/politics/most-iconic-new-years-staple-actually-got-cheaper-year-other-prices-continue-surge",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "tariffs": [
+     "tariff"
+    ],
+    "housing": [
+     "home prices"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Eleven Forbes 30 Under 30 honorees trade early stardom for criminal charges, convictions or prison time",
+   "dek": "Caroline Ellison, Sam Bankman-Fried and Martin Shkreli all made Forbes&apos; 30 Under 30 lists before criminal convictions and prison sentences derailed them.",
+   "opening": "They were once celebrated as some of the brightest young entrepreneurs, financiers, innovators and media personalities of their generation. Eleven people once featured on Forbes' prestigious 30 Under 30 lists have seen their accolades and promising careers overshadowed by criminal allegations, convictions or prison sentences. The individuals who appeared on Forbes' lists between 2012 and 2025 represented industries ranging from finance and technology to energy, marketing, law and media. Among them are cryptocurrency executives tied to multibillion-dollar fraud schemes, startup founders accused of deceiving investors, a real estate investor facing federal charges and a media personality accused of election-related crimes. FBI ‘MOST WANTED FRAUDSTER’ BROUGHT BACK TO US AFTER FLEEING $142M MEDICARE FRAUD CASE Some have been convicted, while others are facing serious criminal allegations, but their stories offer a striking contrast to the promise reflected in their early-career recognition. Caroline Ellison, the former CEO of Alameda Research and former girlfriend of FTX founder Sam Bankman-Fried, appeared on Forbes' Finance list in 2022. She pleaded guilty to fraud and conspiracy charges and was sentenced to 24 months in prison in September 2024 for her role in defrauding FTX customers and investors. She also was ordered to forfeit $11 billion. James O'Keefe, founder of Project Veritas and a member of Forbes' Media Class of 2012, was charged in October 2026 with felony unlawful ",
+   "published": "2026-12-31T06:00:17-05:00",
+   "link": "https://www.foxnews.com/us/eleven-forbes-30-under-30-honorees-trade-early-stardom-criminal-charges-convictions-prison-time",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ],
+    "obj_x_bets-case-convicted-fraud": [
+     "convicted",
+     "fraud",
+     "case"
+    ],
+    "obj_afederal_back-bid-conviction-court": [
+     "back",
+     "fraud"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "‘Historic moments’: María Corina Machado credits Trump's foreign policy for opening to free Cuba, Venezuela",
+   "dek": "María Corina Machado says the U.S. strike on Havana&apos;s naval shipyard creates a real opening for Cuban freedom after 70 years of dictatorship.",
+   "opening": "Venezuelan opposition leader María Corina Machado said her country stood with the Cuban people following a U.S. military strike on a naval shipyard in Havana belonging to the country’s communist regime. Monday’s airstrikes destroyed facilities at the site that the Trump administration said housed attack drones, in an escalation that led Cuba to sever diplomatic ties and amplified opposition calls for change. \"This is a unique opportunity,\" Machado said in an interview with Fox News co-host Rachel Campos-Duffy this week on \" Jesse Watters Primetime .\" \"After 70 years, there is a real opportunity to move forward democracy and freedom.\" Machado outlined the bond that unites the two Latin American nations through decades of suffering under dictatorship. In Venezuela, the United States’ January 2026 capture of Nicolás Maduro sparked hope that democracy would follow. Though the country is still under the control of Interim President Delcy Rodríguez — Maduro’s vice president — Secretary of State Marco Rubio said in December that \"seeds of what it would take for democracy to exist\" were in place. VENEZUELA OPPOSITION LEADER MACHADO THROWS SUPPORT BEHIND TRUMP STRIKES AGAINST CUBA AS DEMOCRATS PUSH BACK \"I want the world to realize we’re living in historic moments,\" Machado said Tuesday from Venezuela. \"Finally, we're seeing a path to freedom, to dignity, to prosperity and democracy.\" Machado credited President Donald Trump ’s second-term foreign policy in the region for the opening. ",
+   "published": "2026-12-31T06:00:13-05:00",
+   "link": "https://www.foxnews.com/media/historic-moments-maria-corina-machado-credits-trump-foreign-policy-opening-free-cuba-venezuela",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "venezuela": [
+     "venezuela",
+     "maduro"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "years",
+     "states"
+    ],
+    "obj_x_2026-capture-iran-maduro": [
+     "maduro",
+     "capture"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Inside Cuba: Residents describe life under communist rule, see hope after Trump’s airstrikes",
+   "dek": "Cubans weigh in following Trump administration&apos;s strikes on Havana, under the pretext of destroying offensive drone capabilities.",
+   "opening": "Mexico City — When Elena, a physician living in Cuba, learned that the United States had launched military strikes against the communist island, she was overcome by two conflicting emotions. \"I felt a mixture of fear and joy, two emotions that may seem contradictory but that made sense to me,\" she told Fox News Digital. She feared the consequences of a military escalation but saw the possibility of political change. Elena is one of three Cubans who described to Fox News Digital a country gripped by economic hardship and uncertainty as President Donald Trump intensifies pressure on Havana. RUBIO KEPT SECRET BACKCHANNEL TO CASTRO FAMILY OPEN AFTER BOMBS FELL ON HAVANA SHIPYARD Trump said Monday’s strikes targeted Cuba ’s offensive drone and missile program. Cuban President Miguel Díaz-Canel denied that Cuba possessed offensive weapons intended to strike the United States. Cuba severed diplomatic ties with Washington following the strikes. Trump said Tuesday his administration was pursuing talks and vowed to see a free Cuba. Havana has rejected negotiations under pressure, while several governments have condemned or questioned the strikes. For safety reasons, Tania is identified by her real first name only, while Elena and Daniel, both Cuban physicians, are identified by pseudonyms. Their accounts were translated from Spanish. \"Everything was apparently in order,\" Daniel described an unexpectedly ordinary day in his community after learning of the U.S. military action. \"There wa",
+   "published": "2026-12-31T05:03:00-05:00",
+   "link": "https://www.foxnews.com/world/cuba-residents-describe-life-communist-rule-see-hope-trumps-airstrikes",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Mamdani picks a fight with Amazon. New Yorkers could get the legal bill",
+   "dek": "Mamdani is set to sign a bill targeting Amazon&apos;s delivery network, but federal law and Supreme Court precedent suggest the city may not have the power to enforce it.",
+   "opening": "Mayor Zohran Mamdani picked a massive fight with a company that can afford to lose it. New York's delivery workers and customers are not as lucky. Mamdani is backing the Delivery Protection Act (DPA), one of the most sweeping measures City Hall has ever aimed at delivery businesses, to take on Amazon and control its operations. But Amazon can move operations, redraw its delivery network or hire lawyers. A small contractor that loses its Amazon account may have to lay off drivers, and customers could end up paying more for deliveries. If Mamdani signs the bill and it's challenged, City Hall will have to defend it in court. Guess who pays? New Yorkers, the same people Mamdani claims to fight for. He calls it standing up for workers. Mamdani gets the headline for taking on Amazon, and City Hall gets more power over small businesses. MAMDANI’S WAR ON FREE ENTERPRISE WILL MAKE NEW YORKERS PAY THROUGH THE NOSE On Dec. 17, the New York City Council passed the DPA 41-8 , sending Mamdani a broad crackdown on Amazon and other delivery operators. He has pledged to sign it. The bill would require licenses for certain warehouse and storage facility operators and limit whom they can hire or contract with to make deliveries. It would also limit how warehouse operators can use delivery data to monitor, evaluate or direct individual couriers working for contracted carriers. Amazon warned the measure could cost 5,000 jobs and add a $5 fee per order. Lost in Mamdani's careless fight with Amazon",
+   "published": "2026-12-31T05:00:00-05:00",
+   "link": "https://www.foxnews.com/opinion/mamdani-picks-fight-amazon-new-yorkers-could-get-legal-bill",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_000-ask-businesses-congress": [
+     "small",
+     "businesses"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "From heaven or right next door? Why a stranger could be your angel",
+   "dek": "Dr. Marc Siegel explores how faith, angels and everyday human messengers bring comfort, hope and healing in our darkest hours.",
+   "opening": "The verse from Hebrews 13:2 in the New Testament is very instructive: \"Do not neglect to show hospitality to strangers, for thereby some have entertained angels unawares.\" And when you apply this motto to daily life, you soon stop trying to distinguish between those angels who descend from heaven and those who are human messengers from God living full lives here on Earth. This thesis is at the heart of my new book, \"The Angels Among Us.\" At the heart of the book is a \" comfort of angels \" section filled with reflections by renowned clergy mixed with those of my esteemed colleagues here at Fox News. In the book, Fox News anchor and co-host of \"The Five\" Dana Perino shares with readers about Mercy Ships, staffed by volunteer angels among us, \"a charitable hospital ship that provides life-changing surgery to people in Africa who otherwise might never receive care.\" MERCY SHIPS VOLUNTEER, AGE 76, BRINGS CARE WHERE IT’S URGENTLY NEEDED Perino focuses on former military surgeon Dr. Gary Parker (and his work with one 14-year-old patient who had a large tumor growing on her face). \"She had been shunned in her village ... She carried not only the weight of her illness but the pain of feeling unseen and unwanted ... I watched as Dr. Parker gently held her face in his hands, looked directly into her eyes, and said, ‘You are so beautiful.’\" Before he’d ever lifted a scalpel, he’d given her \"something she desperately needed: the assurance that she was seen, that she had dignity and that h",
+   "published": "2026-12-31T04:50:52-05:00",
+   "link": "https://www.foxnews.com/opinion/heaven-or-right-next-door-why-stranger-could-be-your-angel",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_benefit-changing-congress-life": [
+     "life",
+     "changing"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "'STEEPED IN LIES': Why you can expect Trump's bad faith on Iran to extend to Cuba",
+   "dek": "Since Donald Trump began is war on Iran almost a year ago, his rhetoric around the mired mission has been full of brazen lies about the reasons, cost, damage, progress... basically every aspect of the operation. And now, Michael Steele points out, we are seeing that same pattern of dishonesty in the story Trump is telling about his attack on Cuba. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Subscribe to MS NOW’s We the People Newsletter for exclusive content from your favorite MS NOW anchors. Sign up now for free at https://ms.now",
+   "opening": "",
+   "published": "2026-12-31T04:38:21+00:00",
+   "link": "https://www.youtube.com/watch?v=s6NUvSRUwxk",
+   "videoId": "s6NUvSRUwxk",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Velshi: No one in Trump admin. thinks about what happens after the 'blowing-stuff-up part'",
+   "dek": "MS NOW’s Ali Velshi examines Donald Trump’s claims of success in Iran versus the mounting costs of war, what The Washington Post calls his “deceptive war,” and the fallout from U.S. strikes on Cuba. Rep. Chris Deluzio (D-PA) joins to discuss. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/ #donaldtrump #cuba #iran",
+   "opening": "",
+   "published": "2026-12-31T04:35:35+00:00",
+   "link": "https://www.youtube.com/watch?v=sDIeonoScHw",
+   "videoId": "sDIeonoScHw",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "’WHAT did you put in your EGGNOG?’: Steele RIPS Trump’s BOLD claims",
+   "dek": "“We don’t like you.” MS NOW’s Michael Steele slams President Trump over his remarks about recent global conflicts and his polling numbers. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/",
+   "opening": "",
+   "published": "2026-12-31T03:47:15+00:00",
+   "link": "https://www.youtube.com/shorts/0XtwiAOCaDo",
+   "videoId": "0XtwiAOCaDo",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "midterms": [
+     "polling"
+    ],
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump Weighs New Round of Major Strikes Against Iran",
+   "dek": "Administration officials met to discuss options, and the Israeli military was on high alert. President Trump has yet to make a final decision, and the timing and scale of any attack remain unclear.",
+   "opening": "",
+   "published": "2026-12-31T03:13:00+00:00",
+   "link": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_thepresi_act-benefits-ending-fight": [
+     "major",
+     "military"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Massachusetts lawmakers advance bill to shield records days before transparency mandate takes effect",
+   "dek": "Massachusetts lawmakers advanced a bill carving the legislature out of the public records law, preempting the ballot measure 86% of voters backed.",
+   "opening": "Just days before a sweeping government transparency measure overwhelmingly backed by voters was set to take effect, Democratic lawmakers in Massachusetts advanced new legislation shielding themselves from the state's public records law. More than 86% of voters in November backed a ballot measure that would subject the governor’s office and the Legislature to the state’s public records law. However, on Tuesday, lawmakers approved a separate proposal aimed at preempting the measure before it takes effect Friday. The bill carves lawmakers out of the public records law entirely, replacing broad disclosure with a narrow, handpicked list of documents they must turn over. The workaround comes as open-government advocates note that Massachusetts is the only state where the governor's office, Legislature and judiciary are all largely exempt from public records laws — leaving the public with limited options to track who elected officials meet with or how they decide to spend tax dollars. JACKSON THOMPSON: SPANBERGER'S OFFICE REFUSES TO HAND OVER EMAILS ON DECISION TO DROP WOMEN'S SPORTS PETITION \"There should be no question now that change needs to occur,\" said Justin Silverman, executive director of the New England First Amendment Coalition. \"But I think the question that remains, and the challenges now before us, is how do we proceed in making those changes.\" For months, lawmakers had been working to skirt the ballot measure, with the House and Senate advancing separate bills during ",
+   "published": "2026-12-31T02:54:49-05:00",
+   "link": "https://www.foxnews.com/politics/massachusetts-lawmakers-advance-bill-shield-records-days-transparency-mandate-takes-effect",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Eugene: Trump’s DC takeover ignores history of an 'accessible' capital",
+   "dek": "A judge just cleared the way for a last-minute vote to expedite some of the president’s favorite Washington, D.C., vanity projects, including a Lincoln Memorial promenade. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/ #washingtondc #trump #lincolnmemo",
+   "opening": "",
+   "published": "2026-12-31T02:49:48+00:00",
+   "link": "https://www.youtube.com/shorts/oHIzCmoEH40",
+   "videoId": "oHIzCmoEH40",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_afederal_doj-judge-lawsuit-projects": [
+     "judge",
+     "projects"
+    ],
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
+   "dek": "Investigators closed in on the Megaspeed executive Alice Huang, with whom Nvidia’s chief was having an affair, setting a spectacular fallout into motion.",
+   "opening": "",
+   "published": "2026-12-31T02:43:03+00:00",
+   "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Symone: Why is fighting for voting rights 'so radical'?",
+   "dek": "Despite facing embarrassing losses in the midterms, Republicans are doubling down on their attacks on voting rights. Marc Elias, founder of Democracy Docket, joins The Weeknight to discuss the fight ahead. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/",
+   "opening": "",
+   "published": "2026-12-31T02:34:44+00:00",
+   "link": "https://www.youtube.com/shorts/DnDx3KDTuKU",
+   "videoId": "DnDx3KDTuKU",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ],
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "'This is wrong': Ro Khanna pushes to IMPEACH Trump over Cuba strikes",
+   "dek": "‘This is wrong’: Ro Khanna pushes to impeach Trump over Cuba strikes Rep. Ro Khanna makes the case for impeaching Trump over his attack on Cuba. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/ #cuba #trump",
+   "opening": "",
+   "published": "2026-12-31T02:33:12+00:00",
+   "link": "https://www.youtube.com/shorts/V4Zm3mYGlHQ",
+   "videoId": "V4Zm3mYGlHQ",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "‘It’s political retribution’: Minneapolis mayor calls out Trump for targeting Somali community",
+   "dek": "“We are fearful.” The Minneapolis community slams President Trump over his recent comment claiming Cuba is sending money to Somali immigrants in Minnesota. MS NOW’s @ Nnamdi Egwuonwu reports. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/ #minneapolis ",
+   "opening": "",
+   "published": "2026-12-31T02:28:51+00:00",
+   "link": "https://www.youtube.com/shorts/SSxrLhPyfO0",
+   "videoId": "SSxrLhPyfO0",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Treasury Secretary Scott Bessent says US worked with Thailand to strand IRGC-linked travelers",
+   "dek": "Treasury Secretary Scott Bessent posted video of Iranian travelers clashing at a Thai airport, saying the U.S. stranded IRGC members and families.",
+   "opening": "Treasury Secretary Scott Bessent posted video this week of frantic Iranian travelers packed around a Thai airport counter, boasting that the U.S. worked with Bangkok to leave Islamic Revolutionary Guard Corps (IRGC) members and their families stranded after an \"exotic vacation.\" \"IRGC members, their families, and collaborators who vacationed in Phuket, Thailand, were left stranded as the U.S. Treasury worked with Thai officials to ground their flights,\" Bessent posted Tuesday on X. \"While their countrymen suffer from the IRGC ’s economic disasters, hundreds tried to escape for an exotic vacation — only to find chaos,\" he continued. \"Every Iranian traveling outside the Islamic Republic should expect this to happen to them.\" Bessent attached a roughly one-minute video of the airport altercation to his post, showing passengers pressed against an airline check-in counter and arguing with staff after their flight home was canceled. He did not say when the video was taken. BESSENT WARNS IRANIAN GOVT IS COLLAPSING AFTER US INTENSIFIES ECONOMIC STRANGULATION CAMPAIGN He also did not provide public evidence identifying specific passengers as IRGC members or specify how many were tied to the incident, and Thai authorities have not independently confirmed those claims. Bessent linked the move to Operation Economic Outcast , a broader U.S. sanctions campaign targeting Iran's financial and aviation networks over allegations that the IRGC uses civilian airlines to transport weapons, gold a",
+   "published": "2026-12-31T01:25:10-05:00",
+   "link": "https://www.foxnews.com/world/treasury-secretary-scott-bessent-us-worked-thailand-strand-irgc-linked-travelers",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "russia-sanctions": [
+     "sanction"
+    ],
+    "iran": [
+     "iran",
+     "irgc",
+     "economic outcast"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The Next Crisis Is Already Coming. Here’s Why.",
+   "dek": "Watch the full conversation here: https://youtu.be/9cUyfI_C_wc Watch more here: https://watchtcn.co/49CDF2t Paid partnership: Ethos: Protect your family with life insurance from Ethos. Get up to $3 million in coverage in as little as 10 minutes at https://ethos.com/TUCKER #TuckerCarlson #Iran #Ukraine #Covid #Epstein #Zelensky #WW2 #Fauci #pandemic #Trump #bioweapons #spiritual #news #politics #podcast",
+   "opening": "",
+   "published": "2026-12-31T00:00:03+00:00",
+   "link": "https://www.youtube.com/watch?v=jw8t8HDR34g",
+   "videoId": "jw8t8HDR34g",
+   "publication": "tcn",
+   "source": "tcn",
+   "station": "RP",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_x_2026-capture-iran-maduro": [
+     "politics",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "‘WE WON’T SURVIVE 2 YEARS’: PISSED James Carville DEMANDS DEMS IMPEACH TRUMP! | Kyle Kulinski Show",
+   "dek": "Support The Show On Patreon!: https://www.patreon.com/seculartalk Subscribe to Krystal Kyle & Friends On Substack!: https://krystalkyleandfriends.substack.com Join our Discord!: https://discord.gg/teyN4ce Follow Kyle on Twitter: http://www.twitter.com/kylekulinski \"The first time I ever really listened to Kyle Kulinski’s show was in the back of a cab last summer. The driver had his phone hooked up through the stereo and was pumping out an episode through the car speakers — loudly, as if looking to convert a captive audience. “Do you like Kyle Kulinski?” The driver, Ahmed, was a recent immigran",
+   "opening": "",
+   "published": "2026-12-30T23:50:14+00:00",
+   "link": "https://www.youtube.com/watch?v=F4_6M-LVTWQ",
+   "videoId": "F4_6M-LVTWQ",
+   "publication": "secular-talk",
+   "source": "secular-talk",
+   "station": "LP",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "years"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Utah keeps undefeated season alive, routs Miami in Fiesta Bowl to reach CFP semifinals",
+   "dek": "Wayshawn Parker&apos;s 85-yard touchdown run flipped the Vrbo Fiesta Bowl, as Utah scored four straight second-half touchdowns to stay undefeated at 14-0.",
+   "opening": "Utah’s undefeated season remained intact Wednesday night, as the Utes took down the Miami Hurricanes in the Vrbo Fiesta Bowl, 35-18, to move to the College Football Playoff semifinals. Utah, now 14-0 on the season, will await the winner of No. 3 Notre Dame and No. 11 Iowa in the Goodyear Cotton Bowl to see who its opponent will be in the Allstate Sugar Bowl. There, both teams will fight for a spot in the CFP National Championship Game. The Utes had to wait weeks to get back on a football field after earning themselves the No. 2 seed and a first-round bye, which obviously no team is going to complain about when it comes to pursuing a national title. THE CRAIG CARTON SHOW–UNFILTERED, UNAPOLOGETIC AND UNMISSABLE. DOWNLOAD HIS DAILY PODCAST NOW! Miami, though, fought hard in the first round to beat Texas Tech in a wild overtime thriller, and asserted some dominance to begin the game with an 11-play, 75-yard drive that ended with a Jordan Lyle touchdown to put the Hurricanes up 7-0 quickly. Meanwhile, Devon Dampier and the Utes’ offense had to punt their first two drives as they attempted to get into a groove. Utah’s defense forced an interception on quarterback Darian Mensah, but the Utes were unable to do anything with it. That is until Wayshawn Parker decided it was the right time to spark his team, which never looked back after he housed an 85-yard touchdown run to tie the game and send the Utes fans in the stands at State Farm Stadium in Glendale, Arizona, into a frenzy. Miam",
+   "published": "2026-12-30T23:26:19-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/utah-keeps-undefeated-season-alive-routs-miami-fiesta-bowl-reach-cfp-semifinals",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_bill_hr-119-11270": [
+     "farm",
+     "national"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "farm"
+    ],
+    "obj_x_block-game-ncaa-playoff": [
+     "texas",
+     "tech",
+     "playoff",
+     "game"
+    ],
+    "obj_bill_s-119-4784": [
+     "national",
+     "defense"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Hochul, Mamdani announce $1.9M push to challenge ICE detentions in federal court",
+   "dek": "New York City Mayor Zohran Kwame Mamdani and Gov. Kathy Hochul unveiled a $1.9 million push funding habeas corpus petitions against ICE detentions.",
+   "opening": "New York City Mayor Zohran Mamdani and Gov. Kathy Hochul unveiled a joint investment in the New York Habeas Project, which the mayor's office valued at $1.9 million in a joint push Wednesday, to train volunteer lawyers to fight U.S. Immigration and Customs Enforcement (ICE) detentions in federal court, escalating the state’s clash with the Trump administration over immigration enforcement. The funding will go toward the New York Habeas Project, a pro bono initiative that helps file habeas corpus petitions on behalf of noncitizens detained by ICE. New York State will contribute $1 million in the first year, while New York City will invest an amount disputed by the mayor's and governor's offices. The mayor's office cited $900,000 over two years, while the governor's office listed $450,000. A habeas corpus petition allows a federal judge to weigh the legality of a detention and decide whether a detainee should receive a bond hearing or be released. The Democratic leaders said the investment would push back against the Trump administration’s immigration crackdown, accusing federal authorities of tearing families apart. SUPREME COURT TO SCRUTINIZE KEY PILLAR OF TRUMP DEPORTATION MACHINE IN BLOCKBUSTER CASE \"Right now, New Yorkers are being taken from their families and held in detention, often without the legal support they need to challenge that detention in court ,\" Mamdani said in a statement. Mamdani, who has clashed with the Trump administration over immigration and previousl",
+   "published": "2026-12-30T23:24:23-05:00",
+   "link": "https://www.foxnews.com/politics/hochul-mamdani-announce-1-9m-push-challenge-ice-detentions-federal-court",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "years"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
+   "dek": "Officials denied that any data was stolen in a cyberattack that halted Ecuador’s ID and passport services. But amid a surge in A.I.-driven hacks, lawmakers and security firms raised alarms.",
+   "opening": "",
+   "published": "2026-12-30T22:31:23+00:00",
+   "link": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_congress_before-companies-congress-fears": [
+     "security",
+     "fears"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Chicago mayor faces backlash over remarks Jewish leaders call antisemitic",
+   "dek": "Brandon Johnson sparked backlash from the ADL Midwest and Jewish aldermen after invoking Israel and a &quot;supremacist view&quot; claim at a Chicago budget news conference.",
+   "opening": "Chicago Mayor Brandon Johnson is facing criticism from Jewish leaders after invoking his Gaza ceasefire vote during a news conference about the city’s budget, and critics accused him of using antisemitic language that could endanger Jewish residents. Johnson's remarks Tuesday drew swift condemnation from the Anti-Defamation League (ADL) Midwest and members of the Chicago City Council after the mayor accused critics of his Gaza ceasefire vote of holding a \"supremacist view of the world\" and protecting \"corporate greed.\" During the news conference, Johnson sought to draw parallels between the opposition he faced and his January 2024 tiebreaking vote in favor of a resolution calling for a permanent ceasefire in Gaza. CHICAGO MAYOR LINKS RESTAURANT INDUSTRY TO ‘SLAVERY’ AS TIPPED WAGE FIGHT INTENSIFIES \"And they believe they raised millions of dollars because I took a position to protect the humanity of Palestinian people,\" Johnson said. \"They never once mentioned that I also called the attack on Oct. 7 not only reprehensible but condemned Hamas. \"They didn't care. They wanted their way and their way only.\" Johnson suggested his characterization of the war in Gaza as a \"genocide\" provoked his critics' \"supremacist view of the world.\" \"And it's those same individuals who are protecting corporate greed,\" Johnson added. HUNDREDS OF RABBIS DEMAND MAMDANI APOLOGIZE FOR PUTTING 'TARGET' ON AMERICAN JEWS WITH AIPAC 'MONSTER' REMARKS The mayor did not identify the individuals he was refe",
+   "published": "2026-12-30T21:45:01-05:00",
+   "link": "https://www.foxnews.com/politics/chicago-mayor-faces-backlash-over-remarks-jewish-leaders-call-antisemitic",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Biden administration let deported Uber driver fly back into US before teen assault charges: DHS",
+   "dek": "DHS says Daniel Felix Paez, an Uber driver accused of kidnapping a Utah teen, reentered the country through Los Angeles International Airport in 2022 under the Biden administration.",
+   "opening": "A rideshare driver being held without bail in Utah over the alleged kidnapping and sexual assault of a 16-year-old passenger was removed from the U.S. by an immigration judge in 2008 before returning through Los Angeles International Airport in June 2022 during the Biden administration, the Department of Homeland Security ( DHS ) told Fox News. Daniel Felix Paez, a 60-year-old Argentine national, was arrested Dec. 17 by the Orem Department of Public Safety, according to DHS. Local news outlet KSL reported Paez faces felony charges that include forcible sodomy, forcible sexual abuse, kidnapping and unlawful kissing of a minor. According to local reports, police said Paez, an Uber driver, drove past the teen's home and took her to a school parking lot, where the alleged assault occurred. ILLEGAL IMMIGRANT RIDESHARE DRIVER CHARGED WITH RAPE IN MARYLAND HAD PRIOR NYC SEX ABUSE ARREST: DHS Authorities traced Paez using the Uber app and surveillance video and said he later tried to reach the girl to tell her not to go to law enforcement . DHS' account traces a 25-year arc of entries by Paez, including an alleged overstay and a reentry during the Biden administration . DHS said Paez first entered lawfully through Miami International Airport in September 2001 for a temporary stay, was arrested by ICE in February 2008 and removed in March 2008 after overstaying and then returned through LAX in June 2022 with lawful status. ILLEGAL IMMIGRANT CHARGED IN DECADE-LONG SERIAL RAPE CASE HAD ",
+   "published": "2026-12-30T21:32:49-05:00",
+   "link": "https://www.foxnews.com/politics/biden-admin-let-deported-uber-driver-fly-back-us-teen-assault-charges-dhs",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_bill_hr-119-11270": [
+     "national",
+     "security"
+    ],
+    "obj_x_against-alleged-charged-companies": [
+     "alleged",
+     "charged"
+    ],
+    "obj_congress_before-companies-congress-fears": [
+     "february",
+     "security"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "US intelligence agencies warn AI breakthroughs pose urgent risk to public key cryptography",
+   "dek": "The U.S. government flags DSA, deprecated Diffie-Hellman groups and elliptic curve pairing cryptography, urging migration to post-quantum standards.",
+   "opening": "The U.S. government issued an urgent warning Wednesday urging businesses and critical infrastructure operators to accelerate efforts to safeguard sensitive information against emerging encryption threats. The joint statement from the Office of the Director of National Intelligence, Office of the National Cyber Director, National Security Agency, Cybersecurity and Infrastructure Security Agency and National Institute of Standards and Technology expands on a warning released earlier this month. In the follow-up alert, the top U.S. intelligence and cybersecurity agencies said mathematical discoveries by frontier AI labs, organizations leading the development of artificial intelligence, have revealed new findings that \"pose a risk to some traditional public key cryptography.\" Cryptographic systems are used across national security networks, critical infrastructure and the broader technology sector to secure communications and maintain trusted systems. MAJOR TECH COMPANIES URGE IMMEDIATE ACTION FOLLOWING ALARMING NSA ADVISORY The agencies renewed their call for American businesses and service providers to accelerate their transition to post-quantum cryptography (PQC). Post-quantum cryptography uses algorithms designed to withstand attacks from sufficiently powerful quantum computers, offering a stronger foundation for protecting sensitive information as computing capabilities advance. The latest warning highlights concerns about existing cryptographic systems and the need to trans",
+   "published": "2026-12-30T21:13:23-05:00",
+   "link": "https://www.foxbusiness.com/technology/u-s-intelligence-agencies-warn-ai-breakthroughs-pose-urgent-risk-public-key-cryptography",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_bill_hr-119-11270": [
+     "national",
+     "security"
+    ],
+    "obj_congress_before-companies-congress-fears": [
+     "companies",
+     "security"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "1921 Tulsa Race Massacre Site Is Named a National Monument",
+   "dek": "President Trump signed a bill designating the site of one of the worst episodes of racial terror in U.S. history as a national monument.",
+   "opening": "",
+   "published": "2026-12-30T20:59:29+00:00",
+   "link": "https://www.nytimes.com/2026/12/30/us/politics/trump-tulsa-race-massacre-monument.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_designates-massacre-monument-national": [
+     "tulsa",
+     "race",
+     "massacre",
+     "site",
+     "national",
+     "monument",
+     "designating"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Behind Trump’s Western Hemisphere Power Play",
+   "dek": "The Monroe Doctrine once aimed to keep European powers out of the Americas. David E. Sanger, our White House and national security correspondent, explains how President Trump’s “Donroe Doctrine” expands that rationale to justify U.S. military action in Cuba and elsewhere.",
+   "opening": "",
+   "published": "2026-12-30T20:39:46+00:00",
+   "link": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_bill_hr-119-11270": [
+     "national",
+     "security"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Rubio kept secret backchannel to Castro family open after bombs fell on Havana shipyard",
+   "dek": "Marco Rubio warned Raúl Castro&apos;s grandson the U.S. will strike Cuba again unless the regime cooperates, Bloomberg reported, hours after bombs hit Havana.",
+   "opening": "Secretary of State Marco Rubio spoke with the grandson of former Cuban leader Raúl Castro hours after U.S. strikes on a naval shipyard in Havana Monday, warning Washington will attack again if the regime refuses to cooperate, Bloomberg reported . The Dec. 28 call with Raúl Guillermo Rodríguez Castro, also known as \"Raulito,\" underscores that the Trump administration's backchannel to the Castro family is open even after bombs fell on a weapons facility in the Cuban capital. Rubio was also said to reiterate that the U.S. wants a political agreement with Havana while making clear that further military action remains on the table, the outlet said. TRUMP HAILS 'FLAWLESS PERFORMANCE' IN CUBA MILITARY OPERATION, WARNS HAVANA AGAINST 'FOOLISH' RETALIATION Monday's strikes targeted a naval location that Washington says housed a military drone and missile production site . Although Rodríguez Castro holds no official title within Cuba's Communist Party, he has been a point of contact for Washington throughout 2026. Unlike other top Cuban officials and state-run entities hit by U.S. financial penalties , he has also remained untouched by American sanctions. Cuba's ambassador to the United Nations, Ernesto Soberón Guzmán , rejected claims of any \"conversation with the United States government before, during or after the cowardly aggression carried out in the earliest hours today.\" CUBA WEIGHS ‘MILITARY STRIKE AGAINST US’ WITH IRAN BACKING AFTER TRUMP ATTACK ON HAVANA President Donald Trum",
+   "published": "2026-12-30T20:26:12-05:00",
+   "link": "https://www.foxnews.com/world/rubio-kept-secret-backchannel-castro-family-open-after-bombs-fell-havana-shipyard",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "russia-sanctions": [
+     "sanction"
+    ],
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Dramatic video shows military plane slamming into buildings near Ecuador airport",
+   "dek": "Ecuador&apos;s Ministry of National Defense confirmed the Beechcraft King Air 350i crash in Cuenca Wednesday, the second crash there in under three months.",
+   "opening": "A military aircraft reported a total loss of flight controls before slamming into buildings near an airport in southern Ecuador Wednesday, leaving people dead and injured and forcing the airport to shut down. Ecuador's Ministry of National Defense confirmed that the Beechcraft King Air 350i, belonging to the Ecuadorian Air Force, crashed during an emergency landing at Mariscal La Mar International Airport in Cuenca. Ecuador's General Directorate of Civil Aviation said five people were aboard the aircraft and that three survivors had been reported in a preliminary assessment. EIGHT BELIEVED DEAD AFTER B-52 CRASHES SHORTLY AFTER TAKEOFF FROM EDWARDS AIR FORCE BASE Officials have not confirmed the exact number of people killed or injured, including whether anyone on the ground was among the victims. \"Due to the magnitude of the tragedy, there are injuries and fatalities,\" the Ministry of National Defense said in a translated statement. ALL 6 PASSENGERS FOUND DEAD INSIDE WRECKAGE OF PLANE OFF MISSISSIPPI COAST Authorities said the aircraft declared an emergency shortly after 3 p.m. after reporting a \"total loss of flight controls.\" During the attempted emergency landing, the aircraft overshot the southern end of the runway, crashed into the airport's perimeter wall and damaged a nearby home, according to aviation and city officials. AMAZON CARGO PLANE OVERRUNS MIAMI AIRPORT RUNWAY AND STRIKES 'MULTIPLE' VEHICLES; 5 DEAD, 5 INJURED The Municipality of Cuenca said the aircraft was ",
+   "published": "2026-12-30T20:25:04-05:00",
+   "link": "https://www.foxnews.com/world/dramatic-video-shows-military-plane-slamming-buildings-near-ecuador-airport",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_bill_s-119-4784": [
+     "national",
+     "defense"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump PANICS As Cuba War LEAST POPULAR EVER!! | The Kyle Kulinski Show",
+   "dek": "Support The Show On Patreon!: https://www.patreon.com/seculartalk Subscribe to Krystal Kyle & Friends On Substack!: https://krystalkyleandfriends.substack.com Join our Discord!: https://discord.gg/teyN4ce Follow Kyle on Twitter: http://www.twitter.com/kylekulinski \"The first time I ever really listened to Kyle Kulinski’s show was in the back of a cab last summer. The driver had his phone hooked up through the stereo and was pumping out an episode through the car speakers — loudly, as if looking to convert a captive audience. “Do you like Kyle Kulinski?” The driver, Ahmed, was a recent immigran",
+   "opening": "",
+   "published": "2026-12-30T20:00:06+00:00",
+   "link": "https://www.youtube.com/watch?v=Y_X0cv7l10c",
+   "videoId": "Y_X0cv7l10c",
+   "publication": "secular-talk",
+   "source": "secular-talk",
+   "station": "LP",
+   "matched": {
+    "obj_thepresi_2042-ban-cars-chinese": [
+     "through",
+     "least"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Jon Ossoff and the Art of Saying Nothing",
+   "dek": "The Georgia senator surged to stardom with a biting critique of the president. If he runs to replace him, he may need to offer a little more substance, writes Peter Savodnik.",
+   "opening": "Two days after the midterm elections, 1,000 Democrats at the annual Crooked Con convention in Washington, D.C.&#8212;activists, influencers, sundry politicos&#8212;cast their ballot for president. It was a straw poll. It meant nothing. And yet: It seemed like a window into the near future. The newly reelected senator from Georgia, Jon Ossoff, won in a landslide , with 38 percent. Rep. Alexandria Ocasio-Cortez, who has since announced her Senate bid in New York, came in second, with 17 percent. Former transportation secretary and presidential hopeful Pete Buttigieg was third, at 14 percent. Ossoff, in keeping with Ossoff, played it cool. I had asked the senator repeatedly during the campaign for an interview, and his spokeswoman had insisted he was too busy campaigning; now, I was told, he wouldn&#8217;t be free until after the new year. Apparently, he wanted to be with his family. In October, he said he had &#8220; zero interest &#8221; in a presidential bid. But that was before the November 3 election&#8212;before Ossoff clobbered his Republican rival, Rep. Mike Collins, by 18 points. (In the lead-up to the election, most Democrats I spoke with expected Ossoff to win by five to 10 points.) Read more",
+   "published": "2026-12-30T19:51:08+00:00",
+   "link": "https://www.thefp.com/p/jon-ossoff-and-the-art-of-saying-president-2028-election",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "me-sen": [
+     "collins"
+    ],
+    "midterms": [
+     "midterm"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
+   "dek": "President Donald Trump has formally notified Congress of his military action in Cuba, calling airstrikes on a naval shipyard in Havana \"consistent with my responsibility to protect Americans and the United States' interests both at home and abroad and in furtherance of the United States' national security.\"",
+   "opening": "",
+   "published": "2026-12-30T19:47:30-05:00",
+   "link": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_bill_hr-119-11270": [
+     "national",
+     "security"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "states"
+    ],
+    "obj_congress_before-companies-congress-fears": [
+     "congress",
+     "security"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump's immigration crackdown goes beyond the border; legal victories could cement policy legacy",
+   "dek": "President Donald Trump&apos;s crackdown targeted cartels as CBP seized nearly 1 million pounds of drugs in fiscal year 2026, up 63% from Biden-era levels, the administration said.",
+   "opening": "President Donald Trump is taking his border crackdown beyond walls and deportations, targeting immigration loopholes and securing legal victories that could leave a lasting imprint on America's immigration system. Southwest border apprehensions have dropped roughly 95% from Biden-era levels, while the U.S. Border Patrol went an entire fiscal year with zero releases for the first time, according to administration figures provided to Fox News Digital. November marked 19 consecutive months of zero releases, a milestone the administration credits to sweeping changes in immigration policy and enforcement. TRUMP BORDER CRACKDOWN DRIVES ENCOUNTERS TO RECORD OCTOBER LOW AS ZERO-RELEASE STREAK HITS 18 MONTHS, DHS SAYS Behind those numbers is a broader effort to dismantle policies that the Trump administration argues fueled mass illegal immigration, from ending catch and release to cracking down on fraudulent asylum claims and imposing billions of dollars in civil fines. Rather than relying on Congress to pass new immigration legislation, Trump used existing federal authority to overhaul border enforcement beginning on his first day back in office. HOUSE REPUBLICANS MOVE TO MAKE TRUMP'S BORDER POLICIES PERMANENT \"We just needed a new president that had the will to do it,\" a source familiar with the administration's border security efforts told Fox News Digital. The crackdown has extended to immigration attorneys accused of facilitating asylum fraud, with the administration assessing hu",
+   "published": "2026-12-30T19:11:42-05:00",
+   "link": "https://www.foxnews.com/politics/trumps-immigration-crackdown-goes-beyond-border-legal-victories-could-cement-policy-legacy",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "dollar": [
+     "dollar"
+    ],
+    "obj_congress_benefit-changing-congress-life": [
+     "congress",
+     "sweeping"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "first"
+    ],
+    "obj_congress_advanced-allowing-china-chips": [
+     "congress",
+     "loopholes"
+    ],
+    "obj_afederal_back-bid-conviction-court": [
+     "back",
+     "fraud"
+    ],
+    "obj_congress_before-companies-congress-fears": [
+     "congress",
+     "security"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "“R*tards!” AI Exec CAUGHT in Profane Anti-Human Tirade",
+   "dek": "Krystal and Garrison Lovely meet to discuss a META executive caught in an anti-human tirade at a private meeting along with other AI news updates. Sign up for a PREMIUM Breaking Points subscriptions for full early access to uncut shows and LIVE AMAs with the hosts every week: https://breakingpoints.supercast.com/ Merch Store: https://shop.breakingpoints.com/ To listen to Breaking Points as a podcast, check them out on Apple and Spotify Apple: https://podcasts.apple.com/us/podcast/breaking-points-with-krystal-and-saagar/id1570045623 Spotify: https://open.spotify.com/show/4Kbsy61zJSzPxNZZ3PKbXl ",
+   "opening": "",
+   "published": "2026-12-30T19:06:31+00:00",
+   "link": "https://www.youtube.com/watch?v=xFW_WElDQho",
+   "videoId": "xFW_WElDQho",
+   "publication": "breaking-points",
+   "source": "breaking-points",
+   "station": "LP+RP",
+   "matched": {
+    "obj_afederal_100k-access-charge-early": [
+     "early",
+     "access"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Goddamn, we’re losing the war with Iran so bad, it converted Japan to Islam #dailyshow",
+   "dek": "",
+   "opening": "",
+   "published": "2026-12-30T19:00:30+00:00",
+   "link": "https://www.youtube.com/shorts/YGm1BdVoNR4",
+   "videoId": "YGm1BdVoNR4",
+   "publication": "daily-show",
+   "source": "daily-show",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-war": [
+     "war with iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump convenes national security meeting at Mar-a-Lago to weigh Iran move",
+   "dek": "President Donald Trump is meeting with Cabinet members at Mar-a-Lago to discuss Iran.",
+   "opening": "President Donald Trump convened a Cabinet-level meeting with his national security team at Mar-a-Lago on Wednesday evening to discuss the path forward on Iran , Fox News correspondent Steve Harrigan reported on \"Special Report with Bret Baier.\" Two days after striking Cuba, National Security Council officials and aides gathered on site to discuss possible military options against Iran. Vice President JD Vance met with top Israeli officials Tuesday in Cincinnati before Wednesday's meeting in Palm Beach, Fla. TRUMP SAYS US HAS 'CHANCE TO FREE CUBA' AS HE WARNS IRAN IS 'TREADING ON VERY DANGEROUS TERRITORY' According to the president's schedule, Trump was set to participate in two policy meetings on Wednesday. According to Reuters , one source said that the high-level meeting could have also included discussions on Cuba. On Iran, the president has warned repeatedly that he could renew military operations against Iran after weeks of efforts to tighten economic pressure on Tehran, the outlet said. This is a developing story. Please check back for updates.",
+   "published": "2026-12-30T18:45:09-05:00",
+   "link": "https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran",
+     "tehran"
+    ],
+    "obj_bill_hr-119-11270": [
+     "national",
+     "security"
+    ],
+    "obj_thepresi_designates-massacre-monument-national": [
+     "site",
+     "national"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
+   "dek": "In our news wrap Wednesday, Ukraine and Russia swapped an additional 350 prisoners each ahead of a second holiday ceasefire, a federal judge says President Trump likely violated the Constitution by selling a subscription service giving early access to his social media posts and Google says code for its Gemini 4 AI models was stolen in an attack on Christmas Eve and Christmas Day.",
+   "opening": "",
+   "published": "2026-12-30T18:40:09-05:00",
+   "link": "https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_afederal_100k-access-charge-early": [
+     "judge",
+     "early",
+     "access",
+     "posts",
+     "likely"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+   "dek": "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why.",
+   "opening": "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why. (Image credit: Roberto E. Rosales)",
+   "published": "2026-12-30T17:44:09-05:00",
+   "link": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_x_abuse-advice-child-convicted": [
+     "convicted",
+     "abuse"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Regime Change in Cuba Just Got Harder",
+   "dek": "",
+   "opening": "",
+   "published": "2026-12-30T17:22:42-05:00",
+   "link": "https://www.theatlantic.com/ideas/2026/12/trump-cuba-diplomacy/689994/?utm_source=feed",
+   "videoId": null,
+   "publication": "atlantic",
+   "source": "atlantic",
+   "station": "LI",
+   "matched": {
+    "iran-strikes": [
+     "regime change"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "'Surrender? Never': Defiant Cuban dictator mocks Trump, claims US bombed 'pots and pans'",
+   "dek": "Cuban President Miguel Díaz-Canel says the Havana strikes stoked anti-imperialist feelings, dismissing Trump&apos;s drone threat claims as ridiculed by experts.",
+   "opening": "Cuban President Miguel Díaz-Canel lashed out Wednesday against the Trump administration, vowing in a defiant state radio broadcast that his communist-led island will never submit to American pressure after Monday’s predawn U.S. airstrikes on Havana. Speaking on Cuba’s state-run Radio Rebelde program \"Criterio Compartido,\" Díaz-Canel brushed off Washington’s justification for the military operation while declaring the strikes have only strengthened national unity and stoked \"anti-imperialist feelings\" among the Cuban people. The defiant interview aired just hours after President Donald Trump said the U.S. was holding \"extremely good talks\" with Cuban figures. TRUMP’S WARNING SHOT: WILL CUBA’S MILITARY TURN AGAINST THE REIGNING COMMUNIST REGIME? \"We are not prepared to be branded cowards, much less to surrender and kneel before the empire,\" Díaz-Canel said, according to reports . The Cuban leader’s remarks came two days after U.S. F-35 fighter jets launched an attack on Havana Harbor , dropping 32 precision-guided bombs on a naval shipyard and military facilities. Trump said Monday the operation destroyed aerial and amphibious drones \"that could directly threaten the United States,\" and U.S. officials released photographs of the weaponry. In his first radio interview since the strikes, Díaz-Canel rejected the administration’s claims, saying the drone photos shown by U.S. officials had been \"ridiculed by experts from the whole world\" and arguing the weaponry was largely harmless",
+   "published": "2026-12-30T17:21:33-05:00",
+   "link": "https://www.foxnews.com/world/surrender-never-defiant-cuban-dictator-mocks-trump-claims-us-bombed-pots-pans",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "hours",
+     "first"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93",
+   "dek": "Ms. Lee searched for decades for the son who was taken from her at a convent, one of many such homes where young unwed mothers were separated from their children. Her story inspired a film.",
+   "opening": "",
+   "published": "2026-12-30T17:00:40+00:00",
+   "link": "https://www.nytimes.com/2026/12/30/world/europe/philomena-lee-dead-ireland-adoption.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_x_about-died-film-inspired": [
+     "philomena",
+     "inspired",
+     "film"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The LASTING IMPACT Of Iran Contra DECADES LATER",
+   "dek": "Ryan and Emily are joined by Christian Parenti to discuss the lasting impact of Iran Contra. Christian Parenti: https://www.amazon.com/stores/author/B001HD1LJS Sign up for a PREMIUM Breaking Points subscriptions for full early access to uncut shows and LIVE AMAs with the hosts every week: https://breakingpoints.supercast.com/ Merch Store: https://shop.breakingpoints.com/ To listen to Breaking Points as a podcast, check them out on Apple and Spotify Apple: https://podcasts.apple.com/us/podcast/breaking-points-with-krystal-and-saagar/id1570045623 Spotify: https://open.spotify.com/show/4Kbsy61zJS",
+   "opening": "",
+   "published": "2026-12-30T17:00:33+00:00",
+   "link": "https://www.youtube.com/watch?v=IZYfQiNR2sg",
+   "videoId": "IZYfQiNR2sg",
+   "publication": "breaking-points",
+   "source": "breaking-points",
+   "station": "LP+RP",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_afederal_100k-access-charge-early": [
+     "early",
+     "access"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Pope faces backlash over Cuba remarks as critics spotlight slaughtered Christians",
+   "dek": "Pope Leo XIV urged peace after President Trump&apos;s Cuba strikes, but critics say he ignored the beheading of 34 Christians in Mozambique before Christmas.",
+   "opening": "Pope Leo XIV is facing criticism after calling for peace following President Donald Trump's military strikes on Cuba without mentioning the reported massacre of 34 Christians by Islamic extremists in Mozambique just days before Christmas. The first American-born pope called Wednesday for peace between the United States and the communist-run island, drawing outrage from critics who accused the pontiff of failing to speak up for persecuted members of his own faith. \"What about entire Christian populations being wiped out in Africa, the 34 Catholic men beheaded in Mozambique? Countless others kidnapped and tortured?\" Fox News host Laura Ingraham wrote on X. POPE WELCOMES CHRISTMAS CEASEFIRE IN UKRAINE, CUBA PRISONER RELEASE IN PRE-HOLIDAY ADDRESS Fox News contributor Raymond Arroyo echoed those concerns. \"This is horrific. The Pope has spoken out on Cuba/US relations, but nothing on this attack in Mozambique,\" Arroyo wrote. \"Like China, some parts of the world, and the suffering faithful there are simply ignored by the Vatican.\" The backlash came as both the U.S. State Department and the United Nations condemned the violence in Mozambique and called for those responsible to be brought to justice. \"The killing of innocent Christians around the world must end, and we call on the Government of Mozambique to investigate and bring the perpetrators to justice,\" the State Department's Bureau of African Affairs said Wednesday. In a post on X, Pope Leo said he was following developments ",
+   "published": "2026-12-30T16:33:28-05:00",
+   "link": "https://www.foxnews.com/world/pope-faces-backlash-over-cuba-remarks-critics-spotlight-slaughtered-christians",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "states"
+    ],
+    "obj_thepresi_550-become-bill-china": [
+     "china",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "NATO ally reveals how it stops Russian hackers cold, warns US not to wait for an attack",
+   "dek": "Latvia&apos;s defense ministry says proactive threat hunting and NATO cooperation helped the Baltic state repel hundreds of Russian-linked website attacks.",
+   "opening": "Latvia is relying on proactive cyber defenses and international alliances to counter probing from nations such as Russia and China after the Baltic state fended off hundreds of website attacks in recent months. Airis Rikveilis, state secretary of Latvia’s Ministry of Defense, said connectivity and 5G infrastructure are both tied to national security , prompting most of the country’s private telecom companies to partner with the ministry on certain projects. National security extends well beyond traditional military affairs, Rikveilis told Fox News Digital, following months in which those attacks, linked to Russian hackers, failed to cause any security breaches. RUSSIA PREPARING HYBRID ATTACKS ON NATO'S EASTERN FLANK, INTELLIGENCE WARNS \"Nobody should wait for an incident to occur,\" Rikveilis said. \"Here in Latvia, I think we prioritize a very proactive threat-countering, and we don’t wait for reactive responses. And that, that is how we work, within the country, how we work with our Lithuanian and Estonian colleagues, and also within NATO and the European Union.\" Despite efforts by Russia and, China to an extent, to penetrate government systems, target private networks and steal data, Latvia remains resolute, Rikveilis said, affirming that the country will continue strengthening its defenses without allowing foreign threats to alter its citizens’ way of life. NATO'S EASTERN FLANK RACES TO REARM AS TRUMP PRESSURE EXPOSES WESTERN EUROPE'S DEFENSE GAP \"We’ll be better tomorrow t",
+   "published": "2026-12-30T16:05:45-05:00",
+   "link": "https://www.foxnews.com/world/nato-ally-reveals-how-stops-russian-hackers-cold-warns-us-not-wait-attack",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "ghost-fleet": [
+     "uani"
+    ],
+    "obj_bill_hr-119-11270": [
+     "national",
+     "security"
+    ],
+    "obj_bill_s-119-4784": [
+     "national",
+     "defense"
+    ],
+    "obj_thepresi_550-become-bill-china": [
+     "china",
+     "news"
+    ],
+    "obj_congress_before-companies-congress-fears": [
+     "companies",
+     "security"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Bloomberg Surveillance 12/30/2026",
+   "dek": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day than \"Bloomberg Surveillance.\" Chapters: 00:00 AI Security Fears, Cuba Tensions and Fed Rate Bets 04:03 2027 Could Be Good, But Not Great for Stocks — Kevin Mahn, Hennion & Walsh Asset Management 17:18 More Cuba Strikes Possible, Full-Scale War Unlikely — Jeannette Lowe, Baird Strategas 40:30 High Yields Reward Bond Investors Despite Fed Risks — JoAnne Bianco, BondBloxx 53:17 T",
+   "opening": "",
+   "published": "2026-12-30T15:58:59+00:00",
+   "link": "https://www.youtube.com/watch?v=JU2a9g8xR-4",
+   "videoId": "JU2a9g8xR-4",
+   "publication": "surveillance",
+   "source": "surveillance",
+   "station": "RI",
+   "matched": {
+    "obj_congress_before-companies-congress-fears": [
+     "leaders",
+     "security",
+     "fears"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "South Asians to take elected offices across the U.S. in the new year, a first in some states",
+   "dek": "After emerging victorious from a midterm reelection campaign, Michigan state Rep. Ranjeev Puri helped light two golden oil lamps to celebrate Diwali in the state's Capitol building. A crowd, largely clad in sparkling South Asian formalwear, clapped and cheered when Puri spoke at the event honoring the festival of lights celebrated by Hindus, Sikhs, Jains and Buddhists around the world.",
+   "opening": "",
+   "published": "2026-12-30T15:33:39-05:00",
+   "link": "https://www.pbs.org/newshour/politics/south-asians-to-take-elected-offices-across-the-u-s-in-the-new-year-a-first-in-some-states",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "UN enters 2027 in uncharted waters with a caretaker chief and deeply divided major powers",
+   "dek": "The United Nations rumbles into 2027 navigating unexplored waters, led by a caretaker secretary-general for the first time in 65 years because of the deadlock of major powers whose deepening divisions have raised serious questions about the global organization's future.",
+   "opening": "",
+   "published": "2026-12-30T14:40:00-05:00",
+   "link": "https://www.pbs.org/newshour/world/un-enters-2027-in-uncharted-waters-with-a-caretaker-chief-and-deeply-divided-major-powers",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "years"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Snapchat parent agrees to pay up to $500M, add youth safety controls in multistate settlement",
+   "dek": "Snapchat’s parent company will pay about $350 million—and up to $500 million if more states join—and roll out time limits and quiet hours for teens.",
+   "opening": "Snap Inc., the parent company of Snapchat , has agreed to pay up to $500 million and introduce new safety and parental control features as part of a settlement with dozens of states amid allegations that the app was designed to be addictive to users. Under the agreement, Snap will make the payment in eight installments over eight years, beginning with the settlement’s effective date, with subsequent payments due every Jan. 30 starting in 2028. The company will pay about $350 million to the 39 states, territories and Washington, D.C., though the payout will rise to about $500 million if all remaining U.S. states and territories join the agreement. States may use the funds to support initiatives such as the 988 Suicide &amp; Crisis Lifeline, youth mental health programs, after-school and summer programs, digital literacy education, and grants to school districts. NEW YORK HIT WITH LAWSUIT OVER STATE'S NEW SOCIAL MEDIA WARNING LABEL LAW \"Today’s agreement introduces stronger protections for teens and more control for parents,\" said Zachary Briers, general counsel of Snap Inc. \"We’re grateful to the bipartisan group of Attorneys General for working with us to reach this agreement. We will continue working with additional states in the new year, including those with incoming Attorneys General, to extend these protections nationwide.\" As part of the settlement, which still requires court approval , Snap will introduce stronger protections and parental controls, including time limit",
+   "published": "2026-12-30T13:55:30-05:00",
+   "link": "https://www.foxbusiness.com/technology/snapchat-parent-agrees-pay-up-500m-add-youth-safety-controls-multistate-settlement",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "years",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "NYPD chief: Iran war keeps 'threat environment' high ahead of Times Square New Year’s Eve celebration",
+   "dek": "New York City officials say no credible threats loom over the Times Square New Year&apos;s Eve ball drop, citing a heightened environment from the Iran war.",
+   "opening": "There are \"no credible threats\" to New York City's New Year's Eve ball drop event, city officials said Wednesday, but warned the threat environment that began in early 2026 from President Donald Trump's actions on Iran is still ongoing. \"At this time, there are no specific, credible threats to the Times Square New Year’s Eve celebration, but the threat environment remains heightened since the onset of hostilities in Iran, and tomorrow there will be a massive NYPD presence in and around Times Square,\" New York City Police Commissioner Jessica Tisch said, speaking during a press conference at One Police Plaza alongside Mayor Zohran Mamdani, to detail security plans for the roughly 1 million revelers expected in Midtown Manhattan. FORMER NYPD JOINT TERRORISM TASK FORCE MEMBER DETAILS ‘PROPER STEPS’ FOR SAFETY AT CHRISTMAS, NEW YEAR EVENTS \"There are no known specific or credible threats towards our city at this moment, but as with every year, there will be a sizable NYPD presence with thousands of officers deployed throughout Midtown Manhattan,\" Mamdani said. \"I want to encourage every person planning on traveling to Times Square to rely on public transit.\" Reporters pressed Tisch on why her prepared remarks centered on Iran rather than this week's U.S. military strike on Cuba, which the Trump administration predicated on the threat of Cuban drone weapons. The police commissioner told reporters that she \"can't think of anything specific\" that has changed in the city's security p",
+   "published": "2026-12-30T13:23:10-05:00",
+   "link": "https://www.foxnews.com/politics/nypd-chief-iran-war-keeps-threat-environment-high-ahead-times-square-new-years-eve-celebration",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-war": [
+     "iran war"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "As Democrats vow to investigate Trump, here's what Congress can and can't do",
+   "dek": "Starting in January 2027, the new Democratic majority in Congress will be able to use its oversight powers.",
+   "opening": "",
+   "published": "2026-12-30T12:32:52-05:00",
+   "link": "https://www.pbs.org/newshour/politics/as-democrats-vow-to-investigate-trump-heres-what-congress-can-and-cant-do",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_congress_approval-congress-extension-final": [
+     "powers",
+     "congress"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump speaks with Putin as Russia and Ukraine begin massive New Year prisoner swap",
+   "dek": "Donald Trump says Vladimir Putin wants peace as Russia and Ukraine begin a 1,404-prisoner exchange timed to the 48-hour New Year&apos;s ceasefire.",
+   "opening": "President Donald Trump said Wednesday that he spoke with Russian President Vladimir Putin about the war in Ukraine, saying he believes the Russian leader wants to bring the nearly five-years-long conflict to an end. Trump said that Russia and Ukraine will go forward with the second phase of a planned prisoner exchange on Thursday , which marks the beginning of the 48-hour New Year's ceasefire. In total, 1,404 prisoners will be swapped, with each side receiving 702 captives, Trump said. \"I am happy to report that this will all be done, prior to the New Year, so that everyone, who has suffered so much, can be home with their families,\" Trump wrote in a Truth Social post. \"I get the strong feeling that President Putin would like to end the War, and see PEACE! Likewise, the European Leaders would like to see Peace — That is a powerful combination!\" KUSHNER ENTERS UKRAINE PEACE TALKS AS TRUMP EYES SECURING SAFEGUARDS AGAINST ANOTHER RUSSIAN INVASION Shortly after Trump's announcement, the first phase of this swap began in Belarus , with each side receiving 350 prisoners — likely the first half of the 702 per side referenced by the president — according to Russia's Defense Ministry. Ukrainian President Volodymyr Zelenskyy posted photos on social media of some of the released Ukrainian POWs. He said they were part of the Land Forces, the largest branch of Ukraine's military, the Territorial Defense Forces, the navy, the State Border Guard Service and the National Guard. \"They defend",
+   "published": "2026-12-30T12:30:37-05:00",
+   "link": "https://www.foxnews.com/politics/trump-speaks-putin-russia-ukraine-massive-new-year-prisoner-swap",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "years"
+    ],
+    "obj_bill_s-119-4784": [
+     "national",
+     "defense"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Millions of Americans to get a pay bump in days — states with minimum wage increases for 2027",
+   "dek": "An Economic Policy Institute analysis finds 16 states raising minimum wages Jan. 1, 2027, boosting pay for 6.6 million workers by an average $645 a year.",
+   "opening": "More than a dozen states are set to raise their minimum wages starting in the new year, giving a pay boost to millions of American workers, a new analysis finds. A report by the Economic Policy Institute found that over 6.6 million workers will be in line for pay increases when 16 states raise their minimum wages on Jan. 1 to account for annual adjustments for inflation, new laws or other regular changes. The increases range from 26 cents an hour in Nebraska to $1.27 an hour in Michigan. EPI's analysis noted that 2026 was the first year in which more workers lived in states with a minimum wage of at least $15 an hour than in states at the federal minimum of $7.25 an hour. AI BOOM AND CONSUMER SPENDING TO DRIVE STEADY US GROWTH THROUGH 2029, CBO SAYS The report also estimated that the total earnings boost will amount to nearly $4.3 billion, while impacted workers will see an average increase in annual income of about $645. However, in states like Michigan and Rhode Island with relatively larger jumps in the minimum wage for 2027, workers could see their pay rise by up to $900 a year. FED CHAIR KEVIN WARSH SAYS RATE HIKE AIMS TO PROTECT AMERICANS' BUYING POWER While most of the minimum wage increases are taking effect on Jan. 1, Alaska, Oregon and Washington, D.C., will raise their minimum wages starting in July. Alaska's will rise to $15 an hour, while the Oregon and D.C. minimum wages are to be determined based on upcoming inflation data. FEDERAL RESERVE RAISES KEY INTEREST R",
+   "published": "2026-12-30T12:24:28-05:00",
+   "link": "https://www.foxbusiness.com/economy/millions-americans-get-pay-bump-days-states-minimum-wage-increases-2027",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "fed": [
+     "rate hike",
+     "warsh"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "states"
+    ],
+    "obj_x_148-coaches-fbs-fired": [
+     "report",
+     "million"
+    ],
+    "obj_thepresi_2042-ban-cars-chinese": [
+     "through",
+     "least"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump’s Cuba strikes fuel Kim Jong Un’s case for expanding North Korea’s nuclear arsenal",
+   "dek": "Kim Jong Un vowed to expand North Korea&apos;s nuclear arsenal, citing U.S. strikes on Cuba as proof that only nuclear weapons states can deter Washington.",
+   "opening": "North Korean leader Kim Jong Un is using President Donald Trump’s military strikes on Cuba, as well as recent escalations in Iran and Venezuela, as justification to expand his country’s nuclear arsenal. Kim said the U.S. military activity underscores the importance of Pyongyang's nuclear deterrent, North Korean state media reported Wednesday, according to The Associated Press. He pledged to \"permanently cement\" his country's status as a nuclear weapons state, arguing that its growing military capabilities would protect it from similar American military action. Speaking Tuesday before North Korea's Supreme People's Assembly, Kim condemned the U.S. strikes on Cuba as the latest example of Washington's \"tyrannical and outrageous\" use of military force against sovereign nations. KIM JONG UN'S NUCLEAR BUILDUP SPARKS 'SERIOUS CONCERN' AHEAD OF TRUMP-XI-PUTIN SUMMIT \"Sovereignty is only conditional with countries that cannot make an aggressor pay an unbearable price,\" Kim was quoted as saying by the North's official Korean Central News Agency. \"Only countries with sufficient retaliatory capabilities can exercise the right of preemption,\" he continued, according to the report. \"We have more than enough capabilities to prove this, and also the will to put them into action.\" Kim said North Korea had expanded its deployment of intercontinental ballistic missiles this year and announced that two newly formed strategic missile units would enter combat alert status in January 2027. His rem",
+   "published": "2026-12-30T11:04:25-05:00",
+   "link": "https://www.foxnews.com/world/trumps-cuba-strikes-fuel-kim-jong-uns-case-expanding-north-koreas-nuclear-arsenal",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "venezuela": [
+     "venezuela"
+    ],
+    "obj_afederal_638-court-pause-supreme": [
+     "washington",
+     "supreme"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Florida readies pardon-proof Raúl Castro case if brought to US, probes DSA-Cuba ties",
+   "dek": "James Uthmeier says a Florida murder warrant against Raul Castro blocks any presidential pardon as Trump&apos;s Cuba strikes hit missile sites near Key West.",
+   "opening": "Florida Attorney General James Uthmeier told Fox News Digital on Monday that the state is ready to prosecute former Cuban dictator Raúl Castro on an existing murder warrant — and potentially additional state crimes — if President Donald Trump’s strikes open a path to bring him to U.S. soil. The warning comes as Uthmeier’s office also probes alleged financial ties between the Havana regime and the Democratic Socialists of America, outlining parallel state efforts aimed at ensuring no future president can wipe away Castro’s case with a pardon or clemency. \"We both have the federal and state charges [against Castro], and the state charges, of course, would be immune from any possible pardon or clemency that a future Democrat president may want to grant,\" Uthmeier told Fox News Digital, as several lawmakers, including Sens. Adam Schiff, D-Calif., and Bill Cassidy, R-La., and Rep. Pramila Jayapal, D-Wash., questioned the strikes, saying the offshore ally of the U.S.’s biggest adversaries poses no threat to the homeland. TRUMP’S CUBA STRIKE DRAWS BATTLE LINES BETWEEN ANTI-REGIME LAWMAKERS AND GROWING NUMBER OF DEMOCRATS \"We're ready to proceed. That's not just hot air. We've been building a case. We have the evidence. We have witness testimony,\" Uthmeier said. The warrant stems from a 1996 incident in which Castro, 95, allegedly oversaw the chain of command that fired air-to-air missiles at civilian humanitarian aircraft. The three unarmed U.S. craft tied to the humanitarian group ",
+   "published": "2026-12-30T10:56:51-05:00",
+   "link": "https://www.foxnews.com/politics/florida-readies-pardon-proof-raul-castro-case-brought-us-probes-dsa-cuba-ties",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_against-alleged-charged-companies": [
+     "alleged",
+     "group"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Schumer snubs El-Sayed, gives Fetterman key position the incoming Dem wanted",
+   "dek": "Chuck Schumer passed over Abdul El-Sayed for the Senate Foreign Relations Committee, giving John Fetterman the coveted seat amid a deepening rift.",
+   "opening": "Sen.-elect Abdul El-Sayed , D-Mich., was left off the Senate Foreign Relations Committee when assignments were announced on Tuesday, while Sen. John Fetterman, D-Pa., was picked for the coveted foreign policy post. El-Sayed, who has been one of the party's sharpest critics of U.S. military aid to Israel, was shut out of a panel he had sought, explicitly expressing a desire during the campaign to have a voice in foreign policy decision-making in the upper chamber. Fetterman has been a staunch supporter of Israel in its conflict against Hamas since the Oct. 7, 2023, terror attacks. The high-profile personnel decision comes from incoming Senate Majority Leader Chuck Schumer , D-N.Y., who is navigating a deep intraparty rift over Israel and the Hamas-controlled Gaza Strip as he prepares to lead the new Democratic majority in his final term. Fetterman, who has grown increasingly vocal in his defense of Israel even as many Democratic voters have soured on the war in Gaza, threatened earlier this year to leave the party if it became \"anti-Israel.\" BATTLE LINES FORM AMONG SENATE DEMOCRATS AFTER RARE CONTESTED LEADERSHIP VOTE While campaigning in August, El-Sayed told \" The Breakfast Club \" of his top choices for committee assignments if elected. FETTERMAN WARNS THERE IS NO LONGER 'COMMON GROUND' WITH FAR-LEFT DEMOCRATS OVER ISRAEL \"Health, Education, Labor, and Pensions would be an obvious one,\" El-Sayed said, referring to the HELP committee he did get a seat on as a career healthcar",
+   "published": "2026-12-30T10:42:08-05:00",
+   "link": "https://www.foxnews.com/politics/schumer-snubs-el-sayed-gives-fetterman-key-position-incoming-dem-wanted",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_approval-congress-extension-final": [
+     "gives",
+     "final"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+   "dek": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
+   "opening": "",
+   "published": "2026-12-30T10:17:27+00:00",
+   "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Rescue Under Fire — John's Favorite Interview of 2026",
+   "dek": "For his favorite interview of the year, John revisits a conversation with Vietnam War veteran and Army helicopter pilot Art Jacobs. Jacobs recounts his experiences flying rescue missions under enemy fire, returning to combat after suffering multiple wounds, and navigating civilian life after seven years of military service. He also opens up about PTSD and survivor’s guilt, reflects on America’s involvement in Vietnam, and shares the lessons he hopes future generations will carry forward. Get the facts first with Morning Wire. Start your morning with 15 minutes of what matters — and none of wha",
+   "opening": "",
+   "published": "2026-12-30T09:30:10+00:00",
+   "link": "https://www.youtube.com/watch?v=xLgwOKt1iAs",
+   "videoId": "xLgwOKt1iAs",
+   "publication": "shapiro",
+   "source": "shapiro",
+   "station": "RP",
+   "matched": {
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "years"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Nikki Haley speaks out against Cuba strike, says GOP must 'focus on what makes our party strong'",
+   "dek": "Nikki Haley breaks with Donald Trump over his Cuba attack, calling the strikes unnecessary and urging sanctions on Russia and pushback on China instead.",
+   "opening": "Nikki Haley, President Donald Trump’s last standing rival during the 2024 GOP primary and a frequent critic ever since, broke with him again over his decision to attack Cuba on Monday. \"Right now we need to focus on what makes our party strong — limited government, transparency, and a robust national defense that puts Americans’ safety first,\" the former South Carolina governor wrote Tuesday on X. \"Vetoing Epstein transparency legislation, making concessions to China, funding pet projects, and striking Cuba without imminent threat are the opposite.\" Haley is taking the opposite stance on Cuba than she initially did with Trump's decision to launch strikes against Iran, calling that move \"courageous\" at the time. US LAUNCHES MILITARY OPERATION IN CUBA AFTER MONTHS OF TRUMP PRESSURE ON COMMUNIST REGIME In a subsequent post on X, Haley said she believed the Cuban people \"deserve to be free\" from the communist regime but called the U.S. strikes on the country \"unnecessary.\" \"The threat is from Russia and China’s support of Cuba. Deal with that by pushing back on China. Deal with that by putting sanctions back on Russia,\" she wrote, adding that she also supports \"severe sanctions\" on the Cuban government itself. Haley, who served as U.S. ambassador to the United Nations for almost two years during Trump's first term, said congressional Republicans must build on their recent rebukes of the president in order to have a chance at making gains in the 2028 election. TRUMP’S CUBA STRIKE ",
+   "published": "2026-12-30T08:58:19-05:00",
+   "link": "https://www.foxnews.com/politics/nikki-haley-speaks-out-against-cuba-strike-says-gop-must-focus-what-makes-party-strong",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "russia-sanctions": [
+     "sanction"
+    ],
+    "iran": [
+     "iran"
+    ],
+    "obj_thejusti_accuse-doj-epstein-exposing": [
+     "first",
+     "epstein"
+    ],
+    "obj_thepresi_becomes-doj-epstein-first": [
+     "first",
+     "epstein"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "first",
+     "years"
+    ],
+    "obj_bill_s-119-4784": [
+     "national",
+     "defense"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Democrats attack Trump over Cuba strike after Clinton, Obama, Biden also bypassed Congress",
+   "dek": "Donald Trump&apos;s Cuba strike on Truth Social claimed to target drones and missiles, but Chuck Schumer says the Gang of Eight was never briefed in advance.",
+   "opening": "President Donald Trump is facing pushback from Democrats over U.S. strikes on Cuba launched without congressional approval, though the party's last three presidents — Bill Clinton, Barack Obama and Joe Biden — each ordered military strikes under similar circumstances. Trump announced in a post on Truth Social Monday morning that the U.S. had conducted a \"precision strike\" in Havana, Cuba, to \"eliminate\" its offensive drone and missile program. Senate Minority Leader Chuck Schumer , D-N.Y., said Monday in an X post that the Gang of Eight, a bipartisan group of eight senior congressional leaders, was not informed about the military action in Cuba in advance. \"The Trump administration says the Gang of Eight was consulted ahead of time,\" Schumer said in the post. \"That is a lie. We were not. Americans cannot believe anything this administration says about this new, illegal war.\" HOUSE PASSES FOURTH IRAN WAR POWERS RESOLUTION IN EFFORT TO LIMIT TRUMP'S AUTHORITY Sen. John Curtis, R-Utah, said in a post on X that \"it is not only the constitutional standard for an administration to engage with Congress on military action — it produces better, more sustainable decisions for our national security.\" \"Congress must earnestly reassert its constitutional role in matters of war, and the White House would be wise to welcome it,\" he added. Sen. Tim Kaine, D-Va., similarly criticized the move in a social media post , saying \"Cuba does not pose an imminent threat\" against the U.S. \"We will not",
+   "published": "2026-12-30T08:00:42-05:00",
+   "link": "https://www.foxnews.com/politics/democrats-attack-trump-cuba-strike-clinton-obama-biden-bypassed-congress",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-war": [
+     "iran war"
+    ],
+    "war-powers": [
+     "war powers"
+    ],
+    "obj_bill_hr-119-11270": [
+     "national",
+     "security"
+    ],
+    "obj_congress_approval-congress-extension-final": [
+     "powers",
+     "congress",
+     "approval"
+    ],
+    "obj_congress_before-companies-congress-fears": [
+     "leaders",
+     "congress",
+     "security"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Democrats prepare to flex newfound power with threat to defund Trump's wars",
+   "dek": "Tim Kaine says war powers resolutions on Iran, Venezuela and Cuba will land on Donald Trump&apos;s desk as Congress wields its power of the purse.",
+   "opening": "Just off the Florida coast, President Donald Trump sealed the deal on what Democrats already wanted to do when they take control in the New Year: rein in his power. Democrats didn't need any more motivation to go after Trump after a two-year stretch when he and the administration ignored Congress to strike foreign adversaries or launch long-running conflicts. Now, they plan to handcuff his war authorities, drag in top administration officials for public hearings and use government funding as a blunt instrument to stop conflicts overseas. And they're going to do it as soon as the reins of power are handed over on Jan. 3, 2027. TRUMP’S CUBA STRIKE DRAWS BATTLE LINES BETWEEN ANTI-REGIME LAWMAKERS AND GROWING NUMBER OF DEMOCRATS Amid the volcanic eruption of outrage at Trump for dropping 32 precision-guided bombs on Cuban missile systems and drone facilities that the administration argued posed an imminent threat to the U.S., Sen. Tim Kaine, D-Va., laid out a roadmap that Democrats will follow starting Jan. 4. There will be war powers resolutions touching on Cuba, Iran, the strikes in Venezuela and strikes against drug boats in the Caribbean, which Kaine said he was confident would land on Trump's desk. Hearings with administration officials like Secretary of State Marco Rubio and Defense Secretary Pete Hegseth, along with Congress' strongest power, the power of the purse, will be used as a cudgel to rein in military operations that don't have congressional approval. \"You can be ",
+   "published": "2026-12-30T06:00:53-05:00",
+   "link": "https://www.foxnews.com/politics/democrats-prepare-flex-newfound-power-threat-defund-trump-wars",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "venezuela": [
+     "venezuela"
+    ],
+    "war-powers": [
+     "war powers"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "congress",
+     "running"
+    ],
+    "obj_congress_approval-congress-extension-final": [
+     "powers",
+     "congress",
+     "approval"
+    ],
+    "obj_thepenta_committee-hearing-hegseth-iran": [
+     "hegseth",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The cop killer, bombers and left-wing terrorists protected by Cuba",
+   "dek": "From the Weather Underground to the FALN, Cuba spent decades training and sheltering American radicals, a history Donald Trump cited in justifying strikes.",
+   "opening": "As the Cold War raged, Cuba was the front line of the global left’s assault on the United States — a fact that President Donald Trump alluded to Monday while trying to justify his recent strikes against the island nation. From harboring radicals convicted of killing police officers to training and supporting left-wing domestic terrorists, Cuba was a frequent source of frustration for the American national security establishment as it tried to maintain domestic stability and curb the spread of communism. That legacy, however, is far from a relic of the Cold War. To this day, scores of American left-wing activists travel to Cuba every year to receive ideological training from its communist regime, often defying U.S. travel bans to do so. \"For 70 years, the Cuban regime has backed brutal Marxist terrorist organizations across the Americas and provided a base for America’s enemies to surveil, undermine and attack our interests,\" Sen. Tim Sheehy, R-Mont., wrote following the attacks. \"With offensive strike capabilities now only 90 miles from our shores, it is high time we dealt with this threat.\" US LAUNCHES MILITARY OPERATION IN CUBA AFTER MONTHS OF TRUMP PRESSURE ON COMMUNIST REGIME Cuba’s desire to influence the United States through underhanded means dates back to the very beginning of communist rule on the island. In April 1960, a little over a year after Fidel Castro deposed the Batista regime, the Fair Play for Cuba Committee (FPCC) was founded in New York with funding from",
+   "published": "2026-12-30T06:00:12-05:00",
+   "link": "https://www.foxnews.com/politics/cop-killer-bombers-left-wing-terrorists-protected-cuba",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_bill_hr-119-11270": [
+     "national",
+     "security"
+    ],
+    "obj_congress_bill-congress-costs-delaying": [
+     "years",
+     "states"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Free speech, gun rights and healthcare praised by refugees who slammed leftists for oppressing those freedoms",
+   "dek": "Cuban exiles who fled on rafts slam leftists defending the regime&apos;s free healthcare and education, citing jailed dissidents and 70 years without elections.",
+   "opening": "Cuban exiles who fled the island on makeshift rafts criticized American leftists who defend the communist regime, arguing that its promises of free healthcare and education cannot excuse its suppression of political freedoms. Cuba has not held competitive, multiparty national elections since Fidel Castro's revolution in 1959. Human rights organizations have documented the imprisonment of hundreds of political dissidents and protesters, lengthy sentences for government critics, and cases of torture and other mistreatment in Cuban prisons. Internet access is available on the island, but the government restricts online expression through censorship, surveillance and website blocking. Civilian firearm ownership is also tightly regulated, with unauthorized possession carrying potential prison sentences. \"How great it must be to be a communist in a capitalist country. It’s easy to be one here. What’s not easy is to be a capitalist in a communist country,\" a former political prisoner who spent 18 years in a Cuban gulag told Fox News Digital. \"We should tell them that the reason people are thrown in jail there for saying communism is sh-t are not the sanctions . The sanctions aren’t the ones beating the Cuban people to death.\" ‘HYPOCRISY’ AND ‘DOUBLE STANDARD’ OF ‘NO KINGS’ AND FREE PALESTINE CROWD CALLED OUT BY DEMOCRAT VOTERS \"The blockade and genocide that Cuba has is called the tyrannical Castro communist regime,\" he continued. \"For almost 70 years, they have taken away the right",
+   "published": "2026-12-30T05:00:13-05:00",
+   "link": "https://www.foxnews.com/politics/free-speech-gun-rights-healthcare-praised-refugees-slammed-leftists-oppressing-freedoms",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "russia-sanctions": [
+     "sanction"
+    ],
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "thrown"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Over 1,000 small businesses ask new Democrat-led Congress for tariff relief",
+   "dek": "More than 1,000 small businesses have signed a letter to Democrats who will lead the next Congress to ask for relief from Trump administration tariffs.",
+   "opening": "More than 1,000 small businesses have signed a letter to Democrats who will lead the next Congress to ask for relief from Trump administration tariffs.",
+   "published": "2026-12-30T04:43:15-05:00",
+   "link": "https://www.npr.org/2026/12/30/nx-s1-6054015/over-1-000-small-businesses-ask-new-democrat-led-congress-for-tariff-relief",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "tariffs": [
+     "tariff"
+    ],
+    "obj_congress_000-ask-businesses-congress": [
+     "small",
+     "businesses",
+     "democrat",
+     "congress",
+     "tariff",
+     "relief"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Colorado's lone GOP congressional win could offer insight for future campaigns",
+   "dek": "Colorado's delegation will have just one Republican member in the new Congress. Rep. Jeff Hurd's reelection win offers a potential road map for his party's future campaigns.",
+   "opening": "Colorado's delegation will have just one Republican member in the new Congress. Rep. Jeff Hurd's reelection win offers a potential road map for his party's future campaigns.",
+   "published": "2026-12-30T04:42:00-05:00",
+   "link": "https://www.npr.org/2026/12/30/nx-s1-6085580/colorados-lone-gop-congressional-win-could-offer-insight-for-future-campaigns",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_congress_boebert-colorado-congress-lauren": [
+     "colorado",
+     "congress"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Resurfaced report exposes Cuba's decades-long US espionage, links to terror and guerrilla warfare",
+   "dek": "A State Department report claims Cuba ran espionage inside the United States for decades, citing ex-Ambassador Victor Manuel Rocha&apos;s espionage conviction.",
+   "opening": "A resurfaced State Department report detailing decades of Cuban abuses and subversion has drawn renewed scrutiny following Monday’s U.S. military operation that destroyed four military warehouse units in Havana, targeting what President Donald Trump described as Cuban offensive attack drones capable of threatening the United States. The July report, titled \"Cuba: The Capital of 21st Century Communism,\" details the regime’s history of promoting Marxism, backing armed movements and infiltrating capitalist nations through espionage. It resurfaced after the White House and the State Department’s assistant secretary for global affairs promoted it online following U.S. strikes that wiped out parts of the regime’s military arsenal. \"From Antifa to socialist groups, the most successful and enduring sphere of Cuba’s campaign against America has taken place on the ideological battlefront,\" the White House wrote in a social media post. The operation — in which U.S. aircraft dropped 32 precision-guided bombs without encountering return fire — was praised as \"a complete success\" by Trump and his administration, which said the strikes targeted Cuba’s \"offensive drone and missile program.\" Cuban President Miguel Díaz-Canel rejected the claim, calling the attack unjustified while acknowledging a strike hit a facility tied to the Revolutionary Armed Forces’ business system. 'I BLAME US': GOP VOWS TO FIGHT SOCIALISM IN CLASSROOMS WITH COMMUNIST REEDUCATION Leaders in the Cuban American communi",
+   "published": "2026-12-30T04:00:27-05:00",
+   "link": "https://www.foxnews.com/politics/resurfaced-report-exposes-cubas-decades-long-us-espionage-links-terror-guerrilla-warfare",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_about-conviction-elizabeth-fight": [
+     "what",
+     "fight",
+     "conviction"
+    ],
+    "obj_thepresi_act-benefits-ending-fight": [
+     "fight",
+     "military"
+    ]
+   },
+   "baseline": false
+  }
+ ],
+ "log": []
+}
