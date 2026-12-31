@@ -1,9 +1,9 @@
-# Newsroom digest — 2026-12-30
+# Newsroom digest — 2026-12-31
 
-Register: 324 objects · this scan: 2 new, 0 seen again, 0 returned.
+Register: 325 objects · this scan: 1 new, 0 seen again, 0 returned.
 
-## Queued for drafting (0)
-- (nothing cleared the bar)
+## Queued for drafting (1)
+- **Trump signs legislation to ban Chinese cars through at least 2042** — law · signed · holder: the President · formed 2026-12-31 · 5 outlets (peak 5) · `obj_thepresi_2042-ban-cars-chinese`
 
 ## Permanence breaks (went silent while unresolved)
 - none today
@@ -12,8 +12,7 @@ Register: 324 objects · this scan: 2 new, 0 seen again, 0 returned.
 - none today
 
 ## New objects (all)
-- **No new psychiatric exam for Lindsay Clancy before murder retrial , judge says** — ruling · ruled · holder: a federal court · formed 2026-12-30 · 11 outlets (peak 11) · `obj_afederal_before-clancy-exam-judge`
-- **Washington Supreme Court upholds pause on I - 638** — ruling · ruled · holder: a federal court · formed 2026-12-30 · 3 outlets (peak 3) · `obj_afederal_638-court-pause-supreme`
+- **Trump signs legislation to ban Chinese cars through at least 2042** — law · signed · holder: the President · formed 2026-12-31 · 5 outlets (peak 5) · `obj_thepresi_2042-ban-cars-chinese`
 
 ## Watching (84)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
