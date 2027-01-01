@@ -1,24 +1,20 @@
-# Newsroom digest — 2026-12-31
+# Newsroom digest — 2027-01-01
 
-Register: 336 objects · this scan: 7 new, 2 seen again, 0 returned.
+Register: 338 objects · this scan: 2 new, 0 seen again, 0 returned.
 
-## Queued for drafting (0)
-- (nothing cleared the bar)
+## Queued for drafting (2)
+- **California Supreme Court rejects Newsom death row move** — vote · voted · holder: a federal court · formed 2027-01-01 · 19 outlets (peak 19) · `obj_afederal_california-court-death-move`
+- **Trump hits Canada with 35 % auto tariffs . Americans are set to pay the price** — tariff/sanction · imposed · holder: the President · formed 2027-01-01 · 4 outlets (peak 4) · `obj_thepresi_americans-auto-canada-hits`
 
 ## Permanence breaks (went silent while unresolved)
-- none today
+- **DOJ seeks new judge in lawsuit over Trump DC projects** — suit · sued · holder: a federal court · formed 2026-12-27 · 6 outlets (peak 36) · `obj_afederal_doj-judge-lawsuit-projects` · silent 5d after 4 scans
 
 ## Returned after a break
 - none today
 
 ## New objects (all)
-- **Trump boosts tariff on autos from Canada to 35 % from 25 %** — tariff/sanction · imposed · holder: the President · formed 2026-12-31 · 6 outlets (peak 6) · `obj_thepresi_autos-boosts-canada-tariff`
-- **The U . S . raises tariffs on vehicles and auto parts from Canada to 35 %** — tariff/sanction · imposed · holder: ? · formed 2026-12-31 · 5 outlets (peak 5) · `obj_x_auto-canada-parts-raises`
-- **Trump hikes tariffs on Canadian cars to 35 %, reigniting trade war** — tariff/sanction · imposed · holder: the President · formed 2026-12-31 · 9 outlets (peak 9) · `obj_thepresi_canadian-cars-hikes-reigniting`
-- **Trump hits copper with a 15 % tariff** — tariff/sanction · imposed · holder: the President · formed 2026-12-31 · 8 outlets (peak 8) · `obj_thepresi_copper-hits-tariff-trump`
-- **Trump imposes 15 % tariff on refined copper imports from January 1 , plans 30 % hike in 2028** — tariff/sanction · imposed · holder: the President · formed 2026-12-31 · 3 outlets (peak 3) · `obj_thepresi_2028-copper-hike-imports`
-- **John Connolly Jr ., the ex - FBI agent convicted of tipping off Whitey Bulger , dies** — indictment · charged · holder: the Justice Department · formed 2026-12-31 · 10 outlets (peak 10) · `obj_thejusti_agent-bulger-connolly-convicted`
-- **GloRilla Indicted on Felony Drug Possession Charge for Weed** — indictment · charged · holder: ? · formed 2026-12-31 · 3 outlets (peak 3) · `obj_x_charge-drug-felony-glorilla`
+- **California Supreme Court rejects Newsom death row move** — vote · voted · holder: a federal court · formed 2027-01-01 · 19 outlets (peak 19) · `obj_afederal_california-court-death-move`
+- **Trump hits Canada with 35 % auto tariffs . Americans are set to pay the price** — tariff/sanction · imposed · holder: the President · formed 2027-01-01 · 4 outlets (peak 4) · `obj_thepresi_americans-auto-canada-hits`
 
 ## Watching (90)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
