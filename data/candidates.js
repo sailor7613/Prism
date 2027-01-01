@@ -1,15 +1,15 @@
 // Auto-generated — legislative: scripts/fetch-activity.js · news: scripts/fetch-news.js
-// 2027-01-01T07:18:30.533Z · 11 legislative + 6 news (GDELT, 3d)
+// 2027-01-01T17:37:50.186Z · 11 legislative + 5 news (GDELT, 3d)
 // Consumed by the admin-surface 📡 newsroom → PrismDB.importCandidates
 window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-221",
     "source": "legislative",
-    "ts": 1798787876221,
+    "ts": 1798825014875,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-221",
-      "salience": 0.778,
+      "salience": 0.776,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/221",
       "votes": [
         {
@@ -262,11 +262,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_s-119-4784",
     "source": "legislative",
-    "ts": 1798787876221,
+    "ts": 1798825014875,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "s-119-4784",
-      "salience": 0.769,
+      "salience": 0.767,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4784",
       "votes": [
         {
@@ -535,11 +535,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-2913",
     "source": "legislative",
-    "ts": 1798787876221,
+    "ts": 1798825014875,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-2913",
-      "salience": 0.763,
+      "salience": 0.761,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2913",
       "votes": [
         {
@@ -807,11 +807,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hjres-119-210",
     "source": "legislative",
-    "ts": 1798787876221,
+    "ts": 1798825014875,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hjres-119-210",
-      "salience": 0.736,
+      "salience": 0.734,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/210",
       "votes": [
         {
@@ -1062,11 +1062,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-213",
     "source": "legislative",
-    "ts": 1798787876221,
+    "ts": 1798825014875,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-213",
-      "salience": 0.728,
+      "salience": 0.726,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/213",
       "votes": [
         {
@@ -1318,11 +1318,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hjres-119-213",
     "source": "legislative",
-    "ts": 1798787876221,
+    "ts": 1798825014875,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hjres-119-213",
-      "salience": 0.705,
+      "salience": 0.703,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/213",
       "votes": [
         {
@@ -1565,11 +1565,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-204",
     "source": "legislative",
-    "ts": 1798787876221,
+    "ts": 1798825014875,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-204",
-      "salience": 0.683,
+      "salience": 0.681,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/204",
       "votes": [
         {
@@ -1810,11 +1810,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_s-119-4668",
     "source": "legislative",
-    "ts": 1798787876221,
+    "ts": 1798825014875,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "s-119-4668",
-      "salience": 0.669,
+      "salience": 0.667,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
       "votes": [
         {
@@ -2198,11 +2198,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-2347",
     "source": "legislative",
-    "ts": 1798787876221,
+    "ts": 1798825014875,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-2347",
-      "salience": 0.635,
+      "salience": 0.633,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
       "votes": [
         {
@@ -2725,11 +2725,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-11270",
     "source": "legislative",
-    "ts": 1798787876221,
+    "ts": 1798825014875,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-11270",
-      "salience": 0.534,
+      "salience": 0.533,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
       "votes": [
         {
@@ -3250,11 +3250,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-185",
     "source": "legislative",
-    "ts": 1798787876221,
+    "ts": 1798825014875,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-185",
-      "salience": 0.381,
+      "salience": 0.379,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/185",
       "votes": [
         {
@@ -3503,14 +3503,92 @@ window.PRISM_CANDIDATES = [
     "status": "new"
   },
   {
-    "cid": "cand_news_countries-cubans-deportation",
+    "cid": "cand_news_acting-ambassador-epa",
     "source": "news",
-    "ts": 1798787910530,
+    "ts": 1798825070184,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.842,
+      "salience": 0.786,
+      "articles": [
+        {
+          "title": "Trump : EPA Lee Zeldin will serve as acting ambassador to the UN",
+          "url": "https://www.wamc.org/news/2026-12-31/trump-epas-lee-zeldin-will-serve-as-acting-ambassador-to-the-un",
+          "domain": "wamc.org",
+          "seendate": "2027-01-01T01:00:00Z",
+          "image": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/97/90/2f21d0704b4a8dd082bf1a8d68cf/trump-un-ambassador-26365763707843.jpg"
+        },
+        {
+          "title": "EPA chief Lee Zeldin named acting U . S . ambassador to U . N ., replacing Mike Waltz",
+          "url": "https://www.cbsnews.com/news/lee-zeldin-acting-us-ambassador-un-replacing-mike-waltz/",
+          "domain": "cbsnews.com",
+          "seendate": "2027-01-01T00:15:00Z",
+          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/31/4f7377bf-f360-4031-adac-af10a69c6553/thumbnail/1200x630/d2226e31e30b6e6249f21dfd2477fcfd/gettyimages-2279099392.jpg"
+        },
+        {
+          "title": "Trump says EPA Lee Zeldin will serve as acting US ambassador to the UN",
+          "url": "https://www.wesh.com/article/trump-epa-lee-zeldin-acting-us-ambassador-un-mike-waltz/74824817",
+          "domain": "wesh.com",
+          "seendate": "2027-01-01T00:15:00Z",
+          "image": "https://kubrick.htvapps.com/htv-prod/images/4e2e5cac-d714-486a-9089-bc6c9c36dd16.jpg?crop=1.00xw%3A0.846xh%3B0%2C0.0409xh"
+        },
+        {
+          "title": "Trump says EPA Lee Zeldin will serve as acting US ambassador to the UN",
+          "url": "https://www.bostonglobe.com/2026/12/31/nation/trump-lee-zeldin-acting-un-ambassador/",
+          "domain": "bostonglobe.com",
+          "seendate": "2026-12-31T23:00:00Z",
+          "image": "https://bostonglobe-prod.cdn.arcpublishing.com/resizer/v2/Z4A45ZWZPSRAWTCBMRWWKRWV2M.jpg?auth=ca20d269e0c594f0e1a87636e35b99c0f6e853b3a4c42b68bf28c1b1b8f9a8f6"
+        },
+        {
+          "title": "Trump says EPA Lee Zeldin will serve as acting US ambassador to UN",
+          "url": "https://www.dailyherald.com/2026/12/31/trump-un-ambassador-lee-zeldin/",
+          "domain": "dailyherald.com",
+          "seendate": "2026-12-31T23:00:00Z",
+          "image": "https://www.dailyherald.com/wp-content/uploads/2026/12/AP26365763707843.jpg"
+        },
+        {
+          "title": "Trump says EPA Lee Zeldin will serve as acting US ambassador to the UN , replacing Mike Waltz",
+          "url": "https://www.ksat.com/news/politics/2026/12/31/trump-says-epas-lee-zeldin-will-serve-as-acting-us-ambassador-to-the-un-replacing-mike-waltz/",
+          "domain": "ksat.com",
+          "seendate": "2026-12-31T22:15:00Z",
+          "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/2E5I4G6FMJFT5CSAUKKDQU4JAQ.jpg?api_key=ksat_9a37fc89631abedf"
+        },
+        {
+          "title": "Trump says EPA Lee Zeldin will serve as acting US ambassador to UN",
+          "url": "https://www.orlandosentinel.com/2026/12/31/trump-un-ambassador-lee-zeldin/",
+          "domain": "orlandosentinel.com",
+          "seendate": "2026-12-31T22:15:00Z",
+          "image": "https://www.orlandosentinel.com/wp-content/uploads/2026/12/AP26365763707843.jpg"
+        },
+        {
+          "title": "Trump says EPA Zeldin will serve as acting US ambassador to the UN",
+          "url": "https://www.wsbradio.com/news/politics/trump-says-epas-lee/XSS73AWTIU7AZAQP7YZVJCXQBM/",
+          "domain": "wsbradio.com",
+          "seendate": "2026-12-31T22:15:00Z",
+          "image": "https://cmg-cmg-rd-20021-prod.cdn.arcpublishing.com/resizer/v2/https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fcmg%2FUUEDQLPFRA733LVLXTD5BC4KUE.jpg?auth=9698440cb530a79e6bd315d8a463499a9afec5e21b2f043f641dfce69da511ea&smart=true"
+        }
+      ]
+    },
+    "title": "Trump says EPA Lee Zeldin will serve as acting US ambassador to the UN",
+    "summary": "2027-01-01 wamc.org: Trump : EPA Lee Zeldin will serve as acting ambassador to the UN\n2027-01-01 cbsnews.com: EPA chief Lee Zeldin named acting U . S . ambassador to U . N ., replacing Mike Waltz\n2027-01-01 wesh.com: Trump says EPA Lee Zeldin will serve as acting US ambassador to the UN\n2026-12-31 bostonglobe.com: Trump says EPA Lee Zeldin will serve as acting US ambassador to the UN\n2026-12-31 dailyherald.com: Trump says EPA Lee Zeldin will serve as acting US ambassador to UN\n2026-12-31 ksat.com: Trump says EPA Lee Zeldin will serve as acting US ambassador to the UN , replacing Mike Waltz",
+    "framingDraft": null,
+    "suggestedAxes": null,
+    "prevalentAxisGuess": null,
+    "members": [],
+    "bills": [],
+    "fitness": null,
+    "status": "new"
+  },
+  {
+    "cid": "cand_news_countries-cubans-deportation",
+    "source": "news",
+    "ts": 1798825070185,
+    "raw": {
+      "method": "gdelt_docapi_v1",
+      "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
+      "timespan": "3d",
+      "salience": 0.777,
       "articles": [
         {
           "title": "Homan Threatens Deportation Of Cubans To Third Countries | News Radio 920 AM & 104 . 7 FM",
@@ -3611,12 +3689,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_congress-democrats-investigations",
     "source": "news",
-    "ts": 1798787910529,
+    "ts": 1798825070184,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.823,
+      "salience": 0.759,
       "articles": [
         {
           "title": "Democrats prepare to launch wide - ranging investigations when they take Congress",
@@ -3715,85 +3793,14 @@ window.PRISM_CANDIDATES = [
     "status": "new"
   },
   {
-    "cid": "cand_news_acting-ambassador-epa",
-    "source": "news",
-    "ts": 1798787910529,
-    "raw": {
-      "method": "gdelt_docapi_v1",
-      "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
-      "timespan": "3d",
-      "salience": 0.796,
-      "articles": [
-        {
-          "title": "Trump : EPA Lee Zeldin will serve as acting ambassador to the UN",
-          "url": "https://www.wamc.org/news/2026-12-31/trump-epas-lee-zeldin-will-serve-as-acting-ambassador-to-the-un",
-          "domain": "wamc.org",
-          "seendate": "2027-01-01T01:00:00Z",
-          "image": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/97/90/2f21d0704b4a8dd082bf1a8d68cf/trump-un-ambassador-26365763707843.jpg"
-        },
-        {
-          "title": "EPA chief Lee Zeldin named acting U . S . ambassador to U . N ., replacing Mike Waltz",
-          "url": "https://www.cbsnews.com/news/lee-zeldin-acting-us-ambassador-un-replacing-mike-waltz/",
-          "domain": "cbsnews.com",
-          "seendate": "2027-01-01T00:15:00Z",
-          "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/31/4f7377bf-f360-4031-adac-af10a69c6553/thumbnail/1200x630/d2226e31e30b6e6249f21dfd2477fcfd/gettyimages-2279099392.jpg"
-        },
-        {
-          "title": "Trump says EPA Lee Zeldin will serve as acting US ambassador to the UN",
-          "url": "https://www.bostonglobe.com/2026/12/31/nation/trump-lee-zeldin-acting-un-ambassador/",
-          "domain": "bostonglobe.com",
-          "seendate": "2026-12-31T23:00:00Z",
-          "image": "https://bostonglobe-prod.cdn.arcpublishing.com/resizer/v2/Z4A45ZWZPSRAWTCBMRWWKRWV2M.jpg?auth=ca20d269e0c594f0e1a87636e35b99c0f6e853b3a4c42b68bf28c1b1b8f9a8f6"
-        },
-        {
-          "title": "Trump says EPA Lee Zeldin will serve as acting US ambassador to UN",
-          "url": "https://www.dailyherald.com/2026/12/31/trump-un-ambassador-lee-zeldin/",
-          "domain": "dailyherald.com",
-          "seendate": "2026-12-31T23:00:00Z",
-          "image": "https://www.dailyherald.com/wp-content/uploads/2026/12/AP26365763707843.jpg"
-        },
-        {
-          "title": "Trump says EPA Lee Zeldin will serve as acting US ambassador to the UN , replacing Mike Waltz",
-          "url": "https://www.ksat.com/news/politics/2026/12/31/trump-says-epas-lee-zeldin-will-serve-as-acting-us-ambassador-to-the-un-replacing-mike-waltz/",
-          "domain": "ksat.com",
-          "seendate": "2026-12-31T22:15:00Z",
-          "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/2E5I4G6FMJFT5CSAUKKDQU4JAQ.jpg?api_key=ksat_9a37fc89631abedf"
-        },
-        {
-          "title": "Trump says EPA Lee Zeldin will serve as acting US ambassador to UN",
-          "url": "https://www.orlandosentinel.com/2026/12/31/trump-un-ambassador-lee-zeldin/",
-          "domain": "orlandosentinel.com",
-          "seendate": "2026-12-31T22:15:00Z",
-          "image": "https://www.orlandosentinel.com/wp-content/uploads/2026/12/AP26365763707843.jpg"
-        },
-        {
-          "title": "Trump says EPA Zeldin will serve as acting US ambassador to the UN",
-          "url": "https://www.wsbradio.com/news/politics/trump-says-epas-lee/XSS73AWTIU7AZAQP7YZVJCXQBM/",
-          "domain": "wsbradio.com",
-          "seendate": "2026-12-31T22:15:00Z",
-          "image": "https://cmg-cmg-rd-20021-prod.cdn.arcpublishing.com/resizer/v2/https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fcmg%2FUUEDQLPFRA733LVLXTD5BC4KUE.jpg?auth=9698440cb530a79e6bd315d8a463499a9afec5e21b2f043f641dfce69da511ea&smart=true"
-        }
-      ]
-    },
-    "title": "Trump says EPA Lee Zeldin will serve as acting US ambassador to the UN",
-    "summary": "2027-01-01 wamc.org: Trump : EPA Lee Zeldin will serve as acting ambassador to the UN\n2027-01-01 cbsnews.com: EPA chief Lee Zeldin named acting U . S . ambassador to U . N ., replacing Mike Waltz\n2026-12-31 bostonglobe.com: Trump says EPA Lee Zeldin will serve as acting US ambassador to the UN\n2026-12-31 dailyherald.com: Trump says EPA Lee Zeldin will serve as acting US ambassador to UN\n2026-12-31 ksat.com: Trump says EPA Lee Zeldin will serve as acting US ambassador to the UN , replacing Mike Waltz\n2026-12-31 orlandosentinel.com: Trump says EPA Lee Zeldin will serve as acting US ambassador to UN",
-    "framingDraft": null,
-    "suggestedAxes": null,
-    "prevalentAxisGuess": null,
-    "members": [],
-    "bills": [],
-    "fitness": null,
-    "status": "new"
-  },
-  {
     "cid": "cand_news_been-chief-judges",
     "source": "news",
-    "ts": 1798787910528,
+    "ts": 1798825070184,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.643,
+      "salience": 0.579,
       "articles": [
         {
           "title": "Chief Justice Roberts says risks for judges have spiked but security needs have been met",
@@ -3838,12 +3845,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_25m-cross-democrat",
     "source": "news",
-    "ts": 1798787910530,
+    "ts": 1798825070185,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.55,
+      "salience": 0.485,
       "articles": [
         {
           "title": "Senate Democrat urges halt to $25M Red Cross sale | FOX 4 Dallas - Fort Worth",
@@ -3891,56 +3898,6 @@ window.PRISM_CANDIDATES = [
     },
     "title": "Senate Democrat urges halt to $25M Red Cross sale",
     "summary": "2026-12-30 fox4news.com: Senate Democrat urges halt to $25M Red Cross sale | FOX 4 Dallas - Fort Worth\n2026-12-30 fox6now.com: Senate Democrat urges halt to $25M Red Cross sale\n2026-12-30 fox10phoenix.com: Senate Democrat urges halt to $25M Red Cross sale\n2026-12-30 fox5atlanta.com: Senate Democrat urges halt to $25M Red Cross sale\n2026-12-30 ktvu.com: Senate Democrat urges halt to $25M Red Cross sale\n2026-12-30 fox32chicago.com: Senate Democrat urges halt to $25M Red Cross sale",
-    "framingDraft": null,
-    "suggestedAxes": null,
-    "prevalentAxisGuess": null,
-    "members": [],
-    "bills": [],
-    "fitness": null,
-    "status": "new"
-  },
-  {
-    "cid": "cand_news_congress-cuba-democrats",
-    "source": "news",
-    "ts": 1798787910530,
-    "raw": {
-      "method": "gdelt_docapi_v1",
-      "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
-      "timespan": "3d",
-      "salience": 0.41,
-      "articles": [
-        {
-          "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress - WSVN 7News | Miami News , Weather , Sports",
-          "url": "https://wsvn.com/news/politics/democrats-pushed-back-trump-cuba-strikes/",
-          "domain": "wsvn.com",
-          "seendate": "2026-12-30T13:45:00Z",
-          "image": null
-        },
-        {
-          "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress - Boston News , Weather , Sports",
-          "url": "https://whdh.com/news/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress/",
-          "domain": "whdh.com",
-          "seendate": "2026-12-29T14:00:00Z",
-          "image": null
-        },
-        {
-          "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
-          "url": "https://lancasteronline.com/news/politics/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress/article_978ad466-961a-5e8c-902a-efb1f85d6fab.html",
-          "domain": "lancasteronline.com",
-          "seendate": "2026-12-29T08:15:00Z",
-          "image": "https://bloximages.newyork1.vip.townnews.com/lancasteronline.com/content/tncms/assets/v3/editorial/e/bb/ebb42b20-e74c-5de4-8971-4953c5ddd413/6b2773e087ae7.image.jpg?crop=1763%2C926%2C0%2C124"
-        },
-        {
-          "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
-          "url": "https://www.news-gazette.com/news/nation-world/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress/article_af909d51-98e3-5092-864f-a0a461c43b90.html",
-          "domain": "news-gazette.com",
-          "seendate": "2026-12-29T08:00:00Z",
-          "image": "https://bloximages.newyork1.vip.townnews.com/news-gazette.com/content/tncms/custom/image/3d3bfbd4-3cf5-11ec-9461-574a9d514a20.jpg"
-        }
-      ]
-    },
-    "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
-    "summary": "2026-12-30 wsvn.com: Democrats vow to quickly restrain Trump on Cuba once they take power in Congress - WSVN 7News | Miami News , Weather , Sports\n2026-12-29 whdh.com: Democrats vow to quickly restrain Trump on Cuba once they take power in Congress - Boston News , Weather , Sports\n2026-12-29 lancasteronline.com: Democrats vow to quickly restrain Trump on Cuba once they take power in Congress\n2026-12-29 news-gazette.com: Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
     "framingDraft": null,
     "suggestedAxes": null,
     "prevalentAxisGuess": null,

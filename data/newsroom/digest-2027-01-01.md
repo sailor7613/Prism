@@ -2,8 +2,8 @@
 
 Register: 338 objects · this scan: 0 new, 1 seen again, 0 returned.
 
-## Queued for drafting (1)
-- **The U . S . raises tariffs on vehicles and auto parts from Canada to 35 %** — tariff/sanction · imposed · holder: the President · formed 2026-12-31 · 3 outlets (peak 5) · `obj_x_auto-canada-parts-raises`
+## Queued for drafting (0)
+- (nothing cleared the bar)
 
 ## Permanence breaks (went silent while unresolved)
 - **DOJ seeks new judge in lawsuit over Trump DC projects** — suit · sued · holder: a federal court · formed 2026-12-27 · 6 outlets (peak 36) · `obj_afederal_doj-judge-lawsuit-projects` · silent 5d after 4 scans
