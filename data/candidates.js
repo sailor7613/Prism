@@ -1,15 +1,15 @@
 // Auto-generated — legislative: scripts/fetch-activity.js · news: scripts/fetch-news.js
-// 2027-01-01T17:37:50.186Z · 11 legislative + 5 news (GDELT, 3d)
+// 2027-01-01T23:53:17.654Z · 11 legislative + 6 news (GDELT, 3d)
 // Consumed by the admin-surface 📡 newsroom → PrismDB.importCandidates
 window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-221",
     "source": "legislative",
-    "ts": 1798825014875,
+    "ts": 1798847584347,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-221",
-      "salience": 0.776,
+      "salience": 0.775,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/221",
       "votes": [
         {
@@ -262,11 +262,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_s-119-4784",
     "source": "legislative",
-    "ts": 1798825014875,
+    "ts": 1798847584347,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "s-119-4784",
-      "salience": 0.767,
+      "salience": 0.766,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4784",
       "votes": [
         {
@@ -535,11 +535,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-2913",
     "source": "legislative",
-    "ts": 1798825014875,
+    "ts": 1798847584347,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-2913",
-      "salience": 0.761,
+      "salience": 0.76,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2913",
       "votes": [
         {
@@ -807,11 +807,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hjres-119-210",
     "source": "legislative",
-    "ts": 1798825014875,
+    "ts": 1798847584347,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hjres-119-210",
-      "salience": 0.734,
+      "salience": 0.733,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/210",
       "votes": [
         {
@@ -1062,11 +1062,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-213",
     "source": "legislative",
-    "ts": 1798825014875,
+    "ts": 1798847584347,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-213",
-      "salience": 0.726,
+      "salience": 0.725,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/213",
       "votes": [
         {
@@ -1318,11 +1318,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hjres-119-213",
     "source": "legislative",
-    "ts": 1798825014875,
+    "ts": 1798847584347,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hjres-119-213",
-      "salience": 0.703,
+      "salience": 0.702,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/213",
       "votes": [
         {
@@ -1565,11 +1565,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_sjres-119-204",
     "source": "legislative",
-    "ts": 1798825014875,
+    "ts": 1798847584347,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "sjres-119-204",
-      "salience": 0.681,
+      "salience": 0.68,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/204",
       "votes": [
         {
@@ -1810,11 +1810,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_s-119-4668",
     "source": "legislative",
-    "ts": 1798825014875,
+    "ts": 1798847584347,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "s-119-4668",
-      "salience": 0.667,
+      "salience": 0.665,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
       "votes": [
         {
@@ -2198,11 +2198,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-2347",
     "source": "legislative",
-    "ts": 1798825014875,
+    "ts": 1798847584346,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-2347",
-      "salience": 0.633,
+      "salience": 0.631,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
       "votes": [
         {
@@ -2725,11 +2725,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-11270",
     "source": "legislative",
-    "ts": 1798825014875,
+    "ts": 1798847584347,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-11270",
-      "salience": 0.533,
+      "salience": 0.531,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
       "votes": [
         {
@@ -3250,11 +3250,11 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_leg_hr-119-185",
     "source": "legislative",
-    "ts": 1798825014875,
+    "ts": 1798847584347,
     "raw": {
       "method": "legislative_rollcall_v1",
       "billId": "hr-119-185",
-      "salience": 0.379,
+      "salience": 0.378,
       "congressGovUrl": "https://www.congress.gov/bill/119th-congress/house-bill/185",
       "votes": [
         {
@@ -3505,12 +3505,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_acting-ambassador-epa",
     "source": "news",
-    "ts": 1798825070184,
+    "ts": 1798847597652,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.786,
+      "salience": 0.747,
       "articles": [
         {
           "title": "Trump : EPA Lee Zeldin will serve as acting ambassador to the UN",
@@ -3583,12 +3583,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_countries-cubans-deportation",
     "source": "news",
-    "ts": 1798825070185,
+    "ts": 1798847597652,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.777,
+      "salience": 0.738,
       "articles": [
         {
           "title": "Homan Threatens Deportation Of Cubans To Third Countries | News Radio 920 AM & 104 . 7 FM",
@@ -3689,12 +3689,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_congress-democrats-investigations",
     "source": "news",
-    "ts": 1798825070184,
+    "ts": 1798847597652,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.759,
+      "salience": 0.719,
       "articles": [
         {
           "title": "Democrats prepare to launch wide - ranging investigations when they take Congress",
@@ -3793,14 +3793,57 @@ window.PRISM_CANDIDATES = [
     "status": "new"
   },
   {
-    "cid": "cand_news_been-chief-judges",
+    "cid": "cand_news_2027-not-predictions",
     "source": "news",
-    "ts": 1798825070184,
+    "ts": 1798847597652,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.579,
+      "salience": 0.589,
+      "articles": [
+        {
+          "title": "Carl P . Leubsdorf : Some not totally serious predictions for 2027",
+          "url": "https://www.wctrib.com/opinion/columns/carl-p-leubsdorf-some-not-totally-serious-predictions-for-2027",
+          "domain": "wctrib.com",
+          "seendate": "2027-01-01T19:45:00Z",
+          "image": "https://forum-communications-production-web.s3.us-west-2.amazonaws.com/brightspot/9d/a4/e3ad01b544648526dfab1db15e4a/oped-leubsdorf-column-filepic-get-1.jpg"
+        },
+        {
+          "title": "Carl P . Leubsdorf : Some not totally serious predictions for 2027",
+          "url": "https://www.citizensvoice.com/2026/12/30/carl-p-leubsdorf-some-not-totally-serious-predictions-for-2027/",
+          "domain": "citizensvoice.com",
+          "seendate": "2026-12-30T20:15:00Z",
+          "image": "https://www.citizensvoice.com/wp-content/uploads/2026/12/202612290800MCT_____PHOTO____OPED-LEUBSDORF-COLUMN-FILEPIC-GET.jpg"
+        },
+        {
+          "title": "Some not totally serious predictions for 2027",
+          "url": "https://www.thedailyworld.com/2026/12/29/some-not-totally-serious-predictions-for-2027/",
+          "domain": "thedailyworld.com",
+          "seendate": "2026-12-30T00:30:00Z",
+          "image": "https://www.thedailyworld.com/wp-content/uploads/sites/24/2026/12/43208876_web1_261230-ADW-Predictions_1.jpg"
+        }
+      ]
+    },
+    "title": "Carl P . Leubsdorf : Some not totally serious predictions for 2027",
+    "summary": "2027-01-01 wctrib.com: Carl P . Leubsdorf : Some not totally serious predictions for 2027\n2026-12-30 citizensvoice.com: Carl P . Leubsdorf : Some not totally serious predictions for 2027\n2026-12-30 thedailyworld.com: Some not totally serious predictions for 2027",
+    "framingDraft": null,
+    "suggestedAxes": null,
+    "prevalentAxisGuess": null,
+    "members": [],
+    "bills": [],
+    "fitness": null,
+    "status": "new"
+  },
+  {
+    "cid": "cand_news_been-chief-judges",
+    "source": "news",
+    "ts": 1798847597651,
+    "raw": {
+      "method": "gdelt_docapi_v1",
+      "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
+      "timespan": "3d",
+      "salience": 0.539,
       "articles": [
         {
           "title": "Chief Justice Roberts says risks for judges have spiked but security needs have been met",
@@ -3845,12 +3888,12 @@ window.PRISM_CANDIDATES = [
   {
     "cid": "cand_news_25m-cross-democrat",
     "source": "news",
-    "ts": 1798825070185,
+    "ts": 1798847597652,
     "raw": {
       "method": "gdelt_docapi_v1",
       "query": "(congress OR senate OR \"white house\" OR \"supreme court\")",
       "timespan": "3d",
-      "salience": 0.485,
+      "salience": 0.446,
       "articles": [
         {
           "title": "Senate Democrat urges halt to $25M Red Cross sale | FOX 4 Dallas - Fort Worth",
