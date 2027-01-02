@@ -1,19 +1,18 @@
-# Newsroom digest — 2027-01-01
+# Newsroom digest — 2027-01-02
 
-Register: 342 objects · this scan: 2 new, 2 seen again, 0 returned.
+Register: 343 objects · this scan: 1 new, 0 seen again, 0 returned.
 
-## Queued for drafting (0)
-- (nothing cleared the bar)
+## Queued for drafting (1)
+- **U . S . And Israel Launch Strikes Against Iran** — appointment · personnel · holder: the President · formed 2027-01-02 · 10 outlets (peak 10) · `obj_thepresi_against-iran-israel-launch`
 
 ## Permanence breaks (went silent while unresolved)
-- **DOJ seeks new judge in lawsuit over Trump DC projects** — suit · sued · holder: a federal court · formed 2026-12-27 · 6 outlets (peak 36) · `obj_afederal_doj-judge-lawsuit-projects` · silent 5d after 4 scans
+- none today
 
 ## Returned after a break
 - none today
 
 ## New objects (all)
-- **Trump signs bill to pay for national park repairs** — law · signed · holder: the President · formed 2027-01-01 · 3 outlets (peak 3) · `obj_thepresi_bill-national-park-pay`
-- **Montana Supreme Court rules PSC district map gerrymandered to help Republicans** — ruling · ruled · holder: a federal court · formed 2027-01-01 · 3 outlets (peak 3) · `obj_afederal_court-district-gerrymandered-help`
+- **U . S . And Israel Launch Strikes Against Iran** — appointment · personnel · holder: the President · formed 2027-01-02 · 10 outlets (peak 10) · `obj_thepresi_against-iran-israel-launch`
 
 ## Watching (93)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
