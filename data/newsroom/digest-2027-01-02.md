@@ -1,9 +1,9 @@
 # Newsroom digest — 2027-01-02
 
-Register: 344 objects · this scan: 1 new, 0 seen again, 0 returned.
+Register: 344 objects · this scan: 0 new, 0 seen again, 0 returned.
 
-## Queued for drafting (1)
-- **Week in Politics : Democratic - led Congress ; Iran strikes ; Trump tariffs ; high costs** — tariff/sanction · imposed · holder: the President · formed 2027-01-02 · 4 outlets (peak 4) · `obj_thepresi_congress-costs-democratic-high`
+## Queued for drafting (0)
+- (nothing cleared the bar)
 
 ## Permanence breaks (went silent while unresolved)
 - none today
@@ -12,7 +12,7 @@ Register: 344 objects · this scan: 1 new, 0 seen again, 0 returned.
 - none today
 
 ## New objects (all)
-- **Week in Politics : Democratic - led Congress ; Iran strikes ; Trump tariffs ; high costs** — tariff/sanction · imposed · holder: the President · formed 2027-01-02 · 4 outlets (peak 4) · `obj_thepresi_congress-costs-democratic-high`
+- none
 
 ## Watching (93)
 - **FACT FOCUS : No , Biden did not revoke the White House press passes of more than 400 journalists** — vote · voted · holder: the President · formed 2026-09-23 · 3 outlets (peak 3) · `obj_thepresi_400-biden-did-fact`
