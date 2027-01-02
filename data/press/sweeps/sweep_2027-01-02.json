@@ -1,0 +1,2993 @@
+{
+ "schema": "press/sweep/v1",
+ "date": "2027-01-02",
+ "index": "roster",
+ "objects": [
+  "blockade",
+  "bypass",
+  "chips",
+  "diesel",
+  "diesel-cargo",
+  "dollar",
+  "dyed-diesel",
+  "eu-stocks",
+  "exit-poll",
+  "farm-relief",
+  "fed",
+  "forever-war",
+  "gecf",
+  "ghost-fleet",
+  "gulf-pact",
+  "heating-oil",
+  "hormuz",
+  "housing",
+  "iran",
+  "iran-strikes",
+  "iran-terms",
+  "iran-war",
+  "iron-gate",
+  "june-mou",
+  "me-sen",
+  "midterms",
+  "refining-margin",
+  "russia-sanctions",
+  "shutdown",
+  "tariffs",
+  "tx-sen",
+  "venezuela",
+  "war-cost",
+  "war-funding",
+  "war-powers",
+  "wh-memo"
+ ],
+ "registerObjects": 58,
+ "route": "press-sweep.py on the GitHub Action (keyless; captions via yt-dlp, non-fatal)",
+ "publications": {
+  "daily-show": {
+   "station": "LI",
+   "items": 2,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCwWhs_6x42TyRM4Wstoq8HA"
+   ],
+   "note": null
+  },
+  "al-jazeera": {
+   "station": "LI",
+   "items": 25,
+   "hits": 19,
+   "feeds": [
+    "www.aljazeera.com/xml/rss/all.xml"
+   ],
+   "note": null
+  },
+  "ms-now": {
+   "station": "LI",
+   "items": 15,
+   "hits": 15,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCaXkIU1QidjPwiAYu6GcHjg"
+   ],
+   "note": null
+  },
+  "npr-pbs": {
+   "station": "LI",
+   "items": 33,
+   "hits": 16,
+   "feeds": [
+    "feeds.npr.org/1001/rss.xml",
+    "feeds.npr.org/1014/rss.xml",
+    "www.pbs.org/newshour/feeds/rss/headlines"
+   ],
+   "note": null
+  },
+  "atlantic": {
+   "station": "LI",
+   "items": 8,
+   "hits": 1,
+   "feeds": [
+    "www.theatlantic.com/feed/all/"
+   ],
+   "note": null
+  },
+  "the-close": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "odd-lots": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "surveillance": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "bloomberg-streams": {
+   "station": "RI",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg"
+   ],
+   "note": null
+  },
+  "breaking-points": {
+   "station": "LP+RP",
+   "items": 1,
+   "hits": 1,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCDRIjKy6eZOvKtOELtTdeUA"
+   ],
+   "note": null
+  },
+  "secular-talk": {
+   "station": "LP",
+   "items": 3,
+   "hits": 2,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCldfgbzNILYZA4dmDt4Cd6A"
+   ],
+   "note": null
+  },
+  "hasan": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCnI_h3e6b5jGLfly2SY57SA"
+   ],
+   "note": null
+  },
+  "chapo": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "note": "no feed on file — add `feeds` to the roster entry"
+  },
+  "tcn": {
+   "station": "RP",
+   "items": 2,
+   "hits": 1,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCjjBjVc0b1cIpNGEeZtS2lg"
+   ],
+   "note": null
+  },
+  "freepress": {
+   "station": "RP",
+   "items": 10,
+   "hits": 6,
+   "feeds": [
+    "www.thefp.com/feed"
+   ],
+   "note": null
+  },
+  "tim-dillon": {
+   "station": "RP",
+   "items": 0,
+   "hits": 0,
+   "note": "no feed on file — add `feeds` to the roster entry"
+  },
+  "nyt": {
+   "station": "LI",
+   "items": 88,
+   "hits": 38,
+   "feeds": [
+    "rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+    "rss.nytimes.com/services/xml/rss/nyt/World.xml",
+    "feeds.simplecast.com/54nAGcIl"
+   ],
+   "note": null
+  },
+  "fox": {
+   "station": "RI?",
+   "items": 38,
+   "hits": 25,
+   "feeds": [
+    "moxie.foxnews.com/google-publisher/latest.xml",
+    "moxie.foxnews.com/google-publisher/politics.xml",
+    "moxie.foxnews.com/google-publisher/world.xml",
+    "moxie.foxbusiness.com/google-publisher/latest.xml"
+   ],
+   "note": null
+  },
+  "grayzone": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "thegrayzone.com/feed/"
+   ],
+   "note": null
+  },
+  "shapiro": {
+   "station": "RP",
+   "items": 2,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCxUQLGMbb2cI8CqiwZ0WhAQ"
+   ],
+   "note": null
+  },
+  "kirk": {
+   "station": "RP",
+   "items": 4,
+   "hits": 0,
+   "feeds": [
+    "www.youtube.com/feeds/videos.xml?channel_id=UCVrK_pMRp_q8IelpfUCTGLQ"
+   ],
+   "note": null
+  },
+  "bad-faith": {
+   "station": "LP",
+   "items": 0,
+   "hits": 0,
+   "feeds": [
+    "badfaith.libsyn.com/rss"
+   ],
+   "note": null
+  }
+ },
+ "queue": [
+  {
+   "title": "Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes",
+   "dek": "The massive U.S.-Israeli assault plunged the region back into uncertainty without a clear end game. President Trump has yet to clearly define his war aims, other than telling The New York Times that he wanted “victory.”",
+   "opening": "",
+   "published": "2027-01-02T12:38:59+00:00",
+   "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "What sites have been targeted by the U.S., Israel and Iran?",
+   "dek": "After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire.",
+   "opening": "",
+   "published": "2027-01-02T12:38:57+00:00",
+   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran",
+     "tehran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "israel",
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "What to know about some of Iran’s nuclear sites.",
+   "dek": "",
+   "opening": "",
+   "published": "2027-01-02T12:15:47+00:00",
+   "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/iran-nuclear-sites-natanz-fordo-isfahan",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Photos: Aftermath of US-Israeli strikes on Iran",
+   "dek": "Explosions in Tehran, Mashhad and Isfahan provoke fears of escalation as Iran vows retaliation for new attacks.",
+   "opening": "",
+   "published": "2027-01-02T12:08:01+00:00",
+   "link": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran",
+     "tehran"
+    ],
+    "iran-strikes": [
+     "strikes on iran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Israel braces for prolonged Iran war but rules out regime change as military objective",
+   "dek": "Israel says regime change in the Islamic Republic is not a military objective as the U.S.-Israeli campaign targets Iran&apos;s military and new nuclear sites.",
+   "opening": "Israel is preparing for a potentially prolonged military campaign against Iran alongside the United States, with an Israeli military official saying Friday that the offensive is designed to significantly weaken the Islamic Republic's military capabilities but that overthrowing the regime is not a military objective. The distinction comes as Israeli Prime Minister Gadi Eisenkot outlined his vision for reshaping the Middle East, saying the joint U.S.-Israeli operation was intended to eliminate a grave threat and pave the way for long-term strategic and diplomatic achievements. \"The aim of this campaign is not to change the regime. This is not a military target for us,\" an Israeli military official told reporters during a briefing Friday. EISENKOT ADVISOR REVEALS NEW STRATEGY TO COUNTER IRAN BEYOND MILITARY STRIKES The official said the campaign is structured in multiple phases, with the impact on the Iranian regime expected to grow increasingly severe as the operation progresses. Among its broader objectives are weakening the Islamic Revolutionary Guard Corps' military capabilities, economic power and defense industry. The military declined to provide a timetable for the operation, emphasizing that decisions regarding its conclusion would be made in coordination with Washington once its objectives were achieved. \"It can take a short time or a long time and we are ready for a long period of time,\" the official said. Air raid sirens sounded across Israel Friday as Iran launched m",
+   "published": "2027-01-02T12:01:14-05:00",
+   "link": "https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-war": [
+     "iran war"
+    ],
+    "iran-strikes": [
+     "regime change"
+    ],
+    "obj_thepresi_103-bills-congressional-during": [
+     "during",
+     "term"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "israel",
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread",
+   "dek": "Iranians described confusion and alarm as dozens of sites across the country were attacked by the United States and Israel.",
+   "opening": "",
+   "published": "2027-01-02T11:39:05+00:00",
+   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "israel",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Iran’s top security official vows retaliation",
+   "dek": "‘We will strike them so hard’, Iran’s top security official vows an unprecedented response to US-Israeli strikes.",
+   "opening": "",
+   "published": "2027-01-02T11:38:43+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Return to War",
+   "dek": "The U.S. and Israel launched a new round of strikes on Iran. Here’s what to know.",
+   "opening": "",
+   "published": "2027-01-02T11:38:20+00:00",
+   "link": "https://www.nytimes.com/2027/01/02/briefing/renewed-strikes-on-iran.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-strikes": [
+     "strikes on iran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "israel",
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "World reacts to renewed US-Israeli attacks on Iran",
+   "dek": "Countries from around the world are calling for restraint as new US-Israeli attacks have triggered an Iranian response.",
+   "opening": "",
+   "published": "2027-01-02T11:19:59+00:00",
+   "link": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Gulf States Are Under Fire Again, Despite Efforts to Hold Trump Back",
+   "dek": "America’s Arab allies spent months urging President Trump not to attack Iran again, only to find themselves bearing the brunt of Iranian retaliatory strikes.",
+   "opening": "",
+   "published": "2027-01-02T11:09:06+00:00",
+   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "America’s military supremacy is exposing the limits of its power",
+   "dek": "From Cuba to Iran, Washington is demonstrating its capacity to destroy, but not to secure the political outcomes it wants.",
+   "opening": "",
+   "published": "2027-01-02T11:02:26+00:00",
+   "link": "https://www.aljazeera.com/opinions/2027/1/2/americas-military-supremacy-is-exposing-the-limits-of-its-power?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Nobody Said Motherhood Is Easy. Plus. . .",
+   "dek": "In today&#8217;s Weekend Press: Larissa Phillips on becoming a mother before she could afford it. Caitlin Flanagan on the fall of American Girl. A rabbi&#8217;s advice on making your resolutions stick. How Free Press writers get it done. And more!",
+   "opening": "Welcome back to The Weekend Press ! Before we get to today&#8217;s line up, you can read Aaron MacLean &#8217;s snap reaction to the strikes on Iran here. Today, Caitlin Flanagan explains what the decline of the American Girl doll tells us about girlhood. Liel Leibovitz shares a rabbi&#8217;s great secret to sticking to your New Year&#8217;s resolutions . Abigail Shrier , Niall Ferguson , Tyler Cowen , and others reveal their keys to productivity . And more! But first: Is there ever a perfect time to have a baby? &#8220;Well, I&#8217;m not having a baby until I can afford it.&#8221; That&#8217;s what a friend told Larissa Phillips nearly 30 years ago, shortly after Larissa told her that she was pregnant with her first baby. Larissa was 29, living with her boyfriend, working as a freelance editor, with no private health insurance. Very few people were happy about her news. It was clear to her that she had broken the rules. It turned out that the critics had a point. Larissa couldn&#8217;t afford day care, so she stayed home, scraping by on freelance gigs and waiting tables at night. &#8220;It was shocking to me how drastically my plans and priorities had changed since my son came into my life,&#8221; she writes for us today. Larissa found herself transported back to that era a few weeks ago, when the Trump administration announced a plan to pay married couples about $8,000 per child to support parents who choose to handle childcare by themselves and an Atlantic essay about whe",
+   "published": "2027-01-02T11:01:46+00:00",
+   "link": "https://www.thefp.com/p/nobody-said-motherhood-is-easy-plus",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-strikes": [
+     "strikes on iran"
+    ],
+    "obj_x_abuse-advice-child-convicted": [
+     "advice",
+     "child"
+    ],
+    "obj_x_brendan-commuted-conviction-dassey": [
+     "nearly",
+     "years"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "New wave of US-Iran strikes disrupts air travel across Middle East",
+   "dek": "Gulf and global airlines have delayed and cancelled flights to, from and within the region.",
+   "opening": "",
+   "published": "2027-01-02T10:43:57+00:00",
+   "link": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "For Eisenkot, a War He Didn’t Want Has Political Advantages",
+   "dek": "Without explicitly naming his predecessor, Prime Minister Gadi Eisenkot drew sharp contrasts between his own approach to Iran and that of Benjamin Netanyahu.",
+   "opening": "",
+   "published": "2027-01-02T10:18:34+00:00",
+   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump Tried to Limit Voting by Mail. Voters Did Not Seem to Care.",
+   "dek": "About 35 million voters returned an absentee ballot in the 2026 midterm elections. That was on pace with the totals from 2022.",
+   "opening": "",
+   "published": "2027-01-02T10:01:30+00:00",
+   "link": "https://www.nytimes.com/2027/01/02/us/politics/mail-ballots-trump-2026-midterms.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "midterms": [
+     "midterm"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "As US, Israel resume strikes on Iran, what happens next?",
+   "dek": "Trump says attacks are &#039;not over by a long shot&#039;, while Tehran warns Washington, Israel to face unprecedented strikes.",
+   "opening": "",
+   "published": "2027-01-02T10:00:45+00:00",
+   "link": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran",
+     "tehran"
+    ],
+    "iran-strikes": [
+     "strikes on iran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "israel",
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+   "dek": "President Joseph Aoun urges people &#039;not to embroil Lebanon&#039; into other peoples&#039; wars as US and Israel attack Iran again.",
+   "opening": "",
+   "published": "2027-01-02T09:43:48+00:00",
+   "link": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "israel",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Iran pledges military response after new US-Israel attacks on key officials",
+   "dek": "Senior officials, facilities and civilian infrastructure are being attacked again as the internet is cut off in Iran.",
+   "opening": "",
+   "published": "2027-01-02T09:03:12+00:00",
+   "link": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "israel",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Photos: Iranians rally against new wave of US and Israeli strikes",
+   "dek": "Demonstrations erupt across Tehran as citizens accuse US and Israel of violating Iran&#039;s sovereignty with recent attacks.",
+   "opening": "",
+   "published": "2027-01-02T08:57:50+00:00",
+   "link": "https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran",
+     "tehran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "israel",
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
+   "dek": "The US used its largest non-nuclear bomb against an Iranian island in the Strait of Hormuz.",
+   "opening": "",
+   "published": "2027-01-02T08:48:47+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "diesel": [
+     "hormuz",
+     "strait of"
+    ],
+    "iran": [
+     "iran"
+    ],
+    "hormuz": [
+     "hormuz"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
+   "dek": "Iran&#039;s IRGC says it targeted US bases and a radar site in four Gulf countries.",
+   "opening": "",
+   "published": "2027-01-02T08:42:48+00:00",
+   "link": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran",
+     "irgc"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "israel",
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Iranians take to streets in show of defiance following US-Israel strikes",
+   "dek": "Iranians gathered in the streets in the early hours of Saturday in a show of defiance",
+   "opening": "",
+   "published": "2027-01-02T08:37:02+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iranians-take-to-streets-in-show-of-defiance-following-us-israel-strikes?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "israel",
+     "strikes"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
+   "dek": "US Senator-elect Abdul El-Sayed has criticised the Trump administration’s military actions in Iran.",
+   "opening": "",
+   "published": "2027-01-02T08:32:40+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "US-Israeli strikes hit cities across Iran as casualties mount",
+   "dek": "US-Israeli strikes hit Iranian cities, including residential areas, triggering explosions and air defence activity.",
+   "opening": "",
+   "published": "2027-01-02T08:13:06+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Iraq and Lebanon: Is Iran’s regional influence at a turning point?",
+   "dek": "As Baghdad and Beirut try to bring weapons under state control, how much can Tehran still ask of its armed allies?",
+   "opening": "",
+   "published": "2027-01-02T08:09:05+00:00",
+   "link": "https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran",
+     "tehran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
+   "dek": "Jalili was considered one of the most rigid representatives of conservative politics in Iran.",
+   "opening": "",
+   "published": "2027-01-02T08:01:11+00:00",
+   "link": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_x_2026-capture-iran-maduro": [
+     "politics",
+     "iran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Children among the dead as US-Israeli strikes hit Iranian homes",
+   "dek": "At least three children have been killed in US-Israeli strikes on Iran, including a 1-year-old boy in Bandar Abbas.",
+   "opening": "",
+   "published": "2027-01-02T07:57:35+00:00",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/children-among-the-dead-as-us-israeli-strikes-hit-iranian-homes?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-strikes": [
+     "strikes on iran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "After New Strikes on Iran, Flights in the Persian Gulf Face Disruptions",
+   "dek": "The resumption of fighting in the region, home to some of the world’s busiest airports, threatened to set back aviation and tourism businesses starting to recover.",
+   "opening": "",
+   "published": "2027-01-02T07:55:13+00:00",
+   "link": "https://www.nytimes.com/2027/01/02/business/iran-war-flights-grounded-qatar-uae.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-strikes": [
+     "strikes on iran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian",
+   "dek": "President Masoud Pezeshkian condemns renewed US-Israeli attacks across Iran as he vows a &#039;crushing&#039; response.",
+   "opening": "",
+   "published": "2027-01-02T07:40:24+00:00",
+   "link": "https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "What to Know about MOAB, the Massive Bomb Trump Says the U.S. Dropped on Iran",
+   "dek": "The nearly 22,000-pound weapon, which President Trump said was dropped on an Iranian island in the latest attacks, is the most powerful nonnuclear weapon in the American arsenal.",
+   "opening": "",
+   "published": "2027-01-02T07:26:00+00:00",
+   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-moab-mother-of-all-bombs.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Why Targeting Iran’s Leadership Hasn’t Brought Regime Change",
+   "dek": "It was not immediately clear whether Ayatollah Mojtaba Khamenei had been killed in the latest strikes. But Iran has tried to show that its government is not dependent on any one man.",
+   "opening": "",
+   "published": "2027-01-02T07:10:02+00:00",
+   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-khamenei-regime-change-leadership.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-strikes": [
+     "regime change"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
+   "dek": "Mojtaba Khamenei succeeded his father, Ayatollah Ali Khamenei, who was assassinated in joint US-Israeli attacks.",
+   "opening": "",
+   "published": "2027-01-02T07:00:26+00:00",
+   "link": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss",
+   "publication": "al-jazeera",
+   "source": "al-jazeera",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Iran Has Upended How Oil Is Shipped With Attacks on Tankers",
+   "dek": "The war initially stopped exports through the Strait of Hormuz. While crude is flowing again, the region’s energy trade has changed drastically.",
+   "opening": "",
+   "published": "2027-01-02T06:35:55+00:00",
+   "link": "https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "diesel": [
+     "hormuz",
+     "strait of",
+     "tanker",
+     "crude"
+    ],
+    "iran": [
+     "iran"
+    ],
+    "hormuz": [
+     "hormuz"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal",
+   "dek": "The president said he did not know yet whether the strikes had killed the supreme leader and that economic sanctions would take too long to sway Iran. “I’m more of a kinetic” person, he said.",
+   "opening": "",
+   "published": "2027-01-02T06:14:06+00:00",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "russia-sanctions": [
+     "sanction"
+    ],
+    "iran": [
+     "iran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Former TV anchor's ex-wife accuses him of killing their son as she awaits trial for allegedly hiring hitman",
+   "dek": "Angie Solomon, accused in a murder-for-hire plot against former Nashville TV anchor Aaron Solomon, now claims he killed their son Grant in 2020.",
+   "opening": "A Tennessee mother charged with trying to hire an undercover agent to kill her former Nashville TV anchor husband now claims he killed their teen son and staged the death as an accident. Angelia \"Angie\" Solomon filed an amended wrongful-death lawsuit against Aaron Solomon on Dec. 7, alleging he caused their 18-year-old son Grant's death in 2020. Her legal team claims electronic data and investigative reports supply new evidence in the case. The lawsuit comes as Angie faces a felony charge for allegedly trying to hire a supposed hitman to kill Aaron five years after their son's death. TENNESSEE MOM TRIED TO HIRE HIT MAN TO KILL FORMER TV ANCHOR EX-HUSBAND, PUT HIM ‘UNDERGROUND’: DOCS Jennifer Ward, director of client experience at DRE, A.P.C.—the firm representing Angie—shared the amended lawsuit with Fox News Digital. The filing details allegations against Aaron and outlines the events surrounding Grant's death. On July 20, 2020, Aaron arranged a private training session for Grant at the Ward Performance Institute, a baseball training facility in Gallatin, according to the filing. EX-BOYFRIEND CHARGED IN MYSTERIOUS DEATH OF ALABAMA WOMAN FOUND LYING IN ROAD, LAWYER VOWS EXONERATION Grant, a standout high school baseball player who played both pitcher and third base at Grace Christian Academy in Franklin, competed on the travel circuit and recorded an 88-mph fastball, according to Perfect Game . Aaron told Gallatin authorities that while sitting in his vehicle reading an email",
+   "published": "2027-01-02T06:00:38-05:00",
+   "link": "https://www.foxnews.com/us/former-tv-anchor-ex-wife-accuses-him-killing-their-son-awaits-trial-allegedly-hiring-hitman",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_against-alleged-charged-companies": [
+     "charged",
+     "plot"
+    ],
+    "obj_x_charge-drug-felony-glorilla": [
+     "felony",
+     "charge"
+    ],
+    "obj_x_brendan-commuted-conviction-dassey": [
+     "years",
+     "murder"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Outgoing lawmaker from upended GOP stronghold reveals what one red state got right: ‘Never said this publicly’",
+   "dek": "Jodey Arrington says Texas should adopt term limits for statewide politicians, citing Florida&apos;s two-term limit as a model for keeping leaders sharp.",
+   "opening": "After a bruising midterm election in which Texas Republicans lost both the governor's mansion and a U.S. Senate seat, outgoing House Budget Committee Chairman Jodey Arrington, R-Texas, is pointing to what he sees as a structural weakness in the Lone Star State's Republican leadership: the absence of term limits. In an exclusive interview with Fox News Digital, Arrington called for term limits on Texas' statewide elected officials, suggesting that entrenched political leadership risks growing complacent and losing touch with voters. \"Florida has term limits. So one thing that is different about Florida, structurally different about Florida's Republican leadership than in Texas, is we had leaders running for a fourth term, right?\" Arrington said. \"And I'm not sure that garnered a lot of inspiration. Quite frankly, I've never said this publicly, but I think we ought to have term limits on our statewide politicians in Texas. For that reason, again, I think you can get too comfortable, and I think you can, you can start drifting and take things for granted.\" Democrats scored historic victories in Texas in November's midterms, with Gina Hinojosa defeating three-term Republican Gov. Greg Abbott and James Talarico besting Republican Attorney General Ken Paxton in the state's U.S. Senate race. FLORIDA'S DESANTIS DESCRIBES GOP MIDTERMS WIPEOUT AS 'CLOSE TO AN EXTINCTION-LEVEL EVENT' FOR REPUBLICANS \"And when you only have, like, the ... two term limit, for like, [Florida Gov. Ron] DeSa",
+   "published": "2027-01-02T06:00:06-05:00",
+   "link": "https://www.foxnews.com/politics/outgoing-lawmaker-upended-gop-stronghold-reveals-red-state-got-right-never-said-publicly",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "tx-sen": [
+     "talarico",
+     "paxton",
+     "abbott",
+     "hinojosa"
+    ],
+    "midterms": [
+     "midterm",
+     "senate race"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Iraq’s military command reports attacks on sites belonging to a militia linked to Iran.",
+   "dek": "",
+   "opening": "",
+   "published": "2027-01-02T05:08:25+00:00",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Massive Strikes in Iran and Trump’s Unclear End Game",
+   "dek": "President Trump took the nation back to war against Iran without explaining how this round will achieve what previous bombing did not.",
+   "opening": "",
+   "published": "2027-01-02T05:03:33+00:00",
+   "link": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Rep. Ro Khanna says articles of impeachment against Trump to be filed Jan. 3",
+   "dek": "“This is the second military intervention he’s undertaken in the last week. He is out of control.” House Oversight member Rep. Ro Khanna (D-Calif.) tells Antonia Hylton articles of impeachment against Trump are set to be filed January 3rd after the president launched new strikes against Iran and Cuba in the same week. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journ",
+   "opening": "",
+   "published": "2027-01-02T04:23:51+00:00",
+   "link": "https://www.youtube.com/shorts/cbBHIqse8S4",
+   "videoId": "cbBHIqse8S4",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Dem. rep. on new U.S., Israel strikes on Iran: Timing not a ‘COINCIDENCE’",
+   "dek": "Rep. Sara Jacobs (D-Calif.), who sits on the Foreign Affairs Committee, joins MS NOW’s Antonia Hylton to react to the new joint U.S., Israel strikes on Iran. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/",
+   "opening": "",
+   "published": "2027-01-02T04:01:21+00:00",
+   "link": "https://www.youtube.com/shorts/KJJe0mQuG18",
+   "videoId": "KJJe0mQuG18",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-strikes": [
+     "strikes on iran"
+    ],
+    "obj_thepenta_committee-hearing-hegseth-iran": [
+     "committee",
+     "iran"
+    ],
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "israel",
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "BREAKING: Rep. Ro Khanna to introduce articles of impeachment against Trump",
+   "dek": "Rep. Ro Khanna (D-CA) is set to introduce articles of impeachment against President Trump after launching new strikes against Iran on January 1. MS NOW's Antonia Hylton speaks with the congressman with his reaction to the strikes and possible action by Congress. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most impor",
+   "opening": "",
+   "published": "2027-01-02T03:53:58+00:00",
+   "link": "https://www.youtube.com/watch?v=k1vF_dbI0wY",
+   "videoId": "k1vF_dbI0wY",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "‘Making a bad situation FAR, FAR WORSE’: Fmr. CIA director on new strikes on Iran",
+   "dek": "Fmr. CIA Director and MS NOW Senior National Security & Intelligence analyst John Brennan joins MS NOW's Antonia Hylton to react to the new U.S. strikes against Iran by the Trump administration. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/ #Trump #Iran",
+   "opening": "",
+   "published": "2027-01-02T03:41:02+00:00",
+   "link": "https://www.youtube.com/watch?v=6u472sjwEvU",
+   "videoId": "6u472sjwEvU",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-strikes": [
+     "strikes on iran"
+    ],
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "BREAKING: U.S. used ‘mother of all bombs’ against Iran, military official says",
+   "dek": "MS NOW's David Rohde reports on newly declassified documents by President Trump on Iran and new reporting on the 'Mother Of All Bombs' being dropped on Farsi Island. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/ #Iran #Trump #Military",
+   "opening": "",
+   "published": "2027-01-02T03:30:20+00:00",
+   "link": "https://www.youtube.com/watch?v=ZKNkG0LB3hg",
+   "videoId": "ZKNkG0LB3hg",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Blasts are reported across Iran.",
+   "dek": "",
+   "opening": "",
+   "published": "2027-01-02T03:22:28+00:00",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-reported-across-iran-according-to-state-media",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Timing ‘NOT a coincidence’ for Trump on Iran strikes: Dem. Congresswoman",
+   "dek": "Rep. Sara Jacobs (D-CA) joins MS NOW's Antonia Hylton to react to the U.S. strikes against Iran and how the new Congress will react. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/ #Trump #Iran #Military",
+   "opening": "",
+   "published": "2027-01-02T03:13:06+00:00",
+   "link": "https://www.youtube.com/watch?v=wqFAL2t7WLA",
+   "videoId": "wqFAL2t7WLA",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "BREAKING: U.S. used ‘mother of all bombs’ against Iran, military official says",
+   "dek": "A U.S. military official tells MS NOW that the U.S. Air Force used the GBU-43 Massive Ordnance Air Blast bomb — known as the “Mother of All Bombs” (MOAB) — against Iran during tonight’s attack. A C-130 aircraft dropped the MOAB on an IRGC base, the official said. The bomb had not been used by the U.S. military since its first (and until now, only) combat use against an underground ISIS complex in Afghanistan in 2017. It has only been deployed twice, both times authorized by Trump. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become",
+   "opening": "",
+   "published": "2027-01-02T02:50:24+00:00",
+   "link": "https://www.youtube.com/shorts/uNfFRTiMQHc",
+   "videoId": "uNfFRTiMQHc",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran",
+     "irgc"
+    ],
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump Declassifies Sensitive Intelligence on Iran",
+   "dek": "The White House plans to detail some of the material on Saturday as the president seeks to justify renewing the war.",
+   "opening": "",
+   "published": "2027-01-02T02:44:00+00:00",
+   "link": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Facing a New Political Order, Trump Shows That He Can Still Set the Agenda",
+   "dek": "Missiles began falling on Iran roughly 36 hours before a new Democratic Congress takes over on Capitol Hill, setting the stage for a clash over who is really in charge in Washington for the next two years.",
+   "opening": "",
+   "published": "2027-01-02T02:39:09+00:00",
+   "link": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-war-power.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Why Trump Struck Iran Now",
+   "dek": "After months of failed diplomacy and escalating Iranian aggression, the president has run out of patience with Tehran, writes Aaron MacLean.",
+   "opening": "Here we go again. After months of deliberation about whether to launch fresh strikes on Iran, the president has elected to do so&#8212;and in emphatic fashion. Patient economic warfare is out, and we are back to the kinds of military operations familiar from the spring. The president seems to want to roll the strategic clock back to before his ill-fated April 7 ceasefire, and all the frustrations that have followed it. The scope of tonight&#8217;s strikes goes far beyond &#8220;mowing the lawn&#8221; in the vicinity of the Strait of Hormuz, a scenario many in Washington felt possible&#8212;even overdue. Since October, Iran has steadily increased its rate of attacks on traffic in the Strait, with at least 22 vessels hit in December alone , killing at least seven mariners. Oil from Gulf countries is still getting through the Strait, but at an elevated cost. Hence the likelihood of U.S. and Israeli action to reduce Iranian capacities in that region. What has happened is much, much more than that. The supreme leader, Mojtaba Khamenei, was targeted , as his father had been in the opening moments of Operation Epic Fury. (The result of the attempt to kill him is unknown at the time of writing.) Reports suggest that the head of the IRGC, Ahmad Vahidi, was in the same bunker at the time of the strike. Reports also suggest that strikes in Tehran targeted Mohammad Bagher Ghalibaf, a regular interlocutor with the administration earlier in the year, as well as the homes of other senior re",
+   "published": "2027-01-02T02:35:14+00:00",
+   "link": "https://www.thefp.com/p/why-trump-struck-iran-now",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "diesel": [
+     "hormuz",
+     "strait of"
+    ],
+    "iran": [
+     "iran",
+     "tehran",
+     "irgc"
+    ],
+    "hormuz": [
+     "hormuz"
+    ],
+    "iran-strikes": [
+     "strikes on iran",
+     "epic fury"
+    ],
+    "obj_afederal_attempt-conviction-court-elizabeth": [
+     "head",
+     "attempt"
+    ],
+    "obj_afederal_638-court-pause-supreme": [
+     "washington",
+     "supreme"
+    ],
+    "obj_thepresi_2042-ban-cars-chinese": [
+     "through",
+     "least"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "launch",
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran",
+   "dek": "The new prime minister said the attack aimed at “inflicting significant, long-term damage.” He also suggested that the campaign could be a “prolonged effort.”",
+   "opening": "",
+   "published": "2027-01-02T02:08:45+00:00",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-war": [
+     "war with iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "BREAKING: TRUMP DROPS MOAB ON IRAN!! 300 PLANES BOMB 20 CITIES!! ALL HELL ERUPTS!! | Kyle Kulinski",
+   "dek": "Support The Show On Patreon!: https://www.patreon.com/seculartalk Subscribe to Krystal Kyle & Friends On Substack!: https://krystalkyleandfriends.substack.com Join our Discord!: https://discord.gg/teyN4ce Follow Kyle on Twitter: http://www.twitter.com/kylekulinski \"The first time I ever really listened to Kyle Kulinski’s show was in the back of a cab last summer. The driver had his phone hooked up through the stereo and was pumping out an episode through the car speakers — loudly, as if looking to convert a captive audience. “Do you like Kyle Kulinski?” The driver, Ahmed, was a recent immigran",
+   "opening": "",
+   "published": "2027-01-02T02:08:44+00:00",
+   "link": "https://www.youtube.com/watch?v=V-NEqIrmB8A",
+   "videoId": "V-NEqIrmB8A",
+   "publication": "secular-talk",
+   "source": "secular-talk",
+   "station": "LP",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "BREAKING: WH official: U.S. strikes on Iran could last several days",
+   "dek": "The U.S. strikes on Iran are expected to last several days, according to an administration official who tells MS NOW. That official also says the sustained operation is subject to change based on new intelligence. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www",
+   "opening": "",
+   "published": "2027-01-02T02:07:01+00:00",
+   "link": "https://www.youtube.com/shorts/hWhmk2VUZbo",
+   "videoId": "hWhmk2VUZbo",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-strikes": [
+     "strikes on iran"
+    ],
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Official: U.S. strikes focused on ‘chem and bio’ sites, Israel strikes focused on Iranian leadership",
+   "dek": "Trump confirmed on social media that the U.S. launched new strikes against Iran, carried out jointly with Israel. One U.S. lawmaker briefed by the administration tells MS NOW that Israel handled the part of the strikes that targeted Iranian leadership, while the United States handled the part of the strikes that targeted chemical and biological weapons sites. MS NOW cannot confirm which chemical and biological weapons sites were struck. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now",
+   "opening": "",
+   "published": "2027-01-02T02:04:02+00:00",
+   "link": "https://www.youtube.com/shorts/s7X9JBQMzdo",
+   "videoId": "s7X9JBQMzdo",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "israel",
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "BREAKING: Trump confirms U.S. strikes on Iran",
+   "dek": "BREAKING: The United States and Israel resumed joint major military strikes against Iran, President Donald Trump announced, rekindling the war that began with U.S.-Israeli strikes early last year. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/",
+   "opening": "",
+   "published": "2027-01-02T02:02:44+00:00",
+   "link": "https://www.youtube.com/shorts/Q2xXQ7BMEz4",
+   "videoId": "Q2xXQ7BMEz4",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-strikes": [
+     "strikes on iran"
+    ],
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news"
+    ],
+    "obj_thepresi_act-benefits-ending-fight": [
+     "major",
+     "military"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "israel",
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Kuwait says it is intercepting missile attacks from Iran.",
+   "dek": "",
+   "opening": "",
+   "published": "2027-01-02T01:52:21+00:00",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "U.S. Central Command says strikes against Iran’s Islamic Revolutionary Guard Corps are ongoing.",
+   "dek": "",
+   "opening": "",
+   "published": "2027-01-02T01:51:09+00:00",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-central-command-says-strikes-against-irans-islamic-revolutionary-guard-corps-are-ongoing",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Hegseth says intelligence shows Iran’s ‘insatiable appetite for terror.’",
+   "dek": "",
+   "opening": "",
+   "published": "2027-01-02T01:50:43+00:00",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/hegseth-says-intelligence-shows-irans-insatiable-appetite-for-terror",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_thepenta_committee-hearing-hegseth-iran": [
+     "hegseth",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Renewed strikes follow a rushed entry into war.",
+   "dek": "",
+   "opening": "",
+   "published": "2027-01-02T01:50:07+00:00",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/renewed-strikes-follow-a-rushed-entry-into-war",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran-strikes": [
+     "renewed strikes"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Iran is under a nearly total internet blackout.",
+   "dek": "",
+   "opening": "",
+   "published": "2027-01-02T01:40:31+00:00",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-is-under-a-nearly-total-internet-blackout",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Coons calls the Iran strikes a ‘reckless escalation.’",
+   "dek": "",
+   "opening": "",
+   "published": "2027-01-02T01:35:29+00:00",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/coons-calls-strikes-reckless-escalation",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Reports of deaths and injuries begin to surface in Iranian media.",
+   "dek": "",
+   "opening": "",
+   "published": "2027-01-02T01:25:57+00:00",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/reports-of-deaths-and-injuries-begin-to-surface-in-iranian-media",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "WH Official: U.S. strikes on Iran could last several days",
+   "dek": "A Trump administration official told MS NOW that U.S. strikes against Iran may last several days. MS NOW's Jake Traylor and David Rohde report the latest. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/ #Iran #Trump #Military",
+   "opening": "",
+   "published": "2027-01-02T01:21:24+00:00",
+   "link": "https://www.youtube.com/watch?v=45NSVa4WfTU",
+   "videoId": "45NSVa4WfTU",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-strikes": [
+     "strikes on iran"
+    ],
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Iran’s security council tries to reassure its citizens.",
+   "dek": "",
+   "opening": "",
+   "published": "2027-01-02T01:12:38+00:00",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-security-council-tries-to-reassure-its-citizens",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Airstrikes on Iran Target Area Where Mojtaba Khamenei Was Believed to Be",
+   "dek": "Iran’s supreme leader, Mojtaba Khamenei, was believed to be sheltering with several other senior leaders in an area of Mashhad, Iran’s second-largest city, that was targeted by the strikes.",
+   "opening": "",
+   "published": "2027-01-02T01:10:45+00:00",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-strikes": [
+     "strikes on iran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Iran has closed its airspace.",
+   "dek": "",
+   "opening": "",
+   "published": "2027-01-02T01:01:31+00:00",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/flights-are-suspended-at-tehrans-main-international-airport",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "BREAKING: US, ISRAEL TARGET IRAN SUPREME LEADER In Return To FULL SCALE War",
+   "dek": "Saagar breaks down U.S. and Israeli strikes against Iran as reports emerge of an assassination attempt against the Ayatollah. Sign up for a PREMIUM Breaking Points subscriptions for full early access to uncut shows and LIVE AMAs with the hosts every week: https://breakingpoints.supercast.com/ Merch Store: https://shop.breakingpoints.com/ To listen to Breaking Points as a podcast, check them out on Apple and Spotify Apple: https://podcasts.apple.com/us/podcast/breaking-points-with-krystal-and-saagar/id1570045623 Spotify: https://open.spotify.com/show/4Kbsy61zJSzPxNZZ3PKbXl Instagram: https://ww",
+   "opening": "",
+   "published": "2027-01-02T00:58:03+00:00",
+   "link": "https://www.youtube.com/watch?v=PskwR4u807w",
+   "videoId": "PskwR4u807w",
+   "publication": "breaking-points",
+   "source": "breaking-points",
+   "station": "LP+RP",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_afederal_100k-access-charge-early": [
+     "early",
+     "access"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "israel",
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Iran’s military says it has launched a ‘crushing’ response.",
+   "dek": "",
+   "opening": "",
+   "published": "2027-01-02T00:36:35+00:00",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-military-says-it-has-launched-a-crushing-response",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Tel Aviv, Jerusalem and other Israeli cities are under fire from Iranian missiles.",
+   "dek": "",
+   "opening": "",
+   "published": "2027-01-02T00:34:37+00:00",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Watch This Before the New Year Begins…",
+   "dek": "Watch the full conversation here: https://youtu.be/0pDfTTPqEMw Watch more here: https://watchtcn.co/49CDF2t Paid partnership: AG1: AG1 is running a special New Years offer, get 27% OFF your first subscription purchase at https://drinkag1.com/TUCKER #TuckerCarlson #Trump #J6 #politicians #JFK #Iran #KashPatel #CIA #911 #money #FBI #Russia #news #politics #podcast",
+   "opening": "",
+   "published": "2027-01-02T00:00:02+00:00",
+   "link": "https://www.youtube.com/watch?v=39BOgPIfT8E",
+   "videoId": "39BOgPIfT8E",
+   "publication": "tcn",
+   "source": "tcn",
+   "station": "RP",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_x_2026-capture-iran-maduro": [
+     "politics",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump’s War With Iran Has Weakened America",
+   "dek": "The president should at long last recognize the ineptitude of his impulsive, go-it-alone approach.",
+   "opening": "",
+   "published": "2027-01-01T23:57:55+00:00",
+   "link": "https://www.nytimes.com/2026/04/12/opinion/trump-iran-war-incompetence-america.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-war": [
+     "war with iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "U.S. targets include Iran’s nuclear sites and military facilities.",
+   "dek": "",
+   "opening": "",
+   "published": "2027-01-01T23:56:29+00:00",
+   "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-targets-include-irans-nuclear-sites-and-military-facilities",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "BREAKING: Trump confirms U.S. strikes on Iran",
+   "dek": "In a post on Truth Social, President Trump confirmed that the U.S. has launched airstrikes against Iran. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/ #Trump #Iran #Military",
+   "opening": "",
+   "published": "2027-01-01T23:47:34+00:00",
+   "link": "https://www.youtube.com/watch?v=7Nl_R3xYpPc",
+   "videoId": "7Nl_R3xYpPc",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-strikes": [
+     "strikes on iran"
+    ],
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
+   "dek": "Saeed Jalili, Iran&apos;s former chief nuclear negotiator, died alongside his wife and son in a U.S.-Israeli strike on Tehran, state media confirmed Saturday.",
+   "opening": "Iranian hardliner Saeed Jalili, a senior adviser to the supreme leader and former nuclear negotiator, was killed Friday in a joint U.S.-Israeli airstrike, Iranian state media confirmed. The strike in Tehran also killed Jalili’s wife and son and was part of a sweeping wave of American and Israeli attacks across Iran late Friday and early Saturday local time targeting military infrastructure and top leadership in the Iranian capital and Mashhad. Jalili’s death marks the first confirmed killing of a top-tier Iranian political figure in the renewed military campaign. US LAUNCHES NEW STRIKES AGAINST IRAN AFTER TRUMP-EISENKOT TALKS, ESCALATING PRESSURE ON TEHRAN \"Saeed Jalili was a longtime representative of the supreme leader on the Supreme National Security Council,\" Jason M. Brodsky , policy director at United Against Nuclear Iran ( UANI ), told Fox News Digital. \"He’s also a former chief nuclear negotiator when he was secretary of the SNSC. \"He was a hardline voice who was a thorn in the side of those in Iran’s system who wanted to negotiate a deal with the United States to preserve the Islamic Revolution.\" Iran’s state-owned news network, Press TV, announced Saturday that Jalili, 61, his wife, Fatemeh Sajjadi, and their son, Sajjad Jalili, \"were martyred in an attack carried out by the United States and Israel.\" \"Jalili argued in the past for Iran to enrich uranium to 90%, or weapons-grade levels, in order to pressure the West,\" Brodsky said. RADIOACTIVE MATERIAL IN IRAN POSES",
+   "published": "2027-01-01T23:16:13-05:00",
+   "link": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran",
+     "tehran"
+    ],
+    "ghost-fleet": [
+     "uani"
+    ],
+    "obj_afederal_california-court-death-move": [
+     "supreme",
+     "death"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "israel",
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "As Dems look to 2028, WHERE ARE ALL THE WOMEN?",
+   "dek": "After twice losing with a woman at the top of the ticket, many Democratic insiders have reached a conclusion they mostly voice in private: 2028 isn’t the year to try again. MS NOW's Julia Jester reports. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/",
+   "opening": "",
+   "published": "2027-01-01T23:00:29+00:00",
+   "link": "https://www.youtube.com/shorts/mXjXANknRtg",
+   "videoId": "mXjXANknRtg",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "'Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over",
+   "dek": "Donald Trump says the Iran campaign is &quot;not finished by a long shot&quot; as the U.S. drops the MOAB, the &quot;mother of all bombs,&quot; in a dramatic escalation.",
+   "opening": "The U.S. dropped a Massive Ordnance Air Blast bomb, known as the \"mother of all bombs\" or MOAB, on an Iranian island during a renewed military campaign that President Donald Trump said Friday is \"not finished by a long shot.\" A MOAB has not been used since Trump's first term as president, and the weapon's deployment marks a dramatic escalation in the U.S. campaign against Iran during a round of strikes on New Year's Day. \"It’s going to go on a long time, whatever it takes,\" Trump told Fox News’ Trey Yingst of the conflict. U.S. Central Command said the bomb was dropped during the first hour of the operation on an island used by Iran’s Islamic Revolutionary Guard Corps to threaten regional neighbors and commercial shipping in the Strait of Hormuz. \"The strike targeted the IRGC’s presence on the island,\" CENTCOM said. FRESH ACTIVITY EMERGES AT IRAN’S DEEPLY BURIED NUCLEAR SITE AS TRUMP WARNS IRAN NOT TO ‘GET CUTE’ A C-130 aircraft delivered the MOAB to IRGC-controlled Farsi Island, U.S. officials told Fox News’ Jennifer Griffin. CENTCOM did not name the island or say what damage the strike caused. A MOAB has not been used since April 13, 2017, when the U.S. military dropped the bomb on an ISIS tunnel complex in Afghanistan , resulting in the death of more than 90 militants, including senior commanders. The use of the massive conventional bomb on Friday new Year's Day marks a dramatic escalation in the U.S. campaign against Iran, as Washington launches a fresh round of strikes a",
+   "published": "2027-01-01T22:29:27-05:00",
+   "link": "https://www.foxnews.com/politics/mother-all-bombs-unleashed-iran-trump-warns-conflict-far-over",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "diesel": [
+     "hormuz",
+     "strait of"
+    ],
+    "iran": [
+     "iran",
+     "irgc"
+    ],
+    "hormuz": [
+     "hormuz",
+     "centcom"
+    ],
+    "obj_thepresi_103-bills-congressional-during": [
+     "during",
+     "term"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Iran unleashes ballistic missile waves under Khamenei war plan: 'We decide when it ends, not you’",
+   "dek": "Iran fired missiles and drones at U.S. and Israeli targets across the Middle East under Operation Fath al-Mubin, triggering sirens in Israel and Kuwait.",
+   "opening": "Iran launched a wave of ballistic missiles and drones against U.S. and Israeli targets across the Middle East late Friday under a pre-approved war plan called 'Operation Fath al-Mubin,' escalating a wider regional conflict following renewed joint U.S.-Israeli airstrikes inside Iran. A U.S. official also told Fox News chief national security correspondent Jennifer Griffin that Iran had fired missiles at Gulf states, including the United Arab Emirates, Qatar, Bahrain and Kuwait. Meanwhile, Saudi Arabia’s Defense Ministry said on X it intercepted and destroyed five ballistic missiles launched from Iran heading toward the Al-Kharj governorate. Terhan's retaliatory barrage — whose codename translates from Arabic as \"Manifest Victory\" — triggered air raid sirens across central and northern Israel, Jerusalem and Kuwait. Reuters reported that Kuwait’s military was actively responding to incoming missile threats, raising fears that Gulf Arab states hosting U.S. forces could be drawn deeper into the fighting. IRAN CLAIMS MISSILE, DRONE BARRAGE TARGETED US AIR BASE, PATRIOT DEFENSES IN KUWAIT Israeli military assessments reported no immediate direct injuries or major damage from the dozens of incoming ballistic missiles, according to The Times of Israel . The missile salvo followed a major joint U.S. and Israeli air campaign earlier Friday, dubbed Operation True Alliance by Israel. Those strikes hit military commanders, missile launch sites, air defenses and nuclear-linked facilities ac",
+   "published": "2027-01-01T22:00:56-05:00",
+   "link": "https://www.foxnews.com/world/iran-fires-us-israeli-targets-khamenei-plan-we-decide-when-it-ends-not-you",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_bill_s-119-4784": [
+     "national",
+     "defense"
+    ],
+    "obj_thepresi_act-benefits-ending-fight": [
+     "major",
+     "military"
+    ],
+    "obj_congress_before-companies-congress-fears": [
+     "security",
+     "fears"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "israel",
+     "launch",
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "ASRA NOMANI: Pro-Cuba protest groups pivot to Iran nine minutes after word of new air strikes",
+   "dek": "Communist groups pivoted from &quot;HANDS OFF CUBA!&quot; to &quot;HANDS OFF IRAN!&quot; just nine minutes after Donald Trump announced new U.S. strikes on Iran.",
+   "opening": "Just nine minutes after President Donald Trump announced at 6:17 p.m. EST that the U.S. had launched new military strikes against the Islamic Republic of Iran, the pro-communist protest network pivoted from \"HANDS OFF CUBA!\" to \"HANDS OFF IRAN!\" At 6:26 p.m., the Freedom Road Socialist Organization, an openly communist organization, issued the new rallying cry: \"U.S HANDS OFF IRAN! STOP TRUMP'S WARS OF AGGRESSION!\" Then, just 63 minutes after the president's announcement, a communist network funded by American-born, China-based communist tech tycoon Neville Roy Singham kicked into action announcing nationwide protests, this time to support the Islamic Republic of Iran. At 7:20:45 p.m., according to digital records, the Party for Socialism and Liberation posted a message: \"STOP THE WAR ON IRAN! NATIONAL DAY OF ACTION, JANUARY 2.\" ASRA NOMANI: PROTEST INC. CHANGES FLAGS AS INFLUENCE NETWORK FOR CUBA MOBILIZES NATIONWIDE Within 83 minutes of Trump's announcement, at 7:54 p.m., as the network widened to include Muslim and Palestinian organizations, the network's messaging moved from \"HANDS OFF CUBA!\" and \"HANDS OFF IRAN!\" to a broader call for solidarity with three countries whose governments have long been adversaries of the United States: \"Hands off Iran, Cuba, &amp; Venezuela!\" Five days after mobilizing in opposition to U.S. military strikes on communist Cuba , the same protest organizations focused on defending Cuba were pivoting and redirecting their political machinery tow",
+   "published": "2027-01-01T21:54:48-05:00",
+   "link": "https://www.foxnews.com/world/asra-nomani-pro-cuba-protest-groups-pivot-iran-nine-minutes-after-word-new-air-strikes",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "venezuela": [
+     "venezuela"
+    ],
+    "iran-strikes": [
+     "strikes on iran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump Takes Another Shot at Iran",
+   "dek": "",
+   "opening": "",
+   "published": "2027-01-01T21:47:28-05:00",
+   "link": "https://www.theatlantic.com/national-security/2027/01/iran-strikes-trump-israel/689999/?utm_source=feed",
+   "videoId": null,
+   "publication": "atlantic",
+   "source": "atlantic",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+   "dek": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.",
+   "opening": "",
+   "published": "2027-01-01T21:28:27+00:00",
+   "link": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "tariffs": [
+     "tariff"
+    ],
+    "obj_thepresi_autos-boosts-canada-tariff": [
+     "autos",
+     "canada"
+    ],
+    "obj_x_auto-canada-parts-raises": [
+     "tariffs",
+     "canada",
+     "canadian"
+    ],
+    "obj_thepresi_canadian-cars-hikes-reigniting": [
+     "tariffs",
+     "canadian",
+     "trade"
+    ],
+    "obj_thepresi_americans-auto-canada-hits": [
+     "canada",
+     "tariffs"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "WATCH LIVE: Trump speaks after new U.S.-Israel strikes on Iran",
+   "dek": "The strikes marked a return to major operations after a months-long lull in the 10-month-old conflict.",
+   "opening": "",
+   "published": "2027-01-01T21:25:34-05:00",
+   "link": "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-after-new-u-s-israel-strikes-on-iran",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-strikes": [
+     "strikes on iran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "israel",
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump's Iran war enters 2027 with no clear end in sight",
+   "dek": "MS NOW’s Laura Barrón-López is joined by former Secretary of the Air Force Frank Kendall and retired Maj. Gen. Randy Maniner to discuss Trump’s prolonged war with Iran and what could happen next. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/ #Trump #Ira",
+   "opening": "",
+   "published": "2027-01-01T21:15:06+00:00",
+   "link": "https://www.youtube.com/watch?v=bhQ30y1anPY",
+   "videoId": "bhQ30y1anPY",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-war": [
+     "iran war",
+     "war with iran"
+    ],
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "What’s Behind the Iran Escalation",
+   "dek": "With Tehran intensifying its attacks and Trump contemplating a fresh round of strikes, time is on the president&#8217;s side, writes Michael Doran.",
+   "opening": "This article was published on Friday afternoon, shortly before the U.S. and Israel launched major strikes against Iran. On Wednesday, Major General Ahmad Vahidi, the commander of Iran&#8217;s Revolutionary Guards and the real power in Tehran, toured border positions in Khuzestan and declared victory over the United States and Israel. &#8220;The enemy has been defeated,&#8221; he told his troops, &#8220;and has no way out of this crisis except by accepting defeat.&#8221; That evening, Donald Trump gathered his national security advisers at Mar-a-Lago to consider resuming major strikes on Iran. The next day, New Year&#8217;s Eve, Israel put its military on heightened alert, and American refueling aircraft landed in Tel Aviv. Asked that evening whether strikes were coming, Trump replied, &#8220;Nothing imminent, but Iran is misbehaving.&#8221; Misbehaving is one word for it. Iran has intensified its attacks on commercial shipping in the Strait of Hormuz, killing at least seven sailors in December, the highest monthly toll since March. The Revolutionary Guards and their Iraqi proxy Kataib Hezbollah have targeted American forces in Kuwait, with the Guards claiming to have hit a Patriot missile battery just before Christmas. This week, the Houthis claim to have struck a Saudi Aramco pumping station near Yanbu, and a tanker was hit at the Saudis&#8217; Jazan refinery. What is driving the escalation? On Thursday, addressing business leaders in Iran&#8217;s northern province of Gilan,",
+   "published": "2027-01-01T21:01:13+00:00",
+   "link": "https://www.thefp.com/p/why-iran-is-escalating",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "diesel": [
+     "refiner",
+     "hormuz",
+     "strait of",
+     "tanker"
+    ],
+    "iran": [
+     "iran",
+     "tehran",
+     "houthi"
+    ],
+    "hormuz": [
+     "hormuz"
+    ],
+    "iran-strikes": [
+     "strikes on iran"
+    ],
+    "bypass": [
+     "yanbu"
+    ],
+    "obj_thepresi_act-benefits-ending-fight": [
+     "major",
+     "military"
+    ],
+    "obj_congress_before-companies-congress-fears": [
+     "leaders",
+     "security"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "israel",
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Joe and Mika’s hopes for the new Congress",
+   "dek": "Before the new Congress is sworn in, Joe and Mika discuss their hopes for lawmakers in the new year. Top of mind for the two are reining in ICE and tackling affordability through bipartisan legislation. MS NOW: My Source for News, Opinion, and the World. » Subscribe to MS NOW: https://www.youtube.com/@msnow » Become an MS NOW Member! Join us here http://ms.now/membership MS NOW is the go-to destination for domestic and international breaking news, and best-in-class opinion journalism. For more context and news coverage of the most important stories of our day click here: https://www.ms.now/",
+   "opening": "",
+   "published": "2027-01-01T21:00:31+00:00",
+   "link": "https://www.youtube.com/shorts/XnRLgd4ItSc",
+   "videoId": "XnRLgd4ItSc",
+   "publication": "ms-now",
+   "source": "ms-now",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news"
+    ],
+    "obj_thepresi_2042-ban-cars-chinese": [
+     "legislation",
+     "through"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "‘Worrisome’ intelligence on Iran’s alleged fentanyl weapons plans preceded Trump’s new strikes",
+   "dek": "Intelligence on Iran&apos;s chemical weapons push and IRGC orders to weaponize agents drove Donald Trump&apos;s renewed strikes, officials say, with no end date set.",
+   "opening": "President Donald Trump’s decision to resume major military operations against Iran Friday followed weeks of discussions with congressional leaders, two national security meetings in three days and mounting concerns within his administration over Tehran’s alleged pursuit of weapons of mass destruction, including fentanyl-based chemical weapons. Congressional leaders were notified ahead of Friday’s joint U.S.-Israeli strikes and had been in discussions with the administration for weeks about the pros and cons of renewing military action, a source familiar with the matter told Fox News Digital. The source described the intelligence Trump cited in announcing the offensive as \"very serious and worrisome.\" US LAUNCHES NEW STRIKES AGAINST IRAN AFTER TRUMP-EISENKOT TALKS, ESCALATING PRESSURE ON TEHRAN The decision marked a sharp shift from just 10 days earlier, when Trump hosted Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago and publicly indicated there was no immediate need for another major military offensive against Iran. American and Israeli officials Friday pointed to intelligence concerning Iran’s development of chemical weapons in explaining the renewed offensive, while a senior U.S. official also cited an escalation in Iranian assassination plots targeting American officials and efforts to revive Tehran’s nuclear program. However, the U.S. government has publicly documented Iran’s pursuit of chemical weapons for years, including during the Biden administration. Neither Am",
+   "published": "2027-01-01T20:26:32-05:00",
+   "link": "https://www.foxnews.com/politics/very-serious-worrisome-intelligence-weeks-deliberations-preceded-trumps-new-iran-strikes",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran",
+     "tehran",
+     "irgc"
+    ],
+    "iran-strikes": [
+     "renewed strikes"
+    ],
+    "obj_thepresi_act-benefits-ending-fight": [
+     "major",
+     "military"
+    ],
+    "obj_congress_before-companies-congress-fears": [
+     "leaders",
+     "security"
+    ],
+    "obj_thepresi_103-bills-congressional-during": [
+     "congressional",
+     "during"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker, other top regime officials",
+   "dek": "Operation True Alliance opened with a reported strike targeting Mojtaba Khamenei in Mashhad as explosions rang out and his fate stayed unknown.",
+   "opening": "The United States and Israel launched a sweeping new joint military offensive against Iran on Friday, opening \"Operation True Alliance\" with an Israeli strike specifically targeting Supreme Leader Mojtaba Khamenei in the northeastern city of Mashhad, Fox News Digital has learned. Fox News chief national security correspondent Jennifer Griffin reported that Israeli warplanes had targeted Mojtaba Khamanei for assassination. Griffin also reported that it made sense leaders would be targeted because they are holding up talks. \"It is not surprising they are going after leadership, but we’ll know for sure tomorrow when the bombing stops,\" Griffin reported, citing a source. Three sources had also told Axios that strikes had targeted Khamenei in Mashhad, where Iranian state media reported explosions. His condition was not immediately known. According to Axios , officials also said Israel informed Washington of \"strong indications\" that Mojtaba Khamenei was inside the bombed compound, adding that while his death is unconfirmed, \"the building was flattened\" and he would be dead if he was inside. Airstrikes also hit the Tehran homes of several senior Iranian officials while striking the supreme leader’s bunker in Mashhad, according to reports . The targeted residences belonged to First Vice President Mohammad Reza Aref, Parliament Speaker Gen. Mohammad Bagher Ghalibaf, Justice Minister Gholam-Hossein Mohseni-Eje’i and Interior Minister Eskandar Momeni. Revolutionary Guard Commander Gen.",
+   "published": "2027-01-01T20:11:40-05:00",
+   "link": "https://www.foxnews.com/world/israeli-warplanes-target-irans-supreme-leader-mojtaba-khameneis-mashhad-bunker-other-top-regime-officials",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran",
+     "tehran"
+    ],
+    "obj_congress_before-companies-congress-fears": [
+     "leaders",
+     "security"
+    ],
+    "obj_afederal_638-court-pause-supreme": [
+     "washington",
+     "supreme"
+    ],
+    "obj_afederal_california-court-death-move": [
+     "supreme",
+     "death"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "israel",
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+   "dek": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
+   "opening": "",
+   "published": "2027-01-01T20:11:27+00:00",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran",
+     "tehran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Nobody Said Motherhood Was Easy",
+   "dek": "Becoming a mom is hard&#8212;whether the Trump administration pays you to quit your job or you remain a full-time girlboss whose husband does all the cooking, writes Larissa Phillips.",
+   "opening": "&#8220;Well, I&#8217;m not having a baby until I can afford it.&#8221; A friend said this to me not long after I told her I was pregnant. I was 29, and this was nearly 30 years ago, but even then it seemed young to have a baby in New York City. Even worse than my age were the facts of my situation: I was unmarried and living in a rental apartment, and my boyfriend and I both had unstable careers. &#8220;I mean, I&#8217;m going to have health insurance, at least,&#8221; my friend went on, pointedly. Ouch. She hit a nerve. As a freelance magazine editor, every job I&#8217;d had so far came with a strict cap on my weekly hours, so that my employers were not legally obliged to offer benefits. My boyfriend, a commercial artist, did contract work that did come with benefits, but the projects were often short-term. This was a decade before the Affordable Care Act was passed, and health insurance was eye-wateringly expensive for those outside of full-time employment. But my income was low enough that the state would cover the birth, and whatever my baby needed from the medical system. As I saw it, we&#8217;d come of age into an insane modern economy, and my boyfriend and I had to work with what we had, and a big part of that was our stable relationship. As the songs go, we had our love , and that felt like enough for me. Was I really meant to wait until I got promoted to a permanent position, or wrote a best-selling novel? That could take years, and might not even happen! I wanted a ",
+   "published": "2027-01-01T20:01:17+00:00",
+   "link": "https://www.thefp.com/p/nobody-said-motherhood-was-easy",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "obj_thepresi_automakers-autos-banning-bill": [
+     "least",
+     "years"
+    ],
+    "obj_x_brendan-commuted-conviction-dassey": [
+     "nearly",
+     "years"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Democrats furious, promise swift response after Trump renews Iran strikes",
+   "dek": "Donald Trump&apos;s new strikes on Iran sparked fury from Democrats, with Hakeem Jeffries vowing binding legislation to end the war early next week.",
+   "opening": "Democratic lawmakers are furious after President Donald Trump renewed hostilities against Iran just days before a new liberal majority is scheduled to take control of Congress. American and Israeli forces conducted joint strikes against an array of Iranian targets on Friday, officials from both nations have confirmed. A U.S. official told Axios that Trump decided to renew attacks on Thursday, despite the objections of several of his aides. A source briefed on the attack plan told the New York Post that Supreme Leader Mojtaba Khamenei was among the targets of Friday night’s attacks. \"The president continues to make consequential decisions about the use of American military force with little meaningful consultation with either Congress or our closest allies, even as Congress faces critical decisions on the annual defense authorization bill and supplemental funding to replenish our nation’s depleted munitions stockpiles,\" incoming Chairman of the Senate Intelligence Committee Mark Warner, D-Va., wrote in a statement. \"The administration cannot continue to shut Congress out of its decision-making on this war and expect bipartisan cooperation on the resources needed to sustain it,\" Warner continued. TRUMP WARNS OF NEW STRIKES AGAINST IRAN AFTER NEW YEAR, CALLS NEGOTIATORS ‘PROFESSIONAL TAP DANCERS’ Similarly, prominent Democratic members in the lower chamber refuted the administration's strikes against the IRGC. \"Trump is out of control. These new strikes are outrageous and direct",
+   "published": "2027-01-01T19:23:08-05:00",
+   "link": "https://www.foxnews.com/politics/democrats-furious-promise-swift-response-trump-renews-iran-strikes",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran",
+     "irgc"
+    ],
+    "iran-strikes": [
+     "strikes on iran"
+    ],
+    "obj_bill_s-119-4784": [
+     "defense",
+     "authorization"
+    ],
+    "obj_thepenta_committee-hearing-hegseth-iran": [
+     "committee",
+     "iran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "BREAKING: US IRAN ATTACK 'MAY BE IMMINENT'; ELON'S FAKE ROBOTS!! JD VANCE HIDES!!",
+   "dek": "Support The Show On Patreon!: https://www.patreon.com/seculartalk Subscribe to Krystal Kyle & Friends On Substack!: https://krystalkyleandfriends.substack.com Join our Discord!: https://discord.gg/teyN4ce Follow Kyle on Twitter: http://www.twitter.com/kylekulinski \"The first time I ever really listened to Kyle Kulinski’s show was in the back of a cab last summer. The driver had his phone hooked up through the stereo and was pumping out an episode through the car speakers — loudly, as if looking to convert a captive audience. “Do you like Kyle Kulinski?” The driver, Ahmed, was a recent immigran",
+   "opening": "",
+   "published": "2027-01-01T19:22:21+00:00",
+   "link": "https://www.youtube.com/watch?v=s911pIP65kE",
+   "videoId": "s911pIP65kE",
+   "publication": "secular-talk",
+   "source": "secular-talk",
+   "station": "LP",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Think of Your New Year’s Resolution as a Nuclear Reactor",
+   "dek": "You might expect the late Rabbi Menachem Mendel Schneerson to advise a spiritual approach to changing your life. Instead, we find him reaching for a very different framework: nuclear energy, writes Liel Leibovitz.",
+   "opening": "It&#8217;s the new year, which means many of us have spent the last few days engaging in the seasonal pastime of making resolutions. We&#8217;ve promised to drink less, work out more, stop after the third taco, and delete that social media application from our phone, even though we know from past experience that these resolutions aren&#8217;t likely to last long past February. But we resolve nonetheless, because we are truly yearning to change and grow. And yet, a question lingers in the back of our minds: Can we change? Is it possible for a new year&#8217;s resolution to ever be anything more than an empty ritual we perform for the sheer comfort of it? The answer is yes&#8212;if we approach the matter scientifically. And we can learn how to do so from an unexpected source: The late Lubavitcher Rebbe, Rabbi Menachem Mendel Schneerson. Schneerson formally assumed leadership of the Chabad-Lubavitch movement in 1951, and remained there until he died in 1994. This past December, hundreds of previously unpublished letters that he wrote before and during his tenure became available to the public as part of the inaugural volume of The English Letters . Read them, and you&#8217;ll be rewarded with not only a plethora of insights pertaining to everything from immigration to philanthropy to popular culture, but also some great insight into the nature of resolutions. You might expect a revered religious figure like the Rebbe to take a spiritual approach to changing your life. Instead, w",
+   "published": "2027-01-01T19:01:29+00:00",
+   "link": "https://www.thefp.com/p/new-year-resolution-nuclear-reactor-rebbe",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "obj_congress_before-companies-congress-fears": [
+     "february",
+     "grow"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Live updates: U.S., Israel launch new strikes against Iran",
+   "dek": "President Donald Trump said Friday that the U.S. and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict. Here's the latest.",
+   "opening": "",
+   "published": "2027-01-01T19:00:21-05:00",
+   "link": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "israel",
+     "launch",
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "New U.S. and Israeli strikes on Iran put regional allies on edge",
+   "dek": "President Trump said the U.S. launched a new \"missile, aerial and drone attack\" in Iran on Friday. An Iranian news agency reports there were three explosions heard in Mashhad, Iran. Other reports indicated there were several explosions heard in central Tehran. William Brangham discussed the latest with former State Department official Alan Eyre, who focused on Iran.",
+   "opening": "",
+   "published": "2027-01-01T18:56:36-05:00",
+   "link": "https://www.pbs.org/newshour/show/new-u-s-and-israeli-strikes-on-iran-put-regional-allies-on-edge",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran",
+     "tehran"
+    ],
+    "iran-strikes": [
+     "strikes on iran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The U.S. and Israel have launched new strikes against Iran",
+   "dek": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+   "opening": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response. (Image credit: ATTA KENARE)",
+   "published": "2027-01-01T18:48:46-05:00",
+   "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "israel",
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
+   "dek": "The Lebanese Army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.",
+   "opening": "",
+   "published": "2027-01-01T18:40:56+00:00",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Congress gets generational makeover as new members take office",
+   "dek": "When the new Congress convenes this Sunday, it will put Democrats in charge of both chambers and also bring sweeping generational change. Lisa Desjardins reports on who's coming, who's leaving, and what it could mean for how Washington works.",
+   "opening": "",
+   "published": "2027-01-01T18:40:29-05:00",
+   "link": "https://www.pbs.org/newshour/show/congress-gets-generational-makeover-as-new-members-take-office",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_congress_big-bring-congress-costs": [
+     "congress",
+     "bring"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Brooks and Capehart on U.S. strikes on Cuba and new attacks on Iran",
+   "dek": "David Brooks of The Atlantic and Jonathan Capehart of MS NOW join William Brangham to discuss the week in politics, including the U.S. launching new attacks in Iran, the Trump administration's explanation for the strikes in Cuba and the presidential ambitions of Marco Rubio and JD Vance.",
+   "opening": "",
+   "published": "2027-01-01T18:35:02-05:00",
+   "link": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-u-s-strikes-on-cuba-and-new-attacks-on-iran",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_x_2026-capture-iran-maduro": [
+     "politics",
+     "iran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Kristaps Porzingis fires back after Mike Dunleavy Jr criticizes his absence from Warriors this season",
+   "dek": "Warriors GM Mike Dunleavy Jr. ripped Kristaps Porzingis for never playing, calling it a low-brow move as Porzingis cites health and retirement.",
+   "opening": "Golden State’s gamble on Kristaps Porzingis didn't just end without a single game played. It’s now spilling into the open. Warriors general manager Mike Dunleavy Jr. didn't hold back on the veteran forward’s absence, ripping the marquee acquisition for never suiting up. THE CRAIG CARTON SHOW–UNFILTERED, UNAPOLOGETIC AND UNMISSABLE. DOWNLOAD HIS DAILY PODCAST NOW! \"Pretty low-brow move on his end,\" Dunleavy reacted. \"Just disappointing from a teammate standpoint; to sign a contract and not show up and honor it is bad. \"But what do you do about that? Our guys rallied around it. They fought, they battled, they came together. But he left us high and dry, and that was disappointing.\" CLICK HERE FOR MORE OUTKICK SPORTS COVERAGE Porzingis fired back online Friday afternoon , admitting he was caught off guard by the front office’s bitterness and pushing back on the idea he quit on the team . \"I did not expect this at all to be fair,\" Porzingis wrote. \"I had every intention to play, but my health was not where it needed to be so I had to consider retiring and finally putting my health first. It sucks to hear Mike talk like this.\" The feud caps one of the weirder sagas in the NBA over the past year. Golden State re-signed Porzingis on June 30 to a $40 million deal, only to get zero minutes out of him before shipping him to Washington on Thursday — along with Draymond Green, Moses Moody and a 2032 unprotected first-round pick — to land Anthony Davis. Looking back at the acquisition, it'",
+   "published": "2027-01-01T18:29:24-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/kristaps-porzingis-fires-back-mike-dunleavy-jr-criticizes-absence-warriors-season",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_148-coaches-fbs-fired": [
+     "fired",
+     "million"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "U.S., Israel launch heavy strikes on Iran as Trump says its Revolutionary Guard is a 'cancer' and 'must be eradicated'",
+   "dek": "The strikes mark a return to major operations after a monthslong lull in the 10-month-old conflict.",
+   "opening": "",
+   "published": "2027-01-01T18:16:01-05:00",
+   "link": "https://www.pbs.org/newshour/world/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-u-s-iran-tensions-ratchet-up",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "iran-strikes": [
+     "strikes on iran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "israel",
+     "launch",
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Giants claim Carson Wentz off waivers, adding another ex-Vikings QB after JJ McCarthy's thumb injury",
+   "dek": "Carson Wentz joined the New York Giants off waivers after J.J. McCarthy&apos;s fractured thumb, as Jameis Winston gets another shot to chase the NFC East title.",
+   "opening": "The New York Giants have found a replacement for J.J. McCarthy following his fractured right thumb sustained in the team’s loss to the Detroit Lions Monday night, and it happens to be yet another ex-Minnesota Vikings signal caller. Veteran Carson Wentz was picked up off waivers by the Giants after he was released by Minnesota Friday. As a result, McCarthy, whom the Giants traded for earlier this season from the Vikings following Jaxson Dart’s knee injury in Week 2, was placed on injured reserve. He now has to miss the next four games, which would be two playoff games, assuming that the Giants win the NFC East. THE CRAIG CARTON SHOW–UNFILTERED, UNAPOLOGETIC AND UNMISSABLE. DOWNLOAD HIS DAILY PODCAST NOW! It will be up to Jameis Winston to get them there first, as he takes over the offense he was handed immediately following Dart’s injury, which occurred against the Los Angeles Rams in Week 2. Winston went 2-1-1 over his four starts before McCarthy took over, and now he faces a situation Sunday against the Dallas Cowboys where the Giants could lock up the NFC East title if the Washington Commanders lose to the Jacksonville Jaguars Saturday night. Following the 17-10 loss to the Lions, the Giants were hoping that McCarthy’s throwing hand ailment wouldn’t be too severe. He couldn’t grip the football on the final drive after smashing it into a Lions player’s helmet while making a throw to Malik Nabers. Fortunately for New York, McCarthy’s test results proved lucky, requiring no su",
+   "published": "2027-01-01T18:02:28-05:00",
+   "link": "https://www.foxnews.com/outkick-sports/giants-claim-carson-wentz-waivers-adding-another-ex-vikings-qb-jj-mccarthy-thumb-injury",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "russia-sanctions": [
+     "waiver"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "US launches new strikes against Iran after Trump-Eisenkot talks, escalating pressure on Tehran",
+   "dek": "Donald Trump ordered new strikes on Iran days after hosting Israeli Prime Minister Gadi Eisenkot, who warned chemical weapons use would exact a price.",
+   "opening": "President Donald Trump ordered renewed military strikes against Iran on Friday, marking a major escalation in Washington's nearly 10-month conflict with Tehran following months of economic pressure and a U.S. naval blockade designed to deprive the Islamic Republic of its oil revenues. A senior U.S. official told Fox News that hundreds of American and Israeli warplanes are involved and that the operation is expected to last \"not hours, but days,\" in a large-scale continuation of Operation Epic Fury. A senior official also told Fox News that Iran's Supreme Leader Ayatollah Mojtaba Khamenei was targeted in an attempted assassination in Mashhad. His fate remains unconfirmed. In a lengthy statement posted on Truth Social, Trump accused Tehran of pursuing nuclear and chemical weapons, plotting attacks against senior American officials and escalating attacks on international shipping. \"After decades of Iranian murder, terror, and extortion, the long wait is over,\" Trump said. \"Most importantly, IRAN WILL NEVER HAVE A NUCLEAR WEAPON!\" TRUMP WARNS OF NEW STRIKES AGAINST IRAN AFTER NEW YEAR, CALLS NEGOTIATORS ‘PROFESSIONAL TAP DANCERS’ The Israel Defense Forces confirmed its participation in the joint offensive, announcing the Israeli operation under the name \"Operation True Alliance\". \"We have resumed strikes to degrade the nuclear program and disrupt efforts to rebuild it in order to further set back the existential threat and set back the threat posed by unconventional weapons,\" the",
+   "published": "2027-01-01T17:59:50-05:00",
+   "link": "https://www.foxnews.com/world/us-launches-new-strikes-against-iran-after-trump-eisenkot-talks-escalating-pressure-tehran",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran",
+     "tehran"
+    ],
+    "iran-strikes": [
+     "strikes on iran",
+     "epic fury"
+    ],
+    "iran-terms": [
+     "naval blockade"
+    ],
+    "obj_thepresi_act-benefits-ending-fight": [
+     "major",
+     "military"
+    ],
+    "obj_afederal_638-court-pause-supreme": [
+     "washington",
+     "supreme"
+    ],
+    "obj_x_brendan-commuted-conviction-dassey": [
+     "nearly",
+     "murder"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "israel",
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "China finally releases 'Dune: Part 3' after sending censorship message",
+   "dek": "&quot;Dune: Part Three&quot; finally opens in China after delay related to objections over one of the film&apos;s costumes being inspired by the Dalai Lama",
+   "opening": "The sci-fi epic \"Dune: Part Three\" finally hit theaters Thursday in China after a controversy involving a costume reportedly inspired by the Dalai Lama led to the cancellation of the film’s premiere and preview screenings in the country. While China has not publicly explained why the movie is now screening in cinemas 10 days after its originally scheduled Dec. 21 release, an official notice published earlier this week by the government-run China Movie Data Information Network stated that the film would be available in Chinese theaters beginning Dec. 31, according to the AFP . The announcement followed a notice posted on the film’s official Weibo account two days before its originally scheduled release date, confirming that the movie would not be screening in China. Director Denis Villeneuve subsequently canceled his planned promotional trip to Beijing. The controversy reportedly stemmed from a Dec. 10 W Magazine article in which the film’s costume designer, Jacqueline West, was quoted as saying that a robe worn by the film’s lead actor, Timothée Chalamet, was inspired by the 91-year-old Tibetan spiritual leader. Beijing, for its part, views the exiled Dalai Lama as a separatist and denounces interactions between the Nobel Peace Prize winner and foreign governments. Experts say the move by a country widely criticized for its human rights record and strict media and cultural controls is par for the course. FILM PRODUCER SAYS 'MADE IN AMERICA' MOVIES CAN HELP REVIVE HOLLYWOOD'S ",
+   "published": "2027-01-01T17:04:11-05:00",
+   "link": "https://www.foxnews.com/media/china-releases-dune-part-3-after-sending-censorship-message",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_x_about-died-film-inspired": [
+     "inspired",
+     "film"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump boasts US ‘won the war in Venezuela in 48 minutes,’ secured 65B barrels of oil in New Year’s message",
+   "dek": "President Donald Trump touted Nicolás Maduro&apos;s capture and U.S. control of 65 billion barrels of Venezuelan oil in a New Year&apos;s video on Truth Social.",
+   "opening": "President Donald Trump celebrated the first year of his sweeping foreign and domestic agenda in a New Year's Day video posted to Truth Social on Friday, leading with the U.S. military's capture of Venezuelan President Nicolás Maduro and American control over 65 billion barrels of Venezuelan oil. \"Just days into the new year, we captured Venezuelan dictator Nicolás Maduro, won the war in Venezuela in 48 minutes and secured American control over 65 billion barrels of oil,\" Trump said in the message marking the start of 2027. The president's remarks reference Operation Absolute Resolve, the Jan. 3, 2026, U.S. special forces raid in Caracas that resulted in the capture of Maduro and his wife, Cilia Flores. Following the raid, the pair were flown to the U.S. and arraigned in a Manhattan federal court on narco-terrorism and drug-trafficking charges . TOP TRUMP OFFICIAL REVEALS HOW 30-MINUTE MILITARY OP UNLOCKED VENEZUELA OIL WINDFALL FOR US BUYERS In August 2026, the administration announced an energy agreement with Venezuela's interim government — led by acting President Delcy Rodríguez — giving the U.S. majority control over an estimated 65 billion barrels of the country's oil reserves. Trump also used the address to spotlight broader national security and geopolitical milestones from 2026, pointing to a U.S. agreement securing permanent control over American interests in Greenland , and asserting that his administration \"ensured that Iran will never have a nuclear weapon.\" He ad",
+   "published": "2027-01-01T16:56:37-05:00",
+   "link": "https://www.foxnews.com/politics/trump-boasts-us-won-war-venezuela-48-minutes-secured-65b-barrels-oil-new-years-message",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "venezuela": [
+     "venezuela",
+     "maduro",
+     "caracas"
+    ],
+    "obj_x_2026-capture-iran-maduro": [
+     "maduro",
+     "capture",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump's Cuba strikes come at the end of a whirlwind year on the global stage",
+   "dek": "President Trump returned to office promising to stop foreign adventures and put America first, but his second term has increasingly been defined by the projection of U.S. military power abroad.",
+   "opening": "President Trump returned to office promising to stop foreign adventures and put America first, but his second term has increasingly been defined by the projection of U.S. military power abroad.",
+   "published": "2027-01-01T16:33:54-05:00",
+   "link": "https://www.npr.org/2027/01/01/nx-s1-6096525/trumps-cuba-strikes-come-at-the-end-of-a-whirlwind-year-on-the-global-stage",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_103-bills-congressional-during": [
+     "second",
+     "term"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Newsom opts California into federal school choice program dividing Democrats",
+   "dek": "The Federal Scholarship Tax Credit is set to launch New Year's Day, establishing a taxpayer-funded incentive for families to choose private school or homeschooling in participating states.",
+   "opening": "",
+   "published": "2027-01-01T16:33:12-05:00",
+   "link": "https://www.pbs.org/newshour/nation/newsom-opts-california-into-federal-school-choice-program-dividing-democrats",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_afederal_california-court-death-move": [
+     "california",
+     "newsom"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Will DC's crime turnaround hit a socialist wall when the new mayor takes office?",
+   "dek": "Janeese Lewis George takes over Washington, D.C., as Muriel Bowser warns her &quot;conspiracy of good intentions&quot; could unravel the city&apos;s crime decline.",
+   "opening": "After Washington, D.C ., rebuked a series of criminal justice reforms that critics dismissed as soft, crime fell to record levels in the nation's capital. But the latest election for the new mayor have some anxious that a potential reversal could see danger return to the streets. On Jan. 2, 2027, City Councilwoman Janeese Lewis George will be sworn in as the eighth mayor of D.C. She will be replacing long-time Mayor Muriel Bowser, widely seen as a more moderate executive. Meanwhile, George is a self-identified democratic socialist who supported defunding the police. Though George and Bowser are both Democrats, their approaches to crime and punishment differ considerably and have many wondering whether the progress of the latest crackdown in D.C. will not last. DEMOCRATIC SOCIALIST SWEEPS INTO DC MAYOR'S OFFICE, SIGNALS OPENNESS TO WORKING WITH TRUMP Bowser spent her tenure in office fostering a closeness with law enforcement and working to overturn progressive public safety policies enacted by the district’s council. During that time, George was one of Bowser’s chief antagonists on the city council. She vocally opposed many of Bowser's attempts to roll back restrictions on law enforcement. In her farewell address, though not mentioning George by name, Bowser hinted at the danger she believes could be wrought if the incoming mayor gets her way and reverses her rollbacks. \"Now there’s another phenomenon that I have observed over these past 12 years, and I’ve come to call it the",
+   "published": "2027-01-01T16:00:25-05:00",
+   "link": "https://www.foxnews.com/politics/dc-crime-turnaround-hit-socialist-wall-new-mayor-takes-office",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_afederal_back-bid-conviction-court": [
+     "back",
+     "overturn"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+   "dek": "About 1,500 projects nationwide are left undone, including work to fix roads, trails and water systems at such iconic parks as Yellowstone, Yosemite and the Grand Canyon.",
+   "opening": "",
+   "published": "2027-01-01T15:38:24-05:00",
+   "link": "https://www.pbs.org/newshour/nation/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_thepresi_backlog-bill-forests-national": [
+     "tackle",
+     "repair",
+     "backlog",
+     "national",
+     "parks",
+     "forests"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Where things stand as U.S.-Iran tensions rise again",
+   "dek": "The new, Democrat-controlled U.S. Congress takes office on Sunday. The Israeli leader who pressed Trump into launching the war is out of office. And Iran's neighbors are more outspoken about regional security, with several foreign ministers invited to meet on Sunday in Tehran.",
+   "opening": "",
+   "published": "2027-01-01T15:15:39-05:00",
+   "link": "https://www.pbs.org/newshour/world/where-things-stand-as-u-s-iran-tensions-rise-again",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran",
+     "tehran"
+    ],
+    "obj_congress_before-companies-congress-fears": [
+     "congress",
+     "security"
+    ],
+    "obj_congress_000-ask-businesses-congress": [
+     "democrat",
+     "congress"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
+   "dek": "WEST PALM BEACH, Florida (AP) — Mike Waltz wasn't President Donald Trump's official spokesperson yet, but there he was at the microphone, cameras rolling, fiercely defending the administration. Facing global uproar over Trump's military strikes on Cuba, Waltz took the floor at a United Nations Security Council meeting to counterpunch critics and joust with Cuban officials. Later in television interviews, he echoed Trump's rationale in arguing that Cuba is a national security threat to the...",
+   "opening": "",
+   "published": "2027-01-01T14:56:35-05:00",
+   "link": "https://www.pbs.org/newshour/politics/mike-waltz-becomes-white-house-press-secretary-as-trump-weighs-escalation-in-cuba-iran",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ],
+    "obj_thepresi_against-iran-israel-launch": [
+     "strikes",
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Wisconsin governor shortens prison sentence of 'Making a Murderer' subject Brendan Dassey",
+   "dek": "Advocates have clamored for years to free Dassey, but he ran out of options in the courts after the U.S. Supreme Court refused to hear his latest appeal.",
+   "opening": "",
+   "published": "2027-01-01T14:05:26-05:00",
+   "link": "https://www.pbs.org/newshour/nation/wisconsin-governor-shortens-prison-sentence-of-making-a-murderer-subject-brendan-dassey",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_x_brendan-commuted-conviction-dassey": [
+     "brendan",
+     "dassey",
+     "sentence",
+     "years"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Billions spent, zero track laid: California high-speed rail project’s disastrous 2026",
+   "dek": "California high-speed rail enters 2027 with no tracks laid as Phase 1 costs sit around $126 billion, up from $33 billion in 2008, amid IG spending flags.",
+   "opening": "California has been at the forefront of technology : From Alphabet’s Google, Apple, and Netflix to AI giants like Nvidia and Anthropic. Perhaps the one thing California can’t figure out is how to build a high-speed rail system. Californians are entering 2027 without any tracks laid in a project meant to connect San Diego to San Francisco and Sacramento. The project was approved in 2008 and voters were told the rail would be finished by 2020. Now the target for the first phase of the project from Merced to Bakersfield is 2032. The price tag was $33 billion for the whole rail route. It has now ballooned to at least $126 billion for the initial phase only. Lou Thompson is an international rail consultant who worked as a member of the peer review group for the project starting in 2009. \" Has anything gone right? By and large, no. By and large, it has been a long process of accommodation to the real difficulty of the problem,\" Thompson said. CALIFORNIA HIGH-SPEED RAIL CONSULTANTS BILLED TAXPAYERS FOR A PRIVATE PLANE, TIKI BARS AND CIGAR LOUNGES He wrote a letter to the legislature in 2024 when he resigned sharing his concerns. \"They have been faced from the very beginning of the project with not having enough money,\" Thompson said. \"So they’ve always been driven by decisions to build what they could build for the absolute minimum cost.\" One way the project could have saved money would be to make sure the ground was capable of bearing what could be the world’s fastest train on a ba",
+   "published": "2027-01-01T11:52:16-05:00",
+   "link": "https://www.foxbusiness.com/politics/billions-spent-zero-track-laid-california-high-speed-rail-projects-disastrous-2026",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "chips": [
+     "nvidia"
+    ],
+    "obj_congress_big-bring-congress-costs": [
+     "high",
+     "costs"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "TGIF: Not the Pope’s Personal Pet",
+   "dek": "This week in TGIF: A new year, a new war, a new Harry Potter series, a new pet for Pope Leo XIV, a new organ scheme, and much more!",
+   "opening": "Hello, welcome back, and Happy New Year! After some days on a beach in South Carolina, I&#8217;m back in the brutal city grind (working part-time, going for long walks with hot apple cider, gazing out onto the Hudson). Let&#8217;s get to the news. &#8594; We are all so sorry for watching Harry Potter : It&#8217;s certainly not the biggest news&#8212;I guess we&#8217;re striking Cuba on Christmas just to round out the year?&#8212;but it&#8217;s my favorite. The new Harry Potter is out and everyone is watching it over the holidays, but no one is allowed to talk about that. Because we&#8217;re all supposed to be very mad at J.K. Rowling! Forever! Do you know she doesn&#8217;t support progressive movements&#8217; demands like that male inmates ought to be able to self-ID into female prisons? That she&#8217;s given away a ton of money to establish shelters for battered and sexually abused women? How dare she. Now no one may watch Harry Potter , even though, again, everyone is watching Harry Potter . It is the biggest premiere in HBO history and what Television Stats say is the most popular show on the planet right now . Tens of millions of people are tuning in, and yet, we are meant to act as if we&#8217;ve never heard of it. For example: The actress Mindy Kaling posted a bunch of pictures showing her family&#8217;s Christmas, including one where Harry Potter was on in the background. Mindy deleted the photo, but the backlash was swift. Here&#8217;s the coverage from BuzzFeed , wh",
+   "published": "2027-01-01T11:00:57+00:00",
+   "link": "https://www.thefp.com/p/tgif-not-the-popes-personal-pet",
+   "publication": "freepress",
+   "source": "free-press",
+   "station": "RP",
+   "matched": {
+    "obj_thepresi_550-become-bill-china": [
+     "news",
+     "talk"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Top 5 Capitol Hill immigration blowups of 2026: From Republican infighting to sanctuary city clashes",
+   "dek": "Markwayne Mullin and Rand Paul clashed at his DHS confirmation hearing, as Paul questioned the Oklahoma senator&apos;s fitness to lead over 250,000 employees.",
+   "opening": "While President Donald Trump's immigration agenda has targeted rounding up and deporting illegal aliens in the U.S., the issue remains a top sticking point between politicians and officials in 2026. From Republican-on-Republican fireworks to shouting matches over sanctuary cities and ICE raids, immigration remained one of the most explosive flashpoints on Capitol Hill last year. Fox News Digital breaks down five of the year’s fiercest hearing-room blowups that put lawmakers, witnesses and federal officials on the defensive. One of the most memorable flashpoints on Capitol Hill in 2026 came on March 18 between two conservative Republicans — then-Sen. Markwayne Mullin of Oklahoma and Sen. Rand Paul of Kentucky — during the former’s confirmation hearing to become secretary of Homeland Security. Bad blood between the two stretched back to apparent policy disagreements during the timeframe of a 2017 incident in which Paul’s neighbor in Kentucky blindsided him in a physical attack while the senator was mowing his lawn. The attack left Paul with multiple fractured ribs and other severe medical distress, including a partial lung removal. FOUR REASONS WHY MARKWAYNE MULLIN MAY BE THE STEADY HAND DHS NEEDS AT A CRITICAL TIME Paul chaired Mullin’s confirmation hearing earlier this year and characterized the then-fellow senator as unfit to lead DHS. Mullin stood firm on his policy disagreements with Paul while saying he did not know the extent of the Kentuckian’s injuries. \"Explain to the",
+   "published": "2027-01-01T11:00:23-05:00",
+   "link": "https://www.foxnews.com/politics/top-5-capitol-hill-immigration-blowups-2026-republican-infighting-sanctuary-city-clashes",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thepresi_550-become-bill-china": [
+     "become",
+     "news"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Declassified intelligence reveals Cuba's aerial and maritime drone buildup before US strikes",
+   "dek": "Cuba is building aerial and underwater drones with Chinese tech, declassified intelligence says, as Havana expands military cooperation with Nicaragua.",
+   "opening": "Cuba has been developing aerial and underwater drones, relying heavily on Chinese technology and expanding military cooperation with Nicaragua to strengthen its defenses against potential U.S. military action, according to newly declassified intelligence provided to Fox News Digital by a White House official. In a five-page letter dated Dec. 31 and addressed to congressional intelligence committee leaders, four of America's top intelligence officials detailed Havana's growing unmanned systems capabilities and warned that the communist regime could threaten Americans if it believed its survival was at risk. \"If Havana perceived its regime stability were threatened, it could resort to a range of options to place US persons, interests, and property at risk,\" the officials wrote. PRESIDENT TRUMP ORDERED STRIKES ON CUBA. AMERICA’S BIGGER TEST NOW LIES AHEAD The intelligence community also revealed that Havana intensified its efforts to acquire foreign drones in early 2026, potentially, at least in part, in response to the U.S. capture of Venezuelan President Nicolás Maduro, saying, \"Since the start of 2026, Havana has been improving its defenses, including unmanned systems, against potential US military action.\" The declassified intelligence does not establish that Havana was planning an imminent attack against the U.S. homeland, nor does it specify the size or range of Cuba's drone arsenal. The officials acknowledged that their \"ability to assess the status of Cuba’s unmanned sys",
+   "published": "2027-01-01T10:53:18-05:00",
+   "link": "https://www.foxnews.com/world/declassified-intelligence-reveals-cubas-aerial-maritime-drone-buildup-us-strikes",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "venezuela": [
+     "venezuela",
+     "maduro"
+    ],
+    "obj_x_2026-capture-iran-maduro": [
+     "maduro",
+     "capture"
+    ],
+    "obj_thepresi_2042-ban-cars-chinese": [
+     "chinese",
+     "least"
+    ],
+    "obj_thepresi_automakers-autos-banning-bill": [
+     "chinese",
+     "least"
+    ],
+    "obj_thepresi_103-bills-congressional-during": [
+     "congressional",
+     "white"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve",
+   "dek": "Missile and drone attacks by the Houthi militia of Yemen have killed and wounded dozens of people in Riyadh, and left scars on towers. Life, by necessity, goes on.",
+   "opening": "",
+   "published": "2027-01-01T10:08:46+00:00",
+   "link": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "houthi"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "The Coming Collision Between Congress’s Wish List and Social Security",
+   "dek": "Incoming Democrats have lots of ambitious ideas for expanding health care. Enacting them will be tough without squeezing the elderly.",
+   "opening": "",
+   "published": "2027-01-01T10:00:45+00:00",
+   "link": "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html",
+   "publication": "nyt",
+   "source": "nyt",
+   "station": "LI",
+   "matched": {
+    "obj_congress_before-companies-congress-fears": [
+     "congress",
+     "security"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Ilhan Omar probe: Everything you need to know about the case against the progressive lawmaker",
+   "dek": "Investigators probing Ilhan Omar for potential immigration fraud obtained DNA after a DHS raid seized her phone, computer and passport at her D.C. home.",
+   "opening": "Rep. Ilhan Omar, D-Minn., ends 2026 still under federal investigation over allegations of potential immigration fraud. The probe, which has been underway since March, has not culminated in an arrest or criminal charges, though an Oct. 12, 2026, raid on the Somali-born congresswoman's Washington, D.C., home sent shock waves across the nation. Homeland Security Investigations (HSI) agents — part of the Department of Homeland Security (DHS) — carried out the 6:00 a.m. search, seizing Omar's personal cell phone, computer and passport. Fox News later learned that investigators have obtained Omar's DNA. FEDERAL AGENTS RAID ILHAN OMAR’S DC HOME AMID IMMIGRATION FRAUD INVESTIGATION Fox News Digital first confirmed that Omar is being investigated over her immigration paperwork , filled out by her and her father. Court filings in a case related to the search warrant documents from the raid disclosed that investigators are investigating decades worth of potential crimes, dating back to the 1980s. Those filings also referred to Omar as \"Ilhan Nur Said Elmi aka Ilhan Abdullahi Omar ,\" suggesting that the congresswoman is using an alias. A source told Fox News Digital that Ilhan Omar is not the congresswoman's \"real name.\" Nur Said Elmi is Omar's father's surname, and also the surname of her brother, which stirred up old speculation that she may have entered into a sham marriage with her brother, Ahmed Nur Said Elmi, for immigration purposes. FEDERAL GRAND JURY HEARS EVIDENCE IN ILHAN OMAR",
+   "published": "2027-01-01T08:00:05-05:00",
+   "link": "https://www.foxnews.com/politics/ilhan-omar-probe-everything-need-know-case-against-progressive-lawmaker",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_afederal_back-bid-conviction-court": [
+     "back",
+     "fraud"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+   "dek": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
+   "opening": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year. (Image credit: Tasos Katopodis/Getty Images)",
+   "published": "2027-01-01T07:23:19-05:00",
+   "link": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "iran": [
+     "iran"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Slovenian PM who endured communist rule takes on Macron, European critics of Trump’s Cuba strikes",
+   "dek": "Janez Janša, who says he lived under communist rule firsthand, refuses to condemn Donald Trump&apos;s military strikes against Cuba as the EU urges restraint.",
+   "opening": "As European leaders widely criticized President Donald Trump’s military strikes against Cuba , several officials from countries with firsthand experience of communist rule broke ranks and offered support for the operation or refused to condemn it. Among those offering a sharply different perspective was Slovenian Prime Minister Janez Janša. \"I am likely the only Prime Minister in the EU who has experienced firsthand the brutality of a communist regime, its secret police and its military justice system,\" he posted on his personal X account . \"I will never oppose any action that contributes to the end of any totalitarian regime—regardless of how skillfully that regime might hide its brutality behind international law and the naivety and depravity of hypocritical caviar leftists.\" He added, \"The only criterion when it comes to toppling totalitarian regimes is the suffering of the innocent… Actions that are disproportionate and cause even greater misery for the innocent are unjustifiable. All others are not.\" INSIDE CUBA: RESIDENTS DESCRIBE LIFE UNDER COMMUNIST RULE, SEE HOPE AFTER TRUMP’S AIRSTRIKES \"The ringleaders of such regimes must meet justice,\" Janša said, \"because evil that goes unpunished always returns.\" Kaja Kallas, the European Union high representative for Foreign Affairs and Security Policy, issued a statement Monday expressing \"concern\" about the actions and urged \"all parties to exercise maximum restraint, avoid further military action and de-escalate tensions.\" ",
+   "published": "2027-01-01T06:30:10-05:00",
+   "link": "https://www.foxnews.com/world/slovenian-pm-who-endured-communist-rule-takes-macron-european-critics-trumps-cuba-strikes",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_before-companies-congress-fears": [
+     "leaders",
+     "security"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Ohio clears way for Ten Commandments in classrooms as Charlie Kirk’s legacy enters a new chapter",
+   "dek": "Ohio Gov. Mike DeWine signed a bill creating Charlie Kirk Memorial Day and letting schools display the Ten Commandments in certain classrooms by 2027.",
+   "opening": "Ohio Gov. Mike DeWine signed legislation on Dec. 15 in honor of Turning Point USA (TPUSA) founder Charlie Kirk that allows public schools in the state to display the biblical Ten Commandments in some classrooms — a move one state lawmaker told Fox News Digital highlights the \"influence of Judeo-Christian values\" on U.S. history. House Bill 486, which was amended to incorporate Republican State Sen. Terry Johnson's Historical Educational Displays Act , requires Ohio school districts that accept donated funds or displays to post at least four out of nine state-approved documents in history and social studies classrooms for fourth through 12th grade by July 1, 2027, as Fox News Digital previously reported . This list includes the Ten Commandments. The legislation also permits public school teachers and instructors at state institutions of higher education to teach about the positive impacts of religion on American history and designates Oct. 14 as Charlie Kirk Memorial Day. Johnson told Fox News Digital on Dec. 16 that the Historical Educational Displays Act allows schools to \"choose any four of nine documents which have served as the backbone of our legal and moral traditions.\" SUPREME COURT LEAVES TEN COMMANDMENTS MANDATES INTACT DECADES AFTER STRIKING DOWN NEARLY IDENTICAL LAW DeWine's office and TPUSA did not respond to Fox News Digital's requests for comment. \"These documents inspired the great Americans of the past, and the young Americans in our classrooms today deserve t",
+   "published": "2027-01-01T06:00:26-05:00",
+   "link": "https://www.foxnews.com/politics/ohio-clears-way-ten-commandments-classrooms-charlie-kirk-legacy-enters-new-chapter",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_thepresi_2042-ban-cars-chinese": [
+     "legislation",
+     "through",
+     "least"
+    ],
+    "obj_afederal_california-court-death-move": [
+     "supreme",
+     "move"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Firebrands, newcomers and dark horses: Political rising stars in both parties to watch heading into 2027",
+   "dek": "Brandon Gill, Rob Sand, Katie Britt and other rising stars in both parties enter 2027 with momentum, national profiles and growing 2028 speculation.",
+   "opening": "As the calendar turns to 2027, a handful of Republicans and Democrats have emerged as rising stars in their parties and may look to advance their political careers. Gill, 32, was elected to represent Texas’s 26th Congressional District in 2024 and has since established himself as one of the most outspoken and high-profile Republicans in Congress. Serving on the House Judiciary and Oversight committees, including the Delivering on Government Efficiency (DOGE) subcommittee, Gill has built a national profile around aggressive border enforcement, government spending cuts and oversight investigations. GOP'S FRESHMAN FIREBRAND GOES VIRAL TARGETING 'UTTERLY INTELLECTUALLY INDEFENSIBLE' DEI POLICIES Gill’s ascent has already sparked chatter on social media that he will seek national office in the future. \"Brandon Gill will be President of the United States one day,\" political commentator Dustin Grage posted in September along with a video of a speech by Gill. Bell, who represents Missouri’s 1st Congressional District, first gained national attention when he unseated incumbent progressive Rep. Cori Bush in the 2024 Democratic primary. The 52-year-old Bell previously made history in 2018 as the first African American elected prosecuting attorney for St. Louis County. After winning a 2026 primary rematch against Bush by 22 points and cruising to re-election in November 2026, Bell enters his second term in 2027 as a prominent voice in the pragmatic New Democrat Coalition, focusing on pub",
+   "published": "2027-01-01T05:00:44-05:00",
+   "link": "https://www.foxnews.com/politics/firebrands-newcomers-dark-horses-political-rising-stars-both-parties-watch-heading-2027",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_congress_big-bring-congress-costs": [
+     "congress",
+     "high"
+    ],
+    "obj_congress_000-ask-businesses-congress": [
+     "democrat",
+     "congress"
+    ],
+    "obj_thepresi_103-bills-congressional-during": [
+     "congressional",
+     "second",
+     "term"
+    ],
+    "obj_afederal_court-district-gerrymandered-help": [
+     "district",
+     "republicans"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Xi renews Taiwan reunification push as questions mount over Washington’s resolve to confront China",
+   "dek": "Chinese President Xi Jinping renewed his call for Taiwan reunification as experts say his decision may hinge on Congress as much as the PLA&apos;s readiness.",
+   "opening": "Chinese President Xi Jinping renewed his call for reunification with Taiwan in his New Year's Eve address Thursday, amid growing uncertainty over Washington’s approach to the self-governed island following President Donald Trump’s recent remarks and House Democrats’ decision to delay renewing a bipartisan committee focused on countering China. Xi adopted a softer tone than in previous years, calling on the Taiwanese people to participate in \"promoting the peaceful development of cross-Strait relations and the great cause of our motherland's reunification,\" according to the official transcript of his address . The speech comes as China prepares to mark the 100th anniversary of the founding of the People's Liberation Army (PLA) in 2027, a milestone that has drawn considerable attention from U.S. intelligence and defense officials. WHY TAIWAN MATTERS TO AMERICA'S NATIONAL SECURITY AS EXPERTS WEIGH THREATS FROM CHINA A new Pentagon assessment released Tuesday found that China had expanded its military capabilities and intensified operations around Taiwan throughout 2025, increasing the risk of a regional crisis involving the U.S. and its allies. But experts told Fox News Digital that Xi’s calculations extend far beyond China's military readiness and could increasingly depend on political developments in Washington. \"Xi's decision on Taiwan is likely to be shaped just as much by what he thinks the incoming Congress might do as what President Trump might say or the centenary,\" Cleo",
+   "published": "2027-01-01T05:00:05-05:00",
+   "link": "https://www.foxnews.com/world/xi-renews-taiwan-reunification-push-questions-mount-washingtons-resolve-confront-china",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_bill_s-119-4784": [
+     "national",
+     "defense"
+    ],
+    "obj_thepresi_550-become-bill-china": [
+     "china",
+     "news"
+    ],
+    "obj_congress_before-companies-congress-fears": [
+     "congress",
+     "security"
+    ],
+    "obj_thesenat_baton-fargo-inforum-moorhead": [
+     "prepares",
+     "years"
+    ],
+    "obj_thepresi_automakers-autos-banning-bill": [
+     "chinese",
+     "years"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
+   "dek": "The National Capital Planning Commission advanced Trump's construction agenda, despite hours of public pushback, just days before Democrats gain seats on the panel and a majority in Congress.",
+   "opening": "The National Capital Planning Commission advanced Trump's construction agenda, despite hours of public pushback, just days before Democrats gain seats on the panel and a majority in Congress.",
+   "published": "2027-01-01T04:17:40-05:00",
+   "link": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_congress_advanced-allowing-china-chips": [
+     "congress",
+     "advanced"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "EPA head to serve as acting U.S. ambassador to the U.N.",
+   "dek": "President Donald Trump says EPA Administrator Lee Zeldin will also serve as acting U.S. ambassador to the United Nations, the latest example of a Trump cabinet member wearing multiple hats.",
+   "opening": "President Donald Trump says EPA Administrator Lee Zeldin will also serve as acting U.S. ambassador to the United Nations, the latest example of a Trump cabinet member wearing multiple hats.",
+   "published": "2027-01-01T04:16:06-05:00",
+   "link": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n",
+   "publication": "npr-pbs",
+   "source": "npr-pbs",
+   "station": "LI",
+   "matched": {
+    "obj_afederal_attempt-conviction-court-elizabeth": [
+     "head",
+     "latest"
+    ]
+   },
+   "baseline": false
+  },
+  {
+   "title": "Gun rights group asks court to overturn NY's 'unconstitutional' subway gun ban",
+   "dek": "The Second Amendment Foundation seeks summary judgment against New York&apos;s public transit gun ban, arguing the law leaves law-abiding riders defenseless.",
+   "opening": "The Second Amendment Foundation (SAF) is seeking to eliminate New York's restrictions on carrying guns on public transit, calling the ban \"unconstitutional.\" The gun-rights nonprofit group announced on Dec. 23 that it had filed a motion for summary judgment in the U.S. District Court for the Western District of New York in Christian v. Chiumento, SAF's lawsuit challenging the public transit carry ban in New York, arguing that it violates Second Amendment rights. \"The Founders well knew that requiring disarmament because a place is crowded or frequented by the public, while undoubtedly effective in deterring carriage of firearms by law-abiding citizens who are a danger to no one, would be unlikely to impact the actions of criminals intent on violence – except insofar as it helps them to identify easy targets where potential victims are unlikely to be armed for their protection,\" the motion says . SAF Executive Director Adam Kraut told Fox News Digital on Tuesday that the public transit carry ban in New York puts New Yorkers in a \"bad position\" amid potential safety concerns. SUPREME COURT STRIKES DOWN BLUE STATE'S 'VAMPIRE RULE' IN MAJOR WIN FOR GUN RIGHTS \"You know, it's one of the the things that, especially in a city, not everybody can either afford a car or have a place to put a car, and they need to go to work, they need to go to the store, they need to get groceries, things like that,\" Kraut said. \"And what the state has essentially said is that you're in a different cla",
+   "published": "2027-01-01T02:00:15-05:00",
+   "link": "https://www.foxnews.com/politics/gun-rights-group-asks-court-overturn-nys-unconstitutional-subway-gun-ban",
+   "publication": "fox",
+   "source": "fox",
+   "station": "RI?",
+   "matched": {
+    "obj_afederal_doj-judge-lawsuit-projects": [
+     "seeks",
+     "lawsuit"
+    ],
+    "obj_dhs_center-colorado-confirms-continued": [
+     "group",
+     "work"
+    ],
+    "obj_afederal_court-district-gerrymandered-help": [
+     "supreme",
+     "district"
+    ]
+   },
+   "baseline": false
+  }
+ ],
+ "log": []
+}
